@@ -1,7 +1,7 @@
 {
   "_meta": {
     "adr": "0019 Decisión 6",
-    "generated_at": "2026-11-28T03:47:56.497633+00:00",
+    "generated_at": "2026-11-29T03:43:43.506897+00:00",
     "nota": "Ancla externa: ICC UTDT (ADR-0314). También panel y factor común"
   },
   "serie_itvc": {
@@ -1193,13 +1193,13 @@
       "cepo_mulc": {
         "apertura_comercial": 0.341,
         "asistencia_directa": 0.53,
-        "concesiones_infraestructura": 0.327,
+        "concesiones_infraestructura": 0.326,
         "desregulacion_normativa": 0.913,
-        "fal_modernizacion_laboral": 0.282,
+        "fal_modernizacion_laboral": 0.28,
         "gasto_funcionamiento": 0.854,
-        "juicios_trabajo_capital": -0.421,
+        "juicios_trabajo_capital": -0.417,
         "libertad_opcion_salud": 0.902,
-        "privatizaciones": 0.796,
+        "privatizaciones": 0.795,
         "protocolo_antipiquetes": 0.315,
         "reduccion_estado": 0.848,
         "siniestralidad_laboral": 0.414
@@ -1207,7 +1207,7 @@
       "concesiones_infraestructura": {
         "apertura_comercial": 0.067,
         "asistencia_directa": 0.162,
-        "cepo_mulc": 0.327,
+        "cepo_mulc": 0.326,
         "desregulacion_normativa": 0.536,
         "fal_modernizacion_laboral": 0.909,
         "gasto_funcionamiento": 0.394,
@@ -1235,7 +1235,7 @@
       "fal_modernizacion_laboral": {
         "apertura_comercial": 0.091,
         "asistencia_directa": 0.15,
-        "cepo_mulc": 0.282,
+        "cepo_mulc": 0.28,
         "concesiones_infraestructura": 0.909,
         "desregulacion_normativa": 0.508,
         "gasto_funcionamiento": 0.373,
@@ -1262,7 +1262,7 @@
       },
       "juicios_trabajo_capital": {
         "apertura_comercial": -0.299,
-        "cepo_mulc": -0.421,
+        "cepo_mulc": -0.417,
         "concesiones_infraestructura": -0.797,
         "desregulacion_normativa": -0.89,
         "fal_modernizacion_laboral": -0.733,
@@ -1289,7 +1289,7 @@
       "privatizaciones": {
         "apertura_comercial": 0.496,
         "asistencia_directa": 0.349,
-        "cepo_mulc": 0.796,
+        "cepo_mulc": 0.795,
         "concesiones_infraestructura": 0.635,
         "desregulacion_normativa": 0.944,
         "fal_modernizacion_laboral": 0.589,
@@ -1555,7 +1555,7 @@
       {
         "a": "cepo_mulc",
         "b": "privatizaciones",
-        "r": 0.796,
+        "r": 0.795,
         "n": 36,
         "dimension_a": "reformas_economicas",
         "dimension_b": "privatizaciones_inversion",
