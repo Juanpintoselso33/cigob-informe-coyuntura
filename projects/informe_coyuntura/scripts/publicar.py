@@ -2813,8 +2813,13 @@ def _semaforos(informe):
             p = ind.get(f"puntaje_{clave}") if clave else None
             if isinstance(p, (int, float)) and ind.get("en_indice"):
                 tension = parametrica.tension_de_puntaje(float(p))
-                color = parametrica.color_de_puntaje(float(p))
                 umbrales = parametrica.umbrales_en_unidad(ikey, escala)
+                # El color sale de la tabla que se publica, no del puntaje
+                # redondeado (parametrica.color_en_tramos). La tabla ya está en
+                # la unidad del valor, también con transformación (se le aplica
+                # la inversa); sin tabla queda el color del puntaje.
+                color = (parametrica.color_en_tramos(ind.get("valor"), umbrales)
+                         or parametrica.color_de_puntaje(float(p)))
                 unidad = ind.get("unidad")
             elif isinstance(idx100, (int, float)):
                 # El COLOR usa la tensión cruda (sin acotar): es lo que hace

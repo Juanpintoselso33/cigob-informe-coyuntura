@@ -174,6 +174,24 @@ class TestCoherencia:
             assert tramos, f"{cinturon}/{ikey}: {v} no cae en ningún tramo"
             assert sem["color"] in {t["color"] for t in tramos}, f"{cinturon}/{ikey}"
 
+    @pytest.mark.parametrize("valor, color", [
+        (74.9, "naranja"), (75.0, "naranja"), (75.02, "rojo"),
+        (75.05, "rojo"), (75.07, "rojo")])
+    def test_un_valor_apenas_pasado_el_corte_toma_el_color_de_la_tabla(self, valor, color):
+        """1-dic-2026: `desequilibrio_monetario` en 75,0x daba puntaje 25,0
+        (redondeado) → naranja, con la tabla publicada diciendo «rojo desde
+        75,0», y la corrida nocturna no publicó. El color sale de la tabla;
+        el 75,0 justo es de los dos tramos y va con el mejor (ADR-0181)."""
+        import itcm
+        escala = itcm.ESCALA_ITCM
+        p = parametrica.puntaje_desde_anclas(valor, escala.anclas["desequilibrio_monetario"])
+        informe = {"cinturones": {"macro": {"indicadores": {"desequilibrio_monetario": {
+            "valor": valor, "puntaje_itcm": p, "en_indice": True,
+            "unidad": "puntos de tensión (0-100)"}}}}}
+        publicar._semaforos(informe)
+        sem = informe["cinturones"]["macro"]["indicadores"]["desequilibrio_monetario"]["semaforo"]
+        assert sem["color"] == color
+
 
 class TestTensionEnDominio:
     """La tensión PUBLICADA (no el color) tiene que quedar en la escala 0-10
