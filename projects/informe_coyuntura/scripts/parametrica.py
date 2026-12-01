@@ -189,30 +189,6 @@ def color_de_tension(tension: float) -> str:
     return CORTES_SEMAFORO[-1][0]
 
 
-def color_en_tramos(valor: float, tramos: list | None) -> str | None:
-    """Color del tramo de `tramos` ({color, desde, hasta}) donde cae `valor`.
-
-    Es la tabla que se publica junto a la card, así que el color leído de acá
-    no puede contradecirla. El puntaje sale redondeado a un decimal
-    (`puntaje_desde_anclas`) y, pintado desde ahí, un valor apenas pasado el
-    corte se iba al color de antes: el 1-dic-2026 `desequilibrio_monetario`
-    quedó en 75,0x, puntaje 25,0 → naranja, con la tabla diciendo «rojo desde
-    75,0», y la corrida nocturna no publicó. Un valor justo en un corte cae en
-    los dos tramos y va con el mejor color (ADR-0181). None si no cae en
-    ninguno o no hay tabla.
-    """
-    if not tramos or valor is None:
-        return None
-    v = float(valor)
-    orden = [c for c, _ in CORTES_SEMAFORO]
-    colores = [t["color"] for t in tramos
-               if (t["desde"] is None or v >= t["desde"])
-               and (t["hasta"] is None or v <= t["hasta"])]
-    if not colores:
-        return None
-    return min(colores, key=lambda c: orden.index(c) if c in orden else len(orden))
-
-
 def tension_de_puntaje(puntaje: float) -> float:
     """Tensión 0-10 equivalente a un puntaje 0-100 (ITCM/ITCG/ITCP), sin
     redondear ni acotar -- un puntaje ya vive en [0, 100] por construcción

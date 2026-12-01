@@ -2504,6 +2504,18 @@ def _precision_cortes(valor) -> int:
     return min(3, max(d, piso))
 
 
+def _tramo_del_color_mas_cercano(color, valor, tramos):
+    """El tramo del color publicado cuyo borde queda más cerca del valor.
+
+    El puntaje se redondea a un decimal, así que un valor apenas pasado un
+    corte puede conservar el color de antes (1-dic-2026: desequilibrio
+    monetario 75,02 → puntaje 25,0 → naranja, con «rojo desde 75,0»). Sin
+    esto la frase decía «está en Naranja, a 0,02 del límite con Naranja»."""
+    candidatos = [(abs(valor - b), t) for t in tramos if t["color"] == color
+                  for b in (t["desde"], t["hasta"]) if b is not None]
+    return min(candidatos, key=lambda c: c[0])[1] if candidatos else None
+
+
 def _por_que(color, valor, unidad, tramos, dec_cortes=None):
     """Una frase que explica el color con la misma aritmética que lo produjo.
 
@@ -2520,6 +2532,7 @@ def _por_que(color, valor, unidad, tramos, dec_cortes=None):
     actual = next((t for t in tramos if t["color"] == color
                    and (t["desde"] is None or valor >= t["desde"])
                    and (t["hasta"] is None or valor <= t["hasta"])), None) or \
+        _tramo_del_color_mas_cercano(color, valor, tramos) or \
         next((t for t in tramos
               if (t["desde"] is None or valor > t["desde"])
               and (t["hasta"] is None or valor <= t["hasta"])), None)
@@ -2813,13 +2826,12 @@ def _semaforos(informe):
             p = ind.get(f"puntaje_{clave}") if clave else None
             if isinstance(p, (int, float)) and ind.get("en_indice"):
                 tension = parametrica.tension_de_puntaje(float(p))
+                # El color sale del PUNTAJE (con sus ajustes automáticos y
+                # manuales), igual que la tensión, la lectura del aporte y el
+                # color de la dimensión. Leerlo de la tabla los contradecía
+                # (Codex, 1-dic-2026): ver test_publicar_semaforo.
+                color = parametrica.color_de_puntaje(float(p))
                 umbrales = parametrica.umbrales_en_unidad(ikey, escala)
-                # El color sale de la tabla que se publica, no del puntaje
-                # redondeado (parametrica.color_en_tramos). La tabla ya está en
-                # la unidad del valor, también con transformación (se le aplica
-                # la inversa); sin tabla queda el color del puntaje.
-                color = (parametrica.color_en_tramos(ind.get("valor"), umbrales)
-                         or parametrica.color_de_puntaje(float(p)))
                 unidad = ind.get("unidad")
             elif isinstance(idx100, (int, float)):
                 # El COLOR usa la tensión cruda (sin acotar): es lo que hace

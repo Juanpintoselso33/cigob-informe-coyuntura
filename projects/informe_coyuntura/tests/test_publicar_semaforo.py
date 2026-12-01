@@ -172,25 +172,40 @@ class TestCoherencia:
                       if (t["desde"] is None or v >= t["desde"])
                       and (t["hasta"] is None or v <= t["hasta"])]
             assert tramos, f"{cinturon}/{ikey}: {v} no cae en ningún tramo"
-            assert sem["color"] in {t["color"] for t in tramos}, f"{cinturon}/{ikey}"
+            if sem["color"] in {t["color"] for t in tramos}:
+                continue
+            # Franja de redondeo (1-dic-2026): el puntaje va con un decimal, así
+            # que un valor apenas pasado un corte puede seguir con el color de
+            # antes. Se acepta sólo si el corte vecino da el MISMO puntaje
+            # redondeado que el valor: ahí card, tensión y dimensión coinciden.
+            clave, mod, sigla = publicar._ESCALAS_SEMAFORO.get(cinturon, (None,) * 3)
+            p = ind.get(f"puntaje_{clave}") if clave else None
+            assert p is not None, f"{cinturon}/{ikey}"
+            escala = publicar._escala_de(mod, sigla)
+            bordes = [b for t in sem["umbrales"] if t["color"] == sem["color"]
+                      for b in (t["desde"], t["hasta"]) if b is not None]
+            assert any(escala.puntaje(b, ikey) == p for b in bordes), f"{cinturon}/{ikey}"
 
     @pytest.mark.parametrize("valor, color", [
-        (74.9, "naranja"), (75.0, "naranja"), (75.02, "rojo"),
-        (75.05, "rojo"), (75.07, "rojo")])
-    def test_un_valor_apenas_pasado_el_corte_toma_el_color_de_la_tabla(self, valor, color):
-        """1-dic-2026: `desequilibrio_monetario` en 75,0x daba puntaje 25,0
-        (redondeado) → naranja, con la tabla publicada diciendo «rojo desde
-        75,0», y la corrida nocturna no publicó. El color sale de la tabla;
-        el 75,0 justo es de los dos tramos y va con el mejor (ADR-0181)."""
+        (74.9, "naranja"), (75.0, "naranja"), (75.02, "naranja"),
+        (75.07, "rojo")])
+    def test_un_valor_apenas_pasado_el_corte_no_se_contradice(self, valor, color):
+        """1-dic-2026: `desequilibrio_monetario` en 75,0x da puntaje 25,0
+        (redondeado) → naranja, con «rojo desde 75,0» en la tabla, y la corrida
+        nocturna no publicó. El color sigue saliendo del puntaje, como la
+        tensión y la dimensión (leerlo de la tabla las contradecía, Codex), y
+        la frase nombra el borde correcto, no «límite con Naranja»."""
         import itcm
-        escala = itcm.ESCALA_ITCM
-        p = parametrica.puntaje_desde_anclas(valor, escala.anclas["desequilibrio_monetario"])
+        p = itcm.ESCALA_ITCM.puntaje(valor, "desequilibrio_monetario")
         informe = {"cinturones": {"macro": {"indicadores": {"desequilibrio_monetario": {
             "valor": valor, "puntaje_itcm": p, "en_indice": True,
             "unidad": "puntos de tensión (0-100)"}}}}}
         publicar._semaforos(informe)
         sem = informe["cinturones"]["macro"]["indicadores"]["desequilibrio_monetario"]["semaforo"]
-        assert sem["color"] == color
+        assert sem["color"] == color == parametrica.color_de_puntaje(p)
+        assert f"en {color.capitalize()}" in sem["por_que"]
+        assert f"límite con {color.capitalize()}" not in sem["por_que"]
+        self.test_los_umbrales_contienen_el_valor_vigente(informe)
 
 
 class TestTensionEnDominio:
