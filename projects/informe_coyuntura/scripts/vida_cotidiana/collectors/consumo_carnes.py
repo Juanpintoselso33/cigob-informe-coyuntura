@@ -63,6 +63,7 @@ MESES_LARGOS = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5,
                 "octubre": 10, "noviembre": 11, "diciembre": 12}
 MESES_CORTOS = {k[:3]: v for k, v in MESES_LARGOS.items()}
 _DECIMAL = re.compile(r"\b\d{1,3},\d{2}\b")
+_TITULO_CARNE = re.compile(r"\s*".join("COMERCIALIZACION"))
 
 
 def _num(s: str) -> float:
@@ -99,6 +100,42 @@ def _filas_por_mes(lineas, meses: dict, columna: int) -> dict:
     return out
 
 
+def _compacto(linea: str) -> str:
+    return re.sub(r"\s+", "", linea)
+
+
+def _bovinos_por_columnas(lineas: list) -> dict:
+    """Edición de noviembre de 2026 en adelante: pdfplumber saca la tabla por
+    COLUMNAS y con las letras separadas («2 0 2 6», «c tu b re», «4 5 ,2 6»).
+    Primero vienen los años con sus renglones de mes (mutilados: «n e ro»),
+    después cada columna entera. Se cuentan los meses de cada año y se toman,
+    en orden, los valores de la columna del promedio móvil."""
+    anios, j = [], 0
+    while j < len(lineas):
+        c = _compacto(lineas[j])
+        if re.fullmatch(r"20\d{2}", c):
+            anios.append([int(c), 0])
+        elif "ariaci" in c:
+            break
+        elif anios and c and not re.search(r"\d", c):
+            anios[-1][1] += 1
+        j += 1
+    k = next((n for n, l in enumerate(lineas) if "PROMEDIOMOVIL" in _compacto(l)), None)
+    if not anios or k is None:
+        return {}
+    valores = [_compacto(l) for l in lineas[k + 1:]]
+    valores = [v for v in valores if re.fullmatch(r"-?\d{1,3},\d{2}", v)]
+    total = sum(n for _, n in anios)
+    if any(n > 12 for _, n in anios) or len(valores) < total:
+        return {}
+    out, pos = {}, 0
+    for anio, n in anios:
+        for mes in range(1, n + 1):
+            out[f"{anio}-{mes:02d}"] = _num(valores[pos])
+            pos += 1
+    return out
+
+
 def parsear_bovinos(pdf_bytes: bytes) -> dict:
     """Promedio móvil de la vacuna, de la tabla «Comercialización carne bovina».
 
@@ -106,11 +143,17 @@ def parsear_bovinos(pdf_bytes: bytes) -> dict:
     anualizado, per cápita promedio móvil, y exportaciones. El móvil es el
     SEGUNDO número con coma decimal del renglón."""
     texto = _texto_pdf(pdf_bytes)
-    i = texto.find("COMERCIALIZACION")
-    if i < 0:
+    # Desde la edición de noviembre de 2026 (datos de octubre) el título sale
+    # con las letras separadas («C O M E R C IA L IZ A C IO N»): se busca con
+    # espacios opcionales. Sin tilde es la de carne; con tilde, la de hacienda.
+    m = _TITULO_CARNE.search(texto)
+    if m is None:
         raise ValueError("bovinos: no está la tabla de comercialización")
+    i = m.start()
     fin = texto.find("Variación", i)
     out = _filas_por_mes(texto[i:fin if fin > 0 else None].splitlines(), MESES_LARGOS, 1)
+    if not out:
+        out = _bovinos_por_columnas(texto[i:].splitlines())
     if len(out) < 12:
         raise ValueError(f"bovinos: sólo {len(out)} meses en la tabla — cambió el formato")
     return out

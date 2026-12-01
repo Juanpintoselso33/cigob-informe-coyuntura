@@ -6,7 +6,7 @@ fecha: 2026-11-27
 cinturon: 'transversal'
 indicadores: [resultado_primario, gasto_funcionamiento, ipc_alimentos]
 archivos: ['scripts/imig_hacienda.py', 'scripts/ipc_indec.py', 'scripts/datos_gob.py', 'tests/test_ipc_indec.py', 'scripts/macro.py', 'scripts/gestion.py', 'scripts/descargar_series.py', 'tests/test_imig_hacienda.py', 'web/src/lib/fichas.ts']
-relacionado: ['0187', '0403', '0414', '0444']
+relacionado: ['0187', '0403', '0414', '0444', '0445']
 ambito: 'Fuentes · el último mes del resultado primario y del gasto de funcionamiento sale de la planilla de Economía'
 origen: 'Estudio del día de publicación (docs/261127_dia_de_publicacion), aprobado por Juan el 27-nov-2026.'
 ---

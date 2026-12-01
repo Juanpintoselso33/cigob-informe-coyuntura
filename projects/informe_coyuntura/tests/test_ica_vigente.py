@@ -32,6 +32,28 @@ def test_parser_omite_futuros_y_no_toma_acumulados(monkeypatch):
     assert puntos['2026-07-01']==[8853.859,6738.676]
 
 
+def test_formato_por_filas_del_19_nov_2026(monkeypatch):
+    """Desde el ICA de octubre (19-nov-2026) el cuadro 1 trae un renglón por mes
+    y el año sólo en enero; con el lector viejo («año de la columna original no
+    reconocido») el saldo y la apertura comercial quedaron en septiembre."""
+    rows = [['Cuadro 1. Intercambio comercial argentino'], [''],
+            ['Período', '', 'Mensuales', '', '', '', ''],
+            ['', '', 'Exportaciones', '', 'Importaciones', '', 'Saldo'],
+            ['', '', 'Millones de USD', 'v.ia. %', 'Millones de USD', 'v.ia. %', 'Millones de USD']]
+    for anio, hasta in (('2025*', 12), ('2026*', 10)):
+        for m, n in ica.MESES.items():
+            if n <= hasta:
+                rows.append([anio if n == 1 else '', m.title(), 7000. + n, 1., 6000. + n, 1., 1000.])
+        rows.append([''] * 7)
+    rows.append(['* dato provisorio.'] + [''] * 6)
+    hoja = SimpleNamespace(nrows=len(rows), cell_value=lambda r, c: rows[r][c], row_values=lambda r: rows[r])
+    monkeypatch.setattr(ica.xlrd, 'open_workbook', lambda **kw: SimpleNamespace(sheets=lambda: [hoja]))
+    puntos = ica.parsear(b'')
+    assert len(puntos) == 22
+    assert max(puntos) == '2026-10-01'
+    assert puntos['2026-10-01'] == [7010., 6010.]
+
+
 def test_fallo_del_catalogo_no_borra_julio_del_store(tmp_path, monkeypatch):
     store=tmp_path/'ica.json'
     store.write_text(json.dumps({'url':'https://www.indec.gob.ar/cuadro.xls', 'consultado':'2026-08-20T12:00:00-03:00',

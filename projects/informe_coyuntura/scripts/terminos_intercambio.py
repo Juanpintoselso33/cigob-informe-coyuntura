@@ -236,4 +236,68 @@ def fetch_terminos() -> dict:
                       headers={"User-Agent": "CIGOB-InformeCoyuntura/1.0"},
                       timeout=30)
     r.raise_for_status()
-    return parsear_terminos(r.json()["data"])
+    return completar_con_indec(parsear_terminos(r.json()["data"]))
+
+
+# La API de datos.gob.ar copia la planilla trimestral del INDEC con atraso: el
+# 3T-2026 salió en el INDEC el 3-nov-2026 y al 1-dic la API seguía en el 2T, así
+# que la card quedó en abril. Mismo enganche que el fiscal (ADR-0443): se suman
+# a la API sólo los trimestres posteriores a su último dato, y si en los que
+# tienen las dos difieren más de 0,1 % no se usa la planilla.
+URL_INDEC_TI = "https://www.indec.gob.ar/ftp/cuadros/economia/sh_indices_comext_04.xls"
+TOLERANCIA_TI = 0.001
+TRIMESTRES_COTEJO = 8
+
+
+def parsear_planilla_indec(contenido: bytes) -> dict:
+    """sh_indices_comext_04.xls → {YYYY-MM: términos del intercambio}, con el
+    trimestre fechado en su primer mes como en la API. El año va sólo en el
+    primer trimestre («2026*   1º trim»); los demás renglones traen «2º trim.»,
+    «3º trim.», «4º trim.». La última columna es el índice de términos del intercambio."""
+    import re
+    import xlrd
+    hoja = xlrd.open_workbook(file_contents=contenido).sheet_by_index(0)
+    out, anio = {}, None
+    for r in range(hoja.nrows):
+        fila = hoja.row_values(r)
+        periodo = str(fila[0]).strip()
+        m = re.match(r"(\d{4})\*?\s+1", periodo)
+        if m:
+            anio, trimestre = int(m[1]), 1
+        elif re.match(r"[234]º", periodo) and anio is not None:
+            trimestre = int(periodo[0])
+        else:
+            continue
+        valor = fila[-1]
+        if isinstance(valor, (int, float)) and valor > 0:
+            out[f"{anio}-{3 * trimestre - 2:02d}"] = round(float(valor), 4)
+    if not out:
+        raise ValueError("términos del intercambio: la planilla del INDEC no trae datos")
+    return out
+
+
+def completar_con_indec(api: dict, contenido: bytes | None = None) -> dict:
+    """Suma a la serie de la API los trimestres que la planilla del INDEC ya
+    publicó. Si la planilla no se puede leer o no coincide, queda la API."""
+    try:
+        if contenido is None:
+            import requests
+            r = requests.get(URL_INDEC_TI, headers={"User-Agent": "Mozilla/5.0"}, timeout=60)
+            r.raise_for_status()
+            contenido = r.content
+        indec = parsear_planilla_indec(contenido)
+    except Exception as e:  # noqa: BLE001 — la API sigue sirviendo
+        print(f"  [WARN] términos del intercambio: planilla del INDEC no disponible ({e}); queda la API")
+        return api
+    # Sólo los últimos trimestres en común: en 2018 la API trae una versión
+    # vieja de la serie (hasta 22 puntos menos que la planilla vigente, 1-dic-2026)
+    # que no toca la card, calibrada desde el 4T-2023.
+    comunes = sorted(k for k in api if k in indec)[-TRIMESTRES_COTEJO:]
+    distintos = [k for k in comunes if abs(indec[k] / api[k] - 1) > TOLERANCIA_TI]
+    if not comunes or distintos:
+        print(f"  [WARN] términos del intercambio: la planilla del INDEC no coincide con la API "
+              f"en {distintos or 'ningún trimestre común'}; queda la API")
+        return api
+    ultimo = max(api)
+    nuevos = {k: v for k, v in indec.items() if k > ultimo}
+    return dict(sorted({**api, **nuevos}.items()))

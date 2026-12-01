@@ -202,3 +202,28 @@ def test_cada_serie_suma_sus_propias_carnes():
     assert categorias_por_llamada == [
         ("vacuna",), ("aviar", "porcina"), ("vacuna", "aviar", "porcina")]
     assert "INDEC — faena" not in DESCARGAR, "la carne volvió a la faena del INDEC"
+
+
+def test_bovinos_con_la_tabla_por_columnas_de_nov_2026(monkeypatch):
+    """La edición de noviembre de 2026 del PDF de bovinos (datos de octubre)
+    sale de pdfplumber por columnas y con las letras separadas: el lector
+    viejo no encontraba «COMERCIALIZACION» y la vacuna quedó en septiembre.
+    Texto recortado de la edición real: dos años, columna de consumo per cápita
+    del mes y después la del promedio móvil, que es la que se toma."""
+    meses25 = ["n e ro", "e b re ro", "a rz o", "b ril", "a y o", "u n io", "u lio",
+               "g o s to", "e p tie m b re", "c tu b re", "o v ie m b re", "ic ie m b re"]
+    movil = ["4 8 ,8 8", "4 9 ,4 9", "5 0 ,0 8", "5 0 ,6 7", "5 0 ,6 3", "5 1 ,2 1",
+             "5 1 ,0 6", "5 0 ,8 6", "5 0 ,8 1", "5 0 ,5 5", "5 0 ,2 8", "4 9 ,9 3",
+             "4 9 ,2 8", "4 8 ,8 7", "4 8 ,5 5", "4 7 ,9 4", "4 7 ,3 6", "4 7 ,2 3",
+             "4 6 ,7 4", "4 6 ,1 9", "4 5 ,8 3", "4 5 ,2 6"]
+    texto = "\n".join(
+        ["C O M E R C IA L IZ A C IÓ N", "H A C IE N D A E N P IE",
+         "C O M E R C IA L IZ A C IO N", "C A R N E B O V IN A", "2 0 2 5", *meses25,
+         "2 0 2 6", *meses25[:10], "a r ia c ió n %", "P E R C A P IT A",
+         "[k g ./ h a b ita n te / a ñ o ]", "4 9 ,9 2", "5 3 ,3 6", "O",
+         "P E R C A P IT A -", "P R O M E D IO M O V IL", "[k g ./ h a b ita n te / a ñ o ]",
+         *movil, "-1 0 ,4 6", "-1 ,2 4", "E X P O R T A C"])
+    monkeypatch.setattr(consumo_carnes, "_texto_pdf", lambda b: texto)
+    r = consumo_carnes.parsear_bovinos(b"")
+    assert len(r) == 22
+    assert r["2025-01"] == 48.88 and r["2026-10"] == 45.26

@@ -1091,13 +1091,13 @@ export const FICHAS: Record<string, Ficha> = {
     tipo: "indicador",
     id: "terminos_intercambio",
     cinturon: "macro",
-    rezago: "Trimestral, con unos dos meses y medio de demora: el segundo trimestre (abril a junio) sale a mediados de septiembre. La tarjeta muestra el último trimestre publicado y lo nombra.",
+    rezago: "Trimestral, con unas cinco semanas de demora en el INDEC: el tercer trimestre de 2026 (julio a septiembre) salió el 3 de noviembre. La tarjeta muestra el último trimestre publicado y lo nombra.",
     fuente: {
       organismo: "Instituto Nacional de Estadística y Censos (INDEC)",
       operacion: "Índice de términos del intercambio (precios de exportación sobre precios de importación), de los índices de precios y cantidades del comercio exterior, base 2004 = 100, trimestral",
-      serie: "Serie 82.2_ITI_2004_T_27 de la API de series de datos.gob.ar",
-      url: "https://datos.gob.ar/series/api/series/?ids=82.2_ITI_2004_T_27",
-      acceso: "Automático: serie del INDEC publicada en datos.gob.ar.",
+      serie: "Serie 82.2_ITI_2004_T_27 de la API de series de datos.gob.ar, con los trimestres que la API todavía no copió leídos de la planilla del INDEC (sh_indices_comext_04.xls)",
+      url: "https://www.indec.gob.ar/Nivel4/Tema/3/2/41",
+      acceso: "Automático: API de datos.gob.ar para la historia y planilla trimestral del INDEC para el último trimestre.",
     },
     transformaciones: [
       "El puntaje ubica el índice del último trimestre publicado entre los percentiles de la serie desde el cuarto trimestre de 2023 hasta el segundo de 2026, con saturación fuera de los extremos, en la misma escala de 10 a 100 que el tipo de cambio real: 129,7 → 10; 138,1 → 32,5; 140,4 → 55; 143,63 → 77,5; 148,15 → 100. Los cortes quedan congelados.",
@@ -1123,6 +1123,7 @@ export const FICHAS: Record<string, Ficha> = {
     faltantes: "Si el último trimestre publicado queda más de nueve meses atrás, la serie se considera congelada: la tarjeta conserva el último valor, señalado como desactualizado, y el cruce con el tipo de cambio real no se calcula: el sector externo se arma con el saldo comercial solo (las reservas están en la estabilidad monetaria desde octubre de 2026).",
     revisiones: "El INDEC revisa trimestres anteriores; la serie se baja completa en cada corrida y las revisiones entran solas. Los cortes quedan congelados para que el puntaje de un trimestre sea reproducible.",
     cambios: [
+      { fecha: "2026-12-01", cambio: "Los trimestres que la API de datos.gob.ar todavía no copió se leen de la planilla del INDEC. El tercer trimestre de 2026 (143,86) salió en el INDEC el 3-nov y al 1-dic la API seguía en el segundo. En los últimos ocho trimestres las dos fuentes coinciden; si dejan de coincidir, queda la API.", adr: "0445" },
       { fecha: "2026-10-28", cambio: "Las reservas netas salen del sector externo hacia la estabilidad monetaria: el sector externo queda con el saldo comercial y este cruce. Su peso en el índice macroeconómico no cambia.", adr: "0409" },
       { fecha: "2026-10-27", cambio: "Su dimensión «Competitividad externa» se junta con el saldo comercial y las reservas en el «Sector externo». El cruce con el tipo de cambio real y su peso en el índice (11 % entre los dos) no cambian.", adr: "0387" },
       { fecha: "2026-10-27", cambio: "Pasa a ser tarjeta y a puntuar por su cuenta, en la misma escala de 10 a 100 que el tipo de cambio real. Desde el 20 de octubre de 2026 entraba como componente de un compuesto con el tipo de cambio real; el cruce de los dos pasa a hacerse en la dimensión de competitividad externa, con la misma matriz, y el número de la dimensión no cambia. Con el segundo trimestre de 2026 (145,14) puntúa 85,0.", adr: "0375" },

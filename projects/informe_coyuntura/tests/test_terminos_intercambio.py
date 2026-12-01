@@ -192,3 +192,39 @@ def test_parsear_terminos_descarta_vacios():
         "2026-04": 145.14}
     with pytest.raises(ValueError):
         ti.parsear_terminos([])
+
+
+def _planilla_falsa(monkeypatch, filas):
+    from types import SimpleNamespace
+    hoja = SimpleNamespace(nrows=len(filas), row_values=lambda r: filas[r])
+    monkeypatch.setattr("xlrd.open_workbook",
+                        lambda **kw: SimpleNamespace(sheet_by_index=lambda i: hoja))
+
+
+_FILAS_INDEC = [["Índices de valor, precio y cantidad"], ["Período", "", "Índice de términos"],
+                ["2026*   1º trim.", 1., 148.038683], ["             2º trim.", 1., 144.091267],
+                ["             3º trim.", 1., 143.864312], [""], ["* Dato provisorio"]]
+
+
+def test_la_planilla_del_indec_completa_el_trimestre_que_la_api_no_trae(monkeypatch):
+    """1-dic-2026: el INDEC publicó el 3T-2026 el 3-nov y la API de
+    datos.gob.ar seguía en el 2T, así que la card quedó en abril."""
+    _planilla_falsa(monkeypatch, _FILAS_INDEC)
+    api = {"2026-01": 148.0387, "2026-04": 144.0913}
+    r = ti.completar_con_indec(api, b"x")
+    assert r["2026-07"] == 143.8643
+    assert r["2026-04"] == 144.0913          # la API manda en lo que ya tiene
+
+
+def test_si_la_planilla_no_coincide_con_la_api_queda_la_api(monkeypatch):
+    _planilla_falsa(monkeypatch, _FILAS_INDEC)
+    api = {"2026-01": 148.0387, "2026-04": 150.0}   # difiere más de 0,1 %
+    assert ti.completar_con_indec(api, b"x") == api
+
+
+def test_si_la_planilla_no_se_lee_queda_la_api(monkeypatch):
+    def rota(**kw):
+        raise ValueError("archivo ilegible")
+    monkeypatch.setattr("xlrd.open_workbook", rota)
+    api = {"2026-04": 144.0913}
+    assert ti.completar_con_indec(api, b"x") == api

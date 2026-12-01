@@ -17,6 +17,48 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
 
 ---
 
+## 0. Edición de noviembre (publicada el 1-dic-2026)
+
+- **Publicada el martes 1-dic** a pedido de Luis (audio del 30-nov: «publicar el martes, el lunes sale el
+  ranking de gobernadores»; mismo rezago que octubre, sin IPC de noviembre ni Di Tella). Etiqueta
+  `mensual-2026-11` en `ffb315d3`: datos de la corrida de la madrugada del 30-nov, congelados (ADR-0444).
+  Verificado en monitor.cigob.org: «Edición Noviembre 2026» y `/archivo/2026-11/`. Antes se ensayó la
+  publicación entera en un worktree (construir + datos + verificar), dos veces.
+- **La corrida del 1-dic no publicó** (dos pruebas en rojo) y se arregló (`b92aa417` y `7554b4d6`, este último
+  por la revisión de Codex): desequilibrio monetario en 75,0x salía naranja con la tabla diciendo «rojo
+  desde 75,0» (el puntaje se redondea a un decimal; el color sigue saliendo del puntaje y la frase del «por
+  qué» nombra bien el borde), y la prueba del piso de cobertura del ITCG pasó de 75 % a 70 % (dio 26 de 35;
+  si vuelve a caer, revisar el piso, no bajar el número).
+- **Lectura de noviembre: falta el texto de Luis.** Sin `lectura-del-mes/2026-11.md` la portada muestra la
+  síntesis automática. Cuando llegue se sube y aparece sin volver a publicar. **Para Luis.**
+- **Rezago contra octubre (pregunta de Luis del 1-dic, «¿falta de publicación o de procesamiento?»).**
+  Comparadas las dos ediciones publicadas: 37 cards con el mismo rezago, 9 con menos y **20 con un mes más**
+  (Luis contó 13 contra el diario). Las 20:
+  - **Nuestro, fuente publicada y no leída (arreglado el 1-dic; entra en la edición de diciembre, noviembre
+    queda congelado):**
+    - Saldo comercial y apertura comercial: el INDEC publicó octubre el 19-nov con el cuadro 1 del ICA en
+      otro formato (un renglón por mes, el año sólo en enero) y `ica.py` lo rechazaba («año de la columna
+      original no reconocido»). Lee los dos formatos; octubre: expo 10.061, impo 6.668 M USD.
+    - Las dos de carne: Agricultura publicó octubre y el PDF de bovinos ahora sale de pdfplumber por columnas y
+      con letras separadas. `consumo_carnes.py` lee ese formato; octubre: 45,26 kg/hab (los 20 meses
+      anteriores coinciden con lo guardado; septiembre revisado de 45,81 a 45,83).
+    - Términos del intercambio: el INDEC publicó el 3T-2026 el 3-nov y la API de datos.gob.ar seguía en el
+      2T. Se completa desde la planilla del INDEC (ADR-0445); 3T: 143,86. Aparte: en 2018 la API trae una
+      versión vieja de la serie (hasta 22 puntos menos); no toca la card.
+  - **Nuestro, manual, sin hacer:**
+    - Postura de la industria (UIA) y del comercio (CAC): comunicados de noviembre sin codificar (manual v2,
+      doble codificación ciega); la serie se corta en el mes anterior hasta codificarlos.
+    - Alquiler de UdeSA: carga manual (`cargar_alquiler_udesa.py`), está en septiembre. No se confirmó si
+      UdeSA ya publicó octubre.
+  - **La fuente no publicó:** tipo de cambio real (el BCRA tiene el promedio mensual hasta septiembre y el
+    diario hasta el 16-oct), libertad de opción en salud (Superintendencia en septiembre), meta de reservas
+    con el FMI (la planilla SDDS de noviembre sale a fin de diciembre).
+  - **Por frecuencia, esperable:** informalidad, ocupación (EPH trimestral), carga de la deuda de los hogares
+    (semestral), homicidios y robos (anual), protocolo antipiquetes, siniestralidad, juicios laborales y
+    jornadas no trabajadas.
+  - Verificar en el diario después de la corrida del 2-dic que saldo comercial, apertura, carne y términos
+    del intercambio quedaron en octubre / 3T.
+
 ## 1. Abierto: decide Juan
 
 - **Día de publicación del mes: ver cuál es el mejor (Juan, 25-nov-2026).** Dos criterios: el

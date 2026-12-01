@@ -38,6 +38,8 @@ def parsear(contenido):
     if encabezado is None:
         raise ValueError('ICA: faltan columnas de exportaciones/importaciones')
     ce, ci = filas[encabezado].index('Exportaciones'), filas[encabezado].index('Importaciones')
+    if 'Millones de USD' in str(filas[encabezado + 1][ce]):
+        return _parsear_por_filas(filas[encabezado + 2:], ce, ci)
     anos = []
     for col in (ce, ce + 1):
         m = re.fullmatch(r'(20\d{2})\s*[e*]?', str(filas[encabezado + 1][col]).strip())
@@ -70,6 +72,34 @@ def parsear(contenido):
         raise ValueError('ICA: año anterior incompleto')
     if len(puntos) < 13:
         raise ValueError('ICA: no hay observaciones del año vigente')
+    return puntos
+
+
+def _parsear_por_filas(filas, ce, ci):
+    """Formato del cuadro 1 desde el 19-nov-2026 (ICA de octubre): un renglón
+    por mes, con el año en la primera columna sólo en enero («2026*») y, por
+    producto, valor en millones de USD y variación interanual. Antes cada año
+    era una columna. Mismas validaciones que el formato viejo."""
+    puntos, anio = {}, None
+    for f in filas:
+        m = re.fullmatch(r'(20\d{2})\s*[e*]?', str(f[0]).strip().removesuffix('.0'))
+        if m:
+            anio = int(m[1])
+        mes = MESES.get(str(f[1]).strip().lower()) if len(f) > 1 else None
+        if mes is None or anio is None:
+            continue
+        ex, im = f[ce], f[ci]
+        if ex in ('', '///') and im in ('', '///'):
+            continue
+        if not all(isinstance(v, (int, float)) and math.isfinite(v) and v >= 0 for v in (ex, im)):
+            raise ValueError('ICA: par exportaciones/importaciones inválido')
+        ym = f'{anio}-{mes:02}-01'
+        if ym in puntos:
+            raise ValueError(f'ICA: mes repetido {ym}')
+        puntos[ym] = [float(ex), float(im)]
+    anos = sorted({m[:4] for m in puntos})
+    if len(anos) < 2 or len([m for m in puntos if m.startswith(anos[-2])]) != 12:
+        raise ValueError('ICA: año anterior incompleto')
     return puntos
 
 
