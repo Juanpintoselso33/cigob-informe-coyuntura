@@ -6,6 +6,8 @@ y sumar la vacuna como indicador aspiracional. La vacuna entra dos veces —dent
 del total y sola— a propósito, con el mismo peso total que ya tenían las carnes.
 """
 import json
+
+import pytest
 import sys
 from pathlib import Path
 
@@ -227,3 +229,16 @@ def test_bovinos_con_la_tabla_por_columnas_de_nov_2026(monkeypatch):
     r = consumo_carnes.parsear_bovinos(b"")
     assert len(r) == 22
     assert r["2025-01"] == 48.88 and r["2026-10"] == 45.26
+
+    # Revisión de Codex (1-dic-2026): una celda ilegible corría los valores y
+    # octubre salía −10,46 (una variación porcentual); una etiqueta de mes
+    # perdida corría los meses. Las dos tienen que rechazar la lectura entera.
+    ilegible = texto.replace("4 9 ,4 9", "4 9 ,4")
+    monkeypatch.setattr(consumo_carnes, "_texto_pdf", lambda b: ilegible)
+    with pytest.raises(ValueError):
+        consumo_carnes.parsear_bovinos(b"")
+    sin_febrero = texto.replace("e b re ro\n", "", 1)
+    assert sin_febrero != texto
+    monkeypatch.setattr(consumo_carnes, "_texto_pdf", lambda b: sin_febrero)
+    with pytest.raises(ValueError):
+        consumo_carnes.parsear_bovinos(b"")

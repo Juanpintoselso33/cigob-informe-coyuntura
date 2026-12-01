@@ -104,12 +104,28 @@ def _compacto(linea: str) -> str:
     return re.sub(r"\s+", "", linea)
 
 
+def _mes_mutilado(etiqueta: str) -> int | None:
+    """«n e ro» → 1: pdfplumber pierde la primera letra del mes. Se acepta el
+    nombre entero o sin su primera letra, nada más laxo."""
+    e = etiqueta.lower()
+    for nombre, n in MESES_LARGOS.items():
+        if e in (nombre, nombre[1:]):
+            return n
+    return None
+
+
 def _bovinos_por_columnas(lineas: list) -> dict:
     """Edición de noviembre de 2026 en adelante: pdfplumber saca la tabla por
     COLUMNAS y con las letras separadas («2 0 2 6», «c tu b re», «4 5 ,2 6»).
     Primero vienen los años con sus renglones de mes (mutilados: «n e ro»),
-    después cada columna entera. Se cuentan los meses de cada año y se toman,
-    en orden, los valores de la columna del promedio móvil."""
+    después cada columna entera. Se toman, en orden, los valores de la columna
+    del promedio móvil.
+
+    Estricto a propósito (revisión de Codex, 1-dic-2026): cada etiqueta tiene
+    que ser un mes y venir en orden desde enero, y la columna tiene que traer
+    exactamente un valor legible por mes, seguido. Si falta una etiqueta o una
+    celda no se lee, los valores se correrían de mes o se tomaría una variación
+    porcentual como kilos: en ese caso no se devuelve nada."""
     anios, j = [], 0
     while j < len(lineas):
         c = _compacto(lineas[j])
@@ -117,21 +133,31 @@ def _bovinos_por_columnas(lineas: list) -> dict:
             anios.append([int(c), 0])
         elif "ariaci" in c:
             break
-        elif anios and c and not re.search(r"\d", c):
-            anios[-1][1] += 1
+        elif anios and c:
+            mes = _mes_mutilado(c)
+            if mes is None or mes != anios[-1][1] + 1:
+                return {}
+            anios[-1][1] = mes
         j += 1
     k = next((n for n, l in enumerate(lineas) if "PROMEDIOMOVIL" in _compacto(l)), None)
     if not anios or k is None:
         return {}
-    valores = [_compacto(l) for l in lineas[k + 1:]]
-    valores = [v for v in valores if re.fullmatch(r"-?\d{1,3},\d{2}", v)]
+    resto = [_compacto(l) for l in lineas[k + 1:]]
+    resto = [c for c in resto if c]
+    inicio = next((n for n, c in enumerate(resto) if re.search(r"\d", c)), None)
     total = sum(n for _, n in anios)
-    if any(n > 12 for _, n in anios) or len(valores) < total:
+    if inicio is None:
+        return {}
+    celdas = resto[inicio:inicio + total]
+    if len(celdas) < total or not all(re.fullmatch(r"\d{2},\d{2}", c) for c in celdas):
+        return {}
+    valores = [_num(c) for c in celdas]
+    if not all(20 <= v <= 90 for v in valores):
         return {}
     out, pos = {}, 0
     for anio, n in anios:
         for mes in range(1, n + 1):
-            out[f"{anio}-{mes:02d}"] = _num(valores[pos])
+            out[f"{anio}-{mes:02d}"] = valores[pos]
             pos += 1
     return out
 
