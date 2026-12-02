@@ -17,7 +17,13 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
 
 ---
 
-## 0. Edición de noviembre (publicada el 1-dic-2026)
+## 0. Edición de noviembre (publicada el 1-dic-2026, retirada el 2-dic)
+
+- **Retirada el 2-dic a pedido de Luis** (audio del 2-dic y Santiago por WhatsApp): no se publica hasta
+  tener su editorial. monitor.cigob.org volvió a octubre. La etiqueta quedó como `retenido-mensual-2026-11`
+  (mismo commit `ffb315d3`, la foto no cambia) y `f10cb7f4` sacó 2026-11 del archivo. **Para republicar:**
+  `git tag mensual-2026-11 ffb315d3 && git push origin mensual-2026-11`, `git revert f10cb7f4`, push a main
+  (el push rearma la rama mensual). No usar «publicar» del workflow: congelaría con los datos de ese día.
 
 - **Publicada el martes 1-dic** a pedido de Luis (audio del 30-nov: «publicar el martes, el lunes sale el
   ranking de gobernadores»; mismo rezago que octubre, sin IPC de noviembre ni Di Tella). Etiqueta
