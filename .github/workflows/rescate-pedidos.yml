@@ -5,7 +5,7 @@ name: Rescate de pedidos trabados
 # Claude». Pasó con el #95 el 5-nov-2026: GitHub estuvo caído una hora, el
 # merge reintentó 70 s y Luis vio «no entró». Esto lo reintenta solo.
 #
-# Cada 20 minutos busca PR abiertos de `claude/…` cuyo comentario de estado
+# Cada 3 horas busca PR abiertos de `claude/…` cuyo comentario de estado
 # dice merge=fallo por algo que NO es la guarda de archivos («bloqueado: …»), y
 # vuelve a correr los jobs fallidos de su última ejecución. Con eso corre de
 # nuevo `publicar` entero (merge, estado, avisos), sin duplicar nada de su
@@ -15,7 +15,7 @@ name: Rescate de pedidos trabados
 
 on:
   schedule:
-    - cron: "*/20 * * * *"
+    - cron: "0 */3 * * *"   # cada 3 h (antes cada 20 min: ~2.000 min/mes de Actions)
   workflow_dispatch: {}
 
 permissions:
