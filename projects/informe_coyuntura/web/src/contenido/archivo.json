@@ -1,37 +1,6 @@
 {
  "meses": [
   {
-   "mes": "2026-11",
-   "corrida": "ffb315d3e3",
-   "generado": "2026-11-30T23:00:00+00:00",
-   "modo": "series_cortadas",
-   "score_global": 3.3,
-   "riesgo_dominante": "tecnocrático",
-   "cinturon_dominante": "macro",
-   "alerta_multicinturon": false,
-   "cinturones": {
-    "macro": {
-     "score": 4.8,
-     "estado": "en_tension"
-    },
-    "politica": {
-     "score": 2.1,
-     "estado": "estable"
-    },
-    "vida_cotidiana": {
-     "score": 4.6,
-     "estado": "en_tension"
-    },
-    "gestion": {
-     "score": 1.8,
-     "estado": "estable"
-    }
-   },
-   "pagina": true,
-   "quitados": [],
-   "peso_kb": 4398
-  },
-  {
    "mes": "2026-10",
    "corrida": "cb1b736e0d",
    "generado": "2026-10-31T20:00:00-03:00",
