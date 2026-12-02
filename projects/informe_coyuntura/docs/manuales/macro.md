@@ -196,7 +196,7 @@ Suma de pesos: 100%.
 
 **Bandas**: > 148.15 → 100 · 143.63–148.15 → 78 · 140.4–143.63 → 55 · 138.1–140.4 → 32 · ≤ 138.1 → 10
 
-**Lo gobiernan**: [ADR-0375](../adr/0375-competitividad-el-cruce-pasa-a-la-dimension.md) Competitividad: el cruce pasa a la dimensión · [ADR-0387](../adr/0387-cuentas-fiscales-y-sector-externo-se-separan.md) Las cuentas fiscales y el sector externo se separan · [ADR-0409](../adr/0409-las-reservas-netas-pasan-a-estabilidad-monetaria.md) Las reservas netas pasan a «Estabilidad monetaria-inflacionaria»
+**Lo gobiernan**: [ADR-0375](../adr/0375-competitividad-el-cruce-pasa-a-la-dimension.md) Competitividad: el cruce pasa a la dimensión · [ADR-0387](../adr/0387-cuentas-fiscales-y-sector-externo-se-separan.md) Las cuentas fiscales y el sector externo se separan · [ADR-0409](../adr/0409-las-reservas-netas-pasan-a-estabilidad-monetaria.md) Las reservas netas pasan a «Estabilidad monetaria-inflacionaria» · [ADR-0445](../adr/0445-terminos-del-intercambio-desde-la-planilla-del-indec.md) Términos del intercambio: el último trimestre sale de la planilla del INDEC
 
 ### Dimensión `financiamiento` (11%)
 
@@ -334,7 +334,7 @@ histórica.
 
 ## Todos los ADR vigentes de este cinturón
 
-66 en total. El índice completo, con los superados y rechazados, está en [docs/adr/README.md](../adr/README.md).
+67 en total. El índice completo, con los superados y rechazados, está en [docs/adr/README.md](../adr/README.md).
 
 - [0002](../adr/0002-rem-equivalente-mensual.md) — El REM se puntúa por su equivalente mensual (raíz-12), no por nivel absoluto
 - [0003](../adr/0003-recaudacion-interanual-real.md) — La recaudación se mide en variación interanual REAL (deflactada)
@@ -402,3 +402,4 @@ histórica.
 - [0409](../adr/0409-las-reservas-netas-pasan-a-estabilidad-monetaria.md) — Las reservas netas pasan a «Estabilidad monetaria-inflacionaria»
 - [0421](../adr/0421-iva-y-cheque-vuelven-en-cuentas-fiscales.md) — La recaudación de IVA y cheque vuelve, en cuentas fiscales
 - [0428](../adr/0428-las-reservas-se-miden-con-tres-indicadores.md) — Las reservas se miden con tres indicadores
+- [0445](../adr/0445-terminos-del-intercambio-desde-la-planilla-del-indec.md) — Términos del intercambio: el último trimestre sale de la planilla del INDEC

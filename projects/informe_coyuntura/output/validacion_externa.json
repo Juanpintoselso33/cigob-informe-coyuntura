@@ -1,7 +1,7 @@
 {
   "_meta": {
     "adr": "0019 Decisión 6",
-    "generated_at": "2026-11-30T03:52:22.023609+00:00",
+    "generated_at": "2026-12-02T03:52:28.018307+00:00",
     "nota": "Ancla externa: ICC UTDT (ADR-0314). También panel y factor común"
   },
   "serie_itvc": {
@@ -86,8 +86,8 @@
     "2026-06": 60.1,
     "2026-07": 55.1,
     "2026-08": 54.1,
-    "2026-09": 53.7,
-    "2026-10": 55.4
+    "2026-09": 53.5,
+    "2026-10": 61.0
   },
   "componentes_historia_itcm": [
     "actividad_tributaria",
@@ -184,23 +184,23 @@
   },
   "correlaciones_itcm": {
     "niveles (ITCM vs índice líder)": {
-      "r": 0.71,
+      "r": 0.699,
       "n": 35
     },
     "primeras diferencias (ITCM vs líder)": {
-      "r": 0.372,
+      "r": 0.358,
       "n": 34
     },
     "líder adelantado 1 mes vs ITCM": {
-      "r": 0.531,
+      "r": 0.523,
       "n": 35
     },
     "líder adelantado 3 meses vs ITCM": {
-      "r": 0.137,
+      "r": 0.13,
       "n": 35
     },
     "ITCM adelantado 1 mes vs líder": {
-      "r": 0.682,
+      "r": 0.683,
       "n": 34
     }
   },
@@ -395,14 +395,14 @@
   "redundancia_itcm": {
     "diferencias": {
       "n_pares": 171,
-      "r_abs_medio": 0.194,
+      "r_abs_medio": 0.193,
       "share_altos": 0.012
     },
     "umbral": 0.7,
     "n_indicadores": 19,
     "n_pares": 171,
     "r_abs_medio": 0.428,
-    "share_altos": 0.211,
+    "share_altos": 0.205,
     "share_bajos": 0.368,
     "matriz": {
       "actividad_tributaria": {
@@ -421,13 +421,13 @@
         "reservas_bcra": -0.226,
         "reservas_brutas": 0.228,
         "resultado_primario": 0.588,
-        "saldo_comercial_12m": 0.445,
+        "saldo_comercial_12m": 0.376,
         "tcrm": -0.572,
-        "terminos_intercambio": 0.064
+        "terminos_intercambio": 0.065
       },
       "costo_financiamiento_tesoro": {
         "actividad_tributaria": 0.232,
-        "credito_privado": 0.079,
+        "credito_privado": 0.08,
         "desequilibrio_monetario": 0.238,
         "emae_difusion": 0.082,
         "emae_ia": 0.112,
@@ -441,49 +441,49 @@
         "reservas_bcra": 0.05,
         "reservas_brutas": 0.318,
         "resultado_primario": 0.379,
-        "saldo_comercial_12m": 0.646,
+        "saldo_comercial_12m": 0.65,
         "tcrm": -0.623,
-        "terminos_intercambio": 0.048
+        "terminos_intercambio": 0.037
       },
       "credito_privado": {
         "actividad_tributaria": 0.781,
-        "costo_financiamiento_tesoro": 0.079,
-        "desequilibrio_monetario": 0.246,
+        "costo_financiamiento_tesoro": 0.08,
+        "desequilibrio_monetario": 0.244,
         "emae_difusion": 0.678,
         "emae_ia": 0.785,
         "iai": 0.838,
-        "idc": 0.92,
-        "ipc_total": 0.604,
+        "idc": 0.921,
+        "ipc_total": 0.605,
         "ipi_manufacturero": 0.657,
-        "meta_reservas_fmi": -0.817,
+        "meta_reservas_fmi": -0.816,
         "recaudacion": -0.353,
-        "rem_ipc_12m": 0.849,
-        "reservas_bcra": -0.275,
-        "reservas_brutas": 0.358,
-        "resultado_primario": 0.778,
-        "saldo_comercial_12m": 0.413,
+        "rem_ipc_12m": 0.85,
+        "reservas_bcra": -0.274,
+        "reservas_brutas": 0.359,
+        "resultado_primario": 0.779,
+        "saldo_comercial_12m": 0.342,
         "tcrm": -0.545,
-        "terminos_intercambio": 0.034
+        "terminos_intercambio": 0.04
       },
       "desequilibrio_monetario": {
         "actividad_tributaria": 0.165,
         "costo_financiamiento_tesoro": 0.238,
-        "credito_privado": 0.246,
+        "credito_privado": 0.244,
         "emae_difusion": 0.223,
         "emae_ia": 0.332,
         "iai": 0.382,
-        "idc": 0.219,
-        "ipc_total": -0.181,
+        "idc": 0.221,
+        "ipc_total": -0.182,
         "ipi_manufacturero": 0.287,
-        "meta_reservas_fmi": -0.104,
+        "meta_reservas_fmi": -0.103,
         "recaudacion": -0.023,
         "rem_ipc_12m": -0.29,
-        "reservas_bcra": -0.543,
-        "reservas_brutas": -0.307,
+        "reservas_bcra": -0.542,
+        "reservas_brutas": -0.306,
         "resultado_primario": -0.004,
-        "saldo_comercial_12m": -0.107,
+        "saldo_comercial_12m": -0.269,
         "tcrm": -0.39,
-        "terminos_intercambio": 0.069
+        "terminos_intercambio": 0.092
       },
       "emae_difusion": {
         "actividad_tributaria": 0.637,
@@ -501,9 +501,9 @@
         "reservas_bcra": -0.161,
         "reservas_brutas": 0.296,
         "resultado_primario": 0.372,
-        "saldo_comercial_12m": 0.057,
+        "saldo_comercial_12m": 0.058,
         "tcrm": -0.226,
-        "terminos_intercambio": 0.05
+        "terminos_intercambio": 0.059
       },
       "emae_ia": {
         "actividad_tributaria": 0.744,
@@ -523,7 +523,7 @@
         "resultado_primario": 0.647,
         "saldo_comercial_12m": 0.319,
         "tcrm": -0.586,
-        "terminos_intercambio": 0.099
+        "terminos_intercambio": 0.103
       },
       "iai": {
         "actividad_tributaria": 0.748,
@@ -543,33 +543,33 @@
         "resultado_primario": 0.534,
         "saldo_comercial_12m": 0.294,
         "tcrm": -0.457,
-        "terminos_intercambio": 0.275
+        "terminos_intercambio": 0.277
       },
       "idc": {
         "actividad_tributaria": 0.748,
         "costo_financiamiento_tesoro": 0.101,
-        "credito_privado": 0.92,
-        "desequilibrio_monetario": 0.219,
+        "credito_privado": 0.921,
+        "desequilibrio_monetario": 0.221,
         "emae_difusion": 0.588,
         "emae_ia": 0.804,
         "iai": 0.82,
         "ipc_total": 0.718,
         "ipi_manufacturero": 0.74,
-        "meta_reservas_fmi": -0.011,
+        "meta_reservas_fmi": -0.028,
         "recaudacion": -0.25,
         "rem_ipc_12m": 0.838,
-        "reservas_bcra": -0.041,
-        "reservas_brutas": 0.438,
+        "reservas_bcra": -0.043,
+        "reservas_brutas": 0.437,
         "resultado_primario": 0.827,
-        "saldo_comercial_12m": 0.48,
+        "saldo_comercial_12m": 0.431,
         "tcrm": -0.624,
-        "terminos_intercambio": 0.26
+        "terminos_intercambio": 0.263
       },
       "ipc_total": {
         "actividad_tributaria": 0.579,
         "costo_financiamiento_tesoro": 0.171,
-        "credito_privado": 0.604,
-        "desequilibrio_monetario": -0.181,
+        "credito_privado": 0.605,
+        "desequilibrio_monetario": -0.182,
         "emae_difusion": 0.406,
         "emae_ia": 0.459,
         "iai": 0.601,
@@ -581,9 +581,9 @@
         "reservas_bcra": 0.549,
         "reservas_brutas": 0.685,
         "resultado_primario": 0.546,
-        "saldo_comercial_12m": 0.559,
+        "saldo_comercial_12m": 0.556,
         "tcrm": -0.401,
-        "terminos_intercambio": 0.504
+        "terminos_intercambio": 0.5
       },
       "ipi_manufacturero": {
         "actividad_tributaria": 0.761,
@@ -603,17 +603,17 @@
         "resultado_primario": 0.437,
         "saldo_comercial_12m": 0.251,
         "tcrm": -0.527,
-        "terminos_intercambio": 0.332
+        "terminos_intercambio": 0.336
       },
       "meta_reservas_fmi": {
         "actividad_tributaria": -0.156,
         "costo_financiamiento_tesoro": 0.439,
-        "credito_privado": -0.817,
-        "desequilibrio_monetario": -0.104,
+        "credito_privado": -0.816,
+        "desequilibrio_monetario": -0.103,
         "emae_difusion": -0.434,
         "emae_ia": -0.421,
         "iai": -0.052,
-        "idc": -0.011,
+        "idc": -0.028,
         "ipc_total": 0.804,
         "ipi_manufacturero": 0.298,
         "recaudacion": -0.23,
@@ -621,9 +621,9 @@
         "reservas_bcra": 0.846,
         "reservas_brutas": 0.529,
         "resultado_primario": -0.759,
-        "saldo_comercial_12m": 0.902,
+        "saldo_comercial_12m": 0.855,
         "tcrm": -0.434,
-        "terminos_intercambio": 0.94
+        "terminos_intercambio": 0.92
       },
       "recaudacion": {
         "actividad_tributaria": -0.347,
@@ -641,14 +641,14 @@
         "reservas_bcra": -0.17,
         "reservas_brutas": -0.167,
         "resultado_primario": -0.064,
-        "saldo_comercial_12m": 0.035,
+        "saldo_comercial_12m": 0.037,
         "tcrm": -0.049,
-        "terminos_intercambio": -0.181
+        "terminos_intercambio": -0.183
       },
       "rem_ipc_12m": {
         "actividad_tributaria": 0.697,
         "costo_financiamiento_tesoro": 0.305,
-        "credito_privado": 0.849,
+        "credito_privado": 0.85,
         "desequilibrio_monetario": -0.29,
         "emae_difusion": 0.616,
         "emae_ia": 0.662,
@@ -661,19 +661,19 @@
         "reservas_bcra": 0.372,
         "reservas_brutas": 0.741,
         "resultado_primario": 0.743,
-        "saldo_comercial_12m": 0.595,
+        "saldo_comercial_12m": 0.585,
         "tcrm": -0.533,
-        "terminos_intercambio": 0.347
+        "terminos_intercambio": 0.343
       },
       "reservas_bcra": {
         "actividad_tributaria": -0.226,
         "costo_financiamiento_tesoro": 0.05,
-        "credito_privado": -0.275,
-        "desequilibrio_monetario": -0.543,
+        "credito_privado": -0.274,
+        "desequilibrio_monetario": -0.542,
         "emae_difusion": -0.161,
         "emae_ia": -0.31,
         "iai": -0.071,
-        "idc": -0.041,
+        "idc": -0.043,
         "ipc_total": 0.549,
         "ipi_manufacturero": -0.19,
         "meta_reservas_fmi": 0.846,
@@ -681,19 +681,19 @@
         "rem_ipc_12m": 0.372,
         "reservas_brutas": 0.784,
         "resultado_primario": -0.388,
-        "saldo_comercial_12m": 0.129,
+        "saldo_comercial_12m": 0.274,
         "tcrm": 0.473,
-        "terminos_intercambio": 0.714
+        "terminos_intercambio": 0.701
       },
       "reservas_brutas": {
         "actividad_tributaria": 0.228,
         "costo_financiamiento_tesoro": 0.318,
-        "credito_privado": 0.358,
-        "desequilibrio_monetario": -0.307,
+        "credito_privado": 0.359,
+        "desequilibrio_monetario": -0.306,
         "emae_difusion": 0.296,
         "emae_ia": 0.225,
         "iai": 0.346,
-        "idc": 0.438,
+        "idc": 0.437,
         "ipc_total": 0.685,
         "ipi_manufacturero": 0.082,
         "meta_reservas_fmi": 0.529,
@@ -701,14 +701,14 @@
         "rem_ipc_12m": 0.741,
         "reservas_bcra": 0.784,
         "resultado_primario": 0.476,
-        "saldo_comercial_12m": 0.458,
+        "saldo_comercial_12m": 0.511,
         "tcrm": -0.227,
-        "terminos_intercambio": 0.569
+        "terminos_intercambio": 0.561
       },
       "resultado_primario": {
         "actividad_tributaria": 0.588,
         "costo_financiamiento_tesoro": 0.379,
-        "credito_privado": 0.778,
+        "credito_privado": 0.779,
         "desequilibrio_monetario": -0.004,
         "emae_difusion": 0.372,
         "emae_ia": 0.647,
@@ -721,29 +721,29 @@
         "rem_ipc_12m": 0.743,
         "reservas_bcra": -0.388,
         "reservas_brutas": 0.476,
-        "saldo_comercial_12m": 0.704,
+        "saldo_comercial_12m": 0.66,
         "tcrm": -0.794,
-        "terminos_intercambio": 0.123
+        "terminos_intercambio": 0.122
       },
       "saldo_comercial_12m": {
-        "actividad_tributaria": 0.445,
-        "costo_financiamiento_tesoro": 0.646,
-        "credito_privado": 0.413,
-        "desequilibrio_monetario": -0.107,
-        "emae_difusion": 0.057,
+        "actividad_tributaria": 0.376,
+        "costo_financiamiento_tesoro": 0.65,
+        "credito_privado": 0.342,
+        "desequilibrio_monetario": -0.269,
+        "emae_difusion": 0.058,
         "emae_ia": 0.319,
         "iai": 0.294,
-        "idc": 0.48,
-        "ipc_total": 0.559,
+        "idc": 0.431,
+        "ipc_total": 0.556,
         "ipi_manufacturero": 0.251,
-        "meta_reservas_fmi": 0.902,
-        "recaudacion": 0.035,
-        "rem_ipc_12m": 0.595,
-        "reservas_bcra": 0.129,
-        "reservas_brutas": 0.458,
-        "resultado_primario": 0.704,
-        "tcrm": -0.831,
-        "terminos_intercambio": 0.185
+        "meta_reservas_fmi": 0.855,
+        "recaudacion": 0.037,
+        "rem_ipc_12m": 0.585,
+        "reservas_bcra": 0.274,
+        "reservas_brutas": 0.511,
+        "resultado_primario": 0.66,
+        "tcrm": -0.832,
+        "terminos_intercambio": 0.229
       },
       "tcrm": {
         "actividad_tributaria": -0.572,
@@ -762,45 +762,35 @@
         "reservas_bcra": 0.473,
         "reservas_brutas": -0.227,
         "resultado_primario": -0.794,
-        "saldo_comercial_12m": -0.831,
-        "terminos_intercambio": -0.096
+        "saldo_comercial_12m": -0.832,
+        "terminos_intercambio": -0.094
       },
       "terminos_intercambio": {
-        "actividad_tributaria": 0.064,
-        "costo_financiamiento_tesoro": 0.048,
-        "credito_privado": 0.034,
-        "desequilibrio_monetario": 0.069,
-        "emae_difusion": 0.05,
-        "emae_ia": 0.099,
-        "iai": 0.275,
-        "idc": 0.26,
-        "ipc_total": 0.504,
-        "ipi_manufacturero": 0.332,
-        "meta_reservas_fmi": 0.94,
-        "recaudacion": -0.181,
-        "rem_ipc_12m": 0.347,
-        "reservas_bcra": 0.714,
-        "reservas_brutas": 0.569,
-        "resultado_primario": 0.123,
-        "saldo_comercial_12m": 0.185,
-        "tcrm": -0.096
+        "actividad_tributaria": 0.065,
+        "costo_financiamiento_tesoro": 0.037,
+        "credito_privado": 0.04,
+        "desequilibrio_monetario": 0.092,
+        "emae_difusion": 0.059,
+        "emae_ia": 0.103,
+        "iai": 0.277,
+        "idc": 0.263,
+        "ipc_total": 0.5,
+        "ipi_manufacturero": 0.336,
+        "meta_reservas_fmi": 0.92,
+        "recaudacion": -0.183,
+        "rem_ipc_12m": 0.343,
+        "reservas_bcra": 0.701,
+        "reservas_brutas": 0.561,
+        "resultado_primario": 0.122,
+        "saldo_comercial_12m": 0.229,
+        "tcrm": -0.094
       }
     },
     "pares_altos": [
       {
-        "a": "meta_reservas_fmi",
-        "b": "terminos_intercambio",
-        "r": 0.94,
-        "n": 10,
-        "dimension_a": "estabilidad_monetaria",
-        "dimension_b": "sector_externo",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
         "a": "credito_privado",
         "b": "idc",
-        "r": 0.92,
+        "r": 0.921,
         "n": 35,
         "dimension_a": "financiamiento",
         "dimension_b": "financiamiento",
@@ -809,9 +799,19 @@
       },
       {
         "a": "meta_reservas_fmi",
+        "b": "terminos_intercambio",
+        "r": 0.92,
+        "n": 10,
+        "dimension_a": "estabilidad_monetaria",
+        "dimension_b": "sector_externo",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
+        "a": "meta_reservas_fmi",
         "b": "saldo_comercial_12m",
-        "r": 0.902,
-        "n": 9,
+        "r": 0.855,
+        "n": 10,
         "dimension_a": "estabilidad_monetaria",
         "dimension_b": "sector_externo",
         "misma_dimension": false,
@@ -820,7 +820,7 @@
       {
         "a": "credito_privado",
         "b": "rem_ipc_12m",
-        "r": 0.849,
+        "r": 0.85,
         "n": 35,
         "dimension_a": "financiamiento",
         "dimension_b": "estabilidad_monetaria",
@@ -860,7 +860,7 @@
       {
         "a": "saldo_comercial_12m",
         "b": "tcrm",
-        "r": -0.831,
+        "r": -0.832,
         "n": 34,
         "dimension_a": "sector_externo",
         "dimension_b": "sector_externo",
@@ -898,16 +898,6 @@
         "por_diseno": null
       },
       {
-        "a": "credito_privado",
-        "b": "meta_reservas_fmi",
-        "r": -0.817,
-        "n": 10,
-        "dimension_a": "financiamiento",
-        "dimension_b": "estabilidad_monetaria",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
         "a": "iai",
         "b": "ipi_manufacturero",
         "r": 0.817,
@@ -915,6 +905,16 @@
         "dimension_a": "actividad",
         "dimension_b": "actividad",
         "misma_dimension": true,
+        "por_diseno": null
+      },
+      {
+        "a": "credito_privado",
+        "b": "meta_reservas_fmi",
+        "r": -0.816,
+        "n": 10,
+        "dimension_a": "financiamiento",
+        "dimension_b": "estabilidad_monetaria",
+        "misma_dimension": false,
         "por_diseno": null
       },
       {
@@ -990,7 +990,7 @@
       {
         "a": "credito_privado",
         "b": "resultado_primario",
-        "r": 0.778,
+        "r": 0.779,
         "n": 35,
         "dimension_a": "financiamiento",
         "dimension_b": "cuentas_fiscales",
@@ -1118,16 +1118,6 @@
         "por_diseno": null
       },
       {
-        "a": "reservas_bcra",
-        "b": "terminos_intercambio",
-        "r": 0.714,
-        "n": 29,
-        "dimension_a": "estabilidad_monetaria",
-        "dimension_b": "sector_externo",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
         "a": "emae_difusion",
         "b": "iai",
         "r": 0.708,
@@ -1138,88 +1128,88 @@
         "por_diseno": null
       },
       {
-        "a": "resultado_primario",
-        "b": "saldo_comercial_12m",
-        "r": 0.704,
-        "n": 34,
-        "dimension_a": "cuentas_fiscales",
+        "a": "reservas_bcra",
+        "b": "terminos_intercambio",
+        "r": 0.701,
+        "n": 29,
+        "dimension_a": "estabilidad_monetaria",
         "dimension_b": "sector_externo",
         "misma_dimension": false,
         "por_diseno": null
       }
     ],
-    "pares_cruzados": 24,
-    "pares_no_explicados": 24
+    "pares_cruzados": 23,
+    "pares_no_explicados": 23
   },
   "redundancia_itcg": {
     "diferencias": {
       "n_pares": 75,
-      "r_abs_medio": 0.13,
+      "r_abs_medio": 0.128,
       "share_altos": 0.0
     },
     "umbral": 0.7,
     "n_indicadores": 13,
     "n_pares": 75,
-    "r_abs_medio": 0.552,
+    "r_abs_medio": 0.555,
     "share_altos": 0.387,
     "share_bajos": 0.213,
     "matriz": {
       "apertura_comercial": {
-        "asistencia_directa": 0.331,
-        "cepo_mulc": 0.341,
-        "concesiones_infraestructura": 0.067,
-        "desregulacion_normativa": 0.456,
-        "fal_modernizacion_laboral": 0.091,
-        "gasto_funcionamiento": 0.361,
-        "juicios_trabajo_capital": -0.299,
+        "asistencia_directa": 0.334,
+        "cepo_mulc": 0.347,
+        "concesiones_infraestructura": 0.097,
+        "desregulacion_normativa": 0.461,
+        "fal_modernizacion_laboral": 0.118,
+        "gasto_funcionamiento": 0.367,
+        "juicios_trabajo_capital": -0.302,
         "libertad_opcion_salud": 0.366,
-        "privatizaciones": 0.496,
-        "protocolo_antipiquetes": 0.305,
-        "reduccion_estado": 0.475,
-        "siniestralidad_laboral": -0.139
+        "privatizaciones": 0.498,
+        "protocolo_antipiquetes": 0.308,
+        "reduccion_estado": 0.478,
+        "siniestralidad_laboral": -0.137
       },
       "asistencia_directa": {
-        "apertura_comercial": 0.331,
-        "cepo_mulc": 0.53,
-        "concesiones_infraestructura": 0.162,
+        "apertura_comercial": 0.334,
+        "cepo_mulc": 0.532,
+        "concesiones_infraestructura": 0.172,
         "desregulacion_normativa": 0.465,
-        "fal_modernizacion_laboral": 0.15,
+        "fal_modernizacion_laboral": 0.159,
         "gasto_funcionamiento": 0.72,
         "libertad_opcion_salud": 0.645,
-        "privatizaciones": 0.349,
-        "reduccion_estado": 0.752,
-        "siniestralidad_laboral": 0.284
+        "privatizaciones": 0.353,
+        "reduccion_estado": 0.742,
+        "siniestralidad_laboral": 0.285
       },
       "cepo_mulc": {
-        "apertura_comercial": 0.341,
-        "asistencia_directa": 0.53,
-        "concesiones_infraestructura": 0.326,
+        "apertura_comercial": 0.347,
+        "asistencia_directa": 0.532,
+        "concesiones_infraestructura": 0.329,
         "desregulacion_normativa": 0.913,
         "fal_modernizacion_laboral": 0.28,
         "gasto_funcionamiento": 0.854,
-        "juicios_trabajo_capital": -0.417,
+        "juicios_trabajo_capital": -0.379,
         "libertad_opcion_salud": 0.902,
-        "privatizaciones": 0.795,
-        "protocolo_antipiquetes": 0.315,
-        "reduccion_estado": 0.848,
-        "siniestralidad_laboral": 0.414
+        "privatizaciones": 0.789,
+        "protocolo_antipiquetes": 0.269,
+        "reduccion_estado": 0.844,
+        "siniestralidad_laboral": 0.415
       },
       "concesiones_infraestructura": {
-        "apertura_comercial": 0.067,
-        "asistencia_directa": 0.162,
-        "cepo_mulc": 0.326,
+        "apertura_comercial": 0.097,
+        "asistencia_directa": 0.172,
+        "cepo_mulc": 0.329,
         "desregulacion_normativa": 0.536,
-        "fal_modernizacion_laboral": 0.909,
+        "fal_modernizacion_laboral": 0.919,
         "gasto_funcionamiento": 0.394,
-        "juicios_trabajo_capital": -0.797,
+        "juicios_trabajo_capital": -0.813,
         "libertad_opcion_salud": 0.281,
-        "privatizaciones": 0.635,
-        "protocolo_antipiquetes": 0.616,
-        "reduccion_estado": 0.472,
-        "siniestralidad_laboral": 0.022
+        "privatizaciones": 0.66,
+        "protocolo_antipiquetes": 0.639,
+        "reduccion_estado": 0.521,
+        "siniestralidad_laboral": 0.029
       },
       "desregulacion_normativa": {
-        "apertura_comercial": 0.456,
+        "apertura_comercial": 0.461,
         "asistencia_directa": 0.465,
         "cepo_mulc": 0.913,
         "concesiones_infraestructura": 0.536,
@@ -1229,25 +1219,25 @@
         "libertad_opcion_salud": 0.858,
         "privatizaciones": 0.944,
         "protocolo_antipiquetes": 0.795,
-        "reduccion_estado": 0.889,
+        "reduccion_estado": 0.895,
         "siniestralidad_laboral": 0.199
       },
       "fal_modernizacion_laboral": {
-        "apertura_comercial": 0.091,
-        "asistencia_directa": 0.15,
+        "apertura_comercial": 0.118,
+        "asistencia_directa": 0.159,
         "cepo_mulc": 0.28,
-        "concesiones_infraestructura": 0.909,
+        "concesiones_infraestructura": 0.919,
         "desregulacion_normativa": 0.508,
         "gasto_funcionamiento": 0.373,
-        "juicios_trabajo_capital": -0.733,
+        "juicios_trabajo_capital": -0.747,
         "libertad_opcion_salud": 0.303,
-        "privatizaciones": 0.589,
-        "protocolo_antipiquetes": 0.579,
-        "reduccion_estado": 0.498,
-        "siniestralidad_laboral": 0.022
+        "privatizaciones": 0.613,
+        "protocolo_antipiquetes": 0.586,
+        "reduccion_estado": 0.501,
+        "siniestralidad_laboral": 0.03
       },
       "gasto_funcionamiento": {
-        "apertura_comercial": 0.361,
+        "apertura_comercial": 0.367,
         "asistencia_directa": 0.72,
         "cepo_mulc": 0.854,
         "concesiones_infraestructura": 0.394,
@@ -1257,21 +1247,21 @@
         "libertad_opcion_salud": 0.885,
         "privatizaciones": 0.733,
         "protocolo_antipiquetes": 0.939,
-        "reduccion_estado": 0.956,
+        "reduccion_estado": 0.95,
         "siniestralidad_laboral": 0.279
       },
       "juicios_trabajo_capital": {
-        "apertura_comercial": -0.299,
-        "cepo_mulc": -0.417,
-        "concesiones_infraestructura": -0.797,
+        "apertura_comercial": -0.302,
+        "cepo_mulc": -0.379,
+        "concesiones_infraestructura": -0.813,
         "desregulacion_normativa": -0.89,
-        "fal_modernizacion_laboral": -0.733,
+        "fal_modernizacion_laboral": -0.747,
         "gasto_funcionamiento": -0.93,
         "libertad_opcion_salud": -0.24,
-        "privatizaciones": -0.867,
-        "protocolo_antipiquetes": -0.88,
-        "reduccion_estado": -0.93,
-        "siniestralidad_laboral": 0.672
+        "privatizaciones": -0.873,
+        "protocolo_antipiquetes": -0.886,
+        "reduccion_estado": -0.936,
+        "siniestralidad_laboral": 0.66
       },
       "libertad_opcion_salud": {
         "apertura_comercial": 0.366,
@@ -1287,66 +1277,66 @@
         "siniestralidad_laboral": 0.542
       },
       "privatizaciones": {
-        "apertura_comercial": 0.496,
-        "asistencia_directa": 0.349,
-        "cepo_mulc": 0.795,
-        "concesiones_infraestructura": 0.635,
+        "apertura_comercial": 0.498,
+        "asistencia_directa": 0.353,
+        "cepo_mulc": 0.789,
+        "concesiones_infraestructura": 0.66,
         "desregulacion_normativa": 0.944,
-        "fal_modernizacion_laboral": 0.589,
+        "fal_modernizacion_laboral": 0.613,
         "gasto_funcionamiento": 0.733,
-        "juicios_trabajo_capital": -0.867,
+        "juicios_trabajo_capital": -0.873,
         "libertad_opcion_salud": 0.69,
-        "protocolo_antipiquetes": 0.725,
-        "reduccion_estado": 0.799,
-        "siniestralidad_laboral": 0.021
+        "protocolo_antipiquetes": 0.739,
+        "reduccion_estado": 0.812,
+        "siniestralidad_laboral": 0.026
       },
       "protocolo_antipiquetes": {
-        "apertura_comercial": 0.305,
-        "cepo_mulc": 0.315,
-        "concesiones_infraestructura": 0.616,
+        "apertura_comercial": 0.308,
+        "cepo_mulc": 0.269,
+        "concesiones_infraestructura": 0.639,
         "desregulacion_normativa": 0.795,
-        "fal_modernizacion_laboral": 0.579,
+        "fal_modernizacion_laboral": 0.586,
         "gasto_funcionamiento": 0.939,
-        "juicios_trabajo_capital": -0.88,
-        "privatizaciones": 0.725,
-        "reduccion_estado": 0.832,
-        "siniestralidad_laboral": -0.771
+        "juicios_trabajo_capital": -0.886,
+        "privatizaciones": 0.739,
+        "reduccion_estado": 0.834,
+        "siniestralidad_laboral": -0.761
       },
       "reduccion_estado": {
-        "apertura_comercial": 0.475,
-        "asistencia_directa": 0.752,
-        "cepo_mulc": 0.848,
-        "concesiones_infraestructura": 0.472,
-        "desregulacion_normativa": 0.889,
-        "fal_modernizacion_laboral": 0.498,
-        "gasto_funcionamiento": 0.956,
-        "juicios_trabajo_capital": -0.93,
+        "apertura_comercial": 0.478,
+        "asistencia_directa": 0.742,
+        "cepo_mulc": 0.844,
+        "concesiones_infraestructura": 0.521,
+        "desregulacion_normativa": 0.895,
+        "fal_modernizacion_laboral": 0.501,
+        "gasto_funcionamiento": 0.95,
+        "juicios_trabajo_capital": -0.936,
         "libertad_opcion_salud": 0.883,
-        "privatizaciones": 0.799,
-        "protocolo_antipiquetes": 0.832,
-        "siniestralidad_laboral": 0.265
+        "privatizaciones": 0.812,
+        "protocolo_antipiquetes": 0.834,
+        "siniestralidad_laboral": 0.263
       },
       "siniestralidad_laboral": {
-        "apertura_comercial": -0.139,
-        "asistencia_directa": 0.284,
-        "cepo_mulc": 0.414,
-        "concesiones_infraestructura": 0.022,
+        "apertura_comercial": -0.137,
+        "asistencia_directa": 0.285,
+        "cepo_mulc": 0.415,
+        "concesiones_infraestructura": 0.029,
         "desregulacion_normativa": 0.199,
-        "fal_modernizacion_laboral": 0.022,
+        "fal_modernizacion_laboral": 0.03,
         "gasto_funcionamiento": 0.279,
-        "juicios_trabajo_capital": 0.672,
+        "juicios_trabajo_capital": 0.66,
         "libertad_opcion_salud": 0.542,
-        "privatizaciones": 0.021,
-        "protocolo_antipiquetes": -0.771,
-        "reduccion_estado": 0.265
+        "privatizaciones": 0.026,
+        "protocolo_antipiquetes": -0.761,
+        "reduccion_estado": 0.263
       }
     },
     "pares_altos": [
       {
         "a": "gasto_funcionamiento",
         "b": "reduccion_estado",
-        "r": 0.956,
-        "n": 33,
+        "r": 0.95,
+        "n": 34,
         "dimension_a": "reforma_estado",
         "dimension_b": "reforma_estado",
         "misma_dimension": true,
@@ -1373,6 +1363,16 @@
         "por_diseno": null
       },
       {
+        "a": "juicios_trabajo_capital",
+        "b": "reduccion_estado",
+        "r": -0.936,
+        "n": 23,
+        "dimension_a": "reforma_laboral",
+        "dimension_b": "reforma_estado",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
         "a": "gasto_funcionamiento",
         "b": "juicios_trabajo_capital",
         "r": -0.93,
@@ -1383,12 +1383,12 @@
         "por_diseno": null
       },
       {
-        "a": "juicios_trabajo_capital",
-        "b": "reduccion_estado",
-        "r": -0.93,
-        "n": 22,
-        "dimension_a": "reforma_laboral",
-        "dimension_b": "reforma_estado",
+        "a": "concesiones_infraestructura",
+        "b": "fal_modernizacion_laboral",
+        "r": 0.919,
+        "n": 37,
+        "dimension_a": "privatizaciones_inversion",
+        "dimension_b": "reforma_laboral",
         "misma_dimension": false,
         "por_diseno": null
       },
@@ -1403,22 +1403,22 @@
         "por_diseno": null
       },
       {
-        "a": "concesiones_infraestructura",
-        "b": "fal_modernizacion_laboral",
-        "r": 0.909,
-        "n": 36,
-        "dimension_a": "privatizaciones_inversion",
-        "dimension_b": "reforma_laboral",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
         "a": "cepo_mulc",
         "b": "libertad_opcion_salud",
         "r": 0.902,
         "n": 34,
         "dimension_a": "reformas_economicas",
         "dimension_b": "social_orden",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
+        "a": "desregulacion_normativa",
+        "b": "reduccion_estado",
+        "r": 0.895,
+        "n": 35,
+        "dimension_a": "reformas_economicas",
+        "dimension_b": "reforma_estado",
         "misma_dimension": false,
         "por_diseno": null
       },
@@ -1433,12 +1433,12 @@
         "por_diseno": null
       },
       {
-        "a": "desregulacion_normativa",
-        "b": "reduccion_estado",
-        "r": 0.889,
-        "n": 34,
-        "dimension_a": "reformas_economicas",
-        "dimension_b": "reforma_estado",
+        "a": "juicios_trabajo_capital",
+        "b": "protocolo_antipiquetes",
+        "r": -0.886,
+        "n": 23,
+        "dimension_a": "reforma_laboral",
+        "dimension_b": "social_orden",
         "misma_dimension": false,
         "por_diseno": null
       },
@@ -1464,11 +1464,11 @@
       },
       {
         "a": "juicios_trabajo_capital",
-        "b": "protocolo_antipiquetes",
-        "r": -0.88,
-        "n": 22,
+        "b": "privatizaciones",
+        "r": -0.873,
+        "n": 25,
         "dimension_a": "reforma_laboral",
-        "dimension_b": "social_orden",
+        "dimension_b": "privatizaciones_inversion",
         "misma_dimension": false,
         "por_diseno": null
       },
@@ -1479,16 +1479,6 @@
         "n": 34,
         "dimension_a": "reformas_economicas",
         "dimension_b": "reforma_estado",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "juicios_trabajo_capital",
-        "b": "privatizaciones",
-        "r": -0.867,
-        "n": 24,
-        "dimension_a": "reforma_laboral",
-        "dimension_b": "privatizaciones_inversion",
         "misma_dimension": false,
         "por_diseno": null
       },
@@ -1515,8 +1505,8 @@
       {
         "a": "cepo_mulc",
         "b": "reduccion_estado",
-        "r": 0.848,
-        "n": 34,
+        "r": 0.844,
+        "n": 35,
         "dimension_a": "reformas_economicas",
         "dimension_b": "reforma_estado",
         "misma_dimension": false,
@@ -1525,19 +1515,9 @@
       {
         "a": "protocolo_antipiquetes",
         "b": "reduccion_estado",
-        "r": 0.832,
-        "n": 21,
+        "r": 0.834,
+        "n": 22,
         "dimension_a": "social_orden",
-        "dimension_b": "reforma_estado",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "privatizaciones",
-        "b": "reduccion_estado",
-        "r": 0.799,
-        "n": 34,
-        "dimension_a": "privatizaciones_inversion",
         "dimension_b": "reforma_estado",
         "misma_dimension": false,
         "por_diseno": null
@@ -1545,20 +1525,20 @@
       {
         "a": "concesiones_infraestructura",
         "b": "juicios_trabajo_capital",
-        "r": -0.797,
-        "n": 24,
+        "r": -0.813,
+        "n": 25,
         "dimension_a": "privatizaciones_inversion",
         "dimension_b": "reforma_laboral",
         "misma_dimension": false,
         "por_diseno": null
       },
       {
-        "a": "cepo_mulc",
-        "b": "privatizaciones",
-        "r": 0.795,
-        "n": 36,
-        "dimension_a": "reformas_economicas",
-        "dimension_b": "privatizaciones_inversion",
+        "a": "privatizaciones",
+        "b": "reduccion_estado",
+        "r": 0.812,
+        "n": 35,
+        "dimension_a": "privatizaciones_inversion",
+        "dimension_b": "reforma_estado",
         "misma_dimension": false,
         "por_diseno": null
       },
@@ -1573,33 +1553,53 @@
         "por_diseno": null
       },
       {
-        "a": "protocolo_antipiquetes",
-        "b": "siniestralidad_laboral",
-        "r": -0.771,
-        "n": 22,
-        "dimension_a": "social_orden",
-        "dimension_b": "reforma_laboral",
+        "a": "cepo_mulc",
+        "b": "privatizaciones",
+        "r": 0.789,
+        "n": 37,
+        "dimension_a": "reformas_economicas",
+        "dimension_b": "privatizaciones_inversion",
         "misma_dimension": false,
         "por_diseno": null
       },
       {
-        "a": "asistencia_directa",
-        "b": "reduccion_estado",
-        "r": 0.752,
-        "n": 34,
+        "a": "protocolo_antipiquetes",
+        "b": "siniestralidad_laboral",
+        "r": -0.761,
+        "n": 23,
         "dimension_a": "social_orden",
-        "dimension_b": "reforma_estado",
+        "dimension_b": "reforma_laboral",
         "misma_dimension": false,
         "por_diseno": null
       },
       {
         "a": "fal_modernizacion_laboral",
         "b": "juicios_trabajo_capital",
-        "r": -0.733,
-        "n": 24,
+        "r": -0.747,
+        "n": 25,
         "dimension_a": "reforma_laboral",
         "dimension_b": "reforma_laboral",
         "misma_dimension": true,
+        "por_diseno": null
+      },
+      {
+        "a": "asistencia_directa",
+        "b": "reduccion_estado",
+        "r": 0.742,
+        "n": 35,
+        "dimension_a": "social_orden",
+        "dimension_b": "reforma_estado",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
+        "a": "privatizaciones",
+        "b": "protocolo_antipiquetes",
+        "r": 0.739,
+        "n": 23,
+        "dimension_a": "privatizaciones_inversion",
+        "dimension_b": "social_orden",
+        "misma_dimension": false,
         "por_diseno": null
       },
       {
@@ -1609,16 +1609,6 @@
         "n": 34,
         "dimension_a": "reforma_estado",
         "dimension_b": "privatizaciones_inversion",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "privatizaciones",
-        "b": "protocolo_antipiquetes",
-        "r": 0.725,
-        "n": 22,
-        "dimension_a": "privatizaciones_inversion",
-        "dimension_b": "social_orden",
         "misma_dimension": false,
         "por_diseno": null
       },
@@ -1639,43 +1629,43 @@
   "redundancia_itcp": {
     "diferencias": {
       "n_pares": 78,
-      "r_abs_medio": 0.209,
+      "r_abs_medio": 0.206,
       "share_altos": 0.0
     },
     "umbral": 0.7,
     "n_indicadores": 14,
     "n_pares": 78,
-    "r_abs_medio": 0.412,
+    "r_abs_medio": 0.405,
     "share_altos": 0.128,
-    "share_bajos": 0.359,
+    "share_bajos": 0.346,
     "matriz": {
       "adhesion_reformas_provincial": {
-        "alineamiento_senadores_prov": -0.054,
+        "alineamiento_senadores_prov": -0.038,
         "apoyo_campo": 0.945,
         "apoyo_construccion": -0.228,
         "apoyo_empresario": -0.339,
-        "cobertura_judicial": -0.374,
-        "cohesion_bloque": 0.576,
+        "cobertura_judicial": -0.32,
+        "cohesion_bloque": 0.562,
         "conflictividad_nacional": -0.251,
-        "eficacia_legislativa": -0.593,
-        "insistencias_vetos": -0.489,
+        "eficacia_legislativa": -0.487,
+        "insistencias_vetos": -0.455,
         "jornadas_individuales_no_trabajadas_12m": 0.303,
-        "rechazos_decretos": -0.478,
-        "votos_sobre_bancas": -0.479
+        "rechazos_decretos": -0.416,
+        "votos_sobre_bancas": -0.541
       },
       "alineamiento_senadores_prov": {
-        "adhesion_reformas_provincial": -0.054,
+        "adhesion_reformas_provincial": -0.038,
         "apoyo_campo": 0.846,
         "apoyo_construccion": 0.07,
         "apoyo_empresario": -0.081,
-        "cobertura_judicial": 0.355,
-        "cohesion_bloque": 0.308,
+        "cobertura_judicial": 0.363,
+        "cohesion_bloque": 0.3,
         "conflictividad_nacional": -0.398,
-        "eficacia_legislativa": -0.683,
-        "insistencias_vetos": 0.247,
+        "eficacia_legislativa": -0.603,
+        "insistencias_vetos": 0.255,
         "jornadas_individuales_no_trabajadas_12m": -0.243,
-        "rechazos_decretos": 0.503,
-        "votos_sobre_bancas": -0.102
+        "rechazos_decretos": 0.507,
+        "votos_sobre_bancas": -0.167
       },
       "apoyo_campo": {
         "adhesion_reformas_provincial": 0.945,
@@ -1720,32 +1710,32 @@
         "votos_sobre_bancas": 0.437
       },
       "cobertura_judicial": {
-        "adhesion_reformas_provincial": -0.374,
-        "alineamiento_senadores_prov": 0.355,
+        "adhesion_reformas_provincial": -0.32,
+        "alineamiento_senadores_prov": 0.363,
         "apoyo_campo": 0.71,
         "apoyo_construccion": 0.441,
         "apoyo_empresario": 0.592,
-        "cohesion_bloque": -0.183,
+        "cohesion_bloque": -0.196,
         "conflictividad_nacional": -0.45,
-        "eficacia_legislativa": -0.158,
-        "insistencias_vetos": 0.718,
+        "eficacia_legislativa": -0.03,
+        "insistencias_vetos": 0.723,
         "jornadas_individuales_no_trabajadas_12m": -0.558,
-        "rechazos_decretos": 0.841,
-        "votos_sobre_bancas": -0.247
+        "rechazos_decretos": 0.848,
+        "votos_sobre_bancas": -0.4
       },
       "cohesion_bloque": {
-        "adhesion_reformas_provincial": 0.576,
-        "alineamiento_senadores_prov": 0.308,
+        "adhesion_reformas_provincial": 0.562,
+        "alineamiento_senadores_prov": 0.3,
         "apoyo_campo": -0.652,
         "apoyo_construccion": -0.356,
         "apoyo_empresario": -0.609,
-        "cobertura_judicial": -0.183,
+        "cobertura_judicial": -0.196,
         "conflictividad_nacional": -0.338,
-        "eficacia_legislativa": 0.447,
-        "insistencias_vetos": -0.368,
+        "eficacia_legislativa": -0.082,
+        "insistencias_vetos": -0.374,
         "jornadas_individuales_no_trabajadas_12m": 0.25,
-        "rechazos_decretos": -0.047,
-        "votos_sobre_bancas": -0.396
+        "rechazos_decretos": -0.062,
+        "votos_sobre_bancas": -0.25
       },
       "conflictividad_nacional": {
         "adhesion_reformas_provincial": -0.251,
@@ -1762,32 +1752,32 @@
         "votos_sobre_bancas": 0.219
       },
       "eficacia_legislativa": {
-        "adhesion_reformas_provincial": -0.593,
-        "alineamiento_senadores_prov": -0.683,
+        "adhesion_reformas_provincial": -0.487,
+        "alineamiento_senadores_prov": -0.603,
         "apoyo_campo": -0.54,
         "apoyo_construccion": 0.24,
         "apoyo_empresario": -0.251,
-        "cobertura_judicial": -0.158,
-        "cohesion_bloque": 0.447,
+        "cobertura_judicial": -0.03,
+        "cohesion_bloque": -0.082,
         "conflictividad_nacional": 0.702,
-        "insistencias_vetos": 0.278,
+        "insistencias_vetos": 0.375,
         "jornadas_individuales_no_trabajadas_12m": 0.483,
-        "rechazos_decretos": -0.166,
-        "votos_sobre_bancas": -0.4
+        "rechazos_decretos": -0.033,
+        "votos_sobre_bancas": -0.465
       },
       "insistencias_vetos": {
-        "adhesion_reformas_provincial": -0.489,
-        "alineamiento_senadores_prov": 0.247,
+        "adhesion_reformas_provincial": -0.455,
+        "alineamiento_senadores_prov": 0.255,
         "apoyo_campo": 0.349,
         "apoyo_construccion": 0.721,
         "apoyo_empresario": 0.905,
-        "cobertura_judicial": 0.718,
-        "cohesion_bloque": -0.368,
+        "cobertura_judicial": 0.723,
+        "cohesion_bloque": -0.374,
         "conflictividad_nacional": -0.25,
-        "eficacia_legislativa": 0.278,
+        "eficacia_legislativa": 0.375,
         "jornadas_individuales_no_trabajadas_12m": -0.609,
-        "rechazos_decretos": 0.68,
-        "votos_sobre_bancas": 0.115
+        "rechazos_decretos": 0.686,
+        "votos_sobre_bancas": -0.063
       },
       "jornadas_individuales_no_trabajadas_12m": {
         "adhesion_reformas_provincial": 0.303,
@@ -1804,32 +1794,32 @@
         "votos_sobre_bancas": -0.205
       },
       "rechazos_decretos": {
-        "adhesion_reformas_provincial": -0.478,
-        "alineamiento_senadores_prov": 0.503,
+        "adhesion_reformas_provincial": -0.416,
+        "alineamiento_senadores_prov": 0.507,
         "apoyo_campo": 0.522,
         "apoyo_construccion": 0.401,
         "apoyo_empresario": 0.519,
-        "cobertura_judicial": 0.841,
-        "cohesion_bloque": -0.047,
+        "cobertura_judicial": 0.848,
+        "cohesion_bloque": -0.062,
         "conflictividad_nacional": -0.496,
-        "eficacia_legislativa": -0.166,
-        "insistencias_vetos": 0.68,
+        "eficacia_legislativa": -0.033,
+        "insistencias_vetos": 0.686,
         "jornadas_individuales_no_trabajadas_12m": -0.466,
-        "votos_sobre_bancas": -0.18
+        "votos_sobre_bancas": -0.354
       },
       "votos_sobre_bancas": {
-        "adhesion_reformas_provincial": -0.479,
-        "alineamiento_senadores_prov": -0.102,
+        "adhesion_reformas_provincial": -0.541,
+        "alineamiento_senadores_prov": -0.167,
         "apoyo_campo": -0.145,
         "apoyo_construccion": 0.086,
         "apoyo_empresario": 0.437,
-        "cobertura_judicial": -0.247,
-        "cohesion_bloque": -0.396,
+        "cobertura_judicial": -0.4,
+        "cohesion_bloque": -0.25,
         "conflictividad_nacional": 0.219,
-        "eficacia_legislativa": -0.4,
-        "insistencias_vetos": 0.115,
+        "eficacia_legislativa": -0.465,
+        "insistencias_vetos": -0.063,
         "jornadas_individuales_no_trabajadas_12m": -0.205,
-        "rechazos_decretos": -0.18
+        "rechazos_decretos": -0.354
       }
     },
     "pares_altos": [
@@ -1854,6 +1844,16 @@
         "por_diseno": null
       },
       {
+        "a": "cobertura_judicial",
+        "b": "rechazos_decretos",
+        "r": 0.848,
+        "n": 35,
+        "dimension_a": "poder_legislativo",
+        "dimension_b": "poder_legislativo",
+        "misma_dimension": true,
+        "por_diseno": null
+      },
+      {
         "a": "alineamiento_senadores_prov",
         "b": "apoyo_campo",
         "r": 0.846,
@@ -1861,16 +1861,6 @@
         "dimension_a": "alianzas_territoriales",
         "dimension_b": "sector_privado",
         "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "cobertura_judicial",
-        "b": "rechazos_decretos",
-        "r": 0.841,
-        "n": 34,
-        "dimension_a": "poder_legislativo",
-        "dimension_b": "poder_legislativo",
-        "misma_dimension": true,
         "por_diseno": null
       },
       {
@@ -1894,6 +1884,16 @@
         "por_diseno": null
       },
       {
+        "a": "cobertura_judicial",
+        "b": "insistencias_vetos",
+        "r": 0.723,
+        "n": 35,
+        "dimension_a": "poder_legislativo",
+        "dimension_b": "poder_legislativo",
+        "misma_dimension": true,
+        "por_diseno": null
+      },
+      {
         "a": "apoyo_construccion",
         "b": "insistencias_vetos",
         "r": 0.721,
@@ -1901,16 +1901,6 @@
         "dimension_a": "sector_privado",
         "dimension_b": "poder_legislativo",
         "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "cobertura_judicial",
-        "b": "insistencias_vetos",
-        "r": 0.718,
-        "n": 34,
-        "dimension_a": "poder_legislativo",
-        "dimension_b": "poder_legislativo",
-        "misma_dimension": true,
         "por_diseno": null
       },
       {
@@ -1940,22 +1930,22 @@
   "redundancia_itvc": {
     "diferencias": {
       "n_pares": 166,
-      "r_abs_medio": 0.178,
+      "r_abs_medio": 0.177,
       "share_altos": 0.006
     },
     "umbral": 0.7,
     "n_indicadores": 19,
     "n_pares": 166,
-    "r_abs_medio": 0.451,
+    "r_abs_medio": 0.45,
     "share_altos": 0.217,
-    "share_bajos": 0.349,
+    "share_bajos": 0.355,
     "matriz": {
       "alquiler_real": {
         "alquiler_udesa_real": -0.421,
         "brecha_salario_cbt": -0.955,
         "carga_servicio_deuda_hogares": 0.911,
-        "consumo_carne_vacuna": 0.393,
-        "consumo_carnes_total": -0.309,
+        "consumo_carne_vacuna": 0.394,
+        "consumo_carnes_total": -0.293,
         "consumo_supermercados": -0.245,
         "icg_utdt": 0.577,
         "informalidad": 0.598,
@@ -1974,8 +1964,8 @@
         "alquiler_real": -0.421,
         "brecha_salario_cbt": 0.471,
         "carga_servicio_deuda_hogares": -0.349,
-        "consumo_carne_vacuna": -0.468,
-        "consumo_carnes_total": -0.239,
+        "consumo_carne_vacuna": -0.459,
+        "consumo_carnes_total": -0.242,
         "consumo_supermercados": 0.059,
         "icg_utdt": -0.268,
         "informalidad": -0.265,
@@ -1993,7 +1983,7 @@
         "alquiler_udesa_real": 0.471,
         "carga_servicio_deuda_hogares": -0.86,
         "consumo_carne_vacuna": -0.261,
-        "consumo_carnes_total": 0.349,
+        "consumo_carnes_total": 0.339,
         "consumo_supermercados": 0.363,
         "icg_utdt": -0.529,
         "informalidad": -0.54,
@@ -2012,8 +2002,8 @@
         "alquiler_real": 0.911,
         "alquiler_udesa_real": -0.349,
         "brecha_salario_cbt": -0.86,
-        "consumo_carne_vacuna": 0.303,
-        "consumo_carnes_total": -0.534,
+        "consumo_carne_vacuna": 0.308,
+        "consumo_carnes_total": -0.514,
         "consumo_supermercados": -0.016,
         "icg_utdt": 0.663,
         "informalidad": 0.746,
@@ -2029,52 +2019,52 @@
         "tasa_robos": -0.64
       },
       "consumo_carne_vacuna": {
-        "alquiler_real": 0.393,
-        "alquiler_udesa_real": -0.468,
+        "alquiler_real": 0.394,
+        "alquiler_udesa_real": -0.459,
         "brecha_salario_cbt": -0.261,
-        "carga_servicio_deuda_hogares": 0.303,
-        "consumo_carnes_total": 0.591,
-        "consumo_supermercados": 0.405,
-        "icg_utdt": 0.55,
-        "informalidad": 0.421,
-        "inseguridad": 0.009,
-        "ipc_alimentos": -0.419,
-        "mora_familias": 0.514,
-        "motorizacion_total": -0.402,
-        "ocupacion_eph": -0.586,
-        "peso_tarifas": 0.859,
-        "pobreza_nowcast": -0.109,
-        "ratio_motos_autos": 0.843,
-        "tasa_homicidios": -0.186,
-        "tasa_robos": -0.637
+        "carga_servicio_deuda_hogares": 0.308,
+        "consumo_carnes_total": 0.608,
+        "consumo_supermercados": 0.419,
+        "icg_utdt": 0.556,
+        "informalidad": 0.426,
+        "inseguridad": -0.014,
+        "ipc_alimentos": -0.416,
+        "mora_familias": 0.519,
+        "motorizacion_total": -0.413,
+        "ocupacion_eph": -0.589,
+        "peso_tarifas": 0.863,
+        "pobreza_nowcast": -0.096,
+        "ratio_motos_autos": 0.856,
+        "tasa_homicidios": -0.192,
+        "tasa_robos": -0.64
       },
       "consumo_carnes_total": {
-        "alquiler_real": -0.309,
-        "alquiler_udesa_real": -0.239,
-        "brecha_salario_cbt": 0.349,
-        "carga_servicio_deuda_hogares": -0.534,
-        "consumo_carne_vacuna": 0.591,
-        "consumo_supermercados": 0.165,
-        "icg_utdt": -0.141,
-        "informalidad": -0.271,
-        "inseguridad": 0.204,
-        "ipc_alimentos": 0.095,
-        "mora_familias": -0.347,
-        "motorizacion_total": 0.489,
-        "ocupacion_eph": -0.206,
-        "peso_tarifas": 0.821,
-        "pobreza_nowcast": 0.318,
-        "ratio_motos_autos": 0.365,
-        "tasa_homicidios": 0.534,
-        "tasa_robos": 0.069
+        "alquiler_real": -0.293,
+        "alquiler_udesa_real": -0.242,
+        "brecha_salario_cbt": 0.339,
+        "carga_servicio_deuda_hogares": -0.514,
+        "consumo_carne_vacuna": 0.608,
+        "consumo_supermercados": 0.193,
+        "icg_utdt": -0.116,
+        "informalidad": -0.249,
+        "inseguridad": 0.179,
+        "ipc_alimentos": 0.084,
+        "mora_familias": -0.322,
+        "motorizacion_total": 0.46,
+        "ocupacion_eph": -0.228,
+        "peso_tarifas": 0.848,
+        "pobreza_nowcast": 0.317,
+        "ratio_motos_autos": 0.404,
+        "tasa_homicidios": 0.518,
+        "tasa_robos": 0.044
       },
       "consumo_supermercados": {
         "alquiler_real": -0.245,
         "alquiler_udesa_real": 0.059,
         "brecha_salario_cbt": 0.363,
         "carga_servicio_deuda_hogares": -0.016,
-        "consumo_carne_vacuna": 0.405,
-        "consumo_carnes_total": 0.165,
+        "consumo_carne_vacuna": 0.419,
+        "consumo_carnes_total": 0.193,
         "icg_utdt": 0.242,
         "informalidad": 0.251,
         "inseguridad": -0.289,
@@ -2093,8 +2083,8 @@
         "alquiler_udesa_real": -0.268,
         "brecha_salario_cbt": -0.529,
         "carga_servicio_deuda_hogares": 0.663,
-        "consumo_carne_vacuna": 0.55,
-        "consumo_carnes_total": -0.141,
+        "consumo_carne_vacuna": 0.556,
+        "consumo_carnes_total": -0.116,
         "consumo_supermercados": 0.242,
         "informalidad": 0.728,
         "inseguridad": -0.116,
@@ -2113,8 +2103,8 @@
         "alquiler_udesa_real": -0.265,
         "brecha_salario_cbt": -0.54,
         "carga_servicio_deuda_hogares": 0.746,
-        "consumo_carne_vacuna": 0.421,
-        "consumo_carnes_total": -0.271,
+        "consumo_carne_vacuna": 0.426,
+        "consumo_carnes_total": -0.249,
         "consumo_supermercados": 0.251,
         "icg_utdt": 0.728,
         "inseguridad": -0.063,
@@ -2133,8 +2123,8 @@
         "alquiler_udesa_real": 0.199,
         "brecha_salario_cbt": 0.099,
         "carga_servicio_deuda_hogares": -0.143,
-        "consumo_carne_vacuna": 0.009,
-        "consumo_carnes_total": 0.204,
+        "consumo_carne_vacuna": -0.014,
+        "consumo_carnes_total": 0.179,
         "consumo_supermercados": -0.289,
         "icg_utdt": -0.116,
         "informalidad": -0.063,
@@ -2153,8 +2143,8 @@
         "alquiler_udesa_real": 0.613,
         "brecha_salario_cbt": 0.922,
         "carga_servicio_deuda_hogares": -0.74,
-        "consumo_carne_vacuna": -0.419,
-        "consumo_carnes_total": 0.095,
+        "consumo_carne_vacuna": -0.416,
+        "consumo_carnes_total": 0.084,
         "consumo_supermercados": 0.303,
         "icg_utdt": -0.448,
         "informalidad": -0.363,
@@ -2173,8 +2163,8 @@
         "alquiler_udesa_real": -0.245,
         "brecha_salario_cbt": -0.583,
         "carga_servicio_deuda_hogares": 0.879,
-        "consumo_carne_vacuna": 0.514,
-        "consumo_carnes_total": -0.347,
+        "consumo_carne_vacuna": 0.519,
+        "consumo_carnes_total": -0.322,
         "consumo_supermercados": 0.363,
         "icg_utdt": 0.767,
         "informalidad": 0.816,
@@ -2193,8 +2183,8 @@
         "alquiler_udesa_real": 0.221,
         "brecha_salario_cbt": 0.704,
         "carga_servicio_deuda_hogares": -0.952,
-        "consumo_carne_vacuna": -0.402,
-        "consumo_carnes_total": 0.489,
+        "consumo_carne_vacuna": -0.413,
+        "consumo_carnes_total": 0.46,
         "consumo_supermercados": -0.214,
         "icg_utdt": -0.76,
         "informalidad": -0.81,
@@ -2213,8 +2203,8 @@
         "alquiler_udesa_real": 0.089,
         "brecha_salario_cbt": 0.213,
         "carga_servicio_deuda_hogares": -0.315,
-        "consumo_carne_vacuna": -0.586,
-        "consumo_carnes_total": -0.206,
+        "consumo_carne_vacuna": -0.589,
+        "consumo_carnes_total": -0.228,
         "consumo_supermercados": -0.402,
         "icg_utdt": -0.593,
         "informalidad": -0.659,
@@ -2232,8 +2222,8 @@
         "alquiler_real": 0.666,
         "brecha_salario_cbt": -0.169,
         "carga_servicio_deuda_hogares": 0.597,
-        "consumo_carne_vacuna": 0.859,
-        "consumo_carnes_total": 0.821,
+        "consumo_carne_vacuna": 0.863,
+        "consumo_carnes_total": 0.848,
         "consumo_supermercados": 0.575,
         "icg_utdt": 0.809,
         "informalidad": 0.381,
@@ -2249,8 +2239,8 @@
         "alquiler_real": -0.747,
         "brecha_salario_cbt": 0.197,
         "carga_servicio_deuda_hogares": -0.829,
-        "consumo_carne_vacuna": -0.109,
-        "consumo_carnes_total": 0.318,
+        "consumo_carne_vacuna": -0.096,
+        "consumo_carnes_total": 0.317,
         "consumo_supermercados": -0.435,
         "icg_utdt": -0.398,
         "informalidad": -0.49,
@@ -2268,8 +2258,8 @@
         "alquiler_udesa_real": -0.141,
         "brecha_salario_cbt": -0.122,
         "carga_servicio_deuda_hogares": 0.287,
-        "consumo_carne_vacuna": 0.843,
-        "consumo_carnes_total": 0.365,
+        "consumo_carne_vacuna": 0.856,
+        "consumo_carnes_total": 0.404,
         "consumo_supermercados": 0.496,
         "icg_utdt": 0.566,
         "informalidad": 0.456,
@@ -2288,8 +2278,8 @@
         "alquiler_udesa_real": 0.349,
         "brecha_salario_cbt": 0.856,
         "carga_servicio_deuda_hogares": -0.915,
-        "consumo_carne_vacuna": -0.186,
-        "consumo_carnes_total": 0.534,
+        "consumo_carne_vacuna": -0.192,
+        "consumo_carnes_total": 0.518,
         "consumo_supermercados": 0.208,
         "icg_utdt": -0.494,
         "informalidad": -0.581,
@@ -2306,8 +2296,8 @@
         "alquiler_udesa_real": 0.158,
         "brecha_salario_cbt": 0.292,
         "carga_servicio_deuda_hogares": -0.64,
-        "consumo_carne_vacuna": -0.637,
-        "consumo_carnes_total": 0.069,
+        "consumo_carne_vacuna": -0.64,
+        "consumo_carnes_total": 0.044,
         "consumo_supermercados": -0.463,
         "icg_utdt": -0.597,
         "informalidad": -0.719,
@@ -2433,22 +2423,22 @@
         "por_diseno": null
       },
       {
+        "a": "consumo_carne_vacuna",
+        "b": "peso_tarifas",
+        "r": 0.863,
+        "n": 12,
+        "dimension_a": "consumo",
+        "dimension_b": "precios",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
         "a": "brecha_salario_cbt",
         "b": "carga_servicio_deuda_hogares",
         "r": -0.86,
         "n": 36,
         "dimension_a": "ingresos",
         "dimension_b": "vulnerabilidad",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "consumo_carne_vacuna",
-        "b": "peso_tarifas",
-        "r": 0.859,
-        "n": 12,
-        "dimension_a": "consumo",
-        "dimension_b": "precios",
         "misma_dimension": false,
         "por_diseno": null
       },
@@ -2463,6 +2453,16 @@
         "por_diseno": null
       },
       {
+        "a": "consumo_carne_vacuna",
+        "b": "ratio_motos_autos",
+        "r": 0.856,
+        "n": 36,
+        "dimension_a": "consumo",
+        "dimension_b": "consumo",
+        "misma_dimension": true,
+        "por_diseno": null
+      },
+      {
         "a": "peso_tarifas",
         "b": "ratio_motos_autos",
         "r": 0.852,
@@ -2473,13 +2473,13 @@
         "por_diseno": null
       },
       {
-        "a": "consumo_carne_vacuna",
-        "b": "ratio_motos_autos",
-        "r": 0.843,
-        "n": 36,
+        "a": "consumo_carnes_total",
+        "b": "peso_tarifas",
+        "r": 0.848,
+        "n": 12,
         "dimension_a": "consumo",
-        "dimension_b": "consumo",
-        "misma_dimension": true,
+        "dimension_b": "precios",
+        "misma_dimension": false,
         "por_diseno": null
       },
       {
@@ -2489,16 +2489,6 @@
         "n": 23,
         "dimension_a": "vulnerabilidad",
         "dimension_b": "ingresos",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "consumo_carnes_total",
-        "b": "peso_tarifas",
-        "r": 0.821,
-        "n": 12,
-        "dimension_a": "consumo",
-        "dimension_b": "precios",
         "misma_dimension": false,
         "por_diseno": null
       },
@@ -2721,7 +2711,7 @@
     "2026-07": 75.6,
     "2026-08": 78.6,
     "2026-09": 80.3,
-    "2026-10": 88.7
+    "2026-10": 83.6
   },
   "merval_usd_mensual": {
     "2026-08": 1913.0,
@@ -2749,7 +2739,8 @@
     "2026-07": 66.6,
     "2026-08": 71.3,
     "2026-09": 76.1,
-    "2026-10": 79.4
+    "2026-10": 79.4,
+    "2026-11": 78.9
   },
   "series_dimensiones": {
     "itvc": {
@@ -2832,9 +2823,9 @@
           "2026-06": 95.7,
           "2026-07": 95.0,
           "2026-08": 94.4,
-          "2026-09": 93.9,
-          "2026-10": 94.0,
-          "2026-11": 94.0
+          "2026-09": 94.0,
+          "2026-10": 93.9,
+          "2026-11": 93.9
         }
       },
       "precios": {
@@ -3165,10 +3156,11 @@
           "2026-03": 47.1,
           "2026-04": 46.3,
           "2026-05": 47.6,
-          "2026-06": 57.8,
+          "2026-06": 57.7,
           "2026-07": 58.9,
-          "2026-08": 59.4,
-          "2026-09": 57.8
+          "2026-08": 59.3,
+          "2026-09": 56.7,
+          "2026-10": 82.3
         }
       },
       "financiamiento": {
@@ -3209,7 +3201,7 @@
           "2026-07": 67.7,
           "2026-08": 63.6,
           "2026-09": 64.2,
-          "2026-10": 66.4
+          "2026-10": 66.5
         }
       },
       "actividad": {
@@ -3292,7 +3284,7 @@
           "2026-07": 72.1,
           "2026-08": 74.2,
           "2026-09": 74.3,
-          "2026-10": 84.5
+          "2026-10": 74.0
         }
       },
       "reforma_estado": {
@@ -3333,7 +3325,7 @@
           "2026-07": 90.2,
           "2026-08": 91.7,
           "2026-09": 93.3,
-          "2026-10": 100.0
+          "2026-10": 94.3
         }
       },
       "reforma_laboral": {
@@ -3485,7 +3477,8 @@
           "2026-07": 43.0,
           "2026-08": 54.1,
           "2026-09": 64.2,
-          "2026-10": 76.1
+          "2026-10": 76.1,
+          "2026-11": 76.1
         }
       },
       "alianzas_territoriales": {
@@ -3512,7 +3505,8 @@
           "2026-07": 92.1,
           "2026-08": 86.9,
           "2026-09": 84.3,
-          "2026-10": 86.0
+          "2026-10": 86.0,
+          "2026-11": 87.8
         }
       },
       "cohesion_interna": {
@@ -3539,7 +3533,8 @@
           "2026-07": 87.2,
           "2026-08": 89.9,
           "2026-09": 91.1,
-          "2026-10": 80.6
+          "2026-10": 80.6,
+          "2026-11": 74.5
         }
       },
       "conflicto_social": {
@@ -3902,8 +3897,8 @@
       "n": 20
     },
     "EPU adelantado 1 mes vs ITCP": {
-      "r": -0.374,
-      "n": 21
+      "r": -0.284,
+      "n": 22
     },
     "niveles, sin la dimensión de sector privado": {
       "r": 0.73,
@@ -4698,7 +4693,7 @@
       "2026-10": {
         "itvc": 103.2,
         "rango": 98.8,
-        "desvio": 24.0,
+        "desvio": 24.1,
         "min": {
           "componente": "alquiler_real",
           "valor": 49.8
@@ -5416,9 +5411,9 @@
           "etiqueta": "Confianza del Consumidor (ICC de la UTDT)",
           "fuente": "UTDT",
           "propia": false,
-          "r_niveles": 0.399,
-          "r_diferencias": 0.633,
-          "n": 21
+          "r_niveles": 0.333,
+          "r_diferencias": 0.634,
+          "n": 22
         },
         {
           "estadistica": "indice_lider",
@@ -5470,15 +5465,15 @@
       "n_ajenas": 11,
       "niveles": {
         "convergente": 0.298,
-        "discriminante": 0.261,
-        "brecha": 0.037
+        "discriminante": 0.255,
+        "brecha": 0.043
       },
       "diferencias": {
         "convergente": 0.089,
         "discriminante": 0.208,
         "brecha": -0.119
       },
-      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con la única estadística de su propio terreno es 0,298 y con las 11 ajenas es 0,261. En los cambios mes a mes la separación no se sostiene: 0,089 con lo propio contra 0,208 con lo ajeno. En este plano, la asociación en magnitud es tanto o más alta con estadísticas de otros terrenos que con las del suyo. Se publica porque el estándar pide explicar las diferencias, no informar sólo las que confirman: con unos treinta meses de historia y un panel corto, es un resultado a vigilar antes que un veredicto. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
+      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con la única estadística de su propio terreno es 0,298 y con las 11 ajenas es 0,255. En los cambios mes a mes la separación no se sostiene: 0,089 con lo propio contra 0,208 con lo ajeno. En este plano, la asociación en magnitud es tanto o más alta con estadísticas de otros terrenos que con las del suyo. Se publica porque el estándar pide explicar las diferencias, no informar sólo las que confirman: con unos treinta meses de historia y un panel corto, es un resultado a vigilar antes que un veredicto. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
     }
   }
 }

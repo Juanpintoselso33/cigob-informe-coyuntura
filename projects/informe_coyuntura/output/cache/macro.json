@@ -1,16 +1,16 @@
 {
   "cinturon": "macro",
-  "generated_at": "2026-11-30T03:03:12.024920",
+  "generated_at": "2026-12-02T03:03:40.871747",
   "score": 4.8,
   "itcm": {
-    "valor": 52.2,
+    "valor": 52.3,
     "banda": "moderadamente_apretado",
     "banda_legible": "Moderadamente apretado",
     "dimensiones": {
       "estabilidad_monetaria": {
         "nombre": "Estabilidad monetaria-inflacionaria",
         "peso": 0.3144,
-        "puntaje": 48.6,
+        "puntaje": 48.7,
         "indicadores": {
           "ipc_total": {
             "peso": 0.4961832061068702,
@@ -28,16 +28,16 @@
           },
           "desequilibrio_monetario": {
             "peso": 0.1653944020356234,
-            "puntaje_banda": 24.9,
-            "puntaje_aplicado": 24.9,
-            "valor": 75.07,
+            "puntaje_banda": 25.0,
+            "puntaje_aplicado": 25.0,
+            "valor": 74.99,
             "peso_efectivo": 0.052
           },
           "reservas_brutas": {
             "peso": 0.05190839694656488,
             "puntaje_banda": 60.9,
             "puntaje_aplicado": 60.9,
-            "valor": 48748.0,
+            "valor": 48706.0,
             "peso_efectivo": 0.0163
           },
           "reservas_bcra": {
@@ -89,13 +89,13 @@
       "sector_externo": {
         "nombre": "Sector externo",
         "peso": 0.158,
-        "puntaje": 57.8,
+        "puntaje": 58.4,
         "indicadores": {
           "saldo_comercial_12m": {
             "peso": 0.3037974683544304,
-            "puntaje_banda": 76.2,
-            "puntaje_aplicado": 76.2,
-            "valor": 15.11,
+            "puntaje_banda": 82.3,
+            "puntaje_aplicado": 82.3,
+            "valor": 16.41,
             "peso_efectivo": 0.048
           },
           "tcrm": {
@@ -107,9 +107,9 @@
           },
           "terminos_intercambio": {
             "peso": 0.34810126582278483,
-            "puntaje_banda": 85.0,
-            "puntaje_aplicado": 85.0,
-            "valor": 145.14,
+            "puntaje_banda": 78.6,
+            "puntaje_aplicado": 78.6,
+            "valor": 143.86,
             "peso_efectivo": 0.055
           }
         },
@@ -118,13 +118,13 @@
       "financiamiento": {
         "nombre": "Capacidad y costo del financiamiento",
         "peso": 0.1056,
-        "puntaje": 66.4,
+        "puntaje": 66.5,
         "indicadores": {
           "idc": {
             "peso": 0.3181818181818182,
-            "puntaje_banda": 48.7,
-            "puntaje_aplicado": 48.7,
-            "valor": -0.34,
+            "puntaje_banda": 48.3,
+            "puntaje_aplicado": 48.3,
+            "valor": -0.35,
             "peso_efectivo": 0.0336
           },
           "costo_financiamiento_tesoro": {
@@ -136,9 +136,9 @@
           },
           "credito_privado": {
             "peso": 0.30303030303030304,
-            "puntaje_banda": 52.7,
-            "puntaje_aplicado": 52.7,
-            "valor": -1.7,
+            "puntaje_banda": 53.5,
+            "puntaje_aplicado": 53.5,
+            "valor": -1.1,
             "peso_efectivo": 0.032
           }
         },
@@ -190,7 +190,7 @@
       "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — índice de precios al consumidor nacional (vía datos.gob.ar, completado con la planilla del INDEC cuando la API se atrasa)",
       "fecha_dato": "2026-10-01",
       "desactualizado": false,
-      "obtenido_en": "2026-11-30T03:01:30",
+      "obtenido_en": "2026-12-02T03:01:49",
       "en_indice": true,
       "dimension": "estabilidad_monetaria",
       "puntaje_itcm": 45.8,
@@ -212,7 +212,7 @@
       "estimacion_cigob": 11478.0,
       "metodo": "sdds_estricto",
       "desactualizado": false,
-      "obtenido_en": "2026-11-30T03:01:32",
+      "obtenido_en": "2026-12-02T03:01:56",
       "en_indice": true,
       "dimension": "estabilidad_monetaria",
       "puntaje_itcm": 47.6,
@@ -220,12 +220,12 @@
       "peso_efectivo": 0.0163
     },
     "reservas_brutas": {
-      "valor": 48748.0,
+      "valor": 48706.0,
       "unidad": "Millones de dólares",
       "fuente": "Banco Central de la República Argentina (BCRA) — reservas internacionales (API de estadísticas monetarias)",
-      "fecha_dato": "2026-11-25",
+      "fecha_dato": "2026-11-27",
       "desactualizado": false,
-      "obtenido_en": "2026-11-30T03:01:33",
+      "obtenido_en": "2026-12-02T03:01:57",
       "en_indice": true,
       "dimension": "estabilidad_monetaria",
       "puntaje_itcm": 60.9,
@@ -250,7 +250,7 @@
       "netas_mes": 6427.0,
       "netas_base": -2712.0,
       "desactualizado": false,
-      "obtenido_en": "2026-11-30T03:01:34",
+      "obtenido_en": "2026-12-02T03:01:58",
       "en_indice": true,
       "dimension": "estabilidad_monetaria",
       "puntaje_itcm": 93.5,
@@ -258,38 +258,38 @@
       "peso_efectivo": 0.0218
     },
     "idc": {
-      "valor": -0.34,
+      "valor": -0.35,
       "unidad": "σ frente a su historia",
       "fuente": "Banco Central de la República Argentina (BCRA) — tasa BADLAR (var. 7), depósitos privados (var. 100) y préstamos privados (var. 117) + índice de precios al consumidor del Instituto Nacional de Estadística y Censos",
       "fecha_dato": "2026-10-01",
       "componentes": {
         "precio": 0.18,
         "volumen": -0.08,
-        "asignacion": -1.22
+        "asignacion": -1.25
       },
       "niveles": {
         "tasa_real_pp": -0.28,
         "dep_real_ia_pct": -0.6,
-        "holgura_pct": 15.2
+        "holgura_pct": 14.7
       },
       "ventana": "2017-12 → 2026-10 (107 meses)",
       "badlar_real_mensual": -0.28,
       "banda_idc": "amarillo",
       "desactualizado": false,
-      "obtenido_en": "2026-11-30T03:01:37",
+      "obtenido_en": "2026-12-02T03:01:59",
       "en_indice": true,
       "dimension": "financiamiento",
-      "puntaje_itcm": 48.7,
-      "puntaje_banda": 48.7,
+      "puntaje_itcm": 48.3,
+      "puntaje_banda": 48.3,
       "peso_efectivo": 0.0336
     },
     "badlar": {
-      "valor": 23.0,
+      "valor": 22.12,
       "unidad": "% anual",
       "fuente": "Banco Central de la República Argentina (BCRA) — tasa BADLAR de bancos privados (API monetarias)",
-      "fecha_dato": "2026-11-26",
+      "fecha_dato": "2026-11-30",
       "desactualizado": false,
-      "obtenido_en": "2026-11-30T03:01:37",
+      "obtenido_en": "2026-12-02T03:01:59",
       "en_indice": false
     },
     "emae_ia": {
@@ -298,7 +298,7 @@
       "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — estimador mensual de actividad económica (EMAE) (Catálogo API-INDEC)",
       "fecha_dato": "2026-09-01",
       "desactualizado": false,
-      "obtenido_en": "2026-11-30T03:01:38",
+      "obtenido_en": "2026-12-02T03:02:01",
       "en_indice": true,
       "dimension": "actividad",
       "puntaje_itcm": 38.4,
@@ -376,7 +376,7 @@
         }
       ],
       "detalle_txt": "5 de 15 sectores crecen · lidera Explotación de minas y canteras (11,11%) · el que más cae es Pesca (-48,63%)",
-      "obtenido_en": "2026-11-30T03:01:57",
+      "obtenido_en": "2026-12-02T03:02:24",
       "en_indice": true,
       "dimension": "actividad",
       "puntaje_itcm": 18.3,
@@ -389,7 +389,7 @@
       "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — índice de producción industrial (IPI) manufacturero, nivel general (planilla original vigente)",
       "fecha_dato": "2026-09-01",
       "desactualizado": false,
-      "obtenido_en": "2026-11-30T03:02:00",
+      "obtenido_en": "2026-12-02T03:02:30",
       "en_indice": true,
       "dimension": "actividad",
       "puntaje_itcm": 21.6,
@@ -405,7 +405,7 @@
       "iva_var_ia_real": -2.0,
       "cheque_var_ia_real": -8.7,
       "detalle_txt": "Compuesto 0,6×IVA-DGI + 0,4×cheque, ambos en variación interanual real: IVA-DGI -2,0%, cheque -8,7%, compuesto -4,7%. El cheque capta además bancarización, no sólo actividad; el IVA responde también a evasión y cambios de alícuota.",
-      "obtenido_en": "2026-11-30T03:02:02",
+      "obtenido_en": "2026-12-02T03:02:31",
       "en_indice": true,
       "dimension": "cuentas_fiscales",
       "puntaje_itcm": 46.3,
@@ -413,27 +413,27 @@
       "peso_efectivo": 0.0384
     },
     "saldo_comercial_12m": {
-      "valor": 15.11,
+      "valor": 16.41,
       "unidad": "% del comercio (exportaciones + importaciones, acumulado de 12 meses)",
-      "saldo_musd": 26472.0,
-      "comercio_musd": 175217.0,
-      "detalle_txt": "saldo de US$ 26.472 millones sobre un comercio de US$ 175.217 millones (exportaciones US$ 100.845 millones · importaciones US$ 74.373 millones), doce meses a 2026-09",
+      "saldo_musd": 29029.0,
+      "comercio_musd": 176857.0,
+      "detalle_txt": "saldo de US$ 29.029 millones sobre un comercio de US$ 176.857 millones (exportaciones US$ 102.943 millones · importaciones US$ 73.914 millones), doce meses a 2026-10",
       "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — Intercambio Comercial Argentino, cuadro original vigente + historia datos.gob.ar",
-      "fuente_url": "https://www.indec.gob.ar/ftp/cuadros/economia/ica_cuadros_19_10_26.xls",
-      "advertencia_fuente": "ICA: año de la columna original no reconocido",
-      "obtenido_en": "2026-11-19T03:29:04.508660+00:00",
-      "fecha_dato": "2026-09-01",
-      "desactualizado": true,
-      "expo_12m": 100845.0,
-      "impo_12m": 74373.0,
-      "expo_var_ia": 19.9,
-      "impo_var_ia": 0.2,
-      "expo_delta_12m": 16704.0,
-      "impo_delta_12m": 148.0,
+      "fuente_url": "https://www.indec.gob.ar/ftp/cuadros/economia/ica_cuadros_19_11_26.xls",
+      "advertencia_fuente": null,
+      "obtenido_en": "2026-12-02T03:02:37",
+      "fecha_dato": "2026-10-01",
+      "desactualizado": false,
+      "expo_12m": 102943.0,
+      "impo_12m": 73914.0,
+      "expo_var_ia": 21.0,
+      "impo_var_ia": -1.8,
+      "expo_delta_12m": 17872.0,
+      "impo_delta_12m": -1340.0,
       "en_indice": true,
       "dimension": "sector_externo",
-      "puntaje_itcm": 76.2,
-      "puntaje_banda": 76.2,
+      "puntaje_itcm": 82.3,
+      "puntaje_banda": 82.3,
       "peso_efectivo": 0.048
     },
     "recaudacion": {
@@ -454,7 +454,7 @@
         "diverge": true,
         "meses_atraso": 0
       },
-      "obtenido_en": "2026-11-30T03:02:12",
+      "obtenido_en": "2026-12-02T03:02:41",
       "en_indice": true,
       "dimension": "cuentas_fiscales",
       "puntaje_itcm": 60.2,
@@ -467,7 +467,7 @@
       "fuente": "Banco Central de la República Argentina (BCRA) — Índice de Tipo de Cambio Real Multilateral",
       "fecha_dato": "2026-09-01",
       "desactualizado": false,
-      "obtenido_en": "2026-11-30T03:02:17",
+      "obtenido_en": "2026-12-02T03:02:46",
       "en_indice": true,
       "dimension": "sector_externo",
       "puntaje_itcm": 49.7,
@@ -475,18 +475,18 @@
       "peso_efectivo": 0.055
     },
     "terminos_intercambio": {
-      "valor": 145.14,
+      "valor": 143.86,
       "unidad": "índice (base 2004 = 100)",
       "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — términos del intercambio (vía datos.gob.ar)",
-      "fecha_dato": "2026-04-01",
+      "fecha_dato": "2026-07-01",
       "desactualizado": false,
-      "trimestre": "2T-2026",
-      "posicion": 0.8335,
-      "obtenido_en": "2026-11-30T03:02:25",
+      "trimestre": "3T-2026",
+      "posicion": 0.763,
+      "obtenido_en": "2026-12-02T03:02:56",
       "en_indice": true,
       "dimension": "sector_externo",
-      "puntaje_itcm": 85.0,
-      "puntaje_banda": 85.0,
+      "puntaje_itcm": 78.6,
+      "puntaje_banda": 78.6,
       "peso_efectivo": 0.055
     },
     "tcr_terminos_intercambio": {
@@ -494,7 +494,7 @@
       "unidad": "puntaje (0-100)",
       "fuente": "Banco Central de la República Argentina (BCRA: Índice de Tipo de Cambio Real Multilateral) + Instituto Nacional de Estadística y Censos (INDEC: términos del intercambio, vía datos.gob.ar)",
       "fecha_dato": "2026-09-01",
-      "desactualizado": false,
+      "desactualizado": true,
       "tcrm": 85.87,
       "terminos_intercambio": 145.14,
       "trimestre_ti": "2T-2026",
@@ -510,7 +510,7 @@
       "fuente": "Banco Central de la República Argentina (BCRA) — Relevamiento de Expectativas de Mercado (REM), expectativas de inflación (API monetarias)",
       "fecha_dato": "2026-10-31",
       "desactualizado": false,
-      "obtenido_en": "2026-11-30T03:02:33",
+      "obtenido_en": "2026-12-02T03:03:05",
       "en_indice": true,
       "dimension": "estabilidad_monetaria",
       "puntaje_itcm": 58.6,
@@ -520,32 +520,32 @@
       "nota_scoring": "Puntuado por su equivalente mensual (raíz 12): 1.66% mensual, en la misma escala que el índice de precios al consumidor."
     },
     "idm": {
-      "valor": 1.83,
+      "valor": 1.8,
       "unidad": "puntos porcentuales (brecha interanual real)",
       "fuente": "Banco Central de la República Argentina (BCRA: dinero total privado M3 = circulante var. 17 + depósitos privados var. 100; dinero transaccional privado M2 var. 197) + índice de precios al consumidor del Instituto Nacional de Estadística y Censos",
       "fecha_dato": "2026-10-01",
       "desactualizado": false,
-      "m3_real_ia": -1.5,
-      "m2_real_ia": -3.33,
-      "obtenido_en": "2026-11-30T03:02:34",
+      "m3_real_ia": -1.48,
+      "m2_real_ia": -3.27,
+      "obtenido_en": "2026-12-02T03:03:07",
       "en_indice": false
     },
     "desequilibrio_monetario": {
-      "valor": 75.07,
+      "valor": 74.99,
       "unidad": "puntos de tensión (0-100)",
       "fuente": "Banco Central de la República Argentina (BCRA: dinero transaccional privado M2, circulante, depósitos privados en pesos y en dólares, y Mercado de Cambios)",
       "fecha_dato": "2026-10-01",
       "desactualizado": false,
-      "puntaje_itcm": 24.9,
-      "componente_a": 31.11,
+      "puntaje_itcm": 25.0,
+      "componente_a": 31.12,
       "componente_b": 3070.6,
-      "posicion_a": 0.0879,
+      "posicion_a": 0.0899,
       "posicion_b": 0.6381,
       "celda": "liquidez_y_presion",
-      "obtenido_en": "2026-11-30T03:02:48",
+      "obtenido_en": "2026-12-02T03:03:16",
       "en_indice": true,
       "dimension": "estabilidad_monetaria",
-      "puntaje_banda": 24.9,
+      "puntaje_banda": 25.0,
       "peso_efectivo": 0.052
     },
     "iai": {
@@ -560,7 +560,7 @@
       },
       "pesos_nota": "ISAC 65% · BK importados 35% (patentamientos comerciales: acumulando histórico DNRPA)",
       "detalle_txt": "-0.3 % interanual = construcción +5.1% · bienes de capital importados -10.4% (mes común: 2026-09) — BK 2026-10 (provisorio, no puntúa): +2.9%",
-      "obtenido_en": "2026-11-30T03:02:55",
+      "obtenido_en": "2026-12-02T03:03:24",
       "en_indice": true,
       "dimension": "actividad",
       "puntaje_itcm": 59.6,
@@ -579,27 +579,27 @@
       },
       "pesos_nota": "Servicios tech 57% · productividad (IPI/empleo) 43%",
       "detalle_txt": "+14.8 % interanual = servicios tecnológicos +27.6% · productividad -2.3% (mes común: 2026-08)",
-      "obtenido_en": "2026-11-30T03:03:04",
+      "obtenido_en": "2026-12-02T03:03:33",
       "en_indice": false
     },
     "credito_privado": {
-      "valor": -1.7,
+      "valor": -1.1,
       "unidad": "% interanual real (crédito en pesos)",
       "fuente": "Banco Central de la República Argentina (BCRA: préstamos al sector privado en pesos, var. 117) + índice de precios al consumidor del Instituto Nacional de Estadística y Censos",
       "fecha_dato": "2026-10-01",
       "desactualizado": false,
-      "nominal_ia": 30.8,
+      "nominal_ia": 31.6,
       "moneda": "pesos",
       "usd_ia": 42.8,
-      "usd_saldo_mm": 26334,
+      "usd_saldo_mm": 26329,
       "me_en_pesos_ia_real": 14.3,
-      "total_ia_real": 1.7,
-      "detalle_txt": "nominal 30,8% interanual deflactado por el índice de precios al consumidor, sólo crédito EN PESOS — crédito realizado, no capacidad prestable (mes común: 2026-10) · aparte, la cartera en moneda extranjera 14,3% real medida en pesos y 42,8% en dólares; los dos universos juntos, 1,7% real — al 2026-11-24 (provisorio, no puntúa): -2,0% real con deflactor de 2026-10",
-      "obtenido_en": "2026-11-30T03:03:05",
+      "total_ia_real": 2.2,
+      "detalle_txt": "nominal 31,6% interanual deflactado por el índice de precios al consumidor, sólo crédito EN PESOS — crédito realizado, no capacidad prestable (mes común: 2026-10) · aparte, la cartera en moneda extranjera 14,3% real medida en pesos y 42,8% en dólares; los dos universos juntos, 2,2% real — al 2026-11-26 (provisorio, no puntúa): -2,0% real con deflactor de 2026-10",
+      "obtenido_en": "2026-12-02T03:03:35",
       "en_indice": true,
       "dimension": "financiamiento",
-      "puntaje_itcm": 52.7,
-      "puntaje_banda": 52.7,
+      "puntaje_itcm": 53.5,
+      "puntaje_banda": 53.5,
       "peso_efectivo": 0.032
     },
     "costo_financiamiento_tesoro": {
@@ -632,7 +632,7 @@
       ],
       "detalle_txt": "2026-10: TIREA de corte 27.7% en 2 colocación/es a tasa fija en pesos contra inflación esperada 21.8% → +4.9% real",
       "desactualizado": false,
-      "obtenido_en": "2026-11-30T03:03:06",
+      "obtenido_en": "2026-12-02T03:03:38",
       "en_indice": true,
       "dimension": "financiamiento",
       "puntaje_itcm": 92.2,
@@ -646,7 +646,7 @@
       "fecha_dato": "2026-10-01",
       "detalle_txt": "2026-10: superávit primario de 6.5% de la recaudación acumulada de doce meses",
       "desactualizado": false,
-      "obtenido_en": "2026-11-30T03:03:11",
+      "obtenido_en": "2026-12-02T03:03:39",
       "en_indice": true,
       "dimension": "cuentas_fiscales",
       "puntaje_itcm": 66.5,
@@ -654,30 +654,30 @@
       "peso_efectivo": 0.096
     },
     "prestamos_privados": {
-      "valor": 1.37,
+      "valor": 2.2,
       "unidad": "% mensual nominal",
       "fuente": "Banco Central de la República Argentina (BCRA) — préstamos al sector privado (API monetarias)",
-      "fecha_dato": "2026-11-24",
+      "fecha_dato": "2026-11-26",
       "desactualizado": false,
-      "obtenido_en": "2026-11-30T03:03:11",
+      "obtenido_en": "2026-12-02T03:03:40",
       "en_indice": false
     },
     "base_monetaria": {
-      "valor": 0.47,
+      "valor": 0.87,
       "unidad": "% mensual nominal",
       "fuente": "Banco Central de la República Argentina (BCRA) — base monetaria (API monetarias)",
-      "fecha_dato": "2026-11-25",
+      "fecha_dato": "2026-11-27",
       "desactualizado": false,
-      "obtenido_en": "2026-11-30T03:03:11",
+      "obtenido_en": "2026-12-02T03:03:40",
       "en_indice": false
     },
     "tc_mayorista": {
-      "valor": 4.13,
+      "valor": 4.49,
       "unidad": "% mensual",
       "fuente": "Banco Central de la República Argentina (BCRA) — tipo de cambio mayorista, Comunicación A 3500 (API monetarias)",
-      "fecha_dato": "2026-11-27",
+      "fecha_dato": "2026-12-01",
       "desactualizado": false,
-      "obtenido_en": "2026-11-30T03:03:12",
+      "obtenido_en": "2026-12-02T03:03:40",
       "en_indice": false
     }
   }

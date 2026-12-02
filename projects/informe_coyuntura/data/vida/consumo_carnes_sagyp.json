@@ -1,9 +1,7 @@
 {
  "_meta": {
   "fuente": "SAGYP — per cápita promedio móvil 12m por carne (ADR-0392)",
-  "errores_ultima_lectura": {
-   "vacuna": "bovinos: no está la tabla de comercialización"
-  }
+  "errores_ultima_lectura": {}
  },
  "vacuna": {
   "2024-01": 52.41,
@@ -38,7 +36,8 @@
   "2026-06": 47.23,
   "2026-07": 46.74,
   "2026-08": 46.19,
-  "2026-09": 45.81
+  "2026-09": 45.83,
+  "2026-10": 45.26
  },
  "aviar": {
   "2016-01": 43.87,

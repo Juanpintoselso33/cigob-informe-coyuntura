@@ -9,9 +9,9 @@
    "textos_fallidos": []
   },
   "descripcion": "Normas del BO que nombran empresas privatizables. Detección automática; la etapa la sigue asignando el analista (ADR-0129). Sacar de 'pendientes' lo ya revisado.",
-  "nuevas_en_la_corrida": 4,
+  "nuevas_en_la_corrida": 0,
   "revision_manual_en": "2026-11-07",
-  "ultima_corrida": "2026-11-30"
+  "ultima_corrida": "2026-12-02"
  },
  "pendientes": {
   "431980": {
@@ -4203,6 +4203,237 @@
    "version_filtro": 2
   },
   "432706": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432707": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432708": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432709": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432710": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432711": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432713": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432714": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432715": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432716": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432717": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432718": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432720": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432723": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432725": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432726": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432729": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432730": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432737": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432738": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432739": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432740": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432743": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432744": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432745": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432746": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432747": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432748": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432751": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432753": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432755": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432758": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432759": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432760": {
    "del_proceso": false,
    "empresa": "Enarsa",
    "empresas_mencionadas": [],
