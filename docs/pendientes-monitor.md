@@ -17,7 +17,14 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
 
 ---
 
-## 0. Edición de noviembre (publicada el 1-dic-2026, retirada el 2-dic)
+## 0. Edición de noviembre (publicada el 1-dic-2026, retirada el 2-dic, republicada el 3-dic con la lectura de Luis)
+
+- **Republicada el 3-dic con `lectura-del-mes/2026-11.md`**, el texto de Luis tal como lo mandó (pidió no
+  corregirlo: «publicalo como te lo pasé ... corregiremos después»). Revisión contra la edición: seis cifras
+  salieron del diario del 2-dic y no de noviembre (saldo comercial 16 vs 15,1; crédito −1,1 vs −1,7;
+  dotación 23 vs 22,4; brecha 8 vs 9,1; impuestos al comercio exterior 6 vs 7,2; RIGI +30 vs +27), mora
+  14,7→13,9 (era 14,6) y presión cambiaria «en el borde» (entró en rojo). Para diciembre: el editorial se
+  escribe sobre la edición congelada, no sobre el diario.
 
 - **Retirada el 2-dic a pedido de Luis** (audio del 2-dic y Santiago por WhatsApp): no se publica hasta
   tener su editorial. monitor.cigob.org volvió a octubre. La etiqueta quedó como `retenido-mensual-2026-11`
