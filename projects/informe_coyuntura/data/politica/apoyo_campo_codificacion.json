@@ -80,16 +80,16 @@
    "desacuerdos_que_afectan_el_puntaje": 13,
    "por_camara": {
     "CONINAGRO": {
-     "n": 176,
+     "n": 178,
      "kappa_postura": 0.852,
      "kappa_destinatario": 0.931,
      "desacuerdos": 15,
      "desacuerdos_que_afectan": 3
     },
     "SRA": {
-     "n": 228,
+     "n": 233,
      "kappa_postura": 0.965,
-     "kappa_destinatario": 0.966,
+     "kappa_destinatario": 0.968,
      "desacuerdos": 5,
      "desacuerdos_que_afectan": 1
     },
@@ -15508,6 +15508,46 @@
    "postura": "neutro",
    "destinatario": "externo_o_propio",
    "motivo": "encuentro con un organismo internacional, sin posición sobre medidas del Gobierno",
+   "concordancia": "acuerdo"
+  },
+  {
+   "camara": "CONINAGRO",
+   "id": "72392",
+   "fecha": "2026-11-26",
+   "titulo": "«Tenemos que atender a muchas de las economías regionales que la están pasando mal»",
+   "url": "https://www.coninagro.org.ar/tenemos-que-atender-a-muchas-de-las-economias-regionales-que-la-estan-pasando-mal/",
+   "texto": "CONINAGRO llevó adelante su Asamblea y su Preasamblea, instancias clave de balance, definición dirigencial y análisis de coyuntura para el cooperativismo agropecuario. La Asamblea marcó la actualización del esquema de conducción y los lineamientos de trabajo, mientras que la Preasamblea puso el foco en las acciones que realizó la entidad a lo largo del año y en el escenario político-económico de cara a lo que viene. \n Durante la Asamblea , se presentó y aprobó el Balance y la Memoria del ejercicio LXX, se repasaron las actividades realizadas durante todo el año en defensa de las economías regionales y los productores cooperativistas, y se trazaron los ejes de trabajo para el próximo período. Además, se designó un nuevo comité ejecutivo , el cual quedó conformado de la siguiente manera:\n Presidente: Lucas Magnano (ACA)\n Vicepresidente: Enrique Funes (FECOAR)\n Secretario : Miguel Laurencena (FEDECO)\n Tesorero : Orlando Stvass (FEDECOOP Corrientes)\n Síndico Titular : Alberto Candelero (UNCOGA)\n Síndico Suplente : Roberto Buser (FEDECOOP Misiones)\n VOCALES TITULARES \n Marcelo Federici – Juan Hutak – Gustavo Hein – Roberto Vazquez – Georges Breitschmitt – Patricia Luke – Mario Raiteri – Jorge Gandolfo – Daniel Crespi – Gustavo Gaich – Diego Brauer.\n REPRESENTANTES ENTIDADES ADHERENTES \n Sergio Riskin (Primera Cooperativa Frutícola)\n Danny Lorenzatti (Junta Intercooperativa de Productores de Leche)\n Juan Ouwerkerk (La Segunda Seguros)\n Laura Llopi (Avalian Cobertura Médica)\n José Linares (Federación Nacional de Productores de Papa)\n Federico Marzorati (Sancor Seguros)\n Finalizada la Asamblea, el Presidente Lucas Magnano , quien fue reelegido para continuar con la conducción de la entidad se refirió a los ejes de su gestión y al enfoque que tendrá el trabajo de CONINAGRO en esta nueva etapa que comienza « Tenemos que profundizar el trabajo y la visión, tenemos que ser más finos en atender muchas de las economías regionales que la estan pasando mal y eso es un compromiso, no solamente personal sino de todo el consejo de administración «.\n Posteriormente, dialogamos con el Presidente de la Federación de Cooperativas Agrícolas de Misiones, Gustavo Hein , quien analizó la actualidad de las economías regionales periféricas y la situación de las mismas de cara al próximo año de elecciones presidenciales « En Misiones tenemos todas las economías regionales en crisis». \n Por su parte, la Presidente de CONINAGRO Córdoba, Vanesa Padullés hizo hincapié en la competitividad y la rentabilidad que necesita el sector en cuanto a los costos.\n Por último, el Presidente del IPCVA y miembro del Consejo de CONINAGRO, Georges Breitschmitt repasó lo que fue el año de trabajo y además se refirió a la quita de retenciones en el sector agropecuario « Siempre avizoramos que de una vez por todas no tengamos más retenciones y que seamos considerados como las demás actividades «.\n Preasamblea: escenario político nacional de cara a lo que viene y análisis de los mercados internacionales\n Previo a que se realice la Asamblea de la entidad , recibimos en CONINAGRO al politólogo Lucas Romero y al ex embajador argentino en Estados Unidos, China, Brasil y la Unión Europea ; Diego Guelar. Ambos, mantuvieron un encuentro con los Presidentes de las Federaciones, Consejeros y distintos representantes de las Cooperativas para repasar y analizar el contexto que viene.\n Lucas Romero hizo énfasis sobre el escenario político argentino de cara al 2027: el mapa electoral, la gobernabilidad, la relación Gobierno-Congreso y qué puede esperar el sector en un año definitorio . Además, remarcó la preocupación por saber el rumbo que tomará nuestro país el próximo año.\n A su turno, Guelar se refirió al escenario político internacional y a cómo las tensiones geopolíticas, los nuevos acuerdos comerciales y la demanda global de alimentos repercuten directamente en el sector agropecuario argentino.",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio"
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio"
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Asamblea y renovación de autoridades propias; las menciones a retenciones/economías regionales son citas de dirigentes, no el eje.",
+   "concordancia": "acuerdo"
+  },
+  {
+   "camara": "CONINAGRO",
+   "id": "72420",
+   "fecha": "2026-11-30",
+   "titulo": "El crédito al agro alcanzó los USD 17.689 millones a septiembre de 2026",
+   "url": "https://www.coninagro.org.ar/el-credito-al-agro-alcanzo-los-usd-17-689-millones-a-septiembre-de-2026/",
+   "texto": "CONINAGRO presentó una actualización de su Monitor Agropecuario de financiamiento al sector: a septiembre de 2026, el saldo de crédito al agro alcanzó los USD 17.689 millones, un 54% más que un año atrás. Es el nivel más alto de la serie, impulsado por cereales y oleaginosas y por el procesamiento de carnes y alimentos. El 65% del crédito ya se toma en dólares y la tasa en pesos bajó 30 puntos en un año. \n El crecimiento fue generalizado: 18 de las 21 actividades aumentaron su saldo \n De las 21 actividades que integran el relevamiento, 18 registraron un aumento interanual del saldo. Frutas lideró con un alza de 142%, seguida por el procesamiento de carnes y alimentos (+124%) y granja (+119%). Solo tabaco, fibras y vid mostraron caídas, todas inferiores al 12%. En valores absolutos, el procesamiento de carnes y alimentos sumó USD 2.765 millones adicionales y cereales, oleaginosas y forrajeras, USD 1.355 millones: entre ambos explican el 66% del incremento total del saldo.\n Por jurisdicción, CABA (31,2%), Buenos Aires (25,4%), Córdoba (14,1%) y Santa Fe (12,1%) concentran el 82,8% del saldo. El peso de CABA responde a la radicación de las empresas, sobre todo las de procesamiento, y no a dónde se produce.\n El incremento interanual equivale a USD 6.219 millones adicionales. Frente a diciembre de 2024, cuando el saldo era de USD 9.310 millones, el crecimiento acumulado llega al 90%. El agro ganó así 3,4 puntos porcentuales de participación en el total de préstamos de la economía: sumado a la producción primaria no agropecuaria, hoy representa el 21,8% del crédito total, frente al 19,4% de un año atrás.\n Saldo de crédito al Agro \n La tasa en pesos bajó 30 puntos, pero financiarse en dólares siguió siendo más barato \n La tasa promedio en pesos se ubicó en 44,8% nominal anual (TNA) , 30,4 puntos porcentuales menos que en septiembre de 2025 (75,3%). La baja alcanzó a las 21 actividades, con las caídas más marcadas en frutas (−54,5 puntos) y vid (−36,7 puntos). La tasa más alta fue la de otros cultivos industriales (55,2%) y la más baja, la de molinería y alimento balanceado (32,8%). Con una inflación esperada de 21,9% para 2027 según el Relevamiento de Expectativas de Mercado (REM) del BCRA, el crédito en pesos sigue teniendo un costo positivo en términos reales.\n En dólares, la tasa promedio bajó de 8,1% a 5,0% . Como el dólar oficial subió 11% en el último año, un crédito en esa moneda tuvo un costo equivalente de 16,6% en pesos , muy por debajo del 44,8% del financiamiento en moneda local. Así, endeudarse en dólares resultó más conveniente en los últimos doce meses, algo que se repite desde diciembre de 2024.\n El 65% del crédito se toma en dólares \n En promedio, el 65% del saldo está en dólares y el 35% en pesos, una proporción que se ubica en el rango más alto de los últimos diez años. El sector más dolarizado es el de cereales, oleaginosas y forrajeras, con el 75% de su financiamiento en moneda extranjera, frente al 51% de diciembre de 2024: es una actividad que vende a precios dolarizados y que así se cubre del riesgo cambiario.\n Las actividades ganaderas, en cambio, se financian sobre todo en pesos: 59,7% en bovino, 69% en porcino y 54,4% en ovino. La producción de leche también mantiene su preferencia por la moneda local, con el 64% del saldo en pesos.\n Tasa a valor producto: el precio de los granos le ganó a la tasa; en leche y vid, no \n Para medir el costo del crédito en términos de lo que produce cada actividad, el informe compara la tasa nominal con la suba interanual del precio de su propio producto (tasa producto). En cereales y oleaginosas , que se financian mayormente en dólares, la tasa fue de 6,2% mientras el precio promedio de los granos subió 26%: la tasa producto resultó de −19,7 puntos , es decir que el precio creció más que el costo financiero.\n En bovino , la hacienda aumentó 45% frente a una tasa en pesos de 49,2%, una diferencia de apenas +4,2 puntos. La situación es más exigente en producción de leche , donde la leche cruda subió 14% contra una tasa de 43,4% (+29,0 puntos), y en vid para vinificar , donde el vino y el mosto aumentaron 8% frente a una tasa de 41,8% (+33,9 puntos).\n Tasa producto por actividad \n El crédito cubre una porción chica del valor de lo que se produce \n Frente a la escala productiva, el financiamiento bancario sigue siendo acotado. El saldo de cereales y oleaginosas, USD 5.447 millones, equivale al 11,4% del valor de la producción de los seis principales cultivos, unos USD 34,5 por tonelada; medido en producto, alcanza para 19,1 millones de toneladas. En bovino, los USD 1.807 millones representan el 8,6% del valor de producción y USD 34,7 por cabeza, el equivalente a unos 17 días de engorde de un novillito.\n En lechería, el saldo de USD 378 millones cubre 3 centavos de dólar por litro producido , y en la vitivinicultura, los USD 128 millones del viñedo equivalen al 14,4% de las exportaciones del sector. Vid fue, además, una de las tres actividades que redujeron su saldo en el último año (−1,7%).\n Mirá el informe completo, aquí o ingresando a https://monitoragropecuario.com.ar/ \n Credito-al-sector-agropecuario.-Datos-a-sep-26.-Nov-26 \n Qué mide este dato\n El informe releva el saldo de préstamos de bancos y entidades financieras informado al BCRA, al cierre de cada trimestre, para las 21 actividades agropecuarias y agroindustriales que el BCRA publica por separado. Los saldos en pesos y en dólares se suman al tipo de cambio oficial de cada trimestre.\n No incluye el crédito comercial (acopios, cooperativas, proveedores de insumos y canjes) ni el mercado de capitales, que en el agro son fuentes de financiamiento centrales: según la Bolsa de Comercio de Rosario, en la campaña 2025/26 el crédito comercial explicó el 55% del financiamiento de terceros para la siembra de los seis principales cultivos. Además, algunas actividades quedan afuera porque el BCRA las agrupa con otros rubros: la industria vitivinícola, por ejemplo, está incluida en bebidas alcohólicas y no alcohólicas.",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio"
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio"
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Informe estadístico sobre crédito al agro; describe una condición sin señalar decisión de gobierno.",
    "concordancia": "acuerdo"
   }
  ],

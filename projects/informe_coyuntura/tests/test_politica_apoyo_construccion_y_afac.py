@@ -116,7 +116,7 @@ def test_cada_caso_tiene_las_dos_lecturas_y_ningun_agente_adjudica(cam):
 
 # ── la concordancia ────────────────────────────────────────────────────────
 
-@pytest.mark.parametrize("cam,kp,kd", [("CAMARCO", 0.900, 0.855), ("BANCOS", 0.943, 0.918), ("AFAC", 0.864, 0.829)])
+@pytest.mark.parametrize("cam,kp,kd", [("CAMARCO", 0.900, 0.857), ("BANCOS", 0.943, 0.918), ("AFAC", 0.864, 0.829)])
 def test_el_kappa_se_recalcula_del_registro(cam, kp, kd):
     reg = REGISTROS[cam]
     casos = reg["casos"]
@@ -294,8 +294,10 @@ def test_la_industria_promedia_la_uia_y_afac():
         a, k = v.count("apoyo"), v.count("critica")
         if a + k >= politica.APOYO_MIN_OBSERVACIONES:
             saldos[cam] = (a - k) / (a + k)
-    assert set(saldos) == {"UIA", "AFAC"}
-    assert round(sum(saldos.values()) / 2, 3) == valor
+    # Cada cámara entra sólo si llega al mínimo en la ventana (ADR-0391); desde nov-2026
+    # AFAC queda con 3 y la industria es la UIA sola.
+    assert saldos and set(saldos) <= {"UIA", "AFAC"}
+    assert round(sum(saldos.values()) / len(saldos), 3) == valor
     assert card["saldos_por_camara"] == {k: round(v, 3) for k, v in saldos.items()}
     assert card["fuente"] == ("Comunicados de la Unión Industrial Argentina (UIA) y la Asociación de Fábricas "
                               "Argentinas de Componentes (AFAC) — codificación CIGOB")

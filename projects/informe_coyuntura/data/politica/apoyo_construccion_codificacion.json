@@ -90,11 +90,11 @@
    }
   },
   "concordancia": {
-   "n": 618,
+   "n": 628,
    "kappa_postura": 0.9,
    "acuerdo_postura": 0.99,
-   "kappa_destinatario": 0.856,
-   "acuerdo_destinatario": 0.94,
+   "kappa_destinatario": 0.857,
+   "acuerdo_destinatario": 0.941,
    "desacuerdos": 42,
    "adjudicados": 2,
    "pendientes": 40,
@@ -16204,6 +16204,266 @@
    "postura": "neutro",
    "destinatario": "externo_o_propio",
    "motivo": "difusión comercial de una empresa del sector, sin evaluar medidas",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "49669",
+   "fecha": "2026-11-16",
+   "titulo": "Jornada de Movilidad y Transporte España-Argentina",
+   "url": "https://www.camarco.org.ar/2026/11/16/jornada-de-movilidad-y-transporte-espana-argentina/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Invitación a una jornada; acto institucional."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Invitación a jornada con la Embajada de España; evento institucional."
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Invitación a una jornada; acto institucional.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "49718",
+   "fecha": "2026-11-19",
+   "titulo": "Celebración del Día de la Construcción",
+   "url": "https://www.camarco.org.ar/2026/11/19/celebracion-del-dia-de-la-construccion/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Celebración institucional del Día de la Construcción y 90 años de la cámara."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Celebración institucional del Día de la Construcción y 90 años de la cámara."
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Celebración institucional del Día de la Construcción y 90 años de la cámara.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "49752",
+   "fecha": "2026-11-19",
+   "titulo": "CAMARCO Chaco celebró la 1° Jornada por el Día de la Construcción",
+   "url": "https://www.camarco.org.ar/2026/11/19/camarco-chaco-celebro-jornada-por-el-dia-de-la-construccion/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Jornada de delegación Chaco; acto institucional (gobernador sólo participa)."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Jornada de la delegación Chaco; acto institucional, el gobernador sólo participa en la apertura."
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Jornada de delegación Chaco; acto institucional (gobernador sólo participa).",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "49756",
+   "fecha": "2026-11-19",
+   "titulo": "Torneo de Golf “Copa César Polledo” 2026",
+   "url": "https://www.camarco.org.ar/2026/11/19/torneo-de-golf-copa-cesar-polledo-2026/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Torneo de golf; evento social de la cámara."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Torneo de golf; actividad social de la cámara."
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Torneo de golf; evento social de la cámara.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "49760",
+   "fecha": "2026-11-20",
+   "titulo": "CAMARCO Santa Fe | Firma de convenio con la Municipalidad por la emergencia hídrica",
+   "url": "https://www.camarco.org.ar/2026/11/20/camarco-santa-fe-firma-de-convenio-con-la-municipalidad-por-la-emergencia-hidrica/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "provincias_municipios",
+    "nota": "Convenio de cooperación con la Municipalidad de Santa Fe por emergencia hídrica; hecho reportado es el acuerdo, sin postura."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "provincias_municipios",
+    "nota": "Convenio de cooperación con la Municipalidad de Santa Fe por emergencia hídrica; hecho institucional, sin postura sobre medida."
+   },
+   "postura": "neutro",
+   "destinatario": "provincias_municipios",
+   "motivo": "Convenio de cooperación con la Municipalidad de Santa Fe por emergencia hídrica; hecho reportado es el acuerdo, sin postura.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "49801",
+   "fecha": "2026-11-24",
+   "titulo": "Webinar FIIC/CICA | Evaluación del impacto de los proyectos de infraestructura",
+   "url": "https://www.camarco.org.ar/2026/11/24/webinar-cica-evaluacion-del-impacto-de-los-proyectos-de-infraestructura/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Invitación a webinar de CICA/FIIC; organismos y actividad propios."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Invitación a webinar de CICA/FIIC (organismos internacionales)."
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Invitación a webinar de CICA/FIIC; organismos y actividad propios.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "49857",
+   "fecha": "2026-11-26",
+   "titulo": "Obras que hicieron país: CAMARCO presenta un recorrido por la historia de la infraestructura argentina",
+   "url": "https://www.camarco.org.ar/2026/11/26/obras-que-hicieron-pais-camarco-presenta-un-recorrido-por-la-historia-de-la-infraestructura-argentina/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Presentación de libro por los 90 años; contenido programático-histórico sin interpelar a un poder concreto."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Presentación de un libro por los 90 años; pieza doctrinaria/institucional que no evalúa ninguna medida ni interpela a un poder."
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Presentación de libro por los 90 años; contenido programático-histórico sin interpelar a un poder concreto.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "49872",
+   "fecha": "2026-11-26",
+   "titulo": "CAMARCO Santa Fe celebró el Día de la Construcción",
+   "url": "https://www.camarco.org.ar/2026/11/26/camarco-santa-fe-celebro-el-dia-de-la-construccion/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "provincias_municipios",
+    "nota": "Cena anual con autoridades santafesinas y propuesta de mesa 'Santa Fe 2050' con el municipio; acto institucional sin evaluar medida."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "provincias_municipios",
+    "nota": "Cena anual de la delegación Santa Fe con autoridades provinciales y municipales; propuesta de mesa de trabajo con el municipio, sin evaluar medida."
+   },
+   "postura": "neutro",
+   "destinatario": "provincias_municipios",
+   "motivo": "Cena anual con autoridades santafesinas y propuesta de mesa 'Santa Fe 2050' con el municipio; acto institucional sin evaluar medida.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "49884",
+   "fecha": "2026-11-27",
+   "titulo": "FIIC abre la convocatoria al reconocimiento a Responsabilidad Social Empresarial",
+   "url": "https://www.camarco.org.ar/2026/11/27/fiic-abre-la-convocatoria-al-reconocimiento-nicolas-y-jose-ignacio-mariscal-2027/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Convocatoria de la FIIC a un reconocimiento de RSE; asunto de organismo regional del sector."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Convocatoria de la FIIC a un reconocimiento de RSE."
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Convocatoria de la FIIC a un reconocimiento de RSE; asunto de organismo regional del sector.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "50019",
+   "fecha": "2026-12-01",
+   "titulo": "CAMARCO renovó su Consejo Ejecutivo para el período 2026-2028",
+   "url": "https://www.camarco.org.ar/2026/12/01/camarco-renovo-su-consejo-ejecutivo-para-el-periodo-2026-2028/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Renovación de autoridades propias."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Renovación de autoridades propias de la cámara."
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Renovación de autoridades propias.",
    "concordancia": "acuerdo",
    "firmantes": [
     "CAMARCO"
