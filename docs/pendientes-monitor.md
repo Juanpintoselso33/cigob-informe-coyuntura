@@ -101,7 +101,10 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
        informe publicado se sigue llenando con lo que llega después.
 - **Agentes autónomos del Monitor (Juan, 25-nov-2026).** **Vigía hecho el 3-dic (ADR-0446):** el aviso
   nocturno de #monitor-de-proyecto-de-gobierno suma las cards y dimensiones que cambian de color o se mueven
-  1,5 de tensión. Falta el consejero de redes. Retoma la idea de los tres agentes de
+  1,5 de tensión. **Consejero de redes hecho el 3-dic:** tarea programada de Claude en la Mac de Juan
+  (`~/dev/trabajo/CIGOB/consejero-redes/`, launchd `com.juan.consejero-redes`, 9:30): si el vigía ve cambios
+  o sale un mes nuevo, escribe 2-3 borradores (X y LinkedIn) y se los manda sólo a Juan (su chat consigo mismo
+  en el Slack de CiGob). No publica nada. Retoma la idea de los tres agentes de
   Luis (24-nov):
   - **Vigía:** tareas programadas que revisen todo el tiempo el Monitor y avisen cuando haya
     cambios significativos.
