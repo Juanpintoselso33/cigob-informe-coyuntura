@@ -2,8 +2,8 @@
  "meses": [
   {
    "mes": "2026-11",
-   "corrida": "ffb315d3e3",
-   "generado": "2026-11-30T23:00:00+00:00",
+   "corrida": "90313d9e1e",
+   "generado": "2026-11-30T20:00:00-03:00",
    "modo": "series_cortadas",
    "score_global": 3.3,
    "riesgo_dominante": "tecnocrático",
@@ -29,7 +29,7 @@
    },
    "pagina": true,
    "quitados": [],
-   "peso_kb": 4398
+   "peso_kb": 4408
   },
   {
    "mes": "2026-10",
