@@ -42,8 +42,6 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
   desde 75,0» (el puntaje se redondea a un decimal; el color sigue saliendo del puntaje y la frase del «por
   qué» nombra bien el borde), y la prueba del piso de cobertura del ITCG pasó de 75 % a 70 % (dio 26 de 35;
   si vuelve a caer, revisar el piso, no bajar el número).
-- **Lectura de noviembre: falta el texto de Luis.** Sin `lectura-del-mes/2026-11.md` la portada muestra la
-  síntesis automática. Cuando llegue se sube y aparece sin volver a publicar. **Para Luis.**
 - **Rezago contra octubre (pregunta de Luis del 1-dic, «¿falta de publicación o de procesamiento?»).**
   Comparadas las dos ediciones publicadas: 37 cards con el mismo rezago, 9 con menos y **20 con un mes más**
   (Luis contó 13 contra el diario). Las 20:
@@ -59,18 +57,19 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
       2T. Se completa desde la planilla del INDEC (ADR-0445); 3T: 143,86. Aparte: en 2018 la API trae una
       versión vieja de la serie (hasta 22 puntos menos); no toca la card.
   - **Nuestro, manual, sin hacer:**
-    - Postura de la industria (UIA) y del comercio (CAC): comunicados de noviembre sin codificar (manual v2,
-      doble codificación ciega); la serie se corta en el mes anterior hasta codificarlos.
-    - Alquiler de UdeSA: carga manual (`cargar_alquiler_udesa.py`), está en septiembre. No se confirmó si
-      UdeSA ya publicó octubre.
+    - **Hecho el 3-dic:** los 15 comunicados de noviembre codificados (`b0e77da6`; 14 en acuerdo, la UIA del
+      Pacto Fiscal adjudicada crítica). Con noviembre cerrado, AFAC queda con 3 en la ventana y la industria
+      pasa a ser la UIA sola (−0,45 → −0,333).
+    - **Hecho el 3-dic:** alquiler de UdeSA de octubre (17,9 %) y noviembre (19,7 %) cargados (`88845ace`); la
+      card pasa a octubre y noviembre entra con el IPC de noviembre.
   - **La fuente no publicó:** tipo de cambio real (el BCRA tiene el promedio mensual hasta septiembre y el
     diario hasta el 16-oct), libertad de opción en salud (Superintendencia en septiembre), meta de reservas
     con el FMI (la planilla SDDS de noviembre sale a fin de diciembre).
   - **Por frecuencia, esperable:** informalidad, ocupación (EPH trimestral), carga de la deuda de los hogares
     (semestral), homicidios y robos (anual), protocolo antipiquetes, siniestralidad, juicios laborales y
     jornadas no trabajadas.
-  - Verificar en el diario después de la corrida del 2-dic que saldo comercial, apertura, carne y términos
-    del intercambio quedaron en octubre / 3T.
+  - **Verificado el 3-dic** en el diario: saldo comercial, apertura y las dos de carne en octubre; términos del
+    intercambio en el 3T.
 
 ## 1. Abierto: decide Juan
 
@@ -100,7 +99,9 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
        - pobreza de septiembre, 28.
     3. Congelar los datos del mes el día de la publicación. Hoy `archivo.py` corta por período y el
        informe publicado se sigue llenando con lo que llega después.
-- **Agentes autónomos del Monitor (Juan, 25-nov-2026).** Retoma la idea de los tres agentes de
+- **Agentes autónomos del Monitor (Juan, 25-nov-2026).** **Vigía hecho el 3-dic (ADR-0446):** el aviso
+  nocturno de #monitor-de-proyecto-de-gobierno suma las cards y dimensiones que cambian de color o se mueven
+  1,5 de tensión. Falta el consejero de redes. Retoma la idea de los tres agentes de
   Luis (24-nov):
   - **Vigía:** tareas programadas que revisen todo el tiempo el Monitor y avisen cuando haya
     cambios significativos.
