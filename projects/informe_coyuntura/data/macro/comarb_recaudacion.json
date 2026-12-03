@@ -2,7 +2,7 @@
  "_meta": {
   "descripcion": "Recaudación mensual de los sistemas COMARB (IIBB Convenio Multilateral + regímenes de retención/percepción), en millones de pesos nominales. NO es recaudación provincial total.",
   "fuente": "https://www.ca.gob.ar/gacetillas",
-  "gacetillas": 46,
+  "gacetillas": 47,
   "reconstruidos_2022": 12,
   "nuevos_en_esta_corrida": 0
  },
@@ -549,6 +549,18 @@
    "sirtac": 176676.0,
    "desvio_suma_pct": 0.0,
    "archivo": "Gacetilla_Recaudacion_Mensual_10_Oct_2026.pdf"
+  },
+  "2026-11": {
+   "total": 2373094.0,
+   "var_ia_publicada": 25.0,
+   "sifere": 927385.0,
+   "sircar": 358517.0,
+   "sirpei": 148801.0,
+   "sircreb": 724539.0,
+   "sircupa": 31043.0,
+   "sirtac": 182809.0,
+   "desvio_suma_pct": 0.0,
+   "archivo": "Gacetilla_Recaudación_Mensual_11_Nov_2026.pdf"
   }
  },
  "reconstruido_2022": {

@@ -129,6 +129,32 @@
    "normas_afectadas": 2335,
    "periodo": "2025-11"
   },
+  "informe_analisis_de_la_desregulacion_implementada_noviembre_1.pdf": {
+   "articulos": 19775,
+   "articulos_recientes": {
+    "2026-09": 17606,
+    "2026-10": 18001,
+    "2026-11": 19775
+   },
+   "normas": 881,
+   "normas_afectadas": 4418,
+   "periodo": "2026-11",
+   "sectores": {
+    "Agroindustria": 142,
+    "Bienestar Ciudadano": 72,
+    "Comercio Exterior": 127,
+    "Cultura, Turismo y Deporte": 34,
+    "Empleo y Regulación Laboral": 31,
+    "Energía": 42,
+    "Finanzas y Mercado de Capitales": 143,
+    "Producción Nacional": 108,
+    "Salud": 49,
+    "Sector Inmobiliario": 18,
+    "Transporte": 115
+   },
+   "sha256": "ca5a844f3d23fba9721cab3463d381ca608fab47184ad10f8563f9a4aaf646cf",
+   "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_noviembre_1.pdf"
+  },
   "informe_analisis_de_la_desregulacion_implementada_octubre.pdf": {
    "articulos": 12357,
    "normas": 451,

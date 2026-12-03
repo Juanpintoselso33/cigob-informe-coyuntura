@@ -102,6 +102,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,rigi_inversiones,0,US$ M aprobados (acum.),Min. Economía RIGI + BO (fechas de sanción)
 2024-01-01,rigi_inversiones,0,US$ M aprobados (acum.),Min. Economía RIGI + BO (fechas de sanción)
 2023-12-01,rigi_inversiones,0,US$ M aprobados (acum.),Min. Economía RIGI + BO (fechas de sanción)
+2026-12-01,reestructuracion_organismos,24.4,"% de avance (proxy InfoLeg, 45 actos = 100%)","InfoLeg ('disolucion' desde dic-2023, cierres vigentes)"
 2026-11-01,reestructuracion_organismos,24.4,"% de avance (proxy InfoLeg, 45 actos = 100%)","InfoLeg ('disolucion' desde dic-2023, cierres vigentes)"
 2026-10-01,reestructuracion_organismos,24.4,"% de avance (proxy InfoLeg, 45 actos = 100%)","InfoLeg ('disolucion' desde dic-2023, cierres vigentes)"
 2026-09-01,reestructuracion_organismos,24.4,"% de avance (proxy InfoLeg, 45 actos = 100%)","InfoLeg ('disolucion' desde dic-2023, cierres vigentes)"
@@ -611,6 +612,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,fal_modernizacion_laboral,0.0,Índice 0–100 (FAL vigente),InfoLeg (Ley 27.802 y Decreto 408/2026) + estado judicial de la ley + CNV (registro FCI)
 2024-01-01,fal_modernizacion_laboral,0.0,Índice 0–100 (FAL vigente),InfoLeg (Ley 27.802 y Decreto 408/2026) + estado judicial de la ley + CNV (registro FCI)
 2023-12-01,fal_modernizacion_laboral,0.0,Índice 0–100 (FAL vigente),InfoLeg (Ley 27.802 y Decreto 408/2026) + estado judicial de la ley + CNV (registro FCI)
+2026-11-01,desregulacion_normativa,19775.0,"artículos modificados o eliminados, acumulados desde dic-2023",Min. de Desregulación y Transformación del Estado — informe mensual
 2026-10-01,desregulacion_normativa,18001.0,"artículos modificados o eliminados, acumulados desde dic-2023",Min. de Desregulación y Transformación del Estado — informe mensual
 2026-09-01,desregulacion_normativa,17606.0,"artículos modificados o eliminados, acumulados desde dic-2023",Min. de Desregulación y Transformación del Estado — informe mensual
 2026-08-01,desregulacion_normativa,17115.0,"artículos modificados o eliminados, acumulados desde dic-2023",Min. de Desregulación y Transformación del Estado — informe mensual
@@ -683,7 +685,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,concesiones_infraestructura,0.0,% km adjudicados RFC,Boletín Oficial + RFC (hitos fechados)
 2024-01-01,concesiones_infraestructura,0.0,% km adjudicados RFC,Boletín Oficial + RFC (hitos fechados)
 2023-12-01,concesiones_infraestructura,0.0,% km adjudicados RFC,Boletín Oficial + RFC (hitos fechados)
-2026-12-01,cepo_mulc,8.24,% de brecha entre el contado con liquidación y el mayorista (promedio mensual),ArgentinaDatos (contado con liquidación) + Banco Central (referencia oficial del dólar mayorista)
+2026-12-01,cepo_mulc,7.99,% de brecha entre el contado con liquidación y el mayorista (promedio mensual),ArgentinaDatos (contado con liquidación) + Banco Central (referencia oficial del dólar mayorista)
 2026-11-01,cepo_mulc,9.21,% de brecha entre el contado con liquidación y el mayorista (promedio mensual),ArgentinaDatos (contado con liquidación) + Banco Central (referencia oficial del dólar mayorista)
 2026-10-01,cepo_mulc,6.82,% de brecha entre el contado con liquidación y el mayorista (promedio mensual),ArgentinaDatos (contado con liquidación) + Banco Central (referencia oficial del dólar mayorista)
 2026-09-01,cepo_mulc,5.62,% de brecha entre el contado con liquidación y el mayorista (promedio mensual),ArgentinaDatos (contado con liquidación) + Banco Central (referencia oficial del dólar mayorista)
