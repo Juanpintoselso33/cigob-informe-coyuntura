@@ -44,13 +44,24 @@ def test_cada_valor_trae_su_frase_y_el_valor_esta_en_ella(registro):
     número tipeado sin leer el PDF."""
     con_valor = {m: e for m, e in registro["meses"].items()
                  if e["interanual_deptos_amba_pct"] is not None}
-    assert len(con_valor) == 16
+    assert len(con_valor) == 18
     for mes, e in con_valor.items():
         assert f"{e['interanual_deptos_amba_pct']}%" in e["frase"], mes
         assert "interanual" in e["frase"], mes
 
 
-def test_valor_actual_es_el_del_pdf_de_septiembre_2026(registro):
+def test_valor_actual_es_el_del_pdf_de_noviembre_2026(registro):
+    e = registro["meses"]["2026-11"]
+    assert e["interanual_deptos_amba_pct"] == 19.7 and e["intermensual_deptos_amba_pct"] == 2.0
+    assert "18.3% y 19.7%" in e["frase"]          # casas primero, departamentos segundo
+    assert "noviembre de 2025" in e["frase"]
+    # Octubre: los departamentos no variaron en el mes (el informe lo dice en palabras).
+    o = registro["meses"]["2026-10"]
+    assert o["interanual_deptos_amba_pct"] == 17.9 and o["intermensual_deptos_amba_pct"] == 0
+    assert "departamentos no se registró variación" in o["frase"]
+
+
+def test_el_pdf_de_septiembre_2026(registro):
     e = registro["meses"]["2026-09"]
     assert e["interanual_deptos_amba_pct"] == 20.4
     assert "21.2% y 20.4%" in e["frase"]          # casas primero, departamentos segundo
