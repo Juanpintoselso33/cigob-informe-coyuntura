@@ -562,6 +562,11 @@ del tiempo. Por eso hace dos cosas y ninguna es un resumen diario:
    o el score global se movió ≥ `UMBRAL_SCORE`. Un score que se mueve unas
    décimas porque se actualizó un indicador **no avisa**: eso es el resumen
    diario entrando por la ventana.
+3. **El vigía (ADR-0446):** en el mismo mensaje, cada card y cada dimensión que
+   cambió de color, o cuya tensión se movió ≥ `UMBRAL_TENSION` (1,5 de 10) sin
+   cambiar de color, con el rótulo de `datos.ts`, el valor y el mes del dato. Tope
+   de `TOPE_CARDS` cards por mensaje. La primera noche sin cards en el estado no
+   avisa nada.
 
 `output/estado_slack.json` guarda el ts del mensaje fijo y el estado anterior, y
 **está en el `git add` de la corrida**. Si quedara afuera, el runner arrancaría

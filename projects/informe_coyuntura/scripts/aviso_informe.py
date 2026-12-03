@@ -14,6 +14,10 @@ hace dos cosas distintas:
    alerta multicinturón, o el score global se movió más que el umbral. Son 2 a 5
    por mes, y cada uno merece interrumpir a seis personas.
 
+3. **El vigía (ADR-0446)**: en ese mismo mensaje, las cards y dimensiones que
+   cambiaron de color o cuya tensión se movió 1,5 o más (de 10). Decisión de Juan
+   del 3-dic-2026: va al mismo canal.
+
 Mismo criterio que el canario de `aviso_slack.py`: se habla cuando hay algo que
 decir, no porque pasó un día.
 """
@@ -21,6 +25,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import urllib.request
 from pathlib import Path
@@ -42,6 +47,16 @@ CANAL = os.environ.get("SLACK_CANAL_INFORME", "")
 # el ruido de un indicador que se actualizó.
 UMBRAL_SCORE = 0.5
 
+# El vigía (ADR-0446): además de los cinturones, cada card y cada dimensión. Avisa
+# si cambia de color o si la tensión (0-10, la misma que pinta el color) se mueve
+# 1,5 o más sin cambiar de color: el equivalente a 15 puntos en la escala 0-100.
+UMBRAL_TENSION = 1.5
+# Un mensaje por noche; si hay más cambios que esto, se nombran los primeros.
+TOPE_CARDS = 12
+DATOS_TS = RAIZ / "web" / "src" / "lib" / "datos.ts"
+INDICES = {"macro": "itcm", "politica": "itcp", "gestion": "itcg", "vida_cotidiana": "itvc"}
+MESES = "ene feb mar abr may jun jul ago sep oct nov dic".split()
+
 NOMBRES = {"macro": "Macro", "politica": "Política",
            "vida_cotidiana": "Vida Cotidiana", "gestion": "Gestión"}
 ESTADOS = {"estable": "estable", "en_tension": "en tensión",
@@ -61,8 +76,40 @@ def slack(metodo: str, **datos) -> dict:
         return {"ok": False, "error": str(e)}
 
 
+def _sem(x: dict) -> dict:
+    s = x.get("semaforo") if isinstance(x, dict) else None
+    return s if isinstance(s, dict) else {}
+
+
+def leer_cards(d: dict) -> dict:
+    out = {}
+    for b, c in (d.get("cinturones") or {}).items():
+        for k, v in (c.get("indicadores") or {}).items():
+            s = _sem(v)
+            if not s.get("color") or not v.get("en_indice", True):
+                continue
+            out[k] = {"cinturon": b, "color": s["color"], "tension": s.get("tension"),
+                      "valor": v.get("valor"), "unidad": v.get("unidad"),
+                      "fecha_dato": v.get("fecha_dato")}
+    return out
+
+
+def leer_dimensiones(d: dict) -> dict:
+    out = {}
+    for b, c in (d.get("cinturones") or {}).items():
+        dims = ((c.get(INDICES.get(b, "")) or {}).get("dimensiones") or {})
+        for k, v in dims.items():
+            s = _sem(v)
+            if s.get("color"):
+                out[f"{b}.{k}"] = {"cinturon": b, "nombre": v.get("nombre") or k,
+                                   "color": s["color"], "tension": s.get("tension")}
+    return out
+
+
 def leer_estado(d: dict) -> dict:
     return {
+        "cards": leer_cards(d),
+        "dimensiones": leer_dimensiones(d),
         "score_global": d.get("score_global"),
         "cinturon_dominante": d.get("cinturon_dominante"),
         "riesgo": d.get("barbarismo_activo"),
@@ -74,6 +121,58 @@ def leer_estado(d: dict) -> dict:
 
 def num(x) -> str:
     return "?" if x is None else f"{x:.1f}".replace(".", ",")
+
+
+def rotulo(indicador: str) -> str:
+    """El nombre que ve la gente en la card (tabla LABELS de datos.ts)."""
+    try:
+        m = re.search(r"(?<![\w])" + re.escape(indicador) + r':\s*"([^"]+)"',
+                      DATOS_TS.read_text(encoding="utf-8"))
+    except OSError:
+        m = None
+    return m.group(1) if m else indicador.replace("_", " ")
+
+
+def _dato(c: dict) -> str:
+    v, u, f = c.get("valor"), c.get("unidad") or "", c.get("fecha_dato") or ""
+    if isinstance(v, (int, float)):
+        v = f"{v:,.2f}".rstrip("0").rstrip(".").replace(",", "X").replace(".", ",").replace("X", ".")
+    mes = f", {MESES[int(f[5:7]) - 1]}-{f[:4]}" if len(f) >= 7 and f[5:7].isdigit() else ""
+    return f" ({v} {u}{mes})".replace(" )", ")") if v is not None else ""
+
+
+def _movimiento(ant: dict, act: dict) -> str | None:
+    """Qué cambió en una card o dimensión, o None si nada amerita aviso."""
+    if ant.get("color") and ant["color"] != act["color"]:
+        return f"pasó de {ant['color']} a *{act['color']}*"
+    a, b = ant.get("tension"), act.get("tension")
+    if a is not None and b is not None and abs(b - a) >= UMBRAL_TENSION - 1e-9:
+        sentido = "subió" if b > a else "bajó"
+        return f"{sentido} su tensión de {num(a)} a *{num(b)}*, sigue en {act['color']}"
+    return None
+
+
+def cambios_cards(ant: dict, act: dict) -> list[str]:
+    """El vigía: cards y dimensiones que cambiaron de color o se movieron mucho.
+    Sin estado anterior de cards (la primera corrida con el vigía) no dice nada."""
+    out: list[str] = []
+    prev_d = ant.get("dimensiones") or {}
+    for k, v in (act.get("dimensiones") or {}).items():
+        mov = _movimiento(prev_d.get(k) or {}, v)
+        if mov:
+            out.append(f"Dimensión *{NOMBRES.get(v['cinturon'], v['cinturon'])} · {v['nombre']}* {mov}.")
+    prev_c = ant.get("cards") or {}
+    cards = []
+    for k, v in (act.get("cards") or {}).items():
+        mov = _movimiento(prev_c.get(k) or {}, v)
+        if mov:
+            cards.append((0 if "pasó de" in mov else 1, NOMBRES.get(v["cinturon"], v["cinturon"]),
+                          f"*{rotulo(k)}* ({NOMBRES.get(v['cinturon'], v['cinturon'])}) {mov}{_dato(v)}."))
+    cards.sort(key=lambda x: (x[0], x[1]))
+    out += [c[2] for c in cards[:TOPE_CARDS]]
+    if len(cards) > TOPE_CARDS:
+        out.append(f"Y {len(cards) - TOPE_CARDS} cards más se movieron (ver el seguimiento diario).")
+    return out
 
 
 def texto_fijo(d: dict, e: dict) -> str:
@@ -120,7 +219,7 @@ def cambios(ant: dict, act: dict) -> list[str]:
     a, b = ant.get("score_global"), act["score_global"]
     if a is not None and b is not None and abs(b - a) >= UMBRAL_SCORE:
         out.append(f"El score global se movió de *{num(a)}* a *{num(b)}*.")
-    return out
+    return out + cambios_cards(ant, act)
 
 
 def main() -> int:
