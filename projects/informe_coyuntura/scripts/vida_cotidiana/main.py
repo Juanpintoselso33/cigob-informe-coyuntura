@@ -131,7 +131,20 @@ def run_all() -> dict:
     from collectors.alquiler_udesa import fetch_alquiler_udesa
     from collectors.padron_arca import fetch_padron_arca
 
-    logger.info("Iniciando recolección — 14 fuentes...")
+    def _consumo_hogares():
+        """Las tres familias de colectores de consumo (ADR-0447). Ninguna puede
+        tumbar la corrida: el dato no puntúa."""
+        out = {}
+        for modulo, funcion in (("consumo_api", "fetch_consumo_api"),
+                                ("consumo_archivos", "fetch_consumo_archivos"),
+                                ("consumo_informes", "fetch_consumo_informes")):
+            def _correr(modulo=modulo, funcion=funcion):
+                import importlib
+                return getattr(importlib.import_module(f"collectors.{modulo}"), funcion)()
+            out.update(_seguro(_correr, modulo) or {})
+        return out
+
+    logger.info("Iniciando recolección — 15 fuentes...")
 
     fuentes_automatizadas = [
         "indec_series (IPC, CBT, salarios, empleo, RIPTE, ISAC, EMAE, IPI, faena, acero)",
@@ -197,6 +210,11 @@ def run_all() -> dict:
         # reconfiguracion; si no reaparecen, es destruccion.
         "trabajo_independiente": _seguro(_independiente_sin_serie, "trabajo_independiente"),
         "iiep_tarifas": _seguro(fetch_iiep_tarifas, "iiep_tarifas"),
+        # ADR-0447: series de consumo de los hogares (luz, gas, combustibles,
+        # garrafa, SUBE, consumo masivo…) que se guardan en data/vida/consumo/
+        # y NO se publican ni puntúan. Cada fuente falla suave por separado y
+        # acá sólo viaja el último período de cada una, no las series.
+        "consumo_hogares": _consumo_hogares(),
         "snic":   fetch_snic(),
         "salud":  fetch_salud(),
         "trends": fetch_trends(),

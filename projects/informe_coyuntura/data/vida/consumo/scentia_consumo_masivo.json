@@ -1,0 +1,41 @@
+{
+ "clave": "scentia_consumo_masivo",
+ "nombre": "Consumo masivo, cantidades vendidas (Scentia)",
+ "fuente": "Scentia, Tendencias de consumo (todos los canales), vía notas de prensa",
+ "url": "https://cas.com.ar/informes/scentia-consumo-masivo-supermercados-octubre-2026/",
+ "unidad": "% interanual",
+ "frecuencia": "mensual",
+ "hogares": true,
+ "carga": "manual",
+ "nota": "Variación interanual de las unidades vendidas de consumo masivo empaquetado en seis canales (supermercados, autoservicios, mayoristas, farmacias, comercio electrónico, kioscos y tradicionales). Carga manual: Scentia no publica el informe en un archivo con url estable; las cifras salen de las notas de prensa que reproducen su informe mensual (la url de cada mes, en fuentes_por_periodo). Cada cifra se contrastó con el acumulado del año que la misma nota informa (p. ej. 1T-2026: -3,1 % acumulado contra -1,1, -3,4 y -5,1 mensuales). Sin la base de la serie: sólo hay variaciones.",
+ "actualizado": "2026-12-04",
+ "verificado": "2026-12-04",
+ "serie": {
+  "2025-11": -0.1,
+  "2025-12": -0.3,
+  "2026-01": -1.1,
+  "2026-02": -3.4,
+  "2026-03": -5.1,
+  "2026-04": -3.8,
+  "2026-05": -1.6,
+  "2026-06": -2.7,
+  "2026-07": -2.6,
+  "2026-08": -1.5,
+  "2026-09": -1.2,
+  "2026-10": 0.9
+ },
+ "fuentes_por_periodo": {
+  "2025-11": "https://tn.com.ar/economia/2025/12/21/con-una-fuerte-caida-en-las-ventas-de-supermercados-el-consumo-masivo-volvio-a-retroceder-en-noviembre/",
+  "2025-12": "https://www.infobae.com/economia/2026/01/22/el-consumo-masivo-cerro-el-2025-con-subas-pero-aun-no-recupero-el-terreno-perdido-durante-2024/",
+  "2026-01": "https://www.infobae.com/economia/2026/02/27/el-consumo-masivo-no-repunta-cayo-7-mensual-en-enero-y-las-grandes-cadenas-siguen-siendo-las-mas-golpeadas/",
+  "2026-02": "https://tn.com.ar/economia/2026/03/25/el-consumo-masivo-volvio-a-caer-en-febrero-por-la-baja-en-las-ventas-de-supermercados-y-mayoristas/",
+  "2026-03": "https://www.lanacion.com.ar/economia/fuerte-caida-del-consumo-masivo-en-marzo-retrocedio-51-interanual-nid27042026/",
+  "2026-04": "https://www.webretail.com.ar/el-consumo-masivo-cayo-38-en-abril-segun-scentia/",
+  "2026-05": "https://www.lanacion.com.ar/economia/el-consumo-masivo-cayo-16-en-mayo-pero-mostro-senales-de-estabilizacion-nid23062026/",
+  "2026-06": "https://www.infobae.com/economia/2026/07/23/el-consumo-masivo-cayo-27-en-junio-y-acumula-una-baja-de-casi-3-en-2026/",
+  "2026-07": "https://www.lanacion.com.ar/economia/el-consumo-masivo-volvio-a-caer-en-julio-aunque-modero-la-baja-con-respecto-al-mes-anterior-nid21082026/",
+  "2026-08": "https://www.lanacion.com.ar/economia/el-consumo-masivo-cayo-15-en-agosto-y-acumula-una-baja-de-27-en-el-ano-nid22092026/",
+  "2026-09": "https://www.lanacion.com.ar/economia/el-consumo-masivo-cayo-12-en-septiembre-nid22102026/",
+  "2026-10": "https://www.infobae.com/economia/2026/11/21/el-consumo-masivo-repunto-fuerte-en-octubre-pero-acumula-una-caida-de-23-en-el-ano/"
+ }
+}

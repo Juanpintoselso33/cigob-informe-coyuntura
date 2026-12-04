@@ -7,7 +7,7 @@ cinturon: 'vida'
 indice: 'ITCIS'
 indicadores: [ocupacion_eph]
 archivos: ['scripts/vida_cotidiana/collectors/padron_arca.py', 'scripts/publicar.py', 'web/src/lib/fichas.ts', 'tests/test_padron_arca.py']
-relacionado: ['0383', '0389']
+relacionado: ['0383', '0389', '0447']
 ambito: 'Cinturón de impacto social · ITCIS · dimensión Empleo'
 origen: 'Decisión de Juan del 29-oct-2026: un dato que no puntúa no va dentro de la tarjeta ni de la descripción de otro indicador.'
 ---

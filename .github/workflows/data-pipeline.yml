@@ -155,7 +155,7 @@ jobs:
           correr scripts/macro.py               macro       8m
           correr scripts/politica.py            politica    10m
           correr scripts/gestion.py             gestion     12m
-          correr scripts/vida_cotidiana/main.py vida_main   8m
+          correr scripts/vida_cotidiana/main.py vida_main   10m
           correr scripts/vida_cotidiana.py      vida_cache  5m
           # Tope propio de series, un poco por debajo del `timeout` de 35m: así
           # el script corta a tiempo lo que no entra y escribe todos los CSV en
@@ -302,6 +302,7 @@ jobs:
                   projects/informe_coyuntura/data/vida/sentimiento_serie.json \
                   projects/informe_coyuntura/data/vida/ivi_serie.json \
                   projects/informe_coyuntura/data/vida/arca_empleadores.json \
+                  projects/informe_coyuntura/data/vida/consumo/*.json \
                   projects/informe_coyuntura/data/vida/snic_serie.json \
                   projects/informe_coyuntura/data/vida/intencion_migratoria_serie.json \
                   projects/informe_coyuntura/data/vida/componente_b_migracion.json \

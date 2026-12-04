@@ -1,0 +1,37 @@
+{
+ "clave": "nielseniq_consumo_masivo",
+ "nombre": "Canasta de consumo masivo, volumen (NielsenIQ)",
+ "fuente": "NielsenIQ, Canasta de Consumo Argentina, vía notas de prensa",
+ "url": "https://www.webretail.com.ar/nielseniq-el-consumo-masivo-cayo-75-en-el-bimestre-que-cerro-en-octubre/",
+ "unidad": "% interanual",
+ "frecuencia": "bimestral",
+ "hogares": true,
+ "carga": "manual",
+ "nota": "Variación interanual del volumen de la canasta relevada, en bimestres móviles: el período es el mes de cierre (2026-10 = septiembre-octubre). Carga manual: el informe de NielsenIQ no se publica con url estable; las cifras salen de notas de prensa que lo reseñan (url por período). Cada cifra es la de la primera nota de ese bimestre. Faltan dic-ene (2026-01): no apareció una nota con el dato. Ojo: Infobae (22-oct-2026) cita variaciones algo distintas para dos bimestres (-0,4 en vez de 0,0 para marzo-abril; -0,7 en vez de -0,8 para abril-mayo): se dejó lo que dicen las notas de Revista Mercado y Web Retail, que citan el resumen ejecutivo del informe. La nota de 2026-07 describe el -0,7 como «julio contra julio»; por la secuencia de los bimestres corresponde a junio-julio. Y la acumulada del año que informa cada nota sirve de chequeo (ene-oct 2026: -1,8 %).",
+ "actualizado": "2026-12-04",
+ "verificado": "2026-12-04",
+ "serie": {
+  "2025-12": 2.0,
+  "2026-02": 0.6,
+  "2026-03": 1.5,
+  "2026-04": 0.0,
+  "2026-05": -0.8,
+  "2026-06": -0.5,
+  "2026-07": -0.7,
+  "2026-08": -1.6,
+  "2026-09": -5.8,
+  "2026-10": -7.5
+ },
+ "fuentes_por_periodo": {
+  "2025-12": "https://mercado.com.ar/tendencias/canasta-de-consumo-nielseniq-suba-de-20-interanual-en-diciembre-de-2025",
+  "2026-02": "https://mercado.com.ar/marketing/la-canasta-de-consumo-de-nielseniq-subio-06-en-enero-febrero-de-2026",
+  "2026-03": "https://www.perfil.com/noticias/economia/los-argentinos-compran-poco-cerca-de-casa-y-sin-margen-para-los-productos-de-higiene-a40.phtml",
+  "2026-04": "https://mercado.com.ar/tendencias/canasta-nielseniq-el-consumo-masivo-quedo-estable-en-marzo-abril-de-2026",
+  "2026-05": "https://mercado.com.ar/tendencias/canasta-nielseniq-el-consumo-cayo-08-interanual-en-mayo-y-subio-el-precio-promedio",
+  "2026-06": "https://mercado.com.ar/tendencias/canasta-nielseniq-el-consumo-cayo-05-interanual-en-mayo-junio-de-2026",
+  "2026-07": "https://mercado.com.ar/economia-y-politica/canasta-nielseniq-variaciones-a-la-baja-del-07-del-consumo-en-julio-de-2026-contra-el-ano-anterior",
+  "2026-08": "https://mercado.com.ar/tendencias/canasta-nielseniq-el-consumo-masivo-cayo-16-interanual-en-julio-agosto-de-2026",
+  "2026-09": "https://www.infobae.com/economia/2026/10/22/el-consumo-masivo-volvio-a-caer-en-septiembre-y-acumula-una-baja-del-27-en-el-ano-los-productos-mas-afectados/",
+  "2026-10": "https://www.webretail.com.ar/nielseniq-el-consumo-masivo-cayo-75-en-el-bimestre-que-cerro-en-octubre/"
+ }
+}

@@ -474,6 +474,12 @@ tocar nada.
   en la nube, Google-Agent, Manus, Claude Cowork y todo navegador automatizado). Los que leen sin
   navegador ya pasaban. Claude in Chrome, Comet y Grok no se distinguen de una persona: pasan con la cruz.
 - **[J] Sección de preguntas frecuentes (FAQ)** (Juan, 20-nov). Espera la lista de preguntas de Juan (25-nov).
+- **Indicadores de consumo de los hogares (Juan, 4-dic-2026). Recolectándose, sin mostrar (ADR-0447).** 32
+  series en `data/vida/consumo/`: luz, gas, GNC, naftas y gasoil, garrafa, SUBE, ISSP, mayoristas, shoppings,
+  consumo privado, internet y móviles, yerba, vino, medicamentos, ICP-UP, pagos con tarjeta, y de carga manual
+  CAME, Scentia, NielsenIQ, CAC y OCLA. **Falta decidir con Luis** cuáles se muestran y cómo: tarjeta de
+  contexto (no mueve el índice) o componente (luz, gas, naftas y transporte son hoy el control del ITVC,
+  ADR-0163). **Mensual:** cargar a mano las cinco manuales (cada JSON trae la url de cada mes).
 
 ## 2. Esperan a otro
 

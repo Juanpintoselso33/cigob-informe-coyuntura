@@ -1,0 +1,41 @@
+{
+ "clave": "cac_consumo",
+ "nombre": "Indicador de Consumo de los hogares (CAC)",
+ "fuente": "Cámara Argentina de Comercio y Servicios, Indicador de Consumo (IC)",
+ "url": "https://www.cac.com.ar/noticias/leve-aumento-del-consumo-en-octubre",
+ "unidad": "% interanual",
+ "frecuencia": "mensual",
+ "hogares": true,
+ "carga": "manual",
+ "nota": "Consumo de los hogares en bienes y servicios finales, variación interanual de la serie original. Carga manual: el PDF mensual («Informe Indicador de Consumo CAC (AAAA-MM).pdf») tiene los cuadros como gráficos-imagen y una url con hash; el dato sale del texto de la nota del mes en cac.com.ar (url por período). Septiembre 2026: la nota de septiembre dio -0,8 % y la de octubre lo cita como -0,4 %: se carga el valor revisado, que es el vigente. Los demás meses son los de su propia nota y la CAC pudo revisarlos después sin que se note. El informe de octubre es https://cdn.prod.website-files.com/63b4671ba9a3410b46ee0c05/6b08731c86e0d84323ef77a9_Informe%20Indicador%20de%20Consumo%20CAC%20(2026-10).pdf",
+ "actualizado": "2026-12-04",
+ "verificado": "2026-12-04",
+ "serie": {
+  "2025-11": -2.8,
+  "2025-12": -1.4,
+  "2026-01": -0.8,
+  "2026-02": 0.5,
+  "2026-03": -1.3,
+  "2026-04": 0.1,
+  "2026-05": 0.9,
+  "2026-06": -1.0,
+  "2026-07": 2.0,
+  "2026-08": -1.1,
+  "2026-09": -0.4,
+  "2026-10": -0.4
+ },
+ "fuentes_por_periodo": {
+  "2025-11": "https://www.cac.com.ar/noticias/el-consumo-mostro-una-baja-interanual-de-2-8-en-noviembre-tras-varios-meses-de-recuperacion",
+  "2025-12": "https://www.cac.com.ar/noticias/el-ultimo-mes-de-2025-mostro-una-leve-baja-del-consumo-de-hogares-en-bienes-y-servicios",
+  "2026-01": "https://www.cac.com.ar/noticias/en-enero-el-consumo-en-bienes-y-servicios-crecio-0-7-respecto-al-cierre-de-2025",
+  "2026-02": "https://www.cac.com.ar/noticias/el-consumo-volvio-a-crecer-en-febrero",
+  "2026-03": "https://www.cac.com.ar/noticias/marzo-registro-una-caida-del-consumo-de-los-hogares",
+  "2026-04": "https://www.cac.com.ar/noticias/en-abril-volvio-a-crecer-el-consumo-de-hogares-en-bienes-y-servicios",
+  "2026-05": "https://www.cac.com.ar/noticias/en-mayo-se-registro-una-nueva-suba-del-consumo-de-hogares-en-bienes-y-servicios",
+  "2026-06": "https://www.cac.com.ar/noticias/volvio-a-caer-el-consumo-de-los-hogares-en-bienes-y-servicios",
+  "2026-07": "https://www.cac.com.ar/noticias/el-consumo-de-los-hogares-en-bienes-y-servicios-finales-crecio-2-en-julio",
+  "2026-08": "https://www.cac.com.ar/noticias/nueva-contraccion-del-consumo-de-los-hogares-en-bienes-y-servicios",
+  "2026-09": "https://www.cac.com.ar/noticias/leve-aumento-del-consumo-en-octubre",
+  "2026-10": "https://www.cac.com.ar/noticias/leve-aumento-del-consumo-en-octubre"
+ }
+}

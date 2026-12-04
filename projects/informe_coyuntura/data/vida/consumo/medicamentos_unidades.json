@@ -1,0 +1,34 @@
+{
+ "clave": "medicamentos_unidades",
+ "nombre": "Medicamentos: unidades vendidas del mercado total",
+ "fuente": "CILFA («CILFA al día»), con datos de IQVIA Argentina",
+ "url": "https://cilfa.org.ar/wp1/cilfa-al-dia/",
+ "unidad": "millones de unidades",
+ "frecuencia": "mensual",
+ "hogares": false,
+ "nota": "Ventas farmacéuticas del mercado total argentino en unidades. El informe sale ~50 días después del mes. El índice del sitio lista los informes más recientes: los meses que ya no figuran se conservan de lo guardado. Campo extra por período: variación interanual publicada.",
+ "variacion_interanual_pct": {
+  "2026-02": -3.5,
+  "2026-03": 3.7,
+  "2026-04": -1.7,
+  "2026-05": 2.6,
+  "2026-06": 8.1,
+  "2026-07": -0.7,
+  "2026-08": 3.2,
+  "2026-09": 6.6,
+  "2026-10": 3.7
+ },
+ "carga": "automatica",
+ "actualizado": "2026-12-04",
+ "serie": {
+  "2026-02": 50.9,
+  "2026-03": 60.3,
+  "2026-04": 59.3,
+  "2026-05": 62.3,
+  "2026-06": 64.7,
+  "2026-07": 62.6,
+  "2026-08": 60.8,
+  "2026-09": 64.3,
+  "2026-10": 63.7
+ }
+}

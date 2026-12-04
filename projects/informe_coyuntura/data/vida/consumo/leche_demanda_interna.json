@@ -1,0 +1,41 @@
+{
+ "clave": "leche_demanda_interna",
+ "nombre": "Ventas de lácteos en el mercado interno (OCLA, Res. 230)",
+ "fuente": "OCLA con datos de la DNL-SAGyP (Resolución 230/16)",
+ "url": "https://www.ocla.org.ar/noticias/37842805-ventas-de-productos-lacteos-en-el-mercado-interno-octubre-2026",
+ "unidad": "% interanual",
+ "frecuencia": "mensual",
+ "hogares": false,
+ "carga": "manual",
+ "nota": "Variación interanual de las ventas al mercado interno en litros de leche equivalente, del panel de industrias de la Res. 230/16 (cubre ~79 % del total de lácteos y 60-65 % de la leche; deja afuera buena parte de los quesos de pymes y las ventas informales). El Balance Lácteo de OCLA, que mide el consumo doméstico por diferencia, sólo publica el ACUMULADO del año (ene-oct 2026: +4,7 %), sin serie mensual, y no se carga. Carga manual: la tabla de cada nota es una imagen; la cifra sale del texto (url por período). La nota sigue publicándose con ~28 días de rezago.",
+ "actualizado": "2026-12-04",
+ "verificado": "2026-12-04",
+ "serie": {
+  "2025-11": -5.6,
+  "2025-12": 5.8,
+  "2026-01": -4.9,
+  "2026-02": -7.7,
+  "2026-03": 7.1,
+  "2026-04": -2.9,
+  "2026-05": 0.5,
+  "2026-06": 4.5,
+  "2026-07": 3.7,
+  "2026-08": 1.6,
+  "2026-09": 2.1,
+  "2026-10": -0.7
+ },
+ "fuentes_por_periodo": {
+  "2025-11": "https://www.ocla.org.ar/noticias/35164129-ventas-de-productos-lacteos-en-el-mercado-interno-noviembre-2025",
+  "2025-12": "https://www.ocla.org.ar/noticias/35404373-ventas-de-productos-lacteos-en-el-mercado-interno-diciembre-2025",
+  "2026-01": "https://www.ocla.org.ar/noticias/35658625-ventas-de-productos-lacteos-en-el-mercado-interno-enero-2026",
+  "2026-02": "https://www.ocla.org.ar/noticias/35882849-ventas-de-productos-lacteos-en-el-mercado-interno-febrero-2026",
+  "2026-03": "https://ocla.org.ar/noticias/36149116-ventas-de-productos-lacteos-en-el-mercado-interno-marzo-2026",
+  "2026-04": "https://www.ocla.org.ar/noticias/36396364-ventas-de-productos-lacteos-en-el-mercado-interno-abril-2026",
+  "2026-05": "https://www.ocla.org.ar/noticias/36690654-ventas-de-productos-lacteos-en-el-mercado-interno-mayo-2026",
+  "2026-06": "https://www.ocla.org.ar/noticias/36932902-ventas-de-productos-lacteos-en-el-mercado-interno-junio-2026",
+  "2026-07": "https://www.ocla.org.ar/noticias/37159126-ventas-de-productos-lacteos-en-el-mercado-interno-julio-2026",
+  "2026-08": "https://www.ocla.org.ar/noticias/37380345-ventas-de-productos-lacteos-en-el-mercado-interno-agosto-2026",
+  "2026-09": "https://www.ocla.org.ar/noticias/37608571-ventas-de-productos-lacteos-en-el-mercado-interno-septiembre-2026",
+  "2026-10": "https://www.ocla.org.ar/noticias/37842805-ventas-de-productos-lacteos-en-el-mercado-interno-octubre-2026"
+ }
+}
