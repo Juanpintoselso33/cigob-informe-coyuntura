@@ -182,7 +182,6 @@ fecha,indicador,valor,unidad,fuente
 2017-01-01,subocupacion_demandante,6.6,% de la PEA,"INDEC — EPH, tasa de subocupación demandante (47.2, trimestral)"
 2016-10-01,subocupacion_demandante,7.2,% de la PEA,"INDEC — EPH, tasa de subocupación demandante (47.2, trimestral)"
 2016-07-01,subocupacion_demandante,7.0,% de la PEA,"INDEC — EPH, tasa de subocupación demandante (47.2, trimestral)"
-2026-11-01,sentimiento_digital,59.8,índice (100 = 4T-2023),"Google Trends (6 términos, ventana fija 2021→, ADR-0222)"
 2026-10-01,sentimiento_digital,58.3,índice (100 = 4T-2023),"Google Trends (6 términos, ventana fija 2021→, ADR-0222)"
 2026-09-01,sentimiento_digital,69.4,índice (100 = 4T-2023),"Google Trends (6 términos, ventana fija 2021→, ADR-0222)"
 2026-08-01,sentimiento_digital,63.4,índice (100 = 4T-2023),"Google Trends (6 términos, ventana fija 2021→, ADR-0222)"
@@ -253,7 +252,6 @@ fecha,indicador,valor,unidad,fuente
 2021-03-01,sentimiento_digital,70.0,índice (100 = 4T-2023),"Google Trends (6 términos, ventana fija 2021→, ADR-0222)"
 2021-02-01,sentimiento_digital,77.9,índice (100 = 4T-2023),"Google Trends (6 términos, ventana fija 2021→, ADR-0222)"
 2021-01-01,sentimiento_digital,71.1,índice (100 = 4T-2023),"Google Trends (6 términos, ventana fija 2021→, ADR-0222)"
-2026-11-01,ratio_motos_autos,1.6354,motos por cada auto patentado (móvil 12m),"DNRPA — inscripciones iniciales de automotores y motovehículos, sin Tierra del Fuego"
 2026-10-01,ratio_motos_autos,1.6089,motos por cada auto patentado (móvil 12m),"DNRPA — inscripciones iniciales de automotores y motovehículos, sin Tierra del Fuego"
 2026-09-01,ratio_motos_autos,1.5447,motos por cada auto patentado (móvil 12m),"DNRPA — inscripciones iniciales de automotores y motovehículos, sin Tierra del Fuego"
 2026-08-01,ratio_motos_autos,1.478,motos por cada auto patentado (móvil 12m),"DNRPA — inscripciones iniciales de automotores y motovehículos, sin Tierra del Fuego"
@@ -544,7 +542,6 @@ fecha,indicador,valor,unidad,fuente
 2026-02-01,peso_tarifas,11.0,% del salario registrado promedio,IIEP UBA-CONICET — Canasta de Servicios Públicos del AMBA
 2026-01-01,peso_tarifas,11.3,% del salario registrado promedio,IIEP UBA-CONICET — Canasta de Servicios Públicos del AMBA
 2025-12-01,peso_tarifas,11.1,% del salario registrado promedio,IIEP UBA-CONICET — Canasta de Servicios Públicos del AMBA
-2026-11-01,patentamiento_motos,72442,unidades/mes,"DNRPA — inscripciones iniciales de motovehículos (CSV mensual por jurisdicción), sin Tierra del Fuego"
 2026-10-01,patentamiento_motos,81824,unidades/mes,"DNRPA — inscripciones iniciales de motovehículos (CSV mensual por jurisdicción), sin Tierra del Fuego"
 2026-09-01,patentamiento_motos,81709,unidades/mes,"DNRPA — inscripciones iniciales de motovehículos (CSV mensual por jurisdicción), sin Tierra del Fuego"
 2026-08-01,patentamiento_motos,75424,unidades/mes,"DNRPA — inscripciones iniciales de motovehículos (CSV mensual por jurisdicción), sin Tierra del Fuego"
@@ -593,7 +590,6 @@ fecha,indicador,valor,unidad,fuente
 2023-01-01,patentamiento_motos,42763,unidades/mes,"DNRPA — inscripciones iniciales de motovehículos (CSV mensual por jurisdicción), sin Tierra del Fuego"
 2022-12-01,patentamiento_motos,29517,unidades/mes,"DNRPA — inscripciones iniciales de motovehículos (CSV mensual por jurisdicción), sin Tierra del Fuego"
 2022-11-01,patentamiento_motos,35284,unidades/mes,"DNRPA — inscripciones iniciales de motovehículos (CSV mensual por jurisdicción), sin Tierra del Fuego"
-2026-11-01,patentamiento_autos,39138,unidades/mes,"DNRPA — inscripciones iniciales de automotores (CSV mensual por jurisdicción), sin Tierra del Fuego"
 2026-10-01,patentamiento_autos,45951,unidades/mes,"DNRPA — inscripciones iniciales de automotores (CSV mensual por jurisdicción), sin Tierra del Fuego"
 2026-09-01,patentamiento_autos,50095,unidades/mes,"DNRPA — inscripciones iniciales de automotores (CSV mensual por jurisdicción), sin Tierra del Fuego"
 2026-08-01,patentamiento_autos,44846,unidades/mes,"DNRPA — inscripciones iniciales de automotores (CSV mensual por jurisdicción), sin Tierra del Fuego"
@@ -653,7 +649,6 @@ fecha,indicador,valor,unidad,fuente
 2024-04-01,ocupacion_eph,0.2,pp vs. mismo trimestre de 2023,"INDEC — EPH, tasa de empleo, total aglomerados (42.3, trimestral)"
 2024-01-01,ocupacion_eph,-0.7,pp vs. mismo trimestre de 2023,"INDEC — EPH, tasa de empleo, total aglomerados (42.3, trimestral)"
 2023-10-01,ocupacion_eph,0.0,pp vs. mismo trimestre de 2023,"INDEC — EPH, tasa de empleo, total aglomerados (42.3, trimestral)"
-2026-11-01,motorizacion_total,151.0,índice base 100 = 4T-2023,"DNRPA — inscripciones iniciales de automotores y motovehículos, per cápita (INDEC), sin Tierra del Fuego"
 2026-10-01,motorizacion_total,148.6,índice base 100 = 4T-2023,"DNRPA — inscripciones iniciales de automotores y motovehículos, per cápita (INDEC), sin Tierra del Fuego"
 2026-09-01,motorizacion_total,146.7,índice base 100 = 4T-2023,"DNRPA — inscripciones iniciales de automotores y motovehículos, per cápita (INDEC), sin Tierra del Fuego"
 2026-08-01,motorizacion_total,144.5,índice base 100 = 4T-2023,"DNRPA — inscripciones iniciales de automotores y motovehículos, per cápita (INDEC), sin Tierra del Fuego"
@@ -998,7 +993,6 @@ fecha,indicador,valor,unidad,fuente
 2023-12-01,itvc_endeudamiento,88.6,índice real (100 = 4T-2023),BCRA Informe sobre Bancos (familias) + IPC INDEC
 2023-11-01,itvc_endeudamiento,104.6,índice real (100 = 4T-2023),BCRA Informe sobre Bancos (familias) + IPC INDEC
 2023-10-01,itvc_endeudamiento,106.9,índice real (100 = 4T-2023),BCRA Informe sobre Bancos (familias) + IPC INDEC
-2026-10-01,itvc_alquiler_udesa,177.2,índice (100 = 4T-2023),UdeSA - Mercado Libre Inmuebles + INDEC IPC GBA (elab. CIGOB)
 2026-09-01,itvc_alquiler_udesa,173.7,índice (100 = 4T-2023),UdeSA - Mercado Libre Inmuebles + INDEC IPC GBA (elab. CIGOB)
 2026-08-01,itvc_alquiler_udesa,173.3,índice (100 = 4T-2023),UdeSA - Mercado Libre Inmuebles + INDEC IPC GBA (elab. CIGOB)
 2026-07-01,itvc_alquiler_udesa,174.9,índice (100 = 4T-2023),UdeSA - Mercado Libre Inmuebles + INDEC IPC GBA (elab. CIGOB)
@@ -2084,7 +2078,6 @@ fecha,indicador,valor,unidad,fuente
 2017-03-01,consumo_supermercados,96.3520386683372,"índice (2017 = 100, desestacionalizado)","INDEC — Encuesta de supermercados, ventas a precios constantes (serie_supermercados.xlsx, Cuadro 1)"
 2017-02-01,consumo_supermercados,99.1975816191227,"índice (2017 = 100, desestacionalizado)","INDEC — Encuesta de supermercados, ventas a precios constantes (serie_supermercados.xlsx, Cuadro 1)"
 2017-01-01,consumo_supermercados,103.689086846477,"índice (2017 = 100, desestacionalizado)","INDEC — Encuesta de supermercados, ventas a precios constantes (serie_supermercados.xlsx, Cuadro 1)"
-2026-10-01,consumo_carnes_total,96.6,índice base 100 = 4T-2023,SAGYP — consumo aparente de las tres carnes por habitante (promedio móvil 12m)
 2026-09-01,consumo_carnes_total,97.1,índice base 100 = 4T-2023,SAGYP — consumo aparente de las tres carnes por habitante (promedio móvil 12m)
 2026-08-01,consumo_carnes_total,97.1,índice base 100 = 4T-2023,SAGYP — consumo aparente de las tres carnes por habitante (promedio móvil 12m)
 2026-07-01,consumo_carnes_total,97.4,índice base 100 = 4T-2023,SAGYP — consumo aparente de las tres carnes por habitante (promedio móvil 12m)
@@ -2121,7 +2114,6 @@ fecha,indicador,valor,unidad,fuente
 2023-12-01,consumo_carnes_total,99.2,índice base 100 = 4T-2023,SAGYP — consumo aparente de las tres carnes por habitante (promedio móvil 12m)
 2023-11-01,consumo_carnes_total,100.4,índice base 100 = 4T-2023,SAGYP — consumo aparente de las tres carnes por habitante (promedio móvil 12m)
 2023-10-01,consumo_carnes_total,100.4,índice base 100 = 4T-2023,SAGYP — consumo aparente de las tres carnes por habitante (promedio móvil 12m)
-2026-10-01,consumo_carnes_otras,106.8,índice base 100 = 4T-2023,SAGYP — consumo aparente de carne aviar y porcina por habitante (promedio móvil 12m)
 2026-09-01,consumo_carnes_otras,106.8,índice base 100 = 4T-2023,SAGYP — consumo aparente de carne aviar y porcina por habitante (promedio móvil 12m)
 2026-08-01,consumo_carnes_otras,106.2,índice base 100 = 4T-2023,SAGYP — consumo aparente de carne aviar y porcina por habitante (promedio móvil 12m)
 2026-07-01,consumo_carnes_otras,105.8,índice base 100 = 4T-2023,SAGYP — consumo aparente de carne aviar y porcina por habitante (promedio móvil 12m)
@@ -2158,7 +2150,6 @@ fecha,indicador,valor,unidad,fuente
 2023-12-01,consumo_carnes_otras,99.7,índice base 100 = 4T-2023,SAGYP — consumo aparente de carne aviar y porcina por habitante (promedio móvil 12m)
 2023-11-01,consumo_carnes_otras,100.1,índice base 100 = 4T-2023,SAGYP — consumo aparente de carne aviar y porcina por habitante (promedio móvil 12m)
 2023-10-01,consumo_carnes_otras,100.2,índice base 100 = 4T-2023,SAGYP — consumo aparente de carne aviar y porcina por habitante (promedio móvil 12m)
-2026-10-01,consumo_carne_vacuna,84.6,índice base 100 = 4T-2023,SAGYP — consumo aparente de carne vacuna por habitante (promedio móvil 12m)
 2026-09-01,consumo_carne_vacuna,85.7,índice base 100 = 4T-2023,SAGYP — consumo aparente de carne vacuna por habitante (promedio móvil 12m)
 2026-08-01,consumo_carne_vacuna,86.4,índice base 100 = 4T-2023,SAGYP — consumo aparente de carne vacuna por habitante (promedio móvil 12m)
 2026-07-01,consumo_carne_vacuna,87.4,índice base 100 = 4T-2023,SAGYP — consumo aparente de carne vacuna por habitante (promedio móvil 12m)
@@ -2455,7 +2446,6 @@ fecha,indicador,valor,unidad,fuente
 2022-01-01,brecha_salario_cbt,4.22,canastas (RIPTE/CBT),INDEC (RIPTE + Canasta Básica Total)
 2021-12-01,brecha_salario_cbt,4.16,canastas (RIPTE/CBT),INDEC (RIPTE + Canasta Básica Total)
 2021-11-01,brecha_salario_cbt,4.2,canastas (RIPTE/CBT),INDEC (RIPTE + Canasta Básica Total)
-2026-10-01,alquiler_udesa_real,56.42,índice (fines de 2023 = 100),UdeSA - Mercado Libre Inmuebles (carga manual) + INDEC IPC GBA (elab. CIGOB)
 2026-09-01,alquiler_udesa_real,57.57,índice (fines de 2023 = 100),UdeSA - Mercado Libre Inmuebles (carga manual) + INDEC IPC GBA (elab. CIGOB)
 2026-08-01,alquiler_udesa_real,57.7,índice (fines de 2023 = 100),UdeSA - Mercado Libre Inmuebles (carga manual) + INDEC IPC GBA (elab. CIGOB)
 2026-07-01,alquiler_udesa_real,57.19,índice (fines de 2023 = 100),UdeSA - Mercado Libre Inmuebles (carga manual) + INDEC IPC GBA (elab. CIGOB)

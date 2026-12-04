@@ -1,5 +1,4 @@
 fecha,indicador,valor,unidad,fuente
-2026-07-01,terminos_intercambio,143.86,índice (base 2004=100),INDEC — términos del intercambio (vía datos.gob.ar)
 2026-04-01,terminos_intercambio,144.09,índice (base 2004=100),INDEC — términos del intercambio (vía datos.gob.ar)
 2026-01-01,terminos_intercambio,148.04,índice (base 2004=100),INDEC — términos del intercambio (vía datos.gob.ar)
 2025-10-01,terminos_intercambio,140.59,índice (base 2004=100),INDEC — términos del intercambio (vía datos.gob.ar)
@@ -142,7 +141,6 @@ fecha,indicador,valor,unidad,fuente
 2023-12-01,tcrm,124.88,índice (base dic-2015),BCRA ITCRM
 2023-11-01,tcrm,83.2,índice (base dic-2015),BCRA ITCRM
 2023-10-01,tcrm,89.64,índice (base dic-2015),BCRA ITCRM
-2023-09-01,tcrm,100.67,índice (base dic-2015),BCRA ITCRM
 2026-09-01,tcr_terminos_intercambio,48.3,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
 2026-08-01,tcr_terminos_intercambio,53.6,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
 2026-07-01,tcr_terminos_intercambio,53.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
@@ -177,8 +175,6 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
 2024-01-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
 2023-12-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
-2026-12-02,tc_mayorista,1617.5855,ARS/USD,BCRA
-2026-12-01,tc_mayorista,1619.2463,ARS/USD,BCRA
 2026-11-30,tc_mayorista,1608.4695,ARS/USD,BCRA
 2026-11-27,tc_mayorista,1600.8752,ARS/USD,BCRA
 2026-11-26,tc_mayorista,1600.6872,ARS/USD,BCRA
@@ -902,7 +898,6 @@ fecha,indicador,valor,unidad,fuente
 2023-12-05,tc_mayorista,363.025,ARS/USD,BCRA
 2023-12-04,tc_mayorista,362.525,ARS/USD,BCRA
 2023-12-01,tc_mayorista,361.025,ARS/USD,BCRA
-2026-10-01,saldo_comercial_impo_12m,73914.1,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-09-01,saldo_comercial_impo_12m,74396.3,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-08-01,saldo_comercial_impo_12m,74504.3,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-07-01,saldo_comercial_impo_12m,74260.4,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
@@ -952,7 +947,6 @@ fecha,indicador,valor,unidad,fuente
 2022-11-01,saldo_comercial_impo_12m,82721.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2022-10-01,saldo_comercial_impo_12m,82726.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2022-09-01,saldo_comercial_impo_12m,81894.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
-2026-10-01,saldo_comercial_expo_12m,102943.2,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-09-01,saldo_comercial_expo_12m,100844.5,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-08-01,saldo_comercial_expo_12m,98937.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-07-01,saldo_comercial_expo_12m,97974.2,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
@@ -1002,7 +996,6 @@ fecha,indicador,valor,unidad,fuente
 2022-11-01,saldo_comercial_expo_12m,88913.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2022-10-01,saldo_comercial_expo_12m,87982.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2022-09-01,saldo_comercial_expo_12m,86883.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
-2026-10-01,saldo_comercial_12m_usd,29029.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-09-01,saldo_comercial_12m_usd,26448.1,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-08-01,saldo_comercial_12m_usd,24432.7,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-07-01,saldo_comercial_12m_usd,23713.7,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
@@ -1052,7 +1045,6 @@ fecha,indicador,valor,unidad,fuente
 2022-11-01,saldo_comercial_12m_usd,6192.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2022-10-01,saldo_comercial_12m_usd,5256.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2022-09-01,saldo_comercial_12m_usd,4989.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
-2026-10-01,saldo_comercial_12m,16.41,% del comercio (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-09-01,saldo_comercial_12m,15.09,% del comercio (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-08-01,saldo_comercial_12m,14.09,% del comercio (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-07-01,saldo_comercial_12m,13.77,% del comercio (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
@@ -1102,7 +1094,6 @@ fecha,indicador,valor,unidad,fuente
 2022-11-01,saldo_comercial_12m,3.61,% del comercio (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2022-10-01,saldo_comercial_12m,3.08,% del comercio (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2022-09-01,saldo_comercial_12m,2.96,% del comercio (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
-2026-10-01,saldo_comercial,3393.560891620001,M USD,INDEC — cuadro original ICA + historia datos.gob.ar
 2026-09-01,saldo_comercial,2952.45680729,M USD,INDEC — cuadro original ICA + historia datos.gob.ar
 2026-08-01,saldo_comercial,2159.29184934,M USD,INDEC — cuadro original ICA + historia datos.gob.ar
 2026-07-01,saldo_comercial,2098.1280866399993,M USD,INDEC — cuadro original ICA + historia datos.gob.ar
@@ -1222,7 +1213,6 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,reservas_brutas,26690.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2024-01-01,reservas_brutas,27642.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2023-12-01,reservas_brutas,23073.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
-2023-11-01,reservas_brutas,21513.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-10-01,reservas_bcra,6427.0,millones de dólares netos,BCRA Planilla SDDS (netas estrictas)
 2026-09-01,reservas_bcra,7465.0,millones de dólares netos,BCRA Planilla SDDS (netas estrictas)
 2026-08-01,reservas_bcra,7745.0,millones de dólares netos,BCRA Planilla SDDS (netas estrictas)
@@ -2242,7 +2232,6 @@ fecha,indicador,valor,unidad,fuente
 2024-01-01,idm,4.35,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
 2023-12-01,idm,4.23,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
 2023-11-01,idm,-5.24,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
-2023-10-01,idm,3.21,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
 2026-10-01,idc,-0.35,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-09-01,idc,-0.39,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-08-01,idc,-0.29,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
@@ -2279,7 +2268,6 @@ fecha,indicador,valor,unidad,fuente
 2024-01-01,idc,-1.83,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2023-12-01,idc,-2.25,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2023-11-01,idc,-0.63,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2023-10-01,idc,0.47,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-08-01,icip,14.75,% i.a. ponderado,INDEC (servicios informática + productividad)
 2026-07-01,icip,13.63,% i.a. ponderado,INDEC (servicios informática + productividad)
 2026-06-01,icip,2.89,% i.a. ponderado,INDEC (servicios informática + productividad)
@@ -2316,7 +2304,6 @@ fecha,indicador,valor,unidad,fuente
 2023-11-01,icip,-5.79,% i.a. ponderado,INDEC (servicios informática + productividad)
 2023-10-01,icip,-13.26,% i.a. ponderado,INDEC (servicios informática + productividad)
 2023-09-01,icip,-31.73,% i.a. ponderado,INDEC (servicios informática + productividad)
-2023-08-01,icip,-34.68,% i.a. ponderado,INDEC (servicios informática + productividad)
 2026-09-01,iai,-0.33,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
 2026-08-01,iai,-1.74,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
 2026-07-01,iai,-5.64,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
@@ -2353,7 +2340,6 @@ fecha,indicador,valor,unidad,fuente
 2023-12-01,iai,-19.92,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
 2023-11-01,iai,-8.1,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
 2023-10-01,iai,0.75,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
-2023-09-01,iai,-3.82,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
 2026-09-01,emae_ia,-1.2,% i.a.,INDEC (Catálogo API-INDEC)
 2026-08-01,emae_ia,-1.63,% i.a.,INDEC (Catálogo API-INDEC)
 2026-07-01,emae_ia,-1.52,% i.a.,INDEC (Catálogo API-INDEC)
@@ -3268,7 +3254,6 @@ fecha,indicador,valor,unidad,fuente
 2023-12-05,base_monetaria,8913664.0,M ARS,BCRA
 2023-12-04,base_monetaria,8457920.0,M ARS,BCRA
 2023-12-01,base_monetaria,8510332.0,M ARS,BCRA
-2026-12-01,badlar,23.3125,% anual,BCRA
 2026-11-30,badlar,22.125,% anual,BCRA
 2026-11-27,badlar,22.0625,% anual,BCRA
 2026-11-26,badlar,23.0,% anual,BCRA
