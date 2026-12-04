@@ -24,6 +24,8 @@ logging.basicConfig(
 logger = logging.getLogger("main")
 
 DATA_DIR = Path(__file__).parent / "data"
+# Tope de los colectores de consumo (ADR-0447): hoy tardan ~65 s; vida_main tiene 10 min.
+TOPE_CONSUMO_S = 240
 
 
 def guardar(resultados: dict) -> Path:
@@ -133,8 +135,20 @@ def run_all() -> dict:
 
     def _consumo_hogares():
         """Las tres familias de colectores de consumo (ADR-0447). Ninguna puede
-        tumbar la corrida: el dato no puntúa."""
+        tumbar la corrida: el dato no puntúa. Corren en un hilo con tope de
+        tiempo: si la red se cuelga, la corrida sigue sin ellas en vez de que el
+        workflow mate main.py y se pierda todo el cinturón."""
+        import threading
         out = {}
+        hilo = threading.Thread(target=_consumo_sin_tope, args=(out,), daemon=True)
+        hilo.start()
+        hilo.join(TOPE_CONSUMO_S)
+        if hilo.is_alive():
+            logger.error("consumo_hogares: pasó el tope de %d s; sigo sin esperar", TOPE_CONSUMO_S)
+            return dict(out)
+        return out
+
+    def _consumo_sin_tope(out):
         for modulo, funcion in (("consumo_api", "fetch_consumo_api"),
                                 ("consumo_archivos", "fetch_consumo_archivos"),
                                 ("consumo_informes", "fetch_consumo_informes")):

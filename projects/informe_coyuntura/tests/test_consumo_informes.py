@@ -299,3 +299,33 @@ def test_serie_automatica_con_extras_conserva_meses_viejos(tmp_path):
     assert reg["serie"] == {"2026-01": 1.0, "2026-02": 2.5, "2026-03": 3.0}
     assert reg["ia"] == {"2026-01": 5.0, "2026-02": 6.5, "2026-03": 7.0}
     assert reg["carga"] == "automatica"
+
+
+# ── Hallazgos de Codex (4-dic-2026) ──────────────────────────────────────────
+
+def test_pagos_el_informe_mas_nuevo_gana_si_repiten_periodo(monkeypatch):
+    monkeypatch.setattr(ci, "_mes_actual", lambda: (2026, 11))
+    monkeypatch.setattr(ci, "_texto_informe_bcra", lambda y, m: f"{y}-{m}" if m in (11, 10) else None)
+    valores = {(2026, 11): 200.0, (2026, 10): 185.8}
+
+    def parsear(t, y, m):
+        return {"periodo": "2026-09", "debito": {"millones": valores[(y, m)]}, "credito": {}}
+    monkeypatch.setattr(ci, "parsear_pagos", parsear)
+    assert ci.bajar_pagos(3)["2026-09"]["debito"]["millones"] == 200.0
+
+
+def test_pagos_corta_por_presupuesto_de_tiempo(monkeypatch):
+    monkeypatch.setattr(ci, "_mes_actual", lambda: (2026, 11))
+    monkeypatch.setattr(ci, "PRESUPUESTO_PAGOS_S", -1)
+    llamados = []
+    monkeypatch.setattr(ci, "_texto_informe_bcra", lambda y, m: llamados.append(m))
+    with pytest.raises(ValueError):
+        ci.bajar_pagos(16)
+    assert llamados == []
+
+
+def test_vino_conserva_los_meses_que_el_informe_ya_no_trae(tmp_path):
+    meta = {**ci.META_VINO}
+    ci._actualizar_conservando(meta, lambda: {"2025-01": 1.0, "2026-10": 2.0}, tmp_path)
+    ci._actualizar_conservando(meta, lambda: {"2026-10": 3.0, "2027-01": 4.0}, tmp_path)
+    assert cr.leer(meta["clave"], tmp_path)["serie"] == {"2025-01": 1.0, "2026-10": 3.0, "2027-01": 4.0}

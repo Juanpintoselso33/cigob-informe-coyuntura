@@ -32,6 +32,7 @@ import html as _html
 import io
 import logging
 import re
+import time
 from datetime import date, datetime
 
 import requests
@@ -623,16 +624,26 @@ def _texto_informe_bcra(y: int, m: int) -> str | None:
     return None
 
 
+# Con la red caída, 16 informes a 60 s cada uno pasarían el tope de la corrida (Codex, 4-dic-2026).
+PRESUPUESTO_PAGOS_S = 90
+
+
 def bajar_pagos(meses_atras: int = 16) -> dict[str, dict]:
     y0, m0 = _mes_actual()
     res: dict[str, dict] = {}
+    limite = time.monotonic() + PRESUPUESTO_PAGOS_S
     for n in range(0, meses_atras):
+        if time.monotonic() > limite:
+            logger.warning("BCRA pagos: se agotó el presupuesto de %d s; sigo con lo leído", PRESUPUESTO_PAGOS_S)
+            break
         y, m = _retroceder(y0, m0, n)
         try:
             t = _texto_informe_bcra(y, m)
             if t:
                 p = parsear_pagos(t, y, m)
-                res[p["periodo"]] = p
+                # Se recorre del informe más nuevo al más viejo: si dos traen el mismo
+                # período, queda el más nuevo (puede venir revisado).
+                res.setdefault(p["periodo"], p)
         except Exception as e:  # noqa: BLE001
             logger.warning("BCRA pagos %04d-%02d: %s", y, m, e)
     if not res:
@@ -706,6 +717,20 @@ def leer_manual(clave: str, directorio=None) -> dict:
 
 # ───────────────────────── punto de entrada ─────────────────────────
 
+def _actualizar_conservando(meta: dict, bajar, directorio=None) -> dict:
+    """Como `cr.actualizar`, pero los períodos que el informe ya no trae (ventana móvil
+    de dos o cinco años) se conservan del registro guardado."""
+    kw = {} if directorio is None else {"directorio": directorio}
+    previo = cr.leer(meta["clave"], **kw)
+
+    def unir():
+        nuevo = bajar()
+        if not nuevo:
+            return nuevo
+        return {**((previo or {}).get("serie") or {}), **nuevo}
+    return cr.actualizar(meta, unir, **kw)
+
+
 def _protegida(nombre: str, f, *claves: str) -> dict:
     """Una fuente que revienta no deja sin resumen a las demás."""
     try:
@@ -720,9 +745,9 @@ def fetch_consumo_informes(directorio=None) -> dict:
     kw = {} if directorio is None else {"directorio": directorio}
     res: dict = {}
     res.update(_protegida("ISSP", lambda: _issp_todas(directorio), *ISSP_COLUMNS))
-    res.update(_protegida("INYM", lambda: {"yerba_mercado_interno": cr.actualizar(META_YERBA, bajar_yerba, **kw)},
+    res.update(_protegida("INYM", lambda: {"yerba_mercado_interno": _actualizar_conservando(META_YERBA, bajar_yerba, directorio)},
                           "yerba_mercado_interno"))
-    res.update(_protegida("INV", lambda: {"vino_mercado_interno": cr.actualizar(META_VINO, bajar_vino, **kw)},
+    res.update(_protegida("INV", lambda: {"vino_mercado_interno": _actualizar_conservando(META_VINO, bajar_vino, directorio)},
                           "vino_mercado_interno"))
     res.update(_protegida("ICP-UP", lambda: {"icp_up": _icp(directorio)}, "icp_up"))
     res.update(_protegida("CILFA", lambda: {"medicamentos_unidades": _extras_y_serie(
