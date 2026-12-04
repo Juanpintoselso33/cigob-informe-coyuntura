@@ -1,6 +1,670 @@
 {
   "ts_fijo": "1787686620.854169",
   "estado": {
+    "cards": {
+      "ipc_total": {
+        "cinturon": "macro",
+        "color": "naranja",
+        "tension": 5.4,
+        "valor": 2.17,
+        "unidad": "% mensual",
+        "fecha_dato": "2026-10-01"
+      },
+      "reservas_bcra": {
+        "cinturon": "macro",
+        "color": "naranja",
+        "tension": 5.2,
+        "valor": 6427.0,
+        "unidad": "Millones de dólares",
+        "fecha_dato": "2026-10-31"
+      },
+      "reservas_brutas": {
+        "cinturon": "macro",
+        "color": "amarillo",
+        "tension": 4.1,
+        "valor": 47434.0,
+        "unidad": "Millones de dólares",
+        "fecha_dato": "2026-11-30"
+      },
+      "meta_reservas_fmi": {
+        "cinturon": "macro",
+        "color": "verde",
+        "tension": 0.7,
+        "valor": 137.1,
+        "unidad": "% de la meta prorrateada",
+        "fecha_dato": "2026-10-31"
+      },
+      "idc": {
+        "cinturon": "macro",
+        "color": "naranja",
+        "tension": 5.2,
+        "valor": -0.35,
+        "unidad": "σ frente a su historia",
+        "fecha_dato": "2026-10-01"
+      },
+      "emae_ia": {
+        "cinturon": "macro",
+        "color": "naranja",
+        "tension": 6.2,
+        "valor": -1.2,
+        "unidad": "% interanual",
+        "fecha_dato": "2026-09-01"
+      },
+      "emae_difusion": {
+        "cinturon": "macro",
+        "color": "rojo",
+        "tension": 8.2,
+        "valor": 33.33,
+        "unidad": "% de sectores en crecimiento interanual",
+        "fecha_dato": "2026-09-01"
+      },
+      "ipi_manufacturero": {
+        "cinturon": "macro",
+        "color": "rojo",
+        "tension": 7.8,
+        "valor": -3.3,
+        "unidad": "% interanual (promedio de 3 meses)",
+        "fecha_dato": "2026-09-01"
+      },
+      "actividad_tributaria": {
+        "cinturon": "macro",
+        "color": "naranja",
+        "tension": 5.4,
+        "valor": -4.67,
+        "unidad": "% interanual real (compuesto del impuesto al valor agregado y el impuesto al cheque)",
+        "fecha_dato": "2026-10-01"
+      },
+      "saldo_comercial_12m": {
+        "cinturon": "macro",
+        "color": "verde",
+        "tension": 1.8,
+        "valor": 16.41,
+        "unidad": "% del comercio (exportaciones + importaciones, acumulado de 12 meses)",
+        "fecha_dato": "2026-10-01"
+      },
+      "recaudacion": {
+        "cinturon": "macro",
+        "color": "amarillo",
+        "tension": 4.0,
+        "valor": 95.1,
+        "unidad": "índice (100 = 4º trimestre de 2023)",
+        "fecha_dato": "2026-10-01"
+      },
+      "tcrm": {
+        "cinturon": "macro",
+        "color": "naranja",
+        "tension": 5.0,
+        "valor": 85.87,
+        "unidad": "Índice (base diciembre de 2015 = 100)",
+        "fecha_dato": "2026-09-01"
+      },
+      "terminos_intercambio": {
+        "cinturon": "macro",
+        "color": "verde",
+        "tension": 2.1,
+        "valor": 143.86,
+        "unidad": "índice (base 2004 = 100)",
+        "fecha_dato": "2026-07-01"
+      },
+      "rem_ipc_12m": {
+        "cinturon": "macro",
+        "color": "amarillo",
+        "tension": 4.1,
+        "valor": 21.8,
+        "unidad": "% anual esperado",
+        "fecha_dato": "2026-10-31"
+      },
+      "desequilibrio_monetario": {
+        "cinturon": "macro",
+        "color": "naranja",
+        "tension": 7.4,
+        "valor": 74.39,
+        "unidad": "puntos de tensión (0-100)",
+        "fecha_dato": "2026-10-01"
+      },
+      "iai": {
+        "cinturon": "macro",
+        "color": "amarillo",
+        "tension": 4.0,
+        "valor": -0.33,
+        "unidad": "% interanual ponderado",
+        "fecha_dato": "2026-09-01"
+      },
+      "credito_privado": {
+        "cinturon": "macro",
+        "color": "amarillo",
+        "tension": 4.7,
+        "valor": -1.1,
+        "unidad": "% interanual real (crédito en pesos)",
+        "fecha_dato": "2026-10-01"
+      },
+      "costo_financiamiento_tesoro": {
+        "cinturon": "macro",
+        "color": "verde",
+        "tension": 0.8,
+        "valor": 4.87,
+        "unidad": "% real anual (tasa efectiva anual frente a la inflación esperada)",
+        "fecha_dato": "2026-10-01"
+      },
+      "resultado_primario": {
+        "cinturon": "macro",
+        "color": "amarillo",
+        "tension": 3.4,
+        "valor": 6.53,
+        "unidad": "% de la recaudación (acumulado de 12 meses)",
+        "fecha_dato": "2026-10-01"
+      },
+      "apoyo_empresario": {
+        "cinturon": "politica",
+        "color": "naranja",
+        "tension": 6.8,
+        "valor": -0.45,
+        "unidad": "saldo de postura (−1 a +1, 12m móviles)",
+        "fecha_dato": "2026-10-01"
+      },
+      "apoyo_comercio": {
+        "cinturon": "politica",
+        "color": "verde",
+        "tension": 0.0,
+        "valor": 1.0,
+        "unidad": "saldo de postura (−1 a +1, 12m móviles)",
+        "fecha_dato": "2026-10-01"
+      },
+      "apoyo_campo": {
+        "cinturon": "politica",
+        "color": "amarillo",
+        "tension": 4.4,
+        "valor": -0.148,
+        "unidad": "saldo de postura (−1 a +1, 12m móviles)",
+        "fecha_dato": "2026-10-01"
+      },
+      "apoyo_construccion": {
+        "cinturon": "politica",
+        "color": "verde",
+        "tension": 0.8,
+        "valor": 0.5,
+        "unidad": "saldo de postura (−1 a +1, 12m móviles)",
+        "fecha_dato": "2026-10-01"
+      },
+      "conflictividad_nacional": {
+        "cinturon": "politica",
+        "color": "verde",
+        "tension": 1.1,
+        "valor": -24.6,
+        "unidad": "% frente a 2023",
+        "fecha_dato": "2026-10-01"
+      },
+      "jornadas_individuales_no_trabajadas_12m": {
+        "cinturon": "politica",
+        "color": "verde",
+        "tension": 1.3,
+        "valor": 4820775,
+        "unidad": "jornadas individuales no trabajadas (12m)",
+        "fecha_dato": "2026-07-01"
+      },
+      "eficacia_legislativa": {
+        "cinturon": "politica",
+        "color": "amarillo",
+        "tension": 3.0,
+        "valor": 27.3,
+        "unidad": "% de proyectos",
+        "fecha_dato": "2026-11-16"
+      },
+      "adhesion_reformas_provincial": {
+        "cinturon": "politica",
+        "color": "verde",
+        "tension": 0.8,
+        "valor": 75.0,
+        "unidad": "% de jurisdicciones (sobre 24) adheridas al RIGI",
+        "fecha_dato": "2026-11-27"
+      },
+      "votos_sobre_bancas": {
+        "cinturon": "politica",
+        "color": "amarillo",
+        "tension": 3.8,
+        "valor": 124.0,
+        "unidad": "diputados a favor",
+        "fecha_dato": "2026-11-16"
+      },
+      "cohesion_bloque": {
+        "cinturon": "politica",
+        "color": "verde",
+        "tension": 0.7,
+        "valor": 99.3,
+        "unidad": "% cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días)",
+        "fecha_dato": "2026-11-26"
+      },
+      "insistencias_vetos": {
+        "cinturon": "politica",
+        "color": "verde",
+        "tension": 0.0,
+        "valor": 0.0,
+        "unidad": "vetos insistidos por las dos cámaras, últimos 12 meses",
+        "fecha_dato": "2026-11-27"
+      },
+      "rechazos_decretos": {
+        "cinturon": "politica",
+        "color": "verde",
+        "tension": 0.0,
+        "valor": 0.0,
+        "unidad": "decretos derogados por las dos cámaras, últimos 12 meses",
+        "fecha_dato": "2026-11-27"
+      },
+      "cobertura_judicial": {
+        "cinturon": "politica",
+        "color": "amarillo",
+        "tension": 3.8,
+        "valor": 73.72,
+        "unidad": "% estimado de cargos con juez designado",
+        "fecha_dato": "2026-11-01"
+      },
+      "alineamiento_senadores_prov": {
+        "cinturon": "politica",
+        "color": "verde",
+        "tension": 1.8,
+        "valor": 63.0,
+        "unidad": "% votos de senadores no-LLA alineados con LLA, por provincia",
+        "fecha_dato": "2026-11-26"
+      },
+      "brecha_salario_cbt": {
+        "cinturon": "vida_cotidiana",
+        "color": "amarillo",
+        "tension": 2.7,
+        "valor": 3.83,
+        "unidad": "canastas básicas totales",
+        "fecha_dato": "2026-09-01"
+      },
+      "ipc_alimentos": {
+        "cinturon": "vida_cotidiana",
+        "color": "amarillo",
+        "tension": 3.4,
+        "valor": -7.2,
+        "unidad": "% frente al IPC general desde fines de 2023",
+        "fecha_dato": "2026-10-01"
+      },
+      "peso_tarifas": {
+        "cinturon": "vida_cotidiana",
+        "color": "naranja",
+        "tension": 5.1,
+        "valor": 14.0,
+        "unidad": "% del salario registrado promedio",
+        "fecha_dato": "2026-11-01"
+      },
+      "alquiler_real": {
+        "cinturon": "vida_cotidiana",
+        "color": "rojo",
+        "tension": 10.0,
+        "valor": 200.75,
+        "unidad": "índice (fines de 2023 = 100)",
+        "fecha_dato": "2026-10-01"
+      },
+      "alquiler_udesa_real": {
+        "cinturon": "vida_cotidiana",
+        "color": "verde",
+        "tension": 0.0,
+        "valor": 56.42,
+        "unidad": "índice (fines de 2023 = 100)",
+        "fecha_dato": "2026-10-01"
+      },
+      "consumo_carne_vacuna": {
+        "cinturon": "vida_cotidiana",
+        "color": "rojo",
+        "tension": 8.1,
+        "valor": 45.26,
+        "unidad": "kg por habitante por año",
+        "fecha_dato": "2026-10-01"
+      },
+      "consumo_carnes_total": {
+        "cinturon": "vida_cotidiana",
+        "color": "naranja",
+        "tension": 5.7,
+        "valor": 113.02,
+        "unidad": "kg por habitante por año",
+        "fecha_dato": "2026-10-01"
+      },
+      "informalidad": {
+        "cinturon": "vida_cotidiana",
+        "color": "naranja",
+        "tension": 6.2,
+        "valor": 31.9,
+        "unidad": "%",
+        "fecha_dato": "2026-04-01"
+      },
+      "ocupacion_eph": {
+        "cinturon": "vida_cotidiana",
+        "color": "amarillo",
+        "tension": 4.2,
+        "valor": 0.4,
+        "unidad": "puntos porcentuales frente a 2023",
+        "fecha_dato": "2026-04-01"
+      },
+      "inseguridad": {
+        "cinturon": "vida_cotidiana",
+        "color": "verde",
+        "tension": 0.0,
+        "valor": 21.8,
+        "unidad": "% de hogares víctimas (últimos 12 meses)",
+        "fecha_dato": "2026-10"
+      },
+      "tasa_homicidios": {
+        "cinturon": "vida_cotidiana",
+        "color": "verde",
+        "tension": 0.0,
+        "valor": 3.48,
+        "unidad": "homicidios dolosos cada 100.000 habitantes",
+        "fecha_dato": "2025-12-31"
+      },
+      "tasa_robos": {
+        "cinturon": "vida_cotidiana",
+        "color": "verde",
+        "tension": 1.2,
+        "valor": 778.1,
+        "unidad": "robos (sin los agravados) cada 100.000 habitantes",
+        "fecha_dato": "2025-12-31"
+      },
+      "pobreza_nowcast": {
+        "cinturon": "vida_cotidiana",
+        "color": "naranja",
+        "tension": 5.7,
+        "valor": 32.7,
+        "unidad": "% de personas",
+        "fecha_dato": "2026-10-01"
+      },
+      "motorizacion_total": {
+        "cinturon": "vida_cotidiana",
+        "color": "verde",
+        "tension": 0.0,
+        "valor": 32.68,
+        "unidad": "vehículos 0km por cada 1.000 habitantes (12 meses)",
+        "fecha_dato": "2026-11-01"
+      },
+      "ratio_motos_autos": {
+        "cinturon": "vida_cotidiana",
+        "color": "rojo",
+        "tension": 8.5,
+        "valor": 1.635,
+        "unidad": "motos por cada auto patentado (móvil de 12 meses)",
+        "fecha_dato": "2026-11-01"
+      },
+      "consumo_supermercados": {
+        "cinturon": "vida_cotidiana",
+        "color": "rojo",
+        "tension": 7.6,
+        "valor": 79.6,
+        "unidad": "índice (2017 = 100, desestacionalizado)",
+        "fecha_dato": "2026-09-01"
+      },
+      "mora_familias": {
+        "cinturon": "vida_cotidiana",
+        "color": "rojo",
+        "tension": 8.7,
+        "valor": 13.86,
+        "unidad": "% de la cartera en situación irregular",
+        "fecha_dato": "2026-09"
+      },
+      "carga_servicio_deuda_hogares": {
+        "cinturon": "vida_cotidiana",
+        "color": "naranja",
+        "tension": 6.0,
+        "valor": 24.076,
+        "unidad": "% de la masa salarial registrada",
+        "fecha_dato": "2026-04"
+      },
+      "icg_utdt": {
+        "cinturon": "vida_cotidiana",
+        "color": "amarillo",
+        "tension": 2.8,
+        "valor": 2.035,
+        "unidad": "índice 0-5",
+        "fecha_dato": "2026-11"
+      },
+      "cepo_mulc": {
+        "cinturon": "gestion",
+        "color": "verde",
+        "tension": 1.8,
+        "valor": 8.2,
+        "unidad": "% de brecha entre el contado con liquidación y el mayorista",
+        "fecha_dato": "2026-12-03"
+      },
+      "apertura_comercial": {
+        "cinturon": "gestion",
+        "color": "amarillo",
+        "tension": 4.2,
+        "valor": 6.24,
+        "unidad": "% del intercambio (alícuota efectiva)",
+        "fecha_dato": "2026-10-01"
+      },
+      "desregulacion_normativa": {
+        "cinturon": "gestion",
+        "color": "verde",
+        "tension": 2.1,
+        "valor": 19775.0,
+        "unidad": "artículos de normas modificados o eliminados, acumulados desde dic-2023",
+        "fecha_dato": "2026-11-01"
+      },
+      "reduccion_estado": {
+        "cinturon": "gestion",
+        "color": "verde",
+        "tension": 1.0,
+        "valor": -22.92,
+        "unidad": "% de variación frente a diciembre de 2023 (dotación de la Administración Pública Nacional)",
+        "fecha_dato": "2026-10-01"
+      },
+      "gasto_funcionamiento": {
+        "cinturon": "gestion",
+        "color": "verde",
+        "tension": 0.0,
+        "valor": -28.19,
+        "unidad": "% de variación real: promedio de los últimos 12 meses frente al promedio de 2023",
+        "fecha_dato": "2026-10-01"
+      },
+      "fal_modernizacion_laboral": {
+        "cinturon": "gestion",
+        "color": "verde",
+        "tension": 0.0,
+        "valor": 90.0,
+        "unidad": "Índice 0–100 (FAL: cinco hitos de construcción y adopción)",
+        "fecha_dato": "2026-12-04"
+      },
+      "siniestralidad_laboral": {
+        "cinturon": "gestion",
+        "color": "verde",
+        "tension": 2.5,
+        "valor": -5.0,
+        "unidad": "% variación del índice de incidencia (mismo período, contra el año anterior)",
+        "fecha_dato": "2026-06-01"
+      },
+      "juicios_trabajo_capital": {
+        "cinturon": "gestion",
+        "color": "naranja",
+        "tension": 6.0,
+        "valor": 12.4,
+        "unidad": "% variación juicios entrados (12 meses frente a los 12 meses previos)",
+        "fecha_dato": "2026-06-01"
+      },
+      "privatizaciones": {
+        "cinturon": "gestion",
+        "color": "amarillo",
+        "tension": 2.7,
+        "valor": 53.1,
+        "unidad": "% de avance (etapas 0-4, cartera Ley Bases)",
+        "fecha_dato": "2026-11-07"
+      },
+      "rigi_inversiones": {
+        "cinturon": "gestion",
+        "color": "verde",
+        "tension": 0.0,
+        "valor": 130.4,
+        "unidad": "% de la promesa de US$ 100.000 M aprobado",
+        "fecha_dato": "2026-12-04"
+      },
+      "concesiones_infraestructura": {
+        "cinturon": "gestion",
+        "color": "verde",
+        "tension": 0.0,
+        "valor": 100.0,
+        "unidad": "% de km adjudicados / km del plan (Red Federal de Concesiones)",
+        "fecha_dato": "2026-12-04"
+      },
+      "asistencia_directa": {
+        "cinturon": "gestion",
+        "color": "verde",
+        "tension": 0.0,
+        "valor": 100.0,
+        "unidad": "hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja)",
+        "fecha_dato": "2026-12-04"
+      },
+      "protocolo_antipiquetes": {
+        "cinturon": "gestion",
+        "color": "verde",
+        "tension": 0.1,
+        "valor": 74.2,
+        "unidad": "% de reducción de cortes por manifestación en la Ciudad de Buenos Aires frente a 2023",
+        "fecha_dato": "2025-12-31"
+      },
+      "libertad_opcion_salud": {
+        "cinturon": "gestion",
+        "color": "verde",
+        "tension": 0.0,
+        "valor": 100.0,
+        "unidad": "Avance de la libre elección de cobertura de salud (hitos 0–100)",
+        "fecha_dato": "2026-09-01"
+      }
+    },
+    "dimensiones": {
+      "macro.estabilidad_monetaria": {
+        "cinturon": "macro",
+        "nombre": "Estabilidad monetaria-inflacionaria",
+        "color": "naranja",
+        "tension": 5.1
+      },
+      "macro.cuentas_fiscales": {
+        "cinturon": "macro",
+        "nombre": "Cuentas fiscales",
+        "color": "amarillo",
+        "tension": 3.9
+      },
+      "macro.sector_externo": {
+        "cinturon": "macro",
+        "nombre": "Sector externo",
+        "color": "amarillo",
+        "tension": 4.2
+      },
+      "macro.financiamiento": {
+        "cinturon": "macro",
+        "nombre": "Capacidad y costo del financiamiento",
+        "color": "amarillo",
+        "tension": 3.4
+      },
+      "macro.actividad": {
+        "cinturon": "macro",
+        "nombre": "Actividad e inversión",
+        "color": "naranja",
+        "tension": 6.0
+      },
+      "politica.poder_legislativo": {
+        "cinturon": "politica",
+        "nombre": "Poder legislativo",
+        "color": "verde",
+        "tension": 2.4
+      },
+      "politica.alianzas_territoriales": {
+        "cinturon": "politica",
+        "nombre": "Alianzas territoriales",
+        "color": "verde",
+        "tension": 1.3
+      },
+      "politica.cohesion_interna": {
+        "cinturon": "politica",
+        "nombre": "Cohesión interna del oficialismo",
+        "color": "verde",
+        "tension": 2.2
+      },
+      "politica.conflicto_social": {
+        "cinturon": "politica",
+        "nombre": "Conflicto social",
+        "color": "verde",
+        "tension": 1.2
+      },
+      "politica.sector_privado": {
+        "cinturon": "politica",
+        "nombre": "Sector empresarial",
+        "color": "amarillo",
+        "tension": 3.0
+      },
+      "vida_cotidiana.ingresos": {
+        "cinturon": "vida_cotidiana",
+        "nombre": "Ingresos",
+        "color": "amarillo",
+        "tension": 3.8
+      },
+      "vida_cotidiana.consumo": {
+        "cinturon": "vida_cotidiana",
+        "nombre": "Consumo",
+        "color": "naranja",
+        "tension": 6.2
+      },
+      "vida_cotidiana.precios": {
+        "cinturon": "vida_cotidiana",
+        "nombre": "Presión de precios",
+        "color": "amarillo",
+        "tension": 4.7
+      },
+      "vida_cotidiana.vulnerabilidad": {
+        "cinturon": "vida_cotidiana",
+        "nombre": "Vulnerabilidad financiera",
+        "color": "rojo",
+        "tension": 7.9
+      },
+      "vida_cotidiana.empleo": {
+        "cinturon": "vida_cotidiana",
+        "nombre": "Empleo",
+        "color": "amarillo",
+        "tension": 5.0
+      },
+      "vida_cotidiana.percepcion": {
+        "cinturon": "vida_cotidiana",
+        "nombre": "Confianza y percepción",
+        "color": "amarillo",
+        "tension": 2.8
+      },
+      "vida_cotidiana.seguridad": {
+        "cinturon": "vida_cotidiana",
+        "nombre": "Seguridad",
+        "color": "verde",
+        "tension": 0.0
+      },
+      "gestion.reformas_economicas": {
+        "cinturon": "gestion",
+        "nombre": "Reformas económicas fundamentales",
+        "color": "amarillo",
+        "tension": 2.8
+      },
+      "gestion.reforma_estado": {
+        "cinturon": "gestion",
+        "nombre": "Reforma del Estado",
+        "color": "verde",
+        "tension": 0.6
+      },
+      "gestion.reforma_laboral": {
+        "cinturon": "gestion",
+        "nombre": "Reforma laboral",
+        "color": "verde",
+        "tension": 2.1
+      },
+      "gestion.privatizaciones_inversion": {
+        "cinturon": "gestion",
+        "nombre": "Privatizaciones e inversión",
+        "color": "verde",
+        "tension": 1.1
+      },
+      "gestion.social_orden": {
+        "cinturon": "gestion",
+        "nombre": "Reforma social y orden",
+        "color": "verde",
+        "tension": 0.0
+      }
+    },
     "score_global": 3.2,
     "cinturon_dominante": "macro",
     "riesgo": "tecnocrático",

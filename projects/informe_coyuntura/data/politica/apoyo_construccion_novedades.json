@@ -1,15 +1,27 @@
 {
  "_meta": {
-  "comunicados_vistos": 941,
+  "comunicados_vistos": 942,
   "descripcion": "Comunicados nuevos de las cámaras del perímetro (CAMARCO) pendientes de codificar (ADR-0391). Detección automática; la postura y el destinatario los asigna una persona con las reglas de apoyo_empresario_reglas.json. Los pendientes cortan la serie de apoyo_construccion en el mes anterior al más viejo, e `inventario_verificado` es la última corrida en la que respondieron todas las cámaras del perímetro. Sacar de 'pendientes' lo ya codificado.",
   "fuentes": {
    "CAMARCO": "https://www.camarco.org.ar/wp-json/wp/v2/posts"
   },
-  "inventario_verificado": "2026-12-03",
-  "nuevos_en_la_corrida": 0,
-  "ultima_corrida": "2026-12-03"
+  "inventario_verificado": "2026-12-04",
+  "nuevos_en_la_corrida": 1,
+  "ultima_corrida": "2026-12-04"
  },
- "pendientes": {},
+ "pendientes": {
+  "CAMARCO|50080": {
+   "camara": "CAMARCO",
+   "destinatario": null,
+   "fecha": "2026-12-03",
+   "id": "50080",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "postura": null,
+   "texto": "CAMARCO, a través de su Delegación Corrientes, y el Consejo Profesional de Ingeniería, Arquitectura y Agrimensura de la provincia firmaron un Convenio Marco de Colaboración para impulsar iniciativas conjuntas, promover la capacitación continua y fortalecer la cooperación institucional. El miércoles 2 de diciembre, la Delegación Corrientes de la Cámara Argentina de la Construcción (CAMARCO) y el Consejo Profesional de Ingeniería, Arquitectura y Agrimensura de la Provincia de Corrientes (CPIAyA) formalizaron un acuerdo de colaboración orientado a generar nuevas oportunidades de desarrollo para los profesionales vinculados con el sector.\n La firma del convenio contó con la participación del Presidente de la Delegación, Arq. Gustavo A. Rosselló; el Presidente del CPIAyA, Ing. Walter Esteban Vasquez; y el Secretario de dicha institución, Agrim. Julio Adriano Zalazar.\n El acuerdo establece un marco de trabajo conjunto que permitirá impulsar proyectos de interés común, promover actividades de capacitación y favorecer el intercambio de conocimientos y experiencias entre ambas entidades. La formación profesional como eje de cooperación \n Los cambios tecnológicos, las nuevas metodologías de trabajo y las crecientes exigencias técnicas y ambientales de la industria plantean la necesidad de generar oportunidades de actualización a lo largo de toda la trayectoria profesional.\n En este sentido, la articulación entre cámaras empresariales y consejos profesionales permite acercar las necesidades de las empresas a las de quienes se desempeñan en las distintas disciplinas vinculadas con la construcción.\n El convenio busca favorecer este intercambio y generar espacios de aprendizaje que contribuyan al desarrollo de capacidades técnicas y de gestión, contemplando las particularidades y los desafíos de la actividad en la provincia.\n La colaboración entre la Delegación Corrientes de CAMARCO y el CPIAyA representa una oportunidad para identificar necesidades comunes, promover iniciativas de innovación y desarrollar propuestas que acompañen la evolución de la construcción, la ingeniería, la arquitectura y la agrimensura en Corrientes.\n Con la firma de este convenio, ambas instituciones reafirman su compromiso con el desarrollo profesional, la cooperación institucional y el crecimiento sostenible del sector, reconociendo el valor del trabajo conjunto para contribuir a una infraestructura que responda a las necesidades de la comunidad.",
+   "titulo": "Nuevas oportunidades de desarrollo profesional para el sector de la construcción en Corrientes",
+   "url": "https://www.camarco.org.ar/2026/12/03/nuevas-oportunidades-de-desarrollo-profesional-para-el-sector-de-la-construccion-en-corrientes/"
+  }
+ },
  "revisadas": {
   "CAMARCO|32906": {
    "origen": "codificacion ADR-0391"
@@ -2955,6 +2967,10 @@
    "fecha": "2026-12-02",
    "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
    "titulo": "Estudiantes de escuelas técnicas se acercan al mundo laboral de la construcción"
+  },
+  "CAMARCO|50080": {
+   "fecha": "2026-12-03",
+   "titulo": "Nuevas oportunidades de desarrollo profesional para el sector de la construcción en Corrientes"
   }
  }
 }

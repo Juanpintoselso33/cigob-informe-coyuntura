@@ -1,15 +1,27 @@
 {
  "_meta": {
-  "comunicados_vistos": 0,
+  "comunicados_vistos": 1,
   "descripcion": "Comunicados nuevos de las cámaras del perímetro del comercio (hoy la CAC) pendientes de codificar (ADR-0380). Detección automática; la postura y el destinatario los asigna una persona con las reglas de apoyo_empresario_reglas.json. Los pendientes cortan la serie de apoyo_comercio en el mes anterior al más viejo, e `inventario_verificado` es la última corrida en la que respondieron todas las cámaras del perímetro. Sacar de 'pendientes' lo ya codificado.",
   "fuentes": {
    "CAC": "https://www.cac.com.ar/categoria/comunicados-de-prensa"
   },
-  "inventario_verificado": "2026-12-03",
-  "nuevos_en_la_corrida": 0,
-  "ultima_corrida": "2026-12-03"
+  "inventario_verificado": "2026-12-04",
+  "nuevos_en_la_corrida": 1,
+  "ultima_corrida": "2026-12-04"
  },
- "pendientes": {},
+ "pendientes": {
+  "CAC|la-cac-asumio-la-presidencia-del-consejo-de-camaras-del-mercosur-y-pidio-menos-burocracia-y-mas-apertura-comercial": {
+   "camara": "CAC",
+   "destinatario": null,
+   "fecha": "2026-11-02",
+   "id": "la-cac-asumio-la-presidencia-del-consejo-de-camaras-del-mercosur-y-pidio-menos-burocracia-y-mas-apertura-comercial",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "postura": null,
+   "texto": "En la cumbre en Uruguay, Natalio Mario Grinman reclamó eliminar trabas innecesarias, modernizar el funcionamiento regional y agilizar la articulación público-privada para aprovechar al máximo el acuerdo con la Unión Europea.\nLa Cámara Argentina de Comercio y Servicios (CAC) asumió la presidencia pro tempore del Consejo de Cámaras de Comercio del Mercosur (CCCM) para el próximo semestre, en un encuentro en el que su titular, Natalio Mario Grinman , instó a modernizar el bloque regional y a profundizar la inserción internacional para impulsar el desarrollo económico de la región.\n Durante su intervención ante los representantes empresariales de los países miembros en Punta del Este, Grinman ratificó el histórico compromiso de la Entidad con el proceso de integración, aunque reiteró la necesidad de introducir reformas estructurales en su funcionamiento. “En más de una ocasión señalamos la imperiosa necesidad de que el Mercosur no sea un corsé que limite el vínculo con otros países, sino una verdadera plataforma para proyectarnos al mundo” , afirmó.\n En esa línea, el presidente de la CAC tomó como referencia las reformas implementadas a nivel local por el Presidente Javier Milei y propuso replicar ese rumbo a escala regional: “La Argentina viene atravesando en estos años un profundo proceso de ordenamiento macroeconómico, desburocratización y apertura. Estoy convencido de que son cambios saludables y necesarios, y considero que el Mercosur en su conjunto debe profundizar ese mismo camino: menos trabas innecesarias y mayor integración con el resto del planeta” .\n Uno de los ejes centrales de su mensaje estuvo puesto en la puesta en marcha del entendimiento comercial con Europa y en el rol que deben cumplir tanto los gobiernos como las empresas en esta etapa. “El acuerdo con la Unión Europea ya dejó de ser una promesa para convertirse en una realidad operativa. Sin embargo, el éxito definitivo del entendimiento no está garantizado por sí solo: hoy más que nunca es indispensable una articulación ágil y efectiva entre los sectores público y privado para quitar cualquier traba burocrática que impida que nuestras empresas, especialmente las pymes, aprovechen ese mercado” , sostuvo Grinman.\n Asimismo, remarcó la urgencia de resolver los aspectos técnicos pendientes para capitalizar las oportunidades de negocios: “Vemos con entusiasmo cómo crecen las exportaciones del bloque hacia Europa, pero no podemos quedarnos a mitad de camino. Los gobiernos del Mercosur deben resolver con rapidez y criterio comercial cuestiones operativas clave, como la administración transparente de las cuotas de exportación y la simplificación aduanera, para que el acuerdo derrame en más inversiones y empleo” .\n De cara al semestre en el que una vez más la CAC estará al frente del CCCM (espacio reactivado en 2019 por iniciativa de la Entidad), Grinman sostuvo que el organismo regional trabajará sobre una agenda concreta que incluye la lucha frontal contra el contrabando y la informalidad, el apoyo a la internacionalización de las pequeñas y medianas empresas y la mejora en la integración física y logística entre las economías del bloque.\n Si bien reconoció que la ejecución de estas medidas corresponde a los Estados, subrayó el peso del sector privado organizado: “Lo que las entidades sí podemos y debemos hacer, coordinando esfuerzos a través de este Consejo, es hacer oír con fuerza y claridad la voz del empresariado ante las autoridades del bloque, acercando soluciones técnicas y marcando objeciones cuando sea necesario” .\n Finalmente, convocó a sus pares de la región a sostener un diálogo pragmático y ejecutivo durante los próximos seis meses para trasladar propuestas concretas a los gobiernos y transformar las oportunidades comerciales en resultados reales para las empresas y los ciudadanos del Mercosur.\n Seguir leyendo\n Jueves 2 de noviembre de 2026",
+   "titulo": "La CAC asumió la presidencia del Consejo de Cámaras del Mercosur y pidió menos burocracia y más apertura comercial",
+   "url": "https://www.cac.com.ar/noticias/la-cac-asumio-la-presidencia-del-consejo-de-camaras-del-mercosur-y-pidio-menos-burocracia-y-mas-apertura-comercial"
+  }
+ },
  "revisadas": {
   "CAC|acuerdo-con-el-fmi-y-liberalizacion-cambiaria-satisfaccion-de-la-cac": {
    "origen": "codificacion ADR-0380"
@@ -386,6 +398,10 @@
   },
   "CAC|la-cac-apoya-los-proyectos-de-ley-bases-y-de-reforma-fiscal": {
    "origen": "codificacion ADR-0380"
+  },
+  "CAC|la-cac-asumio-la-presidencia-del-consejo-de-camaras-del-mercosur-y-pidio-menos-burocracia-y-mas-apertura-comercial": {
+   "fecha": "2026-11-02",
+   "titulo": "La CAC asumió la presidencia del Consejo de Cámaras del Mercosur y pidió menos burocracia y más apertura comercial"
   },
   "CAC|la-cac-insta-a-implementar-el-plan-de-reparacion-historica-de-los-ahorros-de-los-argentinos": {
    "origen": "codificacion ADR-0380"
