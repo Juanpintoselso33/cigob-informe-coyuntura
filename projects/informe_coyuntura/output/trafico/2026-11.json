@@ -1,0 +1,764 @@
+{
+  "mes": "2026-11",
+  "totales": {
+    "activeUsers": 207.0,
+    "newUsers": 187.0,
+    "sessions": 401.0,
+    "screenPageViews": 818.0,
+    "engagementRate": 0.5536,
+    "averageSessionDuration": 251.8227
+  },
+  "por_host": [
+    {
+      "hostName": "informe.cigob.org",
+      "activeUsers": 121.0,
+      "sessions": 267.0
+    },
+    {
+      "hostName": "monitor.cigob.org",
+      "activeUsers": 95.0,
+      "sessions": 135.0
+    }
+  ],
+  "origenes": [
+    {
+      "sessionSource": "(direct)",
+      "sessionMedium": "(none)",
+      "sessionCampaignName": "(direct)",
+      "sessions": 311.0,
+      "activeUsers": 141.0,
+      "engagementRate": 0.5241
+    },
+    {
+      "sessionSource": "whatsapp",
+      "sessionMedium": "broadcast",
+      "sessionCampaignName": "monitor_plan_gobierno",
+      "sessions": 38.0,
+      "activeUsers": 33.0,
+      "engagementRate": 0.5263
+    },
+    {
+      "sessionSource": "chatgpt.com",
+      "sessionMedium": "ai-assistant",
+      "sessionCampaignName": "(ai-assistant)",
+      "sessions": 32.0,
+      "activeUsers": 23.0,
+      "engagementRate": 0.75
+    },
+    {
+      "sessionSource": "google",
+      "sessionMedium": "organic",
+      "sessionCampaignName": "(organic)",
+      "sessions": 10.0,
+      "activeUsers": 6.0,
+      "engagementRate": 0.7
+    },
+    {
+      "sessionSource": "ig",
+      "sessionMedium": "social",
+      "sessionCampaignName": "(referral)",
+      "sessions": 4.0,
+      "activeUsers": 2.0,
+      "engagementRate": 0.75
+    },
+    {
+      "sessionSource": "facebook.com",
+      "sessionMedium": "referral",
+      "sessionCampaignName": "(referral)",
+      "sessions": 2.0,
+      "activeUsers": 2.0,
+      "engagementRate": 1.0
+    },
+    {
+      "sessionSource": "bing",
+      "sessionMedium": "organic",
+      "sessionCampaignName": "(organic)",
+      "sessions": 1.0,
+      "activeUsers": 1.0,
+      "engagementRate": 1.0
+    },
+    {
+      "sessionSource": "l.instagram.com",
+      "sessionMedium": "referral",
+      "sessionCampaignName": "(referral)",
+      "sessions": 1.0,
+      "activeUsers": 1.0,
+      "engagementRate": 1.0
+    },
+    {
+      "sessionSource": "t.co",
+      "sessionMedium": "referral",
+      "sessionCampaignName": "(referral)",
+      "sessions": 1.0,
+      "activeUsers": 1.0,
+      "engagementRate": 1.0
+    }
+  ],
+  "paginas": [
+    {
+      "pagePath": "/",
+      "screenPageViews": 474.0,
+      "activeUsers": 190.0
+    },
+    {
+      "pagePath": "/metodologia/",
+      "screenPageViews": 67.0,
+      "activeUsers": 34.0
+    },
+    {
+      "pagePath": "/macro/",
+      "screenPageViews": 61.0,
+      "activeUsers": 22.0
+    },
+    {
+      "pagePath": "/vida/",
+      "screenPageViews": 54.0,
+      "activeUsers": 23.0
+    },
+    {
+      "pagePath": "/politica/",
+      "screenPageViews": 48.0,
+      "activeUsers": 22.0
+    },
+    {
+      "pagePath": "/gestion/",
+      "screenPageViews": 26.0,
+      "activeUsers": 12.0
+    },
+    {
+      "pagePath": "/archivo/",
+      "screenPageViews": 16.0,
+      "activeUsers": 10.0
+    },
+    {
+      "pagePath": "/glosario/",
+      "screenPageViews": 11.0,
+      "activeUsers": 8.0
+    },
+    {
+      "pagePath": "/metodologia/itcm/",
+      "screenPageViews": 10.0,
+      "activeUsers": 6.0
+    },
+    {
+      "pagePath": "/metodologia/reservas_bcra/",
+      "screenPageViews": 9.0,
+      "activeUsers": 8.0
+    },
+    {
+      "pagePath": "/metodologia/insistencias_vetos/",
+      "screenPageViews": 5.0,
+      "activeUsers": 1.0
+    },
+    {
+      "pagePath": "/metodologia/itvc/",
+      "screenPageViews": 4.0,
+      "activeUsers": 4.0
+    },
+    {
+      "pagePath": "/equipo/",
+      "screenPageViews": 3.0,
+      "activeUsers": 3.0
+    },
+    {
+      "pagePath": "/metodologia/adhesion_reformas_provincial/",
+      "screenPageViews": 3.0,
+      "activeUsers": 3.0
+    },
+    {
+      "pagePath": "/metodologia/desregulacion_normativa/",
+      "screenPageViews": 3.0,
+      "activeUsers": 1.0
+    },
+    {
+      "pagePath": "/metodologia/eficacia_legislativa/",
+      "screenPageViews": 3.0,
+      "activeUsers": 1.0
+    },
+    {
+      "pagePath": "/metodologia/rigi_inversiones/",
+      "screenPageViews": 3.0,
+      "activeUsers": 2.0
+    },
+    {
+      "pagePath": "/metodologia/concesiones_infraestructura/",
+      "screenPageViews": 2.0,
+      "activeUsers": 1.0
+    },
+    {
+      "pagePath": "/metodologia/consumo_carne_vacuna/",
+      "screenPageViews": 2.0,
+      "activeUsers": 1.0
+    },
+    {
+      "pagePath": "/metodologia/consumo_supermercados/",
+      "screenPageViews": 2.0,
+      "activeUsers": 2.0
+    }
+  ],
+  "eventos": {
+    "ver_cinturon": {
+      "veces": 188,
+      "usuarios": 39
+    },
+    "muro_visto": {
+      "veces": 131,
+      "usuarios": 74
+    },
+    "muro_cerrado": {
+      "veces": 103,
+      "usuarios": 64
+    },
+    "ver_ficha": {
+      "veces": 56,
+      "usuarios": 31
+    },
+    "muro_reconocido": {
+      "veces": 51,
+      "usuarios": 29
+    },
+    "ver_dimension": {
+      "veces": 47,
+      "usuarios": 11
+    },
+    "ver_indicador": {
+      "veces": 41,
+      "usuarios": 7
+    },
+    "fijar_dimension": {
+      "veces": 35,
+      "usuarios": 9
+    },
+    "ver_lectura_cinturones": {
+      "veces": 23,
+      "usuarios": 14
+    },
+    "ver_archivo": {
+      "veces": 16,
+      "usuarios": 10
+    },
+    "muro_enviado": {
+      "veces": 7,
+      "usuarios": 7
+    },
+    "descargar_csv": {
+      "veces": 3,
+      "usuarios": 1
+    }
+  },
+  "busqueda": {
+    "https://monitor.cigob.org/": {
+      "totales": {
+        "clics": 2,
+        "impresiones": 111,
+        "ctr": 0.018,
+        "posicion": 10.5
+      },
+      "consultas": [
+        {
+          "query": "bcra reservas netas",
+          "clics": 1,
+          "impresiones": 1,
+          "ctr": 1,
+          "posicion": 5
+        },
+        {
+          "query": "bcra tipo de cambio real multilateral",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 9
+        },
+        {
+          "query": "cigob",
+          "clics": 0,
+          "impresiones": 8,
+          "ctr": 0,
+          "posicion": 1.9
+        },
+        {
+          "query": "como se votan los senadores",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 10
+        },
+        {
+          "query": "consumo carne vacuna argentina",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 9
+        },
+        {
+          "query": "cuales son las reservas netas del banco central",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 7
+        },
+        {
+          "query": "cuantas son las reservas netas del bcra",
+          "clics": 0,
+          "impresiones": 2,
+          "ctr": 0,
+          "posicion": 8
+        },
+        {
+          "query": "goerb",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 5
+        },
+        {
+          "query": "indice de incidencia srt",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 46
+        },
+        {
+          "query": "provincias adheridas al rigi",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 10
+        },
+        {
+          "query": "reservas internacionales bcra",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 48
+        },
+        {
+          "query": "reservas netas",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 6
+        },
+        {
+          "query": "reservas netas bcra",
+          "clics": 0,
+          "impresiones": 3,
+          "ctr": 0,
+          "posicion": 7.7
+        },
+        {
+          "query": "reservas netas bcra historico",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 24
+        },
+        {
+          "query": "reservas netas bcra hoy",
+          "clics": 0,
+          "impresiones": 2,
+          "ctr": 0,
+          "posicion": 13.5
+        },
+        {
+          "query": "siniestralidad",
+          "clics": 0,
+          "impresiones": 2,
+          "ctr": 0,
+          "posicion": 47.5
+        },
+        {
+          "query": "siniestralidad significado",
+          "clics": 0,
+          "impresiones": 2,
+          "ctr": 0,
+          "posicion": 23
+        },
+        {
+          "query": "snic argentina",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 9
+        },
+        {
+          "query": "tcrm bcra",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 8
+        },
+        {
+          "query": "tipo de cambio multilateral bcra",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 11
+        }
+      ],
+      "paginas": [
+        {
+          "page": "https://monitor.cigob.org/",
+          "clics": 1,
+          "impresiones": 10,
+          "ctr": 0.1,
+          "posicion": 2.7
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/reservas_bcra/",
+          "clics": 1,
+          "impresiones": 28,
+          "ctr": 0.0357,
+          "posicion": 11.3
+        },
+        {
+          "page": "https://monitor.cigob.org/equipo/",
+          "clics": 0,
+          "impresiones": 2,
+          "ctr": 0,
+          "posicion": 1
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/",
+          "clics": 0,
+          "impresiones": 5,
+          "ctr": 0,
+          "posicion": 3
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/actividad_tributaria/",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 7
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/adhesion_reformas_provincial/",
+          "clics": 0,
+          "impresiones": 2,
+          "ctr": 0,
+          "posicion": 5.5
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/alineamiento_senadores_prov/",
+          "clics": 0,
+          "impresiones": 4,
+          "ctr": 0,
+          "posicion": 5.8
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/alquiler_udesa_real/",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 4
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/brecha_obra_publica/",
+          "clics": 0,
+          "impresiones": 2,
+          "ctr": 0,
+          "posicion": 3.5
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/cohesion_bloque/",
+          "clics": 0,
+          "impresiones": 2,
+          "ctr": 0,
+          "posicion": 6
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/conflictividad_nacional/",
+          "clics": 0,
+          "impresiones": 3,
+          "ctr": 0,
+          "posicion": 7
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/consumo_carne_vacuna/",
+          "clics": 0,
+          "impresiones": 3,
+          "ctr": 0,
+          "posicion": 6
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/consumo_supermercados/",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 39
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/costo_financiamiento_tesoro/",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 1
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/despacho_cemento/",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 51
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/emae_difusion/",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 10
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/fal_modernizacion_laboral/",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 36
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/informalidad/",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 10
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/inseguridad/",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 9
+        },
+        {
+          "page": "https://monitor.cigob.org/metodologia/ipi_manufacturero/",
+          "clics": 0,
+          "impresiones": 6,
+          "ctr": 0,
+          "posicion": 9.2
+        }
+      ]
+    },
+    "https://informe.cigob.org/": {
+      "totales": {
+        "clics": 4,
+        "impresiones": 153,
+        "ctr": 0.0261,
+        "posicion": 8.0
+      },
+      "consultas": [
+        {
+          "query": "actualmente que hace",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 4
+        },
+        {
+          "query": "cigob",
+          "clics": 0,
+          "impresiones": 16,
+          "ctr": 0,
+          "posicion": 1.2
+        },
+        {
+          "query": "fundacion cigob",
+          "clics": 0,
+          "impresiones": 21,
+          "ctr": 0,
+          "posicion": 1
+        },
+        {
+          "query": "fundación cigob",
+          "clics": 0,
+          "impresiones": 3,
+          "ctr": 0,
+          "posicion": 1
+        },
+        {
+          "query": "goerb",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 9
+        },
+        {
+          "query": "itcis",
+          "clics": 0,
+          "impresiones": 2,
+          "ctr": 0,
+          "posicion": 4
+        },
+        {
+          "query": "que es siniestralidad",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 98
+        },
+        {
+          "query": "siniestralidad",
+          "clics": 0,
+          "impresiones": 2,
+          "ctr": 0,
+          "posicion": 70
+        },
+        {
+          "query": "siniestralidad laboral",
+          "clics": 0,
+          "impresiones": 3,
+          "ctr": 0,
+          "posicion": 63
+        }
+      ],
+      "paginas": [
+        {
+          "page": "https://informe.cigob.org/",
+          "clics": 2,
+          "impresiones": 57,
+          "ctr": 0.0351,
+          "posicion": 1.7
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/",
+          "clics": 1,
+          "impresiones": 60,
+          "ctr": 0.0167,
+          "posicion": 2.5
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/consumo_carne_vacuna/",
+          "clics": 1,
+          "impresiones": 13,
+          "ctr": 0.0769,
+          "posicion": 5.2
+        },
+        {
+          "page": "https://informe.cigob.org/gestion/",
+          "clics": 0,
+          "impresiones": 17,
+          "ctr": 0,
+          "posicion": 3.1
+        },
+        {
+          "page": "https://informe.cigob.org/macro/",
+          "clics": 0,
+          "impresiones": 7,
+          "ctr": 0,
+          "posicion": 4.7
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/alquiler_real/",
+          "clics": 0,
+          "impresiones": 4,
+          "ctr": 0,
+          "posicion": 9
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/alquiler_udesa_real/",
+          "clics": 0,
+          "impresiones": 4,
+          "ctr": 0,
+          "posicion": 5.8
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/apoyo_campo/",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 5
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/apoyo_comercio/",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 20
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/apoyo_construccion/",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 10
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/costo_financiamiento_tesoro/",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 2
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/gasto_funcionamiento/",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 1
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/ipc_total/",
+          "clics": 0,
+          "impresiones": 5,
+          "ctr": 0,
+          "posicion": 5.8
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/itvc/",
+          "clics": 0,
+          "impresiones": 3,
+          "ctr": 0,
+          "posicion": 7
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/juicios_trabajo_capital/",
+          "clics": 0,
+          "impresiones": 3,
+          "ctr": 0,
+          "posicion": 24.3
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/ocupacion_eph/",
+          "clics": 0,
+          "impresiones": 6,
+          "ctr": 0,
+          "posicion": 18.7
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/peso_tarifas/",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 10
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/recaudacion/",
+          "clics": 0,
+          "impresiones": 1,
+          "ctr": 0,
+          "posicion": 9
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/rechazos_decretos/",
+          "clics": 0,
+          "impresiones": 2,
+          "ctr": 0,
+          "posicion": 6.5
+        },
+        {
+          "page": "https://informe.cigob.org/metodologia/siniestralidad_laboral/",
+          "clics": 0,
+          "impresiones": 11,
+          "ctr": 0,
+          "posicion": 41.9
+        }
+      ]
+    }
+  },
+  "cambios": [
+    "ADR-0438 — El muro deja pasar a los agentes de IA que se identifican",
+    "ADR-0439 — monitor.cigob.org es la única dirección del Monitor",
+    "ADR-0441 — Se saca el muro de acceso",
+    "ADR-0442 — Títulos y descripciones para buscadores"
+  ]
+}
