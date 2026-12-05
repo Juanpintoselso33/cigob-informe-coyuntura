@@ -8,7 +8,7 @@
  "hogares": false,
  "nota": "Cuadro 3 del Excel: serie desestacionalizada, volumen físico (Laspeyres), base 2004=100. Mide la actividad de los servicios, no sólo el consumo de los hogares. Se publica con ~70 días de rezago; el INDEC revisa meses viejos. Página: https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-52",
  "carga": "automatica",
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "serie": {
   "2012-01": 266.721617990186,
   "2012-02": 265.078513443187,

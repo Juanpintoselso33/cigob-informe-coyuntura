@@ -1,13 +1,13 @@
 {
  "_meta": {
-  "comunicados_vistos": 942,
+  "comunicados_vistos": 943,
   "descripcion": "Comunicados nuevos de las cámaras del perímetro (CAMARCO) pendientes de codificar (ADR-0391). Detección automática; la postura y el destinatario los asigna una persona con las reglas de apoyo_empresario_reglas.json. Los pendientes cortan la serie de apoyo_construccion en el mes anterior al más viejo, e `inventario_verificado` es la última corrida en la que respondieron todas las cámaras del perímetro. Sacar de 'pendientes' lo ya codificado.",
   "fuentes": {
    "CAMARCO": "https://www.camarco.org.ar/wp-json/wp/v2/posts"
   },
-  "inventario_verificado": "2026-12-04",
-  "nuevos_en_la_corrida": 1,
-  "ultima_corrida": "2026-12-04"
+  "inventario_verificado": "2026-12-05",
+  "nuevos_en_la_corrida": 3,
+  "ultima_corrida": "2026-12-05"
  },
  "pendientes": {
   "CAMARCO|50080": {
@@ -20,6 +20,39 @@
    "texto": "CAMARCO, a través de su Delegación Corrientes, y el Consejo Profesional de Ingeniería, Arquitectura y Agrimensura de la provincia firmaron un Convenio Marco de Colaboración para impulsar iniciativas conjuntas, promover la capacitación continua y fortalecer la cooperación institucional. El miércoles 2 de diciembre, la Delegación Corrientes de la Cámara Argentina de la Construcción (CAMARCO) y el Consejo Profesional de Ingeniería, Arquitectura y Agrimensura de la Provincia de Corrientes (CPIAyA) formalizaron un acuerdo de colaboración orientado a generar nuevas oportunidades de desarrollo para los profesionales vinculados con el sector.\n La firma del convenio contó con la participación del Presidente de la Delegación, Arq. Gustavo A. Rosselló; el Presidente del CPIAyA, Ing. Walter Esteban Vasquez; y el Secretario de dicha institución, Agrim. Julio Adriano Zalazar.\n El acuerdo establece un marco de trabajo conjunto que permitirá impulsar proyectos de interés común, promover actividades de capacitación y favorecer el intercambio de conocimientos y experiencias entre ambas entidades. La formación profesional como eje de cooperación \n Los cambios tecnológicos, las nuevas metodologías de trabajo y las crecientes exigencias técnicas y ambientales de la industria plantean la necesidad de generar oportunidades de actualización a lo largo de toda la trayectoria profesional.\n En este sentido, la articulación entre cámaras empresariales y consejos profesionales permite acercar las necesidades de las empresas a las de quienes se desempeñan en las distintas disciplinas vinculadas con la construcción.\n El convenio busca favorecer este intercambio y generar espacios de aprendizaje que contribuyan al desarrollo de capacidades técnicas y de gestión, contemplando las particularidades y los desafíos de la actividad en la provincia.\n La colaboración entre la Delegación Corrientes de CAMARCO y el CPIAyA representa una oportunidad para identificar necesidades comunes, promover iniciativas de innovación y desarrollar propuestas que acompañen la evolución de la construcción, la ingeniería, la arquitectura y la agrimensura en Corrientes.\n Con la firma de este convenio, ambas instituciones reafirman su compromiso con el desarrollo profesional, la cooperación institucional y el crecimiento sostenible del sector, reconociendo el valor del trabajo conjunto para contribuir a una infraestructura que responda a las necesidades de la comunidad.",
    "titulo": "Nuevas oportunidades de desarrollo profesional para el sector de la construcción en Corrientes",
    "url": "https://www.camarco.org.ar/2026/12/03/nuevas-oportunidades-de-desarrollo-profesional-para-el-sector-de-la-construccion-en-corrientes/"
+  },
+  "CAMARCO|50094": {
+   "camara": "CAMARCO",
+   "destinatario": null,
+   "fecha": "2026-12-04",
+   "id": "50094",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "postura": null,
+   "texto": "Se llevó a cabo un encuentro de CAMARCO Joven en la sala de reuniones de la sede de la Cámara Argentina de la Construcción (CAMARCO) Delegación Santa Fe. La reunión contó con la presencia del Presidente de la Delegación, Renato Franzoni; el Prosecretario, Cristian Martínez; y los representantes de CAMARCO Joven, Joaquín Allaio y Laureano Bertone.\n En la apertura del encuentro, el Presidente Renato Franzoni brindó unas palabras iniciales en las que agradeció la presencia y el compromiso de los asistentes, al tiempo que invitó formalmente a los jóvenes a sumarse de manera activa a las diferentes comisiones de trabajo de la institución.\n Posteriormente, se abordaron los ejes centrales para el fortalecimiento y la planificación estratégica del espacio. En primera instancia, se mantuvo una comunicación vía Zoom y una charla con Juan Gallará, Presidente de CAMARCO Joven a nivel nacional. Durante su exposición, detalló el funcionamiento institucional de la entidad, explicando qué hace el espacio y de qué manera acompaña a nivel nacional a la Cámara en las diferentes etapas del Ciclo CAMARCO, brindando así un marco federal para el trabajo local.\n A continuación, los presentes trabajaron en la proyección de la agenda de CAMARCO Joven Santa Fe para el año 2027, estructurada sobre dos líneas principales de acción: formación y actividades. En este punto, se pusieron en común diversas propuestas elaboradas por los integrantes con el objetivo de acordar prioridades de gestión, procurando que las iniciativas locales se desarrollen en estrecha coordinación con las agendas de CAMARCO Joven Nacional y de la Delegación Santa Fe.\n Finalmente, se debatió sobre la organización interna y el esquema de representación de la comisión. Se analizó una propuesta destinada a definir quién asumirá la representación de CAMARCO Joven Santa Fe durante el ciclo 2027-2028 y se evaluó la integración de sus miembros en las distintas áreas técnicas de la Delegación, considerando su participación en Desarrolladores y Obras Privadas, Obra Pública, Tributaria y Legales, Laborales e Higiene y Seguridad, así como en la comisión de Cadena de Valor, espacio que se buscará impulsar específicamente desde CAMARCO Joven.",
+   "titulo": "Reunión de CAMARCO JOVEN en la Delegación Santa Fe",
+   "url": "https://www.camarco.org.ar/2026/12/04/reunion-de-camarco-joven-en-la-delegacion-santa-fe/"
+  },
+  "CAMARCO|50101": {
+   "camara": "CAMARCO",
+   "destinatario": null,
+   "fecha": "2026-12-04",
+   "id": "50101",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "postura": null,
+   "texto": "El espacio de innovación de la Cámara Argentina de la Construcción, TIIC (Transformar e Innovar la Industria de la Construcción), realizó su encuentro de cierre de año en la Sede Central de la institución.\n La jornada reunió la presentación de nuevas soluciones para el sector con una instancia de formación e intercambio, en línea con el trabajo de TIIC para vincular al ecosistema emprendedor con los desafíos de la industria.\n Luego de la bienvenida y la presentación institucional del espacio, se dieron a conocer los proyectos seleccionados de la Convocatoria TIIC 2026 .\n Uno de ellos es Stabileo , un software web de cálculo estructural que cuenta con un motor propio de elementos finitos, módulos de verificación según CIRSOC e inteligencia artificial para asistir al calculista.\n El otro proyecto seleccionado es Prescon IA , un ERP orientado a la industria de la construcción que integra inteligencia artificial, presupuestos, BIM 3D, licitaciones y gestión de obra en una misma plataforma. Herramientas para fortalecer los proyectos y su vinculación con la industria \n La agenda también incluyó una charla de Ramiro Fernández sobre cómo presentar y comunicar proyectos emprendedores, una dimensión relevante para acercar las propuestas de innovación a potenciales clientes, aliados e instituciones.\n El encuentro continuó con preguntas e intercambio entre los participantes y finalizó con un espacio de networking.\n Con esta actividad, TIIC cerró su agenda anual y reafirmó su compromiso con el desarrollo de un ecosistema que conecte conocimiento, tecnología y necesidades concretas del sector. Desde CAMARCO, estas iniciativas contribuyen a generar vínculos y capacidades para acompañar la transformación de la industria.",
+   "titulo": "TIIC realizó su cierre anual y presentó a los seleccionados de la Convocatoria 2026",
+   "url": "https://www.camarco.org.ar/2026/12/04/tiic-realizo-su-cierre-anual-y-presento-a-los-seleccionados-de-la-convocatoria-2026/"
+  },
+  "CAMARCO|50119": {
+   "camara": "CAMARCO",
+   "destinatario": null,
+   "fecha": "2026-12-04",
+   "id": "50119",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "postura": null,
+   "texto": "El encuentro reunió en Paraná, Entre Ríos a mujeres de la provincia, junto a representantes del Estado, la Justicia, universidades y organizaciones de la sociedad civil. En ese marco, se presentó el programa Cosas de Mujeres, destinado a promover la autonomía económica.\n A través del Ministerio de Desarrollo Humano, el gobierno provincial realizó el III Foro Provincial Mujer Activa con Voz , un espacio de encuentro, reflexión e intercambio que reunió a más de 400 asistentes de la provincia. El foro busca promover derechos, fortalecer las políticas públicas y construir respuestas colectivas frente a las violencias por motivos de género. El evento se llevó adelante también en adhesión a la campaña internacional: 16 Días de Activismo contra la Violencia de Género, promovida por ONU Mujeres y el Fondo de Población de las Naciones Unidas (Unfpa).\n La actividad fue encabezada por la Vicegobernadora Alicia Aluani; la Ministra de Desarrollo Humano, Verónica Berisso; la Secretaria de Políticas del Cuidado, Ayelén Acosta; la Directora de Mujeres, Joaquina Brondi; y la Presidenta del Instituto Autárquico Provincial del Seguro de Entre Ríos, Myriam Clerici.\n Participaron de la jornada representantes de distintos ámbitos institucionales y de la sociedad civil, entre ellos Nancy Hornus, Presidenta de CAMARCO Equidad. También participaron la Directora Ejecutiva de la Fundación Flor, Giselle Petraglia; el Presidente del Ente Región Centro e Integración Regional en representación de la provincia, Atilio Benedetti; funcionarios provinciales, representantes de gobiernos locales, integrantes del Poder Judicial, universidades y organizaciones sociales.\n La Vicegobernadora Alicia Aluani manifestó: “Es importante que desde el Estado generemos espacios donde las mujeres puedan encontrarse, compartir experiencias y acceder a herramientas para desarrollar sus proyectos (…) por eso tenemos que acompañar, acercar formación y construir alternativas que permitan que esas iniciativas puedan crecer en cada localidad de Entre Ríos. Cuando una mujer logra generar sus propios ingresos y desarrollar sus proyectos, también gana autonomía y libertad para tomar decisiones sobre su vida”.\n En ese sentido, puso en valor la puesta en marcha del programa Cosas de Mujeres , impulsado por la Fundación Flor junto al Ministerio de Desarrollo Humano, con la participación de Fundación Iapser. Se trata de una propuesta donde 100 mujeres entrerrianas accederán de forma gratuita durante 2027 a una capacitación donde se formarán en educación financiera, desarrollo de negocios, comunicación y herramientas digitales con el objetivo de fortalecer sus emprendimientos, animarse a nuevos proyectos y construir redes de acompañamiento con otras mujeres.\n Programa Cosas de Mujeres \n Con más de 20 ediciones realizadas y 400 mujeres egresadas en distintos países, el programa propone un recorrido formativo que incluye autoconocimiento y liderazgo, finanzas personales, modelo de negocios, formalización de emprendimientos y comunicación estratégica. La capacitación se complementará con instancias de mentoría grupal y actividades de intercambio, a partir de la experiencia de Fundación Flor en el acompañamiento a mujeres emprendedoras.",
+   "titulo": "CAMARCO Equidad en el III Foro Mujer Activa con Voz",
+   "url": "https://www.camarco.org.ar/2026/12/04/camarco-equidad-en-el-iii-foro-mujer-activa-con-voz/"
   }
  },
  "revisadas": {
@@ -2971,6 +3004,18 @@
   "CAMARCO|50080": {
    "fecha": "2026-12-03",
    "titulo": "Nuevas oportunidades de desarrollo profesional para el sector de la construcción en Corrientes"
+  },
+  "CAMARCO|50094": {
+   "fecha": "2026-12-04",
+   "titulo": "Reunión de CAMARCO JOVEN en la Delegación Santa Fe"
+  },
+  "CAMARCO|50101": {
+   "fecha": "2026-12-04",
+   "titulo": "TIIC realizó su cierre anual y presentó a los seleccionados de la Convocatoria 2026"
+  },
+  "CAMARCO|50119": {
+   "fecha": "2026-12-04",
+   "titulo": "CAMARCO Equidad en el III Foro Mujer Activa con Voz"
   }
  }
 }

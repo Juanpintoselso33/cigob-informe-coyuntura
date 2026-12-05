@@ -8,7 +8,7 @@
  "hogares": false,
  "nota": "Ventas de vino en el mercado interno según el formulario MV-01/C; datos provisorios que el INV corrige en el anuario. Cada informe trae sólo los últimos 24 meses: los anteriores se conservan de lo guardado. No distingue hogares de gastronomía.",
  "carga": "automatica",
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "serie": {
   "2025-01": 552420.0,
   "2025-02": 534478.0,

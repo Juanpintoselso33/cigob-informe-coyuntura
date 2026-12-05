@@ -1,16 +1,39 @@
 {
  "_meta": {
-  "comunicados_vistos": 47,
+  "comunicados_vistos": 49,
   "descripcion": "Comunicados nuevos de UIA y AEA pendientes de codificar (ADR-0149). Detección automática; la postura y el destinatario los asigna una persona con las reglas de apoyo_empresario_reglas.json. Los pendientes cortan la serie del indicador en el mes anterior al más viejo, y `inventario_verificado` es la última corrida en la que respondieron las dos cámaras (ADR-0310). Sacar de 'pendientes' lo ya codificado.",
   "fuentes": {
    "AEA": "https://www.aeanet.net/prensa.html",
    "UIA": "https://www.uia.org.ar/uia/novedades"
   },
-  "inventario_verificado": "2026-12-04",
-  "nuevos_en_la_corrida": 0,
-  "ultima_corrida": "2026-12-04"
+  "inventario_verificado": "2026-12-05",
+  "nuevos_en_la_corrida": 2,
+  "ultima_corrida": "2026-12-05"
  },
- "pendientes": {},
+ "pendientes": {
+  "UIA|3-summit-industria-en-cadena-la-uia-y-accenture-im": {
+   "camara": "UIA",
+   "destinatario": null,
+   "fecha": "2026-12-04",
+   "id": "3-summit-industria-en-cadena-la-uia-y-accenture-im",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "postura": null,
+   "texto": "La Unión Industrial Argentina (UIA) y Accenture llevaron a cabo “IndustrIA en Cadena: Inteligencia artificial para transformar las cadenas de suministro”. La jornada convocó a especialistas, académicos, líderes empresariales y referentes del sector productivo en la sede de Accenture en Parque Patricios. A lo largo de la mañana, se abordaron el impulso de la IA al desarrollo de las cadenas de valor, la autonomía industrial, la ciberseguridad y la implementación práctica en empresas.     26 de diciembre de 2026 . En la apertura institucional del encuentro, la presidenta de Accenture Argentina, Sofía Vago, y el presidente del departamento de Educación, Tecnología e Innovación Productiva de la UIA, Silvio Zurzolo, abordaron los desafíos de la industria ante la nueva transformación transversal que propone la IA. Al respecto, Vago señaló que \"la inteligencia artificial redefine cómo producen, se conectan y compiten las industrias, y ese cambio se construye en conjunto\". \"Por eso, con la UIA trabajamos para que la tecnología llegue a empresas de todos los tamaños y se traduzca en más productividad y más competitividad para toda la cadena de valor\", agregó. Por su parte, Zurzolo se refirió al “rol central que tienen instituciones como la UIA en liderar el diseño, gestión y ejecución de iniciativas que permitan poner en valor la innovación tecnológica integrándola al proceso productivo”. En ese sentido, agregó que “para Argentina es clave que la IA forme parte de los activos de las pymes y las grandes empresas. Nuestra misión es que la IA sea una herramienta para superar las brechas de productividad”.  A continuación, en el marco del panel “De la revolución de la IA a la revolución de las cadenas de valor”, expusieron el líder de Supply Chain LATAM de Accenture, Flavio Barreiros; el director ejecutivo de Accenture Argentina, Diego Yanni; y Silvio Zurzolo. Los tres expositores coincidieron en el impacto positivo y estratégico que tiene la adopción de la IA en la competitividad de los ecosistemas productivos. Principalmente, destacaron la necesidad de customizar la implementación de IA de acuerdo con las particularidades sectoriales y la escala de las empresas.  La jornada continuó con “Ciudad de agentes: de la automatización a la autonomía industrial”, a cargo del líder de Innovación de Accenture Argentina, Juan Pablo Chemes. Centrado en el pasaje hacia sistemas autónomos que potencien el desarrollo industrial, Chemes afirmó: “Estamos pasando de automatizar tareas a contar con agentes de IA que perciben, deciden y actúan de manera coordinada. Para la industria, esto significa operaciones más ágiles, resilientes y capaces de adaptarse en tiempo real, siempre con las personas en el centro de las decisiones”.  El tercer bloque del  summit,  “Ciberseguridad: el desafío de una industria inteligente y segura”, contó con la disertación del líder en Ciberseguridad de Accenture Argentina, Federico Tandeter. A lo largo de su presentación, Tandeter profundizó en los requerimientos y resguardos indispensables para los entornos productivos digitales: \"A medida que las industrias se vuelven más inteligentes y conectadas, la ciberseguridad deja de ser una función de soporte y pasa a ser un habilitador del negocio. Incorporarla desde el diseño, en entornos tanto de tecnología de la información como operativos, es lo que permite innovar con confianza, proteger la continuidad de la producción y escalar la IA de manera segura\".  “Casos empresariales: la IA contada por quienes la implementan” fue el segmento con el que se cerró la jornada. Orientado al análisis de aplicaciones concretas y testimonios operativos de representantes del sector productivo, el panel convocó a Javier Daniel Viqueira, representantes Adox, Alejandro Rinaldi, Director en Andreani grupo Logístico, y Mauricio Caggioli, Gerente Ejecutivo de IT y OT en Acindar. Cada uno de ellos presentó ante la audiencia casos concretos sobre el impacto positivo de la IA en el desarrollo de la actividad cotidiana de sus empresas.  La moderación general de la jornada estuvo a cargo del  managing director  y líder de Industry X Argentina en Accenture, Sebastián Feldberg, y de la directora de Innovación y Servicios de la UIA, Laura Segura. Con sede en el edificio de Accenture ubicado en 24 de Noviembre 2120 (CABA), el encuentro consolidó el trabajo colaborativo y la alianza estratégica entre ambas entidades para que la transformación digital sea un activo industrial.  Durante la realización del evento se dispuso un espacio de  networking  y experiencias interactivas diseñado para el intercambio directo y la demostración tecnológica entre los asistentes.   Links de interés   Sobre Accenture:  Argentina | Let There Be Change | Accenture   Web Ruta X:  https://rutax.uia.org.ar/   Web de Ruta Verde:  https://rutaverde.uia.org.ar/",
+   "titulo": "3° Summit “IndustrIA en Cadena”: la UIA y Accenture impulsan la inteligencia artificial para transformar las cadenas de suministro",
+   "url": "https://www.uia.org.ar/uia/novedades/3-summit-industria-en-cadena-la-uia-y-accenture-im"
+  },
+  "UIA|la-uia-participo-del-foro-de-comercio-e-innovaci-2": {
+   "camara": "UIA",
+   "destinatario": null,
+   "fecha": "2026-12-04",
+   "id": "la-uia-participo-del-foro-de-comercio-e-innovaci-2",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "postura": null,
+   "texto": "El encuentro reunió a funcionarios de gobierno, directivos de empresas y representantes de organismos multilaterales en paneles sobre inteligencia artificial, cadenas de suministro, minería y financiamiento productivo. A través de Ruta X, la UIA presentó sus servicios de asistencia técnica para empresas.   Durante ambas jornadas, un stand institucional presentó demostraciones vinculadas a la tecnología de gemelos digitales. Esta implementación permite el monitoreo en tiempo real de la producción, simulación de escenarios y optimización del funcionamiento general. Entre los beneficios clave que reporta, se encuentra el mantenimiento predictivo. Además, en el espacio de Ruta X se presentaron los servicios para la transformación digital y sustentable que la institución pone en valor con las asistencias técnicas. Cada uno de los servicios permite trazar hojas de ruta claras, definir objetivos estratégicos y conectar a cada empresa con soluciones a medida, en función de sus necesidades y capacidades reales.  A finales de noviembre, la UIA y Accenture llevaron a cabo “IndustrIA en Cadena: Inteligencia artificial para transformar las cadenas de suministro”. Una jornada que convocó a especialistas, académicos, líderes empresariales y referentes del sector productivo en la sede de Accenture en Parque Patricios. En ese contexto, la UIA prologó su participación en el “Foro de Comercio e Innovación Korea-LAC 2026” abordando el papel protagónico de la IA en el desarrollo de las cadenas de valor, la autonomía industrial, la ciberseguridad y la implementación práctica en empresas.   Argentina y Corea: una alianza estratégica para la innovación   El Sheraton Buenos Aires Hotel \\u0026amp; Convention Center fue la sede de la décima edición del Foro de Comercio e Innovación Korea-LAC durante los días 3 y 4 de diciembre de 2026. La agenda concentró exposiciones de autoridades de Argentina y Corea, paneles de sobre innovación aplicada, presentaciones corporativas y firmas de acuerdos de cooperación.  Uno de los pasajes más importante de la jornada fue la primera sesión plenaria, en la que se abordó la aplicación de la inteligencia artificial en el comercio, la innovación y la productividad. En “La frontera de la IA: impulsando el comercio, la innovación y el crecimiento entre Corea y LAC”.  Intervinieron como expositores el Vicepresidente Sénior de Innovación Digital y Alianzas de Globant, Agustín Huerta; el Director Ejecutivo de Uruguay Innova, Bruno Gili; el Socio Director y cofundador de Kaszek, Hernan Kazah; el Exministro de Coordinación de Políticas Gubernamentales del Gobierno de Corea, Kisun Bang; y el Gerente Global de Producto de Hanwha Vision, Ronald Zúniga. La moderación estuvo a cargo del gerente del Sector de Productividad, Comercio e Innovación del Banco Interamericano de Desarrollo (BID), Fabrizio Opertti.  Durante la sesión plenaria, los participantes coincidieron en que la inteligencia artificial redefine y seguirá redefiniendo la competencia económica, el crecimiento empresarial y el comercio internacional. En este sentido, expresaron la necesidad de articular las capacidades técnicas de ambas regiones para acelerar la innovación y abrir mercados. Un objetivo que pondrá en valor el aumento de los niveles de productividad y la vinculación virtuosa de las empresas con las cadenas de valor. Asimismo, la sesión estableció que la expansión de firmas emergentes requiere financiamiento y formación de talento. Por último, los disertantes señalaron a las alianzas público-privadas como la herramienta para afianzar el intercambio comercial bilateral.  A lo largo de ambas jornadas, la agenda del Foro de Comercio e Innovación Korea-LAC 2026 abordó temas como: el balance de dos décadas de cooperación bilateral, demanda y adopción de tecnología en la industria, oportunidades de negocio y financiamiento, minerales críticos y cadenas de valor industrial, muestras técnicas de soluciones tecnológicas, entre otros.",
+   "titulo": "La UIA participó del Foro de Comercio e Innovación Korea-LAC 2026 en Buenos Aires",
+   "url": "https://www.uia.org.ar/uia/novedades/la-uia-participo-del-foro-de-comercio-e-innovaci-2"
+  }
+ },
  "revisadas": {
   "AEA|2020-03-21-union-y-responsabilidad-ante-el-desafio-": {
    "origen": "codificacion ADR-0148"
@@ -153,6 +176,10 @@
   "AEA|2026-10-27-la-libertad-de-prensa-y-el-respeto-insti": {
    "fecha": "2026-10-27",
    "titulo": "La libertad de prensa y el respeto institucional Pilares fundamentales de la República"
+  },
+  "UIA|3-summit-industria-en-cadena-la-uia-y-accenture-im": {
+   "fecha": "2026-12-04",
+   "titulo": "3° Summit “IndustrIA en Cadena”: la UIA y Accenture impulsan la inteligencia artificial para transformar las cadenas de suministro"
   },
   "UIA|4073": {
    "origen": "codificacion ADR-0148"
@@ -443,6 +470,10 @@
   "UIA|la-uia-participo-de-la-segunda-cumbre-federal-de-l": {
    "fecha": "2026-10-16",
    "titulo": "La UIA participó de la Segunda Cumbre Federal de Logística para impulsar la competitividad y el desarrollo productivo"
+  },
+  "UIA|la-uia-participo-del-foro-de-comercio-e-innovaci-2": {
+   "fecha": "2026-12-04",
+   "titulo": "La UIA participó del Foro de Comercio e Innovación Korea-LAC 2026 en Buenos Aires"
   },
   "UIA|la-uia-participo-del-primer-plenario-del-consejo-d": {
    "fecha": "2026-10-21",

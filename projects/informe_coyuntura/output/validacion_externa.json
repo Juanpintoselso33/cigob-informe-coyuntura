@@ -1,7 +1,7 @@
 {
   "_meta": {
     "adr": "0019 Decisión 6",
-    "generated_at": "2026-12-04T03:51:21.813432+00:00",
+    "generated_at": "2026-12-05T03:55:17.824240+00:00",
     "nota": "Ancla externa: ICC UTDT (ADR-0314). También panel y factor común"
   },
   "serie_itvc": {
@@ -408,7 +408,7 @@
       "actividad_tributaria": {
         "costo_financiamiento_tesoro": 0.232,
         "credito_privado": 0.781,
-        "desequilibrio_monetario": 0.163,
+        "desequilibrio_monetario": 0.162,
         "emae_difusion": 0.637,
         "emae_ia": 0.744,
         "iai": 0.748,
@@ -466,7 +466,7 @@
         "terminos_intercambio": 0.04
       },
       "desequilibrio_monetario": {
-        "actividad_tributaria": 0.163,
+        "actividad_tributaria": 0.162,
         "costo_financiamiento_tesoro": 0.241,
         "credito_privado": 0.241,
         "emae_difusion": 0.223,
@@ -475,15 +475,15 @@
         "idc": 0.22,
         "ipc_total": -0.182,
         "ipi_manufacturero": 0.287,
-        "meta_reservas_fmi": -0.099,
+        "meta_reservas_fmi": -0.098,
         "recaudacion": -0.022,
         "rem_ipc_12m": -0.291,
-        "reservas_bcra": -0.541,
-        "reservas_brutas": -0.304,
+        "reservas_bcra": -0.54,
+        "reservas_brutas": -0.303,
         "resultado_primario": -0.005,
-        "saldo_comercial_12m": -0.265,
+        "saldo_comercial_12m": -0.264,
         "tcrm": -0.39,
-        "terminos_intercambio": 0.093
+        "terminos_intercambio": 0.094
       },
       "emae_difusion": {
         "actividad_tributaria": 0.637,
@@ -609,7 +609,7 @@
         "actividad_tributaria": -0.156,
         "costo_financiamiento_tesoro": 0.439,
         "credito_privado": -0.816,
-        "desequilibrio_monetario": -0.099,
+        "desequilibrio_monetario": -0.098,
         "emae_difusion": -0.434,
         "emae_ia": -0.421,
         "iai": -0.052,
@@ -669,7 +669,7 @@
         "actividad_tributaria": -0.226,
         "costo_financiamiento_tesoro": 0.05,
         "credito_privado": -0.274,
-        "desequilibrio_monetario": -0.541,
+        "desequilibrio_monetario": -0.54,
         "emae_difusion": -0.161,
         "emae_ia": -0.31,
         "iai": -0.071,
@@ -689,7 +689,7 @@
         "actividad_tributaria": 0.228,
         "costo_financiamiento_tesoro": 0.318,
         "credito_privado": 0.359,
-        "desequilibrio_monetario": -0.304,
+        "desequilibrio_monetario": -0.303,
         "emae_difusion": 0.296,
         "emae_ia": 0.225,
         "iai": 0.346,
@@ -729,7 +729,7 @@
         "actividad_tributaria": 0.376,
         "costo_financiamiento_tesoro": 0.65,
         "credito_privado": 0.342,
-        "desequilibrio_monetario": -0.265,
+        "desequilibrio_monetario": -0.264,
         "emae_difusion": 0.058,
         "emae_ia": 0.319,
         "iai": 0.294,
@@ -769,7 +769,7 @@
         "actividad_tributaria": 0.065,
         "costo_financiamiento_tesoro": 0.037,
         "credito_privado": 0.04,
-        "desequilibrio_monetario": 0.093,
+        "desequilibrio_monetario": 0.094,
         "emae_difusion": 0.059,
         "emae_ia": 0.103,
         "iai": 0.277,
@@ -3078,7 +3078,7 @@
           "2026-07": 52.4,
           "2026-08": 57.6,
           "2026-09": 53.4,
-          "2026-10": 48.7
+          "2026-10": 48.8
         }
       },
       "cuentas_fiscales": {
