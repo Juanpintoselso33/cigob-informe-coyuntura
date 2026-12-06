@@ -8,7 +8,7 @@
  "hogares": true,
  "nota": "Total de transacciones SUBE (colectivo, tren, subte y lanchas). Transacciones, no personas. Sólo meses con todos los días y con menos de 2 % de transacciones preliminares (DATO_PRELIMINAR). Los años cerrados no se vuelven a bajar.",
  "carga": "automatica",
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-06",
  "serie": {
   "2020-01": 313.754,
   "2020-02": 306.069,

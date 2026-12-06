@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2.0",
-  "generated_at": "2026-12-05T03:55:35.332449+00:00",
+  "generated_at": "2026-12-06T03:54:39.949997+00:00",
   "period": "2026-12",
   "score_global": 3.2,
   "ponderacion": {
@@ -25,7 +25,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — índice de precios al consumidor nacional (vía datos.gob.ar, completado con la planilla del INDEC cuando la API se atrasa)",
           "fecha_dato": "2026-10-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-05T03:01:31",
+          "obtenido_en": "2026-12-06T03:01:35",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 45.8,
@@ -81,7 +81,7 @@
           "estimacion_cigob": 11478.0,
           "metodo": "sdds_estricto",
           "desactualizado": false,
-          "obtenido_en": "2026-12-05T03:01:38",
+          "obtenido_en": "2026-12-06T03:01:43",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 47.6,
@@ -128,7 +128,7 @@
           "fuente": "Banco Central de la República Argentina (BCRA) — reservas internacionales (API de estadísticas monetarias)",
           "fecha_dato": "2026-12-02",
           "desactualizado": false,
-          "obtenido_en": "2026-12-05T03:01:38",
+          "obtenido_en": "2026-12-06T03:01:43",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 61.0,
@@ -187,7 +187,7 @@
           "netas_mes": 6427.0,
           "netas_base": -2712.0,
           "desactualizado": false,
-          "obtenido_en": "2026-12-05T03:01:39",
+          "obtenido_en": "2026-12-06T03:01:44",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 93.5,
@@ -247,7 +247,7 @@
           "badlar_real_mensual": -0.28,
           "banda_idc": "amarillo",
           "desactualizado": false,
-          "obtenido_en": "2026-12-05T03:01:40",
+          "obtenido_en": "2026-12-06T03:01:46",
           "en_indice": true,
           "dimension": "financiamiento",
           "puntaje_itcm": 48.3,
@@ -294,7 +294,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — estimador mensual de actividad económica (EMAE) (Catálogo API-INDEC)",
           "fecha_dato": "2026-09-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-05T03:01:42",
+          "obtenido_en": "2026-12-06T03:01:48",
           "en_indice": true,
           "dimension": "actividad",
           "puntaje_itcm": 38.4,
@@ -406,7 +406,7 @@
             }
           ],
           "detalle_txt": "5 de 15 sectores crecen · lidera Explotación de minas y canteras (11,11%) · el que más cae es Pesca (-48,63%)",
-          "obtenido_en": "2026-12-05T03:02:03",
+          "obtenido_en": "2026-12-06T03:02:09",
           "en_indice": true,
           "dimension": "actividad",
           "puntaje_itcm": 18.3,
@@ -453,7 +453,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — índice de producción industrial (IPI) manufacturero, nivel general (planilla original vigente)",
           "fecha_dato": "2026-09-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-05T03:02:07",
+          "obtenido_en": "2026-12-06T03:02:13",
           "en_indice": true,
           "dimension": "actividad",
           "puntaje_itcm": 21.6,
@@ -503,7 +503,7 @@
           "iva_var_ia_real": -2.0,
           "cheque_var_ia_real": -8.7,
           "detalle_txt": "Compuesto 0,6×IVA-DGI + 0,4×cheque, ambos en variación interanual real: IVA-DGI -2,0%, cheque -8,7%, compuesto -4,7%. El cheque capta además bancarización, no sólo actividad; el IVA responde también a evasión y cambios de alícuota.",
-          "obtenido_en": "2026-12-05T03:02:09",
+          "obtenido_en": "2026-12-06T03:02:16",
           "en_indice": true,
           "dimension": "cuentas_fiscales",
           "puntaje_itcm": 46.3,
@@ -553,7 +553,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — Intercambio Comercial Argentino, cuadro original vigente + historia datos.gob.ar",
           "fuente_url": "https://www.indec.gob.ar/ftp/cuadros/economia/ica_cuadros_19_11_26.xls",
           "advertencia_fuente": null,
-          "obtenido_en": "2026-12-05T03:02:14",
+          "obtenido_en": "2026-12-06T03:02:21",
           "fecha_dato": "2026-10-01",
           "desactualizado": false,
           "expo_12m": 102943.0,
@@ -620,7 +620,7 @@
             "diverge": true,
             "meses_atraso": 0
           },
-          "obtenido_en": "2026-12-05T03:02:20",
+          "obtenido_en": "2026-12-06T03:02:25",
           "en_indice": true,
           "dimension": "cuentas_fiscales",
           "puntaje_itcm": 60.2,
@@ -667,7 +667,7 @@
           "fuente": "Banco Central de la República Argentina (BCRA) — Índice de Tipo de Cambio Real Multilateral",
           "fecha_dato": "2026-09-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-05T03:02:24",
+          "obtenido_en": "2026-12-06T03:02:32",
           "en_indice": true,
           "dimension": "sector_externo",
           "puntaje_itcm": 49.7,
@@ -716,7 +716,7 @@
           "desactualizado": false,
           "trimestre": "3T-2026",
           "posicion": 0.763,
-          "obtenido_en": "2026-12-05T03:02:34",
+          "obtenido_en": "2026-12-06T03:02:43",
           "en_indice": true,
           "dimension": "sector_externo",
           "puntaje_itcm": 78.6,
@@ -763,7 +763,7 @@
           "fuente": "Banco Central de la República Argentina (BCRA) — Relevamiento de Expectativas de Mercado (REM), expectativas de inflación (API monetarias)",
           "fecha_dato": "2026-11-30",
           "desactualizado": false,
-          "obtenido_en": "2026-12-05T03:02:44",
+          "obtenido_en": "2026-12-06T03:02:52",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 55.6,
@@ -818,7 +818,7 @@
           "posicion_a": 0.1053,
           "posicion_b": 0.6381,
           "celda": "liquidez_y_presion",
-          "obtenido_en": "2026-12-05T03:02:54",
+          "obtenido_en": "2026-12-06T03:03:09",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_banda": 25.7,
@@ -870,7 +870,7 @@
           },
           "pesos_nota": "ISAC 65% · BK importados 35% (patentamientos comerciales: acumulando histórico DNRPA)",
           "detalle_txt": "-0.3 % interanual = construcción +5.1% · bienes de capital importados -10.4% (mes común: 2026-09) — BK 2026-10 (provisorio, no puntúa): +2.9%",
-          "obtenido_en": "2026-12-05T03:03:02",
+          "obtenido_en": "2026-12-06T03:03:15",
           "en_indice": true,
           "dimension": "actividad",
           "puntaje_itcm": 59.6,
@@ -924,7 +924,7 @@
           "me_en_pesos_ia_real": 15.3,
           "total_ia_real": 2.4,
           "detalle_txt": "nominal 31,6% interanual deflactado por el índice de precios al consumidor, sólo crédito EN PESOS — crédito realizado, no capacidad prestable (mes común: 2026-10) · aparte, la cartera en moneda extranjera 15,3% real medida en pesos y 44,1% en dólares; los dos universos juntos, 2,4% real — al 2026-12-01 (provisorio, no puntúa): -1,5% real con deflactor de 2026-10",
-          "obtenido_en": "2026-12-05T03:03:12",
+          "obtenido_en": "2026-12-06T03:03:25",
           "en_indice": true,
           "dimension": "financiamiento",
           "puntaje_itcm": 53.5,
@@ -995,7 +995,7 @@
           ],
           "detalle_txt": "2026-10: TIREA de corte 27.7% en 2 colocación/es a tasa fija en pesos contra inflación esperada 21.8% → +4.9% real",
           "desactualizado": false,
-          "obtenido_en": "2026-12-05T03:03:13",
+          "obtenido_en": "2026-12-06T03:03:25",
           "en_indice": true,
           "dimension": "financiamiento",
           "puntaje_itcm": 92.2,
@@ -1058,7 +1058,7 @@
           "fecha_dato": "2026-10-01",
           "detalle_txt": "2026-10: superávit primario de 6.5% de la recaudación acumulada de doce meses",
           "desactualizado": false,
-          "obtenido_en": "2026-12-05T03:03:15",
+          "obtenido_en": "2026-12-06T03:03:27",
           "en_indice": true,
           "dimension": "cuentas_fiscales",
           "puntaje_itcm": 66.5,
@@ -2509,7 +2509,7 @@
           "sub_detalle": "Eso responde qué tan tensa está la macroeconomía hoy, pero no cuánto se movió desde lo que se recibió. Reconstruido con el mismo método, el índice del mes del traspaso funciona como referencia permanente."
         },
         "vintages": {
-          "dias_promedio": 73,
+          "dias_promedio": 74,
           "meses_promedio": 2.4,
           "fecha_mas_vieja": "1 de julio de 2026",
           "fecha_mas_nueva": "2 de diciembre de 2026",
@@ -2523,27 +2523,27 @@
             {
               "indicador": "emae_ia",
               "fecha": "1 de septiembre de 2026",
-              "meses": 3.1
+              "meses": 3.2
             },
             {
               "indicador": "emae_difusion",
               "fecha": "1 de septiembre de 2026",
-              "meses": 3.1
+              "meses": 3.2
             },
             {
               "indicador": "ipi_manufacturero",
               "fecha": "1 de septiembre de 2026",
-              "meses": 3.1
+              "meses": 3.2
             },
             {
               "indicador": "tcrm",
               "fecha": "1 de septiembre de 2026",
-              "meses": 3.1
+              "meses": 3.2
             },
             {
               "indicador": "iai",
               "fecha": "1 de septiembre de 2026",
-              "meses": 3.1
+              "meses": 3.2
             }
           ],
           "titulo": "¿De qué fecha es cada dato del índice?",
@@ -4557,8 +4557,8 @@
           "sub_detalle": "El promedio de las tres no responde ninguna por separado, así que acá se muestran abiertas. Es una separación de lectura: el índice se calcula igual y los pesos no cambian. Cada familia muestra qué porción del índice carga, porque ese reparto se mueve cuando entran o salen indicadores y explica parte de lo que cambia entre lecturas."
         },
         "vintages": {
-          "dias_promedio": 31,
-          "meses_promedio": 1.0,
+          "dias_promedio": 32,
+          "meses_promedio": 1.1,
           "fecha_mas_vieja": "1 de julio de 2026",
           "fecha_mas_nueva": "27 de noviembre de 2026",
           "span_dias": 149,
@@ -4571,8 +4571,8 @@
           ],
           "titulo": "¿De qué fecha es cada dato del índice?",
           "sub": "Los componentes no se publican al mismo ritmo: algunos son diarios y otros llegan con meses de demora. El índice los combina igual en un puntaje mensual, así que el «mes» del índice es en rigor un mosaico de datos de distintas fechas. Acá se muestra ese rango.",
-          "conclusion": "El dato más reciente es del 27 de noviembre de 2026 y el más antiguo del 1 de julio de 2026: un rango de 149 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 1,0 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
-          "resumen": "El dato más reciente es del 27 de noviembre de 2026 y el más antiguo del 1 de julio de 2026: un rango de 149 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 1,0 meses.",
+          "conclusion": "El dato más reciente es del 27 de noviembre de 2026 y el más antiguo del 1 de julio de 2026: un rango de 149 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 1,1 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
+          "resumen": "El dato más reciente es del 27 de noviembre de 2026 y el más antiguo del 1 de julio de 2026: un rango de 149 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 1,1 meses.",
           "detalle_texto": "Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento."
         },
         "semaforo": {
@@ -4597,7 +4597,7 @@
           "fecha_dato": "2026-09-01",
           "desactualizado": false,
           "detalle_txt": "RIPTE / CBT del mismo mes (2026-09): canastas cubiertas por el salario imponible promedio — CBT de 2026-10 ya publicada ($546,926): esa brecha queda provisoria hasta que salga el RIPTE",
-          "obtenido_en": "2026-12-05T03:15:53.518204",
+          "obtenido_en": "2026-12-06T03:25:28.815393",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "ingresos",
@@ -4623,7 +4623,7 @@
           "fecha_dato": "2026-10-01",
           "desactualizado": false,
           "detalle_txt": "Inflación de alimentos del mes: 2,0 %",
-          "obtenido_en": "2026-12-05T03:15:53.518204",
+          "obtenido_en": "2026-12-06T03:25:28.815393",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "precios",
@@ -4652,7 +4652,7 @@
           "cobertura_costos_pct": 54.0,
           "transporte_pct_canasta": 54.0,
           "fuente_url": "https://economicas.uba.ar/iiep/reporte-de-tarifas-y-subsidios-noviembre-2026/",
-          "obtenido_en": "2026-12-05T03:15:53.518204",
+          "obtenido_en": "2026-12-06T03:25:28.815393",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "precios",
@@ -4678,7 +4678,7 @@
           "fecha_dato": "2026-10-01",
           "desactualizado": false,
           "fuente_url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_ipc_aperturas.xls",
-          "obtenido_en": "2026-12-05T03:15:53.518204",
+          "obtenido_en": "2026-12-06T03:25:28.815393",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "precios",
@@ -4704,7 +4704,7 @@
           "fecha_dato": "2026-10-01",
           "desactualizado": false,
           "fuente_url": "https://drive.google.com/file/d/1IAeEPKYX2yFNfbra8YJ_mFbVAhsJs7Ou/view",
-          "obtenido_en": "2026-12-05T03:15:53.518204",
+          "obtenido_en": "2026-12-06T03:25:28.815393",
           "metodo_obtencion": "manual",
           "en_indice": true,
           "dimension": "precios",
@@ -4776,7 +4776,7 @@
             "2026-09": 45.83,
             "2026-10": 45.26
           },
-          "obtenido_en": "2026-12-05T03:15:53.518204",
+          "obtenido_en": "2026-12-06T03:25:28.815393",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "consumo",
@@ -4848,7 +4848,7 @@
             "2026-09": 113.62,
             "2026-10": 113.02
           },
-          "obtenido_en": "2026-12-05T03:15:53.518204",
+          "obtenido_en": "2026-12-06T03:25:28.815393",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "consumo",
@@ -4873,7 +4873,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — Encuesta Permanente de Hogares (EPH)",
           "fecha_dato": "2026-04-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-05T03:15:53.518204",
+          "obtenido_en": "2026-12-06T03:25:28.815393",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "empleo",
@@ -4899,7 +4899,7 @@
           "fecha_dato": "2026-04-01",
           "desactualizado": false,
           "detalle_txt": "Tasa de empleo 45,0% de la población total, contra 44,6% en el mismo trimestre de 2023",
-          "obtenido_en": "2026-12-05T03:15:53.518204",
+          "obtenido_en": "2026-12-06T03:25:28.815393",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "empleo",
@@ -4924,7 +4924,7 @@
           "fuente": "Universidad Torcuato Di Tella (UTDT) — Índice de Victimización del Laboratorio de Investigaciones sobre Crimen, Instituciones y Políticas (LICIP)",
           "fecha_dato": "2026-10",
           "desactualizado": false,
-          "obtenido_en": "2026-12-05T03:15:53.518204",
+          "obtenido_en": "2026-12-06T03:25:28.815393",
           "detalle_txt": "Encuesta mensual de victimización en 40 centros urbanos: incluye los delitos NO denunciados (la cifra negra) — contraste del Sistema Nacional de Información Criminal (denuncias registradas, año 2025): 2.418.600 hechos. Por tipo: Robos (excluye los agravados por el resultado de lesiones y/o muertes): 360.946; Hurtos: 308.523; Amenazas: 217.883; Lesiones dolosas: 179.710; Robos agravados por el resultado de lesiones y/o muertes: 8.293; Abusos sexuales con acceso carnal (violaciones): 6.344; Homicidios dolosos: 1.613",
           "metodo_obtencion": "automatico",
           "en_indice": true,
@@ -4952,7 +4952,7 @@
           "fuente": "Sistema Nacional de Información Criminal (SNIC) — Ministerio de Seguridad (tasa oficial, calidad grado A según la Oficina de las Naciones Unidas contra la Droga y el Delito)",
           "fecha_dato": "2025-12-31",
           "desactualizado": false,
-          "obtenido_en": "2026-12-05T03:15:53.518204",
+          "obtenido_en": "2026-12-06T03:25:28.815393",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "seguridad",
@@ -4980,7 +4980,7 @@
           "fecha_dato": "2025-12-31",
           "desactualizado": false,
           "detalle_txt": "La tasa cae de 1.002,8 (2024) a 778,1 (2025), −22,4% en un año sin evento conocido que lo explique; Hurtos cae en proporción similar (−17,4%) mientras Robos agravados por el resultado de lesiones/muertes SUBE 45,5% el mismo año. El patrón es compatible con reporte incompleto de alguna jurisdicción al cierre de 2025 y no se pudo confirmar ni descartar contra un informe metodológico público del Sistema Nacional de Información Criminal. Se publica el dato oficial vigente con esta limitación declarada.",
-          "obtenido_en": "2026-12-05T03:15:53.518204",
+          "obtenido_en": "2026-12-06T03:25:28.815393",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "seguridad",
@@ -5005,7 +5005,7 @@
           "fuente": "Universidad Torcuato Di Tella (UTDT) — estimación mensual de pobreza (González-Rozada)",
           "fecha_dato": "2026-10-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-05T03:15:53.518204",
+          "obtenido_en": "2026-12-06T03:25:28.815393",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "ingresos",
@@ -5063,7 +5063,7 @@
             "motos_var": 43.6192385869574,
             "total_var": 16.976636398650015
           },
-          "obtenido_en": "2026-12-05T03:15:53.518204",
+          "obtenido_en": "2026-12-06T03:25:28.815393",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "consumo",
@@ -5090,7 +5090,7 @@
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
           "detalle_txt": "Más motos por auto se lee como DETERIORO: la motorización total cuenta todo patentamiento como señal positiva sin distinguir de qué vehículo viene, y este ratio existe para detectar que ese crecimiento sea un corrimiento hacia la moto y no una mejora pareja.",
-          "obtenido_en": "2026-12-05T03:15:53.518204",
+          "obtenido_en": "2026-12-06T03:25:28.815393",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "consumo",
@@ -5115,7 +5115,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — Encuesta de supermercados (ventas a precios constantes)",
           "fecha_dato": "2026-09-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-05T03:15:53.518204",
+          "obtenido_en": "2026-12-06T03:25:28.815393",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "consumo",
@@ -8003,7 +8003,7 @@
           "movimiento_neto": 1.8
         },
         "vintages": {
-          "dias_promedio": 121,
+          "dias_promedio": 122,
           "meses_promedio": 4.0,
           "fecha_mas_vieja": "31 de diciembre de 2025",
           "fecha_mas_nueva": "1 de noviembre de 2026",
@@ -8012,42 +8012,42 @@
             {
               "indicador": "tasa_homicidios",
               "fecha": "31 de diciembre de 2025",
-              "meses": 11.1
+              "meses": 11.2
             },
             {
               "indicador": "tasa_robos",
               "fecha": "31 de diciembre de 2025",
-              "meses": 11.1
+              "meses": 11.2
             },
             {
               "indicador": "informalidad",
               "fecha": "1 de abril de 2026",
-              "meses": 8.1
+              "meses": 8.2
             },
             {
               "indicador": "ocupacion_eph",
               "fecha": "1 de abril de 2026",
-              "meses": 8.1
+              "meses": 8.2
             },
             {
               "indicador": "carga_servicio_deuda_hogares",
               "fecha": "abril de 2026",
-              "meses": 8.1
+              "meses": 8.2
             },
             {
               "indicador": "brecha_salario_cbt",
               "fecha": "1 de septiembre de 2026",
-              "meses": 3.1
+              "meses": 3.2
             },
             {
               "indicador": "consumo_supermercados",
               "fecha": "1 de septiembre de 2026",
-              "meses": 3.1
+              "meses": 3.2
             },
             {
               "indicador": "mora_familias",
               "fecha": "septiembre de 2026",
-              "meses": 3.1
+              "meses": 3.2
             }
           ],
           "titulo": "¿De qué fecha es cada dato del índice?",
@@ -8064,7 +8064,7 @@
           "tension": null
         }
       },
-      "fuente_enriquecida": "vida_cotidiana_20261205_0322.json",
+      "fuente_enriquecida": "vida_cotidiana_20261206_0331.json",
       "score_explicacion": "Índice de impacto social (de seguimiento: los componentes usan 100 = promedio del 4º trimestre de 2023, salvo servicios públicos, que usa umbrales internacionales por rubro; mayor = mejores condiciones de vida) ponderado por 7 dimensiones: ingresos 20%, consumo 8%, presión de precios 25%, vulnerabilidad financiera 10%, empleo 24%, confianza y percepción 8%, seguridad 5%. La tensión del cinturón es 5 − (índice − 100) × 0,2."
     },
     "gestion": {
@@ -10282,8 +10282,8 @@
           "detalle_texto": "El dato decisivo es qué queda de ese acoplamiento al mirar los cambios mes a mes en vez de los niveles, que es lo que separa una tendencia compartida de información repetida: la correlación media cae a 0,128 y ningún par supera el umbral. Es decir que los componentes suben y bajan con el ciclo, pero sus movimientos de cada mes son en buena medida propios: lo que parecía redundancia es sobre todo una época en común. De los 29 pares que superan el umbral en niveles, 26 acoplan indicadores de dimensiones distintas sin una razón de diseño que lo explique, y son los que conviene seguir. Los demás, o comparten dimensión —donde su peso conjunto está acotado— o están acoplados a propósito. La consecuencia práctica para el lector se mantiene: cuando varias dimensiones coinciden en el diagnóstico, eso no debe leerse como varias confirmaciones independientes del mismo resultado."
         },
         "vintages": {
-          "dias_promedio": 59,
-          "meses_promedio": 1.9,
+          "dias_promedio": 60,
+          "meses_promedio": 2.0,
           "fecha_mas_vieja": "31 de diciembre de 2025",
           "fecha_mas_nueva": "5 de diciembre de 2026",
           "span_dias": 339,
@@ -10291,28 +10291,28 @@
             {
               "indicador": "protocolo_antipiquetes",
               "fecha": "31 de diciembre de 2025",
-              "meses": 11.1
+              "meses": 11.2
             },
             {
               "indicador": "siniestralidad_laboral",
               "fecha": "1 de junio de 2026",
-              "meses": 6.1
+              "meses": 6.2
             },
             {
               "indicador": "juicios_trabajo_capital",
               "fecha": "1 de junio de 2026",
-              "meses": 6.1
+              "meses": 6.2
             },
             {
               "indicador": "libertad_opcion_salud",
               "fecha": "1 de septiembre de 2026",
-              "meses": 3.1
+              "meses": 3.2
             }
           ],
           "titulo": "¿De qué fecha es cada dato del índice?",
           "sub": "Los componentes no se publican al mismo ritmo: algunos son diarios y otros llegan con meses de demora. El índice los combina igual en un puntaje mensual, así que el «mes» del índice es en rigor un mosaico de datos de distintas fechas. Acá se muestra ese rango.",
-          "conclusion": "El dato más reciente es del 5 de diciembre de 2026 y el más antiguo del 31 de diciembre de 2025: un rango de 339 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 1,9 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
-          "resumen": "El dato más reciente es del 5 de diciembre de 2026 y el más antiguo del 31 de diciembre de 2025: un rango de 339 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 1,9 meses.",
+          "conclusion": "El dato más reciente es del 5 de diciembre de 2026 y el más antiguo del 31 de diciembre de 2025: un rango de 339 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,0 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
+          "resumen": "El dato más reciente es del 5 de diciembre de 2026 y el más antiguo del 31 de diciembre de 2025: un rango de 339 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,0 meses.",
           "detalle_texto": "Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento."
         },
         "semaforo": {

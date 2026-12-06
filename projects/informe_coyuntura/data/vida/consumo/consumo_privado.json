@@ -8,7 +8,7 @@
  "hogares": true,
  "nota": "Cuentas nacionales, serie original (sin desestacionalizar), columna demanda_global_consumo_priv. Incluye el consumo de instituciones sin fines de lucro. Se revisa con cada publicación.",
  "carga": "automatica",
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-06",
  "serie": {
   "2004-T1": 305237.1734056582,
   "2004-T2": 338800.0016764252,

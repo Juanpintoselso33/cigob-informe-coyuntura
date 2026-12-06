@@ -8,7 +8,7 @@
  "hogares": true,
  "nota": "Depende del clima (calefacción y aire acondicionado): comparar contra el mismo mes de otros años, no contra el mes anterior. Es la demanda de las distribuidoras en la categoría residencial.",
  "carga": "automatica",
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-06",
  "serie": {
   "2005-01": 2717.678,
   "2005-02": 2298.744,

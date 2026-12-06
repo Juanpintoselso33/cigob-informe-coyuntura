@@ -69,6 +69,15 @@
       "monotributistas": 44107,
       "blanco": 46874,
       "cuit_total": 6192525
+    },
+    "2026-12": {
+      "fecha_archivo": "2026-12-05",
+      "empleadores": 510911,
+      "juridicas": 291006,
+      "humanas": 219905,
+      "monotributistas": 44227,
+      "blanco": 34350,
+      "cuit_total": 6143433
     }
   }
 }
