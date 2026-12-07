@@ -10,6 +10,12 @@ from consumo_carga import cargar  # noqa: E402
 ca = cargar("consumo_archivos")
 cr = cargar("consumo_registro")
 
+
+@pytest.fixture(autouse=True)
+def _fuera_de_github(monkeypatch):
+    """En la CI GITHUB_ACTIONS=true haría que `glp` no descargue; las pruebas simulan la Mac."""
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+
 HOY = date(2026, 12, 4)
 
 
@@ -164,3 +170,12 @@ def test_resolver_url_lee_la_pagina_y_cae_al_respaldo():
     def roto(u):
         raise ConnectionError()
     assert ca.resolver_url("p", ca.ARCHIVO_GLP, "resp", roto) == "resp"
+
+
+def test_glp_en_github_no_intenta_la_descarga(tmp_path, monkeypatch):
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+
+    def no_abrir(url):
+        raise AssertionError("no debería conectarse a datos.energia.gob.ar")
+    r = ca.glp(no_abrir, tmp_path, date(2026, 12, 7))
+    assert r == {"garrafa_glp": {"ultimo": None, "valor": None, "fresco": False}}

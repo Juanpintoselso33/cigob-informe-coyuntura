@@ -8,7 +8,7 @@
  "nota": "Todas las garrafas (10, 12, 15 kg, etc.), todos los tipos de venta del fraccionador; los cilindros y el granel quedan afuera. Se descartan el mes en curso y los meses con menos de 25 % de la mediana de los 12 anteriores. Precio libre desde jul-2025 (Res. 15/2025): posible quiebre de serie. Estacional (invierno).",
  "url": "https://datos.energia.gob.ar/dataset/229d39df-ef54-4fff-b6a7-a5ff031d76bb/resource/c4d32f02-95c2-4794-86c9-2569dbc8cc47/download/ventas_de_fraccionadores_de_glp.csv",
  "carga": "automatica",
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-07",
  "serie": {
   "2002-02": 1198.725,
   "2002-03": 67.55,

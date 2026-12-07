@@ -28,6 +28,7 @@ from __future__ import annotations
 import calendar
 import csv
 import logging
+import os
 import re
 import statistics
 from collections import defaultdict
@@ -233,6 +234,12 @@ def agregar_glp(lineas: Iterable[str]) -> dict:
 
 
 def glp(abrir: Callable, directorio: Path, hoy: date) -> dict:
+    # datos.energia.gob.ar no acepta conexiones desde los servidores de GitHub
+    # (timeout de conexión el 5, 6 y 7-dic-2026; desde la Mac responde en 1 s).
+    # En la corrida nocturna se sigue con lo guardado y la serie, que es mensual,
+    # se actualiza desde la Mac (docs/pendientes-monitor.md).
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        return {META_GLP["clave"]: reg.resumen(reg.leer(META_GLP["clave"], directorio), False)}
     url = resolver_url(PAGINA_GLP, ARCHIVO_GLP, URL_GLP, abrir)
     return {META_GLP["clave"]: reg.actualizar(
         {**META_GLP, "url": url},

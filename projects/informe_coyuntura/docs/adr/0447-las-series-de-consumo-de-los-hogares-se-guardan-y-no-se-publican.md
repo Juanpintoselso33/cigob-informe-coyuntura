@@ -65,6 +65,8 @@ código queda en `consumo_archivos.combustibles`, fuera de la corrida).
 - Los pagos con tarjeta tienen un quiebre de fuente en agosto de 2026 (Com. A 8310) y Scentia y NielsenIQ dan
   señales opuestas para los mismos meses: cualquier uso público tiene que decirlo.
 - Las cargas manuales se actualizan a mano cada mes; si nadie las carga, se quedan en el último mes.
+- La garrafa no se baja en la corrida nocturna: datos.energia.gob.ar no acepta conexiones desde GitHub
+  (7-dic-2026). Se actualiza cada mes desde la Mac, con el comando de `docs/pendientes-monitor.md`.
 
 ### Confirmación
 

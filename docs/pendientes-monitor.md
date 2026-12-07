@@ -479,7 +479,7 @@ tocar nada.
   consumo privado, internet y móviles, yerba, vino, medicamentos, ICP-UP, pagos con tarjeta, y de carga manual
   CAME, Scentia, NielsenIQ, CAC y OCLA. **Falta decidir con Luis** cuáles se muestran y cómo: tarjeta de
   contexto (no mueve el índice) o componente (luz, gas, naftas y transporte son hoy el control del ITVC,
-  ADR-0163). **Mensual:** cargar a mano las cinco manuales (cada JSON trae la url de cada mes).
+  ADR-0163). **Mensual:** cargar a mano las cinco manuales (cada JSON trae la url de cada mes) y actualizar la garrafa desde la Mac, porque datos.energia.gob.ar no acepta conexiones de GitHub (7-dic-2026): en `projects/informe_coyuntura`, `.venv/bin/python -c "import sys; sys.path.insert(0,'tests'); from consumo_carga import cargar; from datetime import date; a=cargar('consumo_archivos'); print(a.glp(a.abrir_http, a.reg.DIR, date.today()))"`.
 
 ## 2. Esperan a otro
 
