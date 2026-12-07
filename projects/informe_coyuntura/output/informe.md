@@ -1,6 +1,6 @@
 ---
 periodo: "2026-12"
-generado: "2026-12-06 03:54:39"
+generado: "2026-12-07 04:23:33"
 score_global: 3.2
 barbarismo_activo: "tecnocrático"
 cinturon_dominante: "macro"
@@ -136,4 +136,4 @@ schema_version: "1.2.0"
 - `desactualizado:politica:apoyo_empresario,apoyo_comercio,apoyo_campo,apoyo_construccion`
 
 ---
-*Generado por CIGOB — 2026-12-06 03:54:39 — schema 1.2.0*
+*Generado por CIGOB — 2026-12-07 04:23:33 — schema 1.2.0*

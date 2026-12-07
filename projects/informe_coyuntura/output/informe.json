@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2.0",
-  "generated_at": "2026-12-06T03:54:39.949997+00:00",
+  "generated_at": "2026-12-07T04:23:33.567074+00:00",
   "period": "2026-12",
   "score_global": 3.2,
   "ponderacion": {
@@ -4554,7 +4554,7 @@
           "movimiento_neto": 1.8
         },
         "vintages": {
-          "dias_promedio": 122,
+          "dias_promedio": 123,
           "meses_promedio": 4.0,
           "fecha_mas_vieja": "31 de diciembre de 2025",
           "fecha_mas_nueva": "1 de noviembre de 2026",
