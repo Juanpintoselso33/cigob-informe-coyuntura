@@ -57,6 +57,7 @@ def _servidor(monkeypatch, respuestas):
     monkeypatch.setattr(datos_gob, "ESPERA", 0)
     monkeypatch.setattr(datos_gob, "_csvs", {})
     monkeypatch.setattr(datos_gob, "_indice_infra", {})
+    monkeypatch.setattr(datos_gob, "_api_caida", False)
     return pedidos
 
 
@@ -176,6 +177,7 @@ def _caida(monkeypatch):
     monkeypatch.setattr(datos_gob, "ESPERA", 0)
     monkeypatch.setattr(datos_gob, "_csvs", {})
     monkeypatch.setattr(datos_gob, "_indice_infra", None)
+    monkeypatch.setattr(datos_gob, "_api_caida", False)
     return pedidos
 
 
@@ -221,3 +223,11 @@ def test_un_400_no_se_tapa_con_el_csv(monkeypatch):
     monkeypatch.setattr(datos_gob.requests, "get", get)
     with pytest.raises(requests.HTTPError):
         _pedir(sort="invalido")
+
+
+def test_api_caida_la_segunda_serie_no_vuelve_a_esperar_a_la_api(monkeypatch):
+    pedidos = _caida(monkeypatch)
+    _pedir()
+    a_la_api = sum(u == "u" for u in pedidos)
+    _pedir()
+    assert sum(u == "u" for u in pedidos) == a_la_api

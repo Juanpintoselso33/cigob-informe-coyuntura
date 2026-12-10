@@ -53,6 +53,10 @@ _numero = count(1)
 _csvs: dict[str, str] = {}
 CATALOGOS_INFRA = ("sspm",)
 _indice_infra: dict | None = None
+# Una vez que la API no contestó y el CSV sí, el resto del proceso va directo al CSV:
+# esperar dos timeouts por serie hizo que la validación externa agotara sus 5 min
+# (10-dic-2026) con todas las series disponibles en infra.
+_api_caida = False
 
 
 def _cuerpo(r):
@@ -178,6 +182,11 @@ def _sin_api(ids: str, params: dict, timeout):
         logger.warning("datos.gob.ar: %s sin API y el CSV de infra no se pudo leer (%s)", ids, e)
         return None
     if r is not None and r.json()["count"]:
+        global _api_caida
+        if not _api_caida:
+            logger.warning("datos.gob.ar: la API no contesta; desde acá las series van "
+                           "directo al CSV de infra")
+        _api_caida = True
         logger.warning("datos.gob.ar: la API no contestó %s; se lee el CSV de infra (%d filas)",
                        ids, r.json()["count"])
         return r
@@ -286,6 +295,10 @@ def _get(url: str, params: dict, **kwargs):
     una_serie = bool(ids)
     if una_serie:
         params.setdefault("metadata", "full")
+    if _api_caida:
+        r = _sin_api(ids, params, kwargs.get("timeout"))
+        if r is not None:
+            return r
     mejor, mejor_filas, mejor_cuerpo = None, -1, None
     buenas = errores = 0
     ultima = None
