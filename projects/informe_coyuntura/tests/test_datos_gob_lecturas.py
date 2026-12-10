@@ -56,6 +56,7 @@ def _servidor(monkeypatch, respuestas):
     monkeypatch.setattr(datos_gob.requests, "get", get)
     monkeypatch.setattr(datos_gob, "ESPERA", 0)
     monkeypatch.setattr(datos_gob, "_csvs", {})
+    monkeypatch.setattr(datos_gob, "_indice_infra", {})
     return pedidos
 
 
@@ -139,3 +140,72 @@ def test_el_csv_se_corta_en_el_fin_que_declara_el_catalogo(monkeypatch):
     d = _pedir()
     assert d["data"] == [["2026-06-01", 10.0], ["2026-07-01", 20.0]]
     assert d["count"] == 2
+
+
+# --- API caída entera (7 al 10-dic-2026): la serie sale del CSV que ubica el catálogo de infra
+
+CATALOGO = {"dataset": [{"distribution": [
+    {"identifier": "367.3", "dataset_identifier": "367", "fileName": "demanda.csv",
+     "field": [{"id": "indice", "title": "indice_tiempo"},
+               {"id": "x", "title": "salarios", "units": "GWh"}]}]}]}
+URL_INFRA = "https://infra.datos.gob.ar/catalog/sspm/dataset/367/distribution/367.3/download/demanda.csv"
+
+
+def _caida(monkeypatch):
+    pedidos = []
+
+    class _Json:
+        def __init__(self, cuerpo):
+            self.cuerpo = cuerpo
+
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return self.cuerpo
+
+    def get(url, params=None, **kw):
+        pedidos.append(url)
+        if url.endswith("/data.json"):
+            return _Json(CATALOGO)
+        if url == URL_INFRA:
+            return _Archivo()
+        raise requests.ConnectionError("521")
+
+    monkeypatch.setattr(datos_gob.requests, "get", get)
+    monkeypatch.setattr(datos_gob, "ESPERA", 0)
+    monkeypatch.setattr(datos_gob, "_csvs", {})
+    monkeypatch.setattr(datos_gob, "_indice_infra", None)
+    return pedidos
+
+
+def test_api_caida_lee_el_csv_que_ubica_el_catalogo_de_infra(monkeypatch):
+    pedidos = _caida(monkeypatch)
+    cuerpo = _pedir(limit=5000, sort="asc")
+    assert cuerpo["data"] == [["2026-06-01", 10.0], ["2026-07-01", 20.0], ["2026-08-01", 30.0]]
+    assert cuerpo["meta"][1]["field"]["units"] == "GWh"
+    assert URL_INFRA in pedidos
+
+
+def test_api_caida_respeta_start_date_y_el_limite(monkeypatch):
+    _caida(monkeypatch)
+    assert _pedir(start_date="2026-07-01", sort="desc", limit=1)["data"] == [["2026-08-01", 30.0]]
+
+
+def test_api_caida_el_catalogo_se_baja_una_sola_vez(monkeypatch):
+    pedidos = _caida(monkeypatch)
+    _pedir()
+    _pedir()
+    assert sum(u.endswith("/data.json") for u in pedidos) == 1
+
+
+def test_api_caida_sin_la_serie_en_el_catalogo_sigue_fallando(monkeypatch):
+    _caida(monkeypatch)
+    with pytest.raises(requests.RequestException):
+        datos_gob.get("u", params={"ids": "otra"})
+
+
+def test_api_caida_una_variacion_no_se_arma_del_csv(monkeypatch):
+    _caida(monkeypatch)
+    with pytest.raises(requests.RequestException):
+        _pedir(representation_mode="percent_change")

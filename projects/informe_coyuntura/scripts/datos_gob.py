@@ -22,6 +22,12 @@ con la misma forma (las sectoriales del EMAE son quince). Una respuesta sin cat�
 no tiene `time_index_size`: ahí se juntan `LECTURAS_BUENAS` lecturas no vacías y
 gana la de más filas, porque un servidor roto puede quitar filas pero no agregarlas.
 
+Si la API no contesta nada (521/522 o timeouts: del 7 al 10-dic-2026 estuvo caída
+y el gate frenó tres noches por las anclas del panel), la serie se lee igual del CSV
+de su distribución, que se ubica con el catálogo `data.json` de infra.datos.gob.ar:
+ese host es otro y siguió andando. Sólo para pedidos de una serie que el CSV puede
+reproducir tal cual (sin variaciones, promedios ni paginado).
+
 Si todo falla, la última respuesta, y el que llama decide como hasta ahora (cache o
 error). Un error de red se reintenta una sola vez: una API colgada no tiene que
 comerse el tope de tiempo de la corrida.
@@ -45,6 +51,8 @@ ESPERA = 0.5
 LIMITE_API = 100            # el `limit` por defecto de la API
 _numero = count(1)
 _csvs: dict[str, str] = {}
+CATALOGOS_INFRA = ("sspm",)
+_indice_infra: dict | None = None
 
 
 def _cuerpo(r):
@@ -97,16 +105,75 @@ def _desde_csv(cuerpo_api, params: dict, timeout):
     # el CSV sea la misma que una completa de la API; si no, dos series del mismo
     # indicador terminan en meses distintos (16-oct: SIPA con 174 y 175 filas).
     fin = str(campo.get("time_index_end") or "")[:10]
+    desde = str(params.get("start_date") or "")[:10]
     filas = []
     for fila in csv.DictReader(io.StringIO(_csvs[url])):
         valor = (fila.get(columna) or "").strip()
         fecha = fila["indice_tiempo"][:10]
-        if valor and (not fin or fecha <= fin):
+        if valor and (not fin or fecha <= fin) and (not desde or fecha >= desde):
             filas.append([fecha, float(valor)])
     filas.sort(key=lambda f: f[0], reverse=params.get("sort") == "desc")
     limite = int(params.get("limit", LIMITE_API))
     return _DesdeCSV({"data": filas[:limite], "count": len(filas),
                       "meta": cuerpo_api.get("meta", [])})
+
+
+def _url_distribucion(catalogo: str, d: dict) -> str | None:
+    if d.get("downloadURL"):
+        return d["downloadURL"]
+    if d.get("dataset_identifier") and d.get("identifier") and d.get("fileName"):
+        return (f"https://infra.datos.gob.ar/catalog/{catalogo}/dataset/{d['dataset_identifier']}"
+                f"/distribution/{d['identifier']}/download/{d['fileName']}")
+    return None
+
+
+def indice_infra(timeout=None) -> dict:
+    """{id de serie: campo con `downloadURL` y `title`}, del catálogo de infra.datos.gob.ar.
+    Se baja una vez por proceso y sólo cuando la API no contesta."""
+    global _indice_infra
+    if _indice_infra is None:
+        indice: dict = {}
+        for cat in CATALOGOS_INFRA:
+            try:
+                r = requests.get(f"https://infra.datos.gob.ar/catalog/{cat}/data.json",
+                                 timeout=timeout or 60)
+                r.raise_for_status()
+                catalogo = r.json()
+            except Exception as e:                            # noqa: BLE001
+                logger.warning("datos.gob.ar: no se pudo leer el catálogo %s de infra (%s)", cat, e)
+                continue
+            for ds in catalogo.get("dataset") or []:
+                for d in ds.get("distribution") or []:
+                    url = _url_distribucion(cat, d)
+                    if not url:
+                        continue
+                    for f in d.get("field") or []:
+                        if f.get("id") and f.get("title"):
+                            indice[f["id"]] = {**{k: f[k] for k in ("id", "title", "units",
+                                                                    "description") if k in f},
+                                               "downloadURL": url}
+        _indice_infra = indice
+    return _indice_infra
+
+
+def _sin_api(ids: str, params: dict, timeout):
+    """La serie desde el CSV de infra cuando la API no contestó ninguna lectura."""
+    if (not ids or "," in ids or _NO_COMPLETAR & set(params)
+            or str(params.get("format", "json")) != "json"):
+        return None
+    try:
+        campo = indice_infra(timeout).get(ids)
+        if not campo:
+            return None
+        r = _desde_csv({"meta": [{"frequency": None}, {"field": campo}]}, params, timeout)
+    except Exception as e:                                    # noqa: BLE001
+        logger.warning("datos.gob.ar: %s sin API y el CSV de infra no se pudo leer (%s)", ids, e)
+        return None
+    if r is not None and r.json()["count"]:
+        logger.warning("datos.gob.ar: la API no contestó %s; se lee el CSV de infra (%d filas)",
+                       ids, r.json()["count"])
+        return r
+    return None
 
 
 def _juntar(url: str, params: dict, **kwargs):
@@ -227,6 +294,9 @@ def _get(url: str, params: dict, **kwargs):
                 continue
             if mejor is not None:
                 return mejor
+            r = _sin_api(ids, params, kwargs.get("timeout"))
+            if r is not None:
+                return r
             raise
         ultima = r
         cuerpo = _cuerpo(r)
@@ -264,5 +334,8 @@ def _get(url: str, params: dict, **kwargs):
     if mejor is not None:
         return mejor
     if ultima is None:
+        r = _sin_api(ids, params, kwargs.get("timeout"))
+        if r is not None:
+            return r
         raise RequestException(f"datos.gob.ar no contestó {ids}")
     return ultima
