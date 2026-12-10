@@ -156,6 +156,11 @@ def indice_infra(timeout=None) -> dict:
     return _indice_infra
 
 
+def _es_del_pedido(e) -> bool:
+    estado = getattr(getattr(e, "response", None), "status_code", None)
+    return estado is not None and 400 <= estado < 500 and estado != 429
+
+
 def _sin_api(ids: str, params: dict, timeout):
     """La serie desde el CSV de infra cuando la API no contestó ninguna lectura."""
     if (not ids or "," in ids or _NO_COMPLETAR & set(params)
@@ -165,6 +170,9 @@ def _sin_api(ids: str, params: dict, timeout):
         campo = indice_infra(timeout).get(ids)
         if not campo:
             return None
+        # El catálogo de infra no trae `time_index_end`: el CSV puede tener un mes que la
+        # API todavía no declara. Con la API caída entera todas las series salen de acá y
+        # quedan parejas entre sí; es el mismo dato oficial, un poco antes.
         r = _desde_csv({"meta": [{"frequency": None}, {"field": campo}]}, params, timeout)
     except Exception as e:                                    # noqa: BLE001
         logger.warning("datos.gob.ar: %s sin API y el CSV de infra no se pudo leer (%s)", ids, e)
@@ -288,7 +296,10 @@ def _get(url: str, params: dict, **kwargs):
         try:
             r = requests.get(url, params={**params, "_lectura": next(_numero)}, **kwargs)
             r.raise_for_status()
-        except RequestException:
+        except RequestException as e:
+            if _es_del_pedido(e):
+                # 4xx: el pedido está mal; un CSV no lo arregla (revisión de Codex).
+                raise
             errores += 1
             if errores < 2:
                 continue

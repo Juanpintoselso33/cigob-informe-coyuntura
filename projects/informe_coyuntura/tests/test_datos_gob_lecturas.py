@@ -209,3 +209,15 @@ def test_api_caida_una_variacion_no_se_arma_del_csv(monkeypatch):
     _caida(monkeypatch)
     with pytest.raises(requests.RequestException):
         _pedir(representation_mode="percent_change")
+
+
+def test_un_400_no_se_tapa_con_el_csv(monkeypatch):
+    _caida(monkeypatch)
+    malo = requests.HTTPError("400")
+    malo.response = type("R", (), {"status_code": 400})()
+
+    def get(url, params=None, **kw):
+        raise malo
+    monkeypatch.setattr(datos_gob.requests, "get", get)
+    with pytest.raises(requests.HTTPError):
+        _pedir(sort="invalido")
