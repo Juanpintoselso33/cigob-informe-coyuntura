@@ -12,11 +12,11 @@
     "Enarsa|2026-11",
     "Enarsa|2026-10",
     "Intercargo|2026-12",
-    "Intercargo|2026-11",
-    "Intercargo|2026-10",
-    "Belgrano Cargas|2026-12",
-    "Belgrano Cargas|2026-11",
-    "Belgrano Cargas|2026-10"
+    "Nucleoeléctrica|2026-12",
+    "Nucleoeléctrica|2026-11",
+    "Nucleoeléctrica|2026-10",
+    "YCRT|2026-12",
+    "YCRT|2026-11"
    ],
    "consultas_previstas": 24,
    "consultas_sin_error": 9,
@@ -27,7 +27,7 @@
   "descripcion": "Normas del BO que nombran empresas privatizables. Detección automática; la etapa la sigue asignando el analista (ADR-0129). Sacar de 'pendientes' lo ya revisado.",
   "nuevas_en_la_corrida": 0,
   "revision_manual_en": "2026-11-07",
-  "ultima_corrida": "2026-12-06"
+  "ultima_corrida": "2026-12-10"
  },
  "pendientes": {
   "431980": {

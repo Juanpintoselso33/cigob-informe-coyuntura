@@ -4,59 +4,59 @@
     "semilla": 20260703,
     "ruido_peso": 0.2,
     "ruido_insumo": 0.05,
-    "snapshot": "2026-12-07T04:23:33.567074+00:00",
+    "snapshot": "2026-12-10T18:05:08.780717+00:00",
     "adr": "0019"
   },
   "itcm": {
-    "valor_publicado": 52.2,
-    "valor_recomputado": 52.2,
+    "valor_publicado": 52.3,
+    "valor_recomputado": 52.3,
     "n_draws": 2000,
     "experimentos": {
       "pesos": {
-        "media": 52.1,
-        "p05": 51.2,
-        "p95": 53.1,
-        "desvio": 0.59
+        "media": 52.3,
+        "p05": 51.4,
+        "p95": 53.3,
+        "desvio": 0.57
       },
       "combinado": {
-        "media": 52.1,
-        "p05": 50.5,
-        "p95": 53.6,
-        "desvio": 0.97
+        "media": 52.3,
+        "p05": 50.7,
+        "p95": 53.8,
+        "desvio": 0.96
       },
       "insumos": {
-        "media": 52.1,
-        "p05": 50.8,
-        "p95": 53.3,
+        "media": 52.3,
+        "p05": 51.0,
+        "p95": 53.5,
         "desvio": 0.77
       }
     },
     "leave_one_out": {
-      "tcrm": 56.0,
-      "terminos_intercambio": 56.0,
-      "iai": 50.2,
-      "saldo_comercial_12m": 50.5,
-      "costo_financiamiento_tesoro": 50.5,
-      "desequilibrio_monetario": 53.6,
-      "resultado_primario": 51.0,
-      "idc": 53.1,
-      "meta_reservas_fmi": 51.3,
-      "emae_difusion": 53.0,
-      "ipc_total": 52.9,
-      "actividad_tributaria": 52.9,
-      "credito_privado": 52.8,
+      "tcrm": 56.1,
+      "terminos_intercambio": 56.1,
+      "iai": 50.5,
+      "saldo_comercial_12m": 50.7,
+      "costo_financiamiento_tesoro": 50.7,
+      "desequilibrio_monetario": 53.8,
+      "resultado_primario": 51.2,
+      "idc": 53.2,
+      "emae_difusion": 53.2,
+      "meta_reservas_fmi": 51.5,
+      "ipc_total": 53.1,
+      "actividad_tributaria": 53.0,
+      "reservas_bcra": 52.9,
+      "credito_privado": 52.9,
       "ipi_manufacturero": 52.8,
-      "reservas_bcra": 52.7,
-      "rem_ipc_12m": 51.7,
-      "reservas_brutas": 52.4,
-      "emae_ia": 52.4,
-      "recaudacion": 52.2
+      "rem_ipc_12m": 51.9,
+      "emae_ia": 52.7,
+      "reservas_brutas": 52.5,
+      "recaudacion": 52.4
     },
     "tension": {
       "base": 4.8,
       "rango_combinado": [
         4.6,
-        5.0
+        4.9
       ]
     }
   },

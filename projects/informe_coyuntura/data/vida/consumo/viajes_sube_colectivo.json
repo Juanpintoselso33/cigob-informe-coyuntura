@@ -8,7 +8,7 @@
  "hogares": true,
  "nota": "Sólo colectivos. Transacciones, no personas. Sólo meses con todos los días y con menos de 2 % de transacciones preliminares (DATO_PRELIMINAR). Los años cerrados no se vuelven a bajar.",
  "carga": "automatica",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-10",
  "serie": {
   "2020-01": 259.992,
   "2020-02": 253.381,
@@ -91,6 +91,7 @@
   "2026-07": 244.073,
   "2026-08": 272.163,
   "2026-09": 284.193,
-  "2026-10": 281.713
+  "2026-10": 281.713,
+  "2026-11": 257.177
  }
 }

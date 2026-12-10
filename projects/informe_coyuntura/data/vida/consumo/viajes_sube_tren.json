@@ -8,7 +8,7 @@
  "hogares": true,
  "nota": "Sólo trenes. Transacciones, no personas. Sólo meses con todos los días y con menos de 2 % de transacciones preliminares (DATO_PRELIMINAR). Los años cerrados no se vuelven a bajar.",
  "carga": "automatica",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-10",
  "serie": {
   "2020-01": 32.874,
   "2020-02": 31.477,
@@ -91,6 +91,7 @@
   "2026-07": 21.516,
   "2026-08": 22.134,
   "2026-09": 23.444,
-  "2026-10": 22.384
+  "2026-10": 22.384,
+  "2026-11": 20.198
  }
 }

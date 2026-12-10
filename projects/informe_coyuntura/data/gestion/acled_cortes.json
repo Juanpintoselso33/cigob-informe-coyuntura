@@ -1,7 +1,7 @@
 {
   "_meta": {
     "fuente": "Armed Conflict Location & Event Data (ACLED, acleddata.com) — API de eventos, cuenta académica de la Universidad de Buenos Aires",
-    "descargado": "2026-12-07",
+    "descargado": "2026-12-10",
     "criterio": "cortes = notas con ('block', 'picket', 'barricad', 'roadblock', 'corte', 'piquete')",
     "nota": "Serie de VALIDACIÓN de los anclajes DP (no puntúa). Nivel Research = eventos con ~12 meses de rezago.",
     "dp_caba": {
@@ -40,7 +40,7 @@
       "cortes": 15
     },
     "2025": {
-      "eventos": 246,
+      "eventos": 252,
       "cortes": 20
     }
   },
@@ -426,7 +426,7 @@
       "cortes": 0
     },
     "2025-12": {
-      "eventos": 5,
+      "eventos": 11,
       "cortes": 2
     }
   }

@@ -1,13 +1,13 @@
 {
  "_meta": {
-  "comunicados_vistos": 0,
+  "comunicados_vistos": 2,
   "descripcion": "Comunicados nuevos de las cámaras del perímetro del comercio (hoy la CAC) pendientes de codificar (ADR-0380). Detección automática; la postura y el destinatario los asigna una persona con las reglas de apoyo_empresario_reglas.json. Los pendientes cortan la serie de apoyo_comercio en el mes anterior al más viejo, e `inventario_verificado` es la última corrida en la que respondieron todas las cámaras del perímetro. Sacar de 'pendientes' lo ya codificado.",
   "fuentes": {
    "CAC": "https://www.cac.com.ar/categoria/comunicados-de-prensa"
   },
-  "inventario_verificado": "2026-12-07",
-  "nuevos_en_la_corrida": 0,
-  "ultima_corrida": "2026-12-07"
+  "inventario_verificado": "2026-12-10",
+  "nuevos_en_la_corrida": 1,
+  "ultima_corrida": "2026-12-10"
  },
  "pendientes": {
   "CAC|la-cac-asumio-la-presidencia-del-consejo-de-camaras-del-mercosur-y-pidio-menos-burocracia-y-mas-apertura-comercial": {
@@ -20,6 +20,17 @@
    "texto": "En la cumbre en Uruguay, Natalio Mario Grinman reclamó eliminar trabas innecesarias, modernizar el funcionamiento regional y agilizar la articulación público-privada para aprovechar al máximo el acuerdo con la Unión Europea.\nLa Cámara Argentina de Comercio y Servicios (CAC) asumió la presidencia pro tempore del Consejo de Cámaras de Comercio del Mercosur (CCCM) para el próximo semestre, en un encuentro en el que su titular, Natalio Mario Grinman , instó a modernizar el bloque regional y a profundizar la inserción internacional para impulsar el desarrollo económico de la región.\n Durante su intervención ante los representantes empresariales de los países miembros en Punta del Este, Grinman ratificó el histórico compromiso de la Entidad con el proceso de integración, aunque reiteró la necesidad de introducir reformas estructurales en su funcionamiento. “En más de una ocasión señalamos la imperiosa necesidad de que el Mercosur no sea un corsé que limite el vínculo con otros países, sino una verdadera plataforma para proyectarnos al mundo” , afirmó.\n En esa línea, el presidente de la CAC tomó como referencia las reformas implementadas a nivel local por el Presidente Javier Milei y propuso replicar ese rumbo a escala regional: “La Argentina viene atravesando en estos años un profundo proceso de ordenamiento macroeconómico, desburocratización y apertura. Estoy convencido de que son cambios saludables y necesarios, y considero que el Mercosur en su conjunto debe profundizar ese mismo camino: menos trabas innecesarias y mayor integración con el resto del planeta” .\n Uno de los ejes centrales de su mensaje estuvo puesto en la puesta en marcha del entendimiento comercial con Europa y en el rol que deben cumplir tanto los gobiernos como las empresas en esta etapa. “El acuerdo con la Unión Europea ya dejó de ser una promesa para convertirse en una realidad operativa. Sin embargo, el éxito definitivo del entendimiento no está garantizado por sí solo: hoy más que nunca es indispensable una articulación ágil y efectiva entre los sectores público y privado para quitar cualquier traba burocrática que impida que nuestras empresas, especialmente las pymes, aprovechen ese mercado” , sostuvo Grinman.\n Asimismo, remarcó la urgencia de resolver los aspectos técnicos pendientes para capitalizar las oportunidades de negocios: “Vemos con entusiasmo cómo crecen las exportaciones del bloque hacia Europa, pero no podemos quedarnos a mitad de camino. Los gobiernos del Mercosur deben resolver con rapidez y criterio comercial cuestiones operativas clave, como la administración transparente de las cuotas de exportación y la simplificación aduanera, para que el acuerdo derrame en más inversiones y empleo” .\n De cara al semestre en el que una vez más la CAC estará al frente del CCCM (espacio reactivado en 2019 por iniciativa de la Entidad), Grinman sostuvo que el organismo regional trabajará sobre una agenda concreta que incluye la lucha frontal contra el contrabando y la informalidad, el apoyo a la internacionalización de las pequeñas y medianas empresas y la mejora en la integración física y logística entre las economías del bloque.\n Si bien reconoció que la ejecución de estas medidas corresponde a los Estados, subrayó el peso del sector privado organizado: “Lo que las entidades sí podemos y debemos hacer, coordinando esfuerzos a través de este Consejo, es hacer oír con fuerza y claridad la voz del empresariado ante las autoridades del bloque, acercando soluciones técnicas y marcando objeciones cuando sea necesario” .\n Finalmente, convocó a sus pares de la región a sostener un diálogo pragmático y ejecutivo durante los próximos seis meses para trasladar propuestas concretas a los gobiernos y transformar las oportunidades comerciales en resultados reales para las empresas y los ciudadanos del Mercosur.\n Seguir leyendo\n Jueves 2 de noviembre de 2026",
    "titulo": "La CAC asumió la presidencia del Consejo de Cámaras del Mercosur y pidió menos burocracia y más apertura comercial",
    "url": "https://www.cac.com.ar/noticias/la-cac-asumio-la-presidencia-del-consejo-de-camaras-del-mercosur-y-pidio-menos-burocracia-y-mas-apertura-comercial"
+  },
+  "CAC|proyecto-de-ley-de-competitividad-financiera---consideraciones-de-la-cac": {
+   "camara": "CAC",
+   "destinatario": null,
+   "fecha": "2026-12-03",
+   "id": "proyecto-de-ley-de-competitividad-financiera---consideraciones-de-la-cac",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "postura": null,
+   "texto": "Declaraciones del presidente de la Cámara Argentina de Comercio y Servicios, Natalio Mario Grinman.\nDesde la Cámara Argentina de Comercio y Servicios (CAC) celebramos la reciente presentación por parte del Poder Ejecutivo Nacional del Proyecto de Ley de Competitividad Financiera. Es un texto con múltiples aristas y una extensión de casi 150 carillas, por lo que aún no hemos podido hacer un estudio exhaustivo, pero del análisis preliminar que efectuamos obtuvimos una evaluación claramente positiva. \n En nuestra Entidad compartimos plenamente los objetivos planteados en la iniciativa, como ser el desarrollo del mercado de capitales, la modernización de los instrumentos de crédito y el fortalecimiento de la seguridad jurídica, entre otros. Nuestro país, debido a numerosas décadas de desaciertos, tiene un rezago enorme en esta materia; la evidencia internacional muestra que el financiamiento en Argentina está muy por debajo de otras naciones comparables. Naturalmente, esto tiene su correlato en escasa inversión, bajo crecimiento de la actividad, poca generación de oportunidades laborales de calidad, etc. \n Asimismo, me permito señalar que el Proyecto contempla una cuestión particularmente relevante para el sector comercial, que está vinculada al descuento de cupones originados en ventas con tarjeta de crédito. Desde hace tiempo estuvimos manteniendo reuniones con funcionarios del Banco Central en las que dialogamos acerca de este tema. Básicamente lo que plantea la iniciativa es facilitar el procedimiento mediante el cual el comercio acreedor de un flujo de fondos futuro por una venta que efectuó a crédito (y cuya contraparte es el banco emisor de la tarjeta) puede utilizar esos cupones para acceder a financiamiento. Consideramos que será algo beneficioso para el sector representado, dado que permitirá que los comercios accedan a un mayor fondeo a tasas más convenientes. \n ‍\n Seguir leyendo\n Lunes 7 de diciembre de 2026",
+   "titulo": "Proyecto de Ley de Competitividad Financiera - Consideraciones de la CAC",
+   "url": "https://www.cac.com.ar/noticias/proyecto-de-ley-de-competitividad-financiera---consideraciones-de-la-cac"
   }
  },
  "revisadas": {
@@ -354,6 +365,11 @@
   "CAC|intercambio-con-brasil-el-deficit-anual-se-redujo-96-con-respecto-a-2023": {
    "origen": "informe estadístico periódico, no se codifica (ADR-0380)"
   },
+  "CAC|intercambio-con-brasil-en-noviembre-volvio-a-crecer-el-comercio-bilateral": {
+   "fecha": "2026-12-07",
+   "origen": "informe estadístico periódico, no se codifica (ADR-0380)",
+   "titulo": "intercambio con brasil en noviembre volvio a crecer el comercio bilateral"
+  },
   "CAC|intercambio-con-brasil-notable-baja-de-las-importaciones-y-nuevo-crecimiento-de-las-exportaciones": {
    "origen": "informe estadístico periódico, no se codifica (ADR-0380)"
   },
@@ -536,6 +552,10 @@
   },
   "CAC|preocupacion-de-la-cac-por-el-retroceso-del-proyecto-de-ley-bases": {
    "origen": "codificacion ADR-0380"
+  },
+  "CAC|proyecto-de-ley-de-competitividad-financiera---consideraciones-de-la-cac": {
+   "fecha": "2026-12-03",
+   "titulo": "Proyecto de Ley de Competitividad Financiera - Consideraciones de la CAC"
   },
   "CAC|proyecto-de-ley-general-de-sociedades-consideraciones-de-la-cac": {
    "origen": "codificacion ADR-0380"

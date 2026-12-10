@@ -1,6 +1,6 @@
 ---
 periodo: "2026-12"
-generado: "2026-12-07 04:23:33"
+generado: "2026-12-10 18:05:08"
 score_global: 3.2
 barbarismo_activo: "tecnocrático"
 cinturon_dominante: "macro"
@@ -21,13 +21,13 @@ schema_version: "1.2.0"
 |---|---|---|---|---|
 | ipc_total | 2.17 | % mensual | 2026-10-01 | fresco |
 | reservas_bcra | 6427.0 | Millones de dólares | 2026-10-31 | fresco |
-| reservas_brutas | 48805.0 | Millones de dólares | 2026-12-02 | fresco |
+| reservas_brutas | 49167.0 | Millones de dólares | 2026-12-03 | fresco |
 | meta_reservas_fmi | 137.1 | % de la meta prorrateada | 2026-10-31 | fresco |
 | idc | -0.35 | σ frente a su historia | 2026-10-01 | fresco |
-| badlar | 23.56 | % anual | 2026-12-03 | fresco |
+| badlar | 22.06 | % anual | 2026-12-04 | fresco |
 | emae_ia | -1.2 | % interanual | 2026-09-01 | fresco |
 | emae_difusion | 33.33 | % de sectores en crecimiento interanual | 2026-09-01 | fresco |
-| ipi_manufacturero | -3.3 | % interanual (promedio de 3 meses) | 2026-09-01 | fresco |
+| ipi_manufacturero | -2.46 | % interanual (promedio de 3 meses) | 2026-10-01 | fresco |
 | actividad_tributaria | -4.67 | % interanual real (compuesto del impuesto al valor agregado y el impuesto al cheque) | 2026-10-01 | fresco |
 | saldo_comercial_12m | 16.41 | % del comercio (exportaciones + importaciones, acumulado de 12 meses) | 2026-10-01 | fresco |
 | recaudacion | 95.1 | índice (100 = 4º trimestre de 2023) | 2026-10-01 | fresco |
@@ -37,14 +37,14 @@ schema_version: "1.2.0"
 | rem_ipc_12m | 23.5 | % anual esperado | 2026-11-30 | fresco |
 | idm | 1.57 | puntos porcentuales (brecha interanual real) | 2026-10-01 | fresco |
 | desequilibrio_monetario | 74.35 | puntos de tensión (0-100) | 2026-10-01 | fresco |
-| iai | -0.33 | % interanual ponderado | 2026-09-01 | fresco |
-| icip | 14.75 | % interanual ponderado | 2026-08-01 | fresco |
+| iai | -1.05 | % interanual ponderado | 2026-10-01 | fresco |
+| icip | 14.79 | % interanual ponderado | 2026-08-01 | fresco |
 | credito_privado | -1.1 | % interanual real (crédito en pesos) | 2026-10-01 | fresco |
 | costo_financiamiento_tesoro | 4.87 | % real anual (tasa efectiva anual frente a la inflación esperada) | 2026-10-01 | fresco |
 | resultado_primario | 6.53 | % de la recaudación (acumulado de 12 meses) | 2026-10-01 | fresco |
-| prestamos_privados | 3.24 | % mensual nominal | 2026-12-01 | fresco |
-| base_monetaria | 3.84 | % mensual nominal | 2026-12-02 | fresco |
-| tc_mayorista | 4.77 | % mensual | 2026-12-04 | fresco |
+| prestamos_privados | 3.49 | % mensual nominal | 2026-12-02 | fresco |
+| base_monetaria | -0.57 | % mensual nominal | 2026-12-03 | fresco |
+| tc_mayorista | 4.94 | % mensual | 2026-12-09 | fresco |
 
 ### 🟢 Politica — score 2.1/10 (estable)
 *Riesgo de barbarismo: político*
@@ -136,4 +136,4 @@ schema_version: "1.2.0"
 - `desactualizado:politica:apoyo_empresario,apoyo_comercio,apoyo_campo,apoyo_construccion`
 
 ---
-*Generado por CIGOB — 2026-12-07 04:23:33 — schema 1.2.0*
+*Generado por CIGOB — 2026-12-10 18:05:08 — schema 1.2.0*

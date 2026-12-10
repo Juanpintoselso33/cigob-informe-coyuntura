@@ -5,9 +5,9 @@
   "fuentes": {
    "CAMARCO": "https://www.camarco.org.ar/wp-json/wp/v2/posts"
   },
-  "inventario_verificado": "2026-12-07",
-  "nuevos_en_la_corrida": 0,
-  "ultima_corrida": "2026-12-07"
+  "inventario_verificado": "2026-12-10",
+  "nuevos_en_la_corrida": 1,
+  "ultima_corrida": "2026-12-10"
  },
  "pendientes": {
   "CAMARCO|50080": {
@@ -53,6 +53,17 @@
    "texto": "El encuentro reunió en Paraná, Entre Ríos a mujeres de la provincia, junto a representantes del Estado, la Justicia, universidades y organizaciones de la sociedad civil. En ese marco, se presentó el programa Cosas de Mujeres, destinado a promover la autonomía económica.\n A través del Ministerio de Desarrollo Humano, el gobierno provincial realizó el III Foro Provincial Mujer Activa con Voz , un espacio de encuentro, reflexión e intercambio que reunió a más de 400 asistentes de la provincia. El foro busca promover derechos, fortalecer las políticas públicas y construir respuestas colectivas frente a las violencias por motivos de género. El evento se llevó adelante también en adhesión a la campaña internacional: 16 Días de Activismo contra la Violencia de Género, promovida por ONU Mujeres y el Fondo de Población de las Naciones Unidas (Unfpa).\n La actividad fue encabezada por la Vicegobernadora Alicia Aluani; la Ministra de Desarrollo Humano, Verónica Berisso; la Secretaria de Políticas del Cuidado, Ayelén Acosta; la Directora de Mujeres, Joaquina Brondi; y la Presidenta del Instituto Autárquico Provincial del Seguro de Entre Ríos, Myriam Clerici.\n Participaron de la jornada representantes de distintos ámbitos institucionales y de la sociedad civil, entre ellos Nancy Hornus, Presidenta de CAMARCO Equidad. También participaron la Directora Ejecutiva de la Fundación Flor, Giselle Petraglia; el Presidente del Ente Región Centro e Integración Regional en representación de la provincia, Atilio Benedetti; funcionarios provinciales, representantes de gobiernos locales, integrantes del Poder Judicial, universidades y organizaciones sociales.\n La Vicegobernadora Alicia Aluani manifestó: “Es importante que desde el Estado generemos espacios donde las mujeres puedan encontrarse, compartir experiencias y acceder a herramientas para desarrollar sus proyectos (…) por eso tenemos que acompañar, acercar formación y construir alternativas que permitan que esas iniciativas puedan crecer en cada localidad de Entre Ríos. Cuando una mujer logra generar sus propios ingresos y desarrollar sus proyectos, también gana autonomía y libertad para tomar decisiones sobre su vida”.\n En ese sentido, puso en valor la puesta en marcha del programa Cosas de Mujeres , impulsado por la Fundación Flor junto al Ministerio de Desarrollo Humano, con la participación de Fundación Iapser. Se trata de una propuesta donde 100 mujeres entrerrianas accederán de forma gratuita durante 2027 a una capacitación donde se formarán en educación financiera, desarrollo de negocios, comunicación y herramientas digitales con el objetivo de fortalecer sus emprendimientos, animarse a nuevos proyectos y construir redes de acompañamiento con otras mujeres.\n Programa Cosas de Mujeres \n Con más de 20 ediciones realizadas y 400 mujeres egresadas en distintos países, el programa propone un recorrido formativo que incluye autoconocimiento y liderazgo, finanzas personales, modelo de negocios, formalización de emprendimientos y comunicación estratégica. La capacitación se complementará con instancias de mentoría grupal y actividades de intercambio, a partir de la experiencia de Fundación Flor en el acompañamiento a mujeres emprendedoras.",
    "titulo": "CAMARCO Equidad en el III Foro Mujer Activa con Voz",
    "url": "https://www.camarco.org.ar/2026/12/04/camarco-equidad-en-el-iii-foro-mujer-activa-con-voz/"
+  },
+  "CAMARCO|50174": {
+   "camara": "CAMARCO",
+   "destinatario": null,
+   "fecha": "2026-12-09",
+   "id": "50174",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "postura": null,
+   "texto": "La Comisión de Insumos de Cámara Argentina de la Construcción realizó su última reunión del año con una exposición por parte del economista Federico González Rouco, quien brindó un panorama de la economía argentina y su impacto sobre la construcción y el mercado inmobiliario.\n El encuentro fue encabezado por el Presidente de la Comisión, Tristán De Villalobos y permitió analizar la evolución de la actividad, la demanda de insumos, el acceso al crédito hipotecario y las perspectivas para el sector en un contexto de cambios macroeconómicos.\n Durante la exposición se destacó que la economía argentina atraviesa un escenario de “dos velocidades”, con sectores como minería, hidrocarburos y agro mostrando crecimiento, mientras que actividades como la construcción, la industria y el comercio continúan enfrentando desafíos. En este contexto, se remarcó el rol clave de la construcción por su capacidad de generación de empleo y por su impacto sobre numerosas cadenas productivas vinculadas a la actividad.\n Otro de los ejes abordados fue el comportamiento actual de la demanda de insumos, que refleja una mayor concentración en obras en etapa de terminación, que en nuevos desarrollos. Según se explicó, muchos desarrolladores priorizan completar proyectos ya iniciados mientras esperan condiciones más favorables para comenzar nuevas inversiones.\n Entre los temas centrales se incluyó también un análisis de la evolución de los costos de construcción y su incidencia sobre los emprendimientos inmobiliarios; así como también la reactivación del crédito hipotecario y su impacto sobre el mercado residencial.",
+   "titulo": "La Comisión de Insumos cerró el año con un análisis sobre la actualidad económica",
+   "url": "https://www.camarco.org.ar/2026/12/09/la-comision-de-insumos-cerro-el-ano-con-un-analisis-sobre-la-actualidad-economica/"
   }
  },
  "revisadas": {
@@ -3016,6 +3027,15 @@
   "CAMARCO|50119": {
    "fecha": "2026-12-04",
    "titulo": "CAMARCO Equidad en el III Foro Mujer Activa con Voz"
+  },
+  "CAMARCO|50154": {
+   "fecha": "2026-12-09",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "Jefe/a de Obra"
+  },
+  "CAMARCO|50174": {
+   "fecha": "2026-12-09",
+   "titulo": "La Comisión de Insumos cerró el año con un análisis sobre la actualidad económica"
   }
  }
 }

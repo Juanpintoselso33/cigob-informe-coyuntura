@@ -21,10 +21,10 @@
       "reservas_brutas": {
         "cinturon": "macro",
         "color": "amarillo",
-        "tension": 3.9,
-        "valor": 48805.0,
+        "tension": 3.8,
+        "valor": 49167.0,
         "unidad": "Millones de dólares",
-        "fecha_dato": "2026-12-02"
+        "fecha_dato": "2026-12-03"
       },
       "meta_reservas_fmi": {
         "cinturon": "macro",
@@ -60,11 +60,11 @@
       },
       "ipi_manufacturero": {
         "cinturon": "macro",
-        "color": "rojo",
-        "tension": 7.8,
-        "valor": -3.3,
+        "color": "naranja",
+        "tension": 7.2,
+        "valor": -2.46,
         "unidad": "% interanual (promedio de 3 meses)",
-        "fecha_dato": "2026-09-01"
+        "fecha_dato": "2026-10-01"
       },
       "actividad_tributaria": {
         "cinturon": "macro",
@@ -125,10 +125,10 @@
       "iai": {
         "cinturon": "macro",
         "color": "amarillo",
-        "tension": 4.0,
-        "valor": -0.33,
+        "tension": 4.1,
+        "valor": -1.05,
         "unidad": "% interanual ponderado",
-        "fecha_dato": "2026-09-01"
+        "fecha_dato": "2026-10-01"
       },
       "credito_privado": {
         "cinturon": "macro",
