@@ -188,6 +188,12 @@ def fetch_iiep_tarifas_historia() -> list[dict]:
         except ValueError:
             try:
                 dato = _parsear_pdf_desde_pagina(r.text, item["title"], item["url"])
+            except requests.RequestException:
+                # Un PDF que no bajó no es un PDF ilegible: omitirlo recortaba
+                # la historia en silencio (11-dic-2026, dic-2025 se cayó por
+                # timeout en GitHub y G4 frenó la corrida). Que falle la serie
+                # entera, así el job conserva las filas de la corrida anterior.
+                raise
             except Exception:
                 # Un PDF viejo sin texto seleccionable no invalida los demás
                 # períodos: se omite, nunca se estima desde la línea del gráfico.

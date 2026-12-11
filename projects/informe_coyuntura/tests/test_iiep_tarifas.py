@@ -77,3 +77,33 @@ def test_backfill_pdf_usa_cifras_textuales_y_no_el_grafico():
     assert dato["transporte_pct_canasta"] == 48.0
     assert dato["variacion_mensual_pct"] == 17.5
     assert dato["fecha"] == "2026-05-01"
+
+
+def test_un_pdf_que_no_baja_no_recorta_la_historia_en_silencio(monkeypatch):
+    """11-dic-2026: el PDF de dic-2025 no bajó en GitHub y la serie salió sin
+    ese mes. Un fallo de red hace fallar la serie (el job conserva las filas
+    anteriores); sólo un PDF ilegible se omite."""
+    import pytest
+    import requests
+    import iiep_tarifas as m
+
+    class _Resp:
+        text = '<a href="https://x/r.pdf">pdf</a>'
+        def raise_for_status(self):
+            pass
+
+    def _get(url, **kw):
+        if url.endswith(".pdf"):
+            raise requests.Timeout("timeout")
+        return _Resp()
+
+    monkeypatch.setattr(m, "_reportes", lambda: [
+        {"title": "Reporte de Tarifas y Subsidios Diciembre 2025", "url": "https://x/dic"}])
+    monkeypatch.setattr(m, "_parsear_reporte", lambda *a: (_ for _ in ()).throw(ValueError("sin texto")))
+    monkeypatch.setattr(m.requests, "get", _get)
+    m.fetch_iiep_tarifas_historia.cache_clear()
+    try:
+        with pytest.raises(requests.RequestException):
+            m.fetch_iiep_tarifas_historia()
+    finally:
+        m.fetch_iiep_tarifas_historia.cache_clear()
