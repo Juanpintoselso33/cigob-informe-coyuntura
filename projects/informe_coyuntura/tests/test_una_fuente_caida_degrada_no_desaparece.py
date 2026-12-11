@@ -97,3 +97,26 @@ def test_los_que_aparecen_llegan_con_valor_none_y_no_con_un_relleno():
 def test_la_guarda_mira_algo():
     """Que `_puntuan` no devuelva vacío, que haría pasar todo por omisión."""
     assert len(_puntuan(itvc)) >= 15
+
+
+@pytest.mark.parametrize("key,campo,detalle", [
+    ("motorizacion_total", "composicion", {"autos_12m": 1, "motos_12m": 2}),
+    ("consumo_carne_vacuna", "variaciones", {"vacuna": -3.1}),
+    ("peso_tarifas", "transporte_pct_canasta", 12.0),
+])
+def test_el_carry_forward_trae_el_desglose_con_el_valor(key, campo, detalle):
+    """11-dic-2026: DNRPA cortó la conexión, la motorización volvió con el valor
+    de ayer y sin `composicion`, y la card quedó sin la matriz que explica su
+    color. El desglose colgado del indicador viaja con el titular."""
+    hoy = {key: {"valor": None, campo: {} if isinstance(detalle, dict) else None}}
+    ayer = {key: {"valor": 151.0, "fecha_dato": "2026-11-01", campo: detalle}}
+    out = publicar._carry_forward(hoy, ayer)
+    assert out[key]["valor"] == 151.0
+    assert out[key][campo] == detalle
+
+
+def test_el_desglose_no_se_arrastra_si_el_valor_es_nuevo():
+    hoy = {"motorizacion_total": {"valor": 150.0, "composicion": {"autos_12m": 9}}}
+    ayer = {"motorizacion_total": {"valor": 151.0, "composicion": {"autos_12m": 1}}}
+    out = publicar._carry_forward(hoy, ayer)
+    assert out["motorizacion_total"]["composicion"] == {"autos_12m": 9}

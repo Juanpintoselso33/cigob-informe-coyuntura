@@ -3107,6 +3107,17 @@ def _sellar_vida(indicadores, raw):
     return indicadores
 
 
+# Campos que cuelgan de un indicador y que `_carry_forward` arrastra junto con
+# su valor: sin ellos la card vuelve con el número y sin lo que lo explica.
+_DETALLE_ARRASTRADO = {
+    "peso_tarifas": ("variacion_mensual_pct", "cobertura_costos_pct",
+                     "transporte_pct_canasta", "fuente_url"),
+    "motorizacion_total": ("composicion",),
+    "consumo_carne_vacuna": ("variaciones",),
+    "consumo_carnes_total": ("variaciones",),
+}
+
+
 def _carry_forward(enriquecido, previo):
     """Si una fuente falla y un indicador de vida viene sin valor (None), mantener
     el último dato publicado en lugar de perderlo. Evita que un outage puntual
@@ -3133,14 +3144,15 @@ def _carry_forward(enriquecido, previo):
             # moverse la que mide hace cuánto que la fuente no contesta.
             if prev.get("obtenido_en"):
                 ind["obtenido_en"] = prev["obtenido_en"]
-            # Insumos que forman el score tarifario. Restaurar sólo el titular
-            # mezclaría 14,5% viejo con un desglose nulo/nuevo y la fórmula ya
-            # no reproduciría el punto que entra al índice.
-            if key == "peso_tarifas":
-                for campo in ("variacion_mensual_pct", "cobertura_costos_pct",
-                              "transporte_pct_canasta", "fuente_url"):
-                    if campo in prev:
-                        ind[campo] = prev[campo]
+            # El desglose colgado del indicador viaja con el titular. Restaurar
+            # sólo el valor mezclaría un 14,5% viejo con un desglose nulo y la
+            # fórmula ya no reproduciría el punto que entra al índice; en la
+            # motorización, sin `composicion` la card queda sin la matriz A×B
+            # que explica su color (11-dic-2026: DNRPA cortó la conexión y G4
+            # frenó la corrida).
+            for campo in _DETALLE_ARRASTRADO.get(key, ()):
+                if prev.get(campo):
+                    ind[campo] = prev[campo]
             print(f"[carry-forward] vida.{key}: sin dato nuevo, se mantiene {prev.get('valor')} ({prev.get('fecha_dato')})")
     return enriquecido
 
