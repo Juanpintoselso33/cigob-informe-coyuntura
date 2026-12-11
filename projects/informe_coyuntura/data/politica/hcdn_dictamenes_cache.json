@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-16",
+"actualizado": "2026-12-11",
 "proyectos": {
 "pap-218341": {
 "dictamenes": [
@@ -232,17 +232,27 @@
 5,
 2024,
 "2024-04-12"
-],
-[
-5,
-2024,
-"2024-04-12"
 ]
 ],
 "pid": "HCDN271686",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
+},
+"pap-273003": {
+"dictamenes": [
+[
+787,
+2025,
+"2025-05-09"
+]
+],
+"pid": "HCDN273003",
+"sanciones": [
+"2026-02-27"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-273034": {
 "dictamenes": [
@@ -260,7 +270,7 @@
 "pid": "HCDN273034",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-273217": {
 "dictamenes": [
@@ -275,6 +285,26 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-273456": {
+"dictamenes": [
+[
+4,
+2025,
+"2026-02-11"
+],
+[
+787,
+2025,
+"2025-05-09"
+]
+],
+"pid": "HCDN273456",
+"sanciones": [
+"2026-02-27"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-273712": {
 "dictamenes": [
 [
@@ -286,7 +316,7 @@
 "pid": "HCDN273712",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-273793": {
 "dictamenes": [
@@ -299,7 +329,93 @@
 "pid": "HCDN273793",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
+},
+"pap-273883": {
+"dictamenes": [
+[
+1086,
+2025,
+"2025-10-01"
+]
+],
+"pid": "HCDN273883",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-273939": {
+"dictamenes": [
+[
+1086,
+2025,
+"2025-10-01"
+]
+],
+"pid": "HCDN273939",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-274046": {
+"dictamenes": [
+[
+4,
+2025,
+"2026-02-11"
+],
+[
+787,
+2025,
+"2025-05-09"
+]
+],
+"pid": "HCDN274046",
+"sanciones": [
+"2026-02-27"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-274102": {
+"dictamenes": [
+[
+4,
+2025,
+"2026-02-11"
+],
+[
+787,
+2025,
+"2025-05-09"
+]
+],
+"pid": "HCDN274102",
+"sanciones": [
+"2026-02-27"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-274141": {
+"dictamenes": [
+[
+4,
+2025,
+"2026-02-11"
+],
+[
+787,
+2025,
+"2025-05-09"
+]
+],
+"pid": "HCDN274141",
+"sanciones": [
+"2026-02-27"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-274214": {
 "dictamenes": [
@@ -312,7 +428,20 @@
 "pid": "HCDN274214",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
+},
+"pap-274651": {
+"dictamenes": [
+[
+1086,
+2025,
+"2025-10-01"
+]
+],
+"pid": "HCDN274651",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-274683": {
 "dictamenes": [
@@ -325,7 +454,7 @@
 "pid": "HCDN274683",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-274867": {
 "dictamenes": [
@@ -338,7 +467,7 @@
 "pid": "HCDN274867",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-275114": {
 "dictamenes": [
@@ -355,6 +484,19 @@
 "tipo": "MENSAJE",
 "visto": "2026-11-16"
 },
+"pap-275233": {
+"dictamenes": [
+[
+882,
+2025,
+"2025-06-13"
+]
+],
+"pid": "HCDN275233",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-275334": {
 "dictamenes": [
 [
@@ -370,6 +512,26 @@
 "tipo": "MENSAJE",
 "visto": "2026-11-16"
 },
+"pap-275353": {
+"dictamenes": [
+[
+4,
+2025,
+"2026-02-11"
+],
+[
+787,
+2025,
+"2025-05-09"
+]
+],
+"pid": "HCDN275353",
+"sanciones": [
+"2026-02-27"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-275399": {
 "dictamenes": [
 [
@@ -381,7 +543,47 @@
 "pid": "HCDN275399",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
+},
+"pap-275400": {
+"dictamenes": [
+[
+4,
+2025,
+"2026-02-11"
+],
+[
+787,
+2025,
+"2025-05-09"
+]
+],
+"pid": "HCDN275400",
+"sanciones": [
+"2026-02-27"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-275405": {
+"dictamenes": [
+[
+4,
+2025,
+"2026-02-11"
+],
+[
+787,
+2025,
+"2025-05-09"
+]
+],
+"pid": "HCDN275405",
+"sanciones": [
+"2026-02-27"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-275553": {
 "dictamenes": [
@@ -394,7 +596,7 @@
 "pid": "HCDN275553",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-275601": {
 "dictamenes": [
@@ -407,7 +609,7 @@
 "pid": "HCDN275601",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-275958": {
 "dictamenes": [
@@ -435,7 +637,20 @@
 "pid": "HCDN275974",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
+},
+"pap-276061": {
+"dictamenes": [
+[
+1145,
+2025,
+"2025-10-20"
+]
+],
+"pid": "HCDN276061",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-276089": {
 "dictamenes": [
@@ -451,6 +666,124 @@
 ],
 "tipo": "LEY",
 "visto": "2026-11-16"
+},
+"pap-276393": {
+"dictamenes": [
+[
+1154,
+2025,
+"2025-10-24"
+]
+],
+"pid": "HCDN276393",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-276394": {
+"dictamenes": [
+[
+1154,
+2025,
+"2025-10-24"
+]
+],
+"pid": "HCDN276394",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-276416": {
+"dictamenes": [
+[
+1154,
+2025,
+"2025-10-24"
+]
+],
+"pid": "HCDN276416",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-276422": {
+"dictamenes": [
+[
+4,
+2025,
+"2026-02-11"
+],
+[
+787,
+2025,
+"2025-05-09"
+]
+],
+"pid": "HCDN276422",
+"sanciones": [
+"2026-02-27"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-276454": {
+"dictamenes": [
+[
+4,
+2025,
+"2026-02-11"
+],
+[
+787,
+2025,
+"2025-05-09"
+]
+],
+"pid": "HCDN276454",
+"sanciones": [
+"2026-02-27"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-276462": {
+"dictamenes": [
+[
+882,
+2025,
+"2025-06-13"
+]
+],
+"pid": "HCDN276462",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-276651": {
+"dictamenes": [
+[
+785,
+2025,
+"2025-05-05"
+]
+],
+"pid": "HCDN276651",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-276700": {
+"dictamenes": [
+[
+1145,
+2025,
+"2025-10-20"
+]
+],
+"pid": "HCDN276700",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-276733": {
 "dictamenes": [
@@ -471,6 +804,26 @@
 ],
 "tipo": "MENSAJE",
 "visto": "2026-11-16"
+},
+"pap-276793": {
+"dictamenes": [
+[
+4,
+2025,
+"2026-02-11"
+],
+[
+787,
+2025,
+"2025-05-09"
+]
+],
+"pid": "HCDN276793",
+"sanciones": [
+"2026-02-27"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-276796": {
 "dictamenes": [
@@ -507,6 +860,65 @@
 "tipo": "MENSAJE",
 "visto": "2026-11-16"
 },
+"pap-276897": {
+"dictamenes": [
+[
+882,
+2025,
+"2025-06-13"
+]
+],
+"pid": "HCDN276897",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-276902": {
+"dictamenes": [
+[
+4,
+2025,
+"2026-02-11"
+],
+[
+787,
+2025,
+"2025-05-09"
+]
+],
+"pid": "HCDN276902",
+"sanciones": [
+"2026-02-27"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-277074": {
+"dictamenes": [
+[
+882,
+2025,
+"2025-06-13"
+]
+],
+"pid": "HCDN277074",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-277144": {
+"dictamenes": [
+[
+1145,
+2025,
+"2025-10-20"
+]
+],
+"pid": "HCDN277144",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-277169": {
 "dictamenes": [
 [
@@ -520,6 +932,19 @@
 "tipo": "MENSAJE",
 "visto": "2026-11-16"
 },
+"pap-277772": {
+"dictamenes": [
+[
+1145,
+2025,
+"2025-10-20"
+]
+],
+"pid": "HCDN277772",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-277830": {
 "dictamenes": [
 [
@@ -531,7 +956,7 @@
 "pid": "HCDN277830",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-277879": {
 "dictamenes": [
@@ -544,7 +969,46 @@
 "pid": "HCDN277879",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
+},
+"pap-277939": {
+"dictamenes": [
+[
+1145,
+2025,
+"2025-10-20"
+]
+],
+"pid": "HCDN277939",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-278041": {
+"dictamenes": [
+[
+1145,
+2025,
+"2025-10-20"
+]
+],
+"pid": "HCDN278041",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-278288": {
+"dictamenes": [
+[
+1145,
+2025,
+"2025-10-20"
+]
+],
+"pid": "HCDN278288",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-278459": {
 "dictamenes": [
@@ -570,7 +1034,7 @@
 "pid": "HCDN278775",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-278828": {
 "dictamenes": [
@@ -583,7 +1047,7 @@
 "pid": "HCDN278828",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-278938": {
 "dictamenes": [
@@ -596,7 +1060,20 @@
 "pid": "HCDN278938",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
+},
+"pap-279179": {
+"dictamenes": [
+[
+857,
+2025,
+"2025-05-27"
+]
+],
+"pid": "HCDN279179",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-279204": {
 "dictamenes": [
@@ -610,6 +1087,32 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-279314": {
+"dictamenes": [
+[
+857,
+2025,
+"2025-05-27"
+]
+],
+"pid": "HCDN279314",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-279378": {
+"dictamenes": [
+[
+1086,
+2025,
+"2025-10-01"
+]
+],
+"pid": "HCDN279378",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-279460": {
 "dictamenes": [
@@ -663,7 +1166,7 @@
 "pid": "HCDN279748",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-279800": {
 "dictamenes": [
@@ -715,7 +1218,7 @@
 "pid": "HCDN280360",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-280525": {
 "dictamenes": [
@@ -756,6 +1259,36 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-280679": {
+"dictamenes": [
+[
+791,
+2025,
+"2025-05-16"
+]
+],
+"pid": "HCDN280679",
+"sanciones": [
+"2025-07-10"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-280876": {
+"dictamenes": [
+[
+791,
+2025,
+"2025-05-16"
+]
+],
+"pid": "HCDN280876",
+"sanciones": [
+"2025-07-10"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-280905": {
 "dictamenes": [
 [
@@ -771,6 +1304,21 @@
 "tipo": "LEY",
 "visto": "2026-11-16"
 },
+"pap-280923": {
+"dictamenes": [
+[
+791,
+2025,
+"2025-05-16"
+]
+],
+"pid": "HCDN280923",
+"sanciones": [
+"2025-07-10"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-282066": {
 "dictamenes": [
 [
@@ -782,7 +1330,7 @@
 "pid": "HCDN282066",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-282083": {
 "dictamenes": [
@@ -834,7 +1382,7 @@
 "pid": "HCDN282092",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-282112": {
 "dictamenes": [
@@ -901,6 +1449,32 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-282122": {
+"dictamenes": [
+[
+761,
+2025,
+"2025-03-21"
+]
+],
+"pid": "HCDN282122",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-282123": {
+"dictamenes": [
+[
+761,
+2025,
+"2025-03-21"
+]
+],
+"pid": "HCDN282123",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-282129": {
 "dictamenes": [
 [
@@ -914,6 +1488,45 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-282131": {
+"dictamenes": [
+[
+762,
+2025,
+"2025-03-21"
+]
+],
+"pid": "HCDN282131",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-282133": {
+"dictamenes": [
+[
+761,
+2025,
+"2025-03-21"
+]
+],
+"pid": "HCDN282133",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-282168": {
+"dictamenes": [
+[
+762,
+2025,
+"2025-03-21"
+]
+],
+"pid": "HCDN282168",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-282176": {
 "dictamenes": [
 [
@@ -926,6 +1539,59 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-282177": {
+"dictamenes": [
+[
+761,
+2025,
+"2025-03-21"
+]
+],
+"pid": "HCDN282177",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-282191": {
+"dictamenes": [
+[
+4,
+2025,
+"2026-02-11"
+],
+[
+787,
+2025,
+"2025-05-09"
+]
+],
+"pid": "HCDN282191",
+"sanciones": [
+"2026-02-27"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-282200": {
+"dictamenes": [
+[
+211,
+2026,
+"2026-08-18"
+],
+[
+513,
+2026,
+"2026-10-29"
+]
+],
+"pid": "HCDN282200",
+"sanciones": [
+"2026-11-26"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-282205": {
 "dictamenes": [
@@ -953,6 +1619,32 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-282211": {
+"dictamenes": [
+[
+761,
+2025,
+"2025-03-21"
+]
+],
+"pid": "HCDN282211",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-282214": {
+"dictamenes": [
+[
+761,
+2025,
+"2025-03-21"
+]
+],
+"pid": "HCDN282214",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-282227": {
 "dictamenes": [
 [
@@ -978,6 +1670,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-282242": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN282242",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-282250": {
 "dictamenes": [
@@ -1147,6 +1852,47 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-282349": {
+"dictamenes": [
+[
+836,
+2025,
+"2025-05-23"
+]
+],
+"pid": "HCDN282349",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-282354": {
+"dictamenes": [
+[
+760,
+2025,
+"2025-03-21"
+]
+],
+"pid": "HCDN282354",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-282416": {
+"dictamenes": [
+[
+791,
+2025,
+"2025-05-16"
+]
+],
+"pid": "HCDN282416",
+"sanciones": [
+"2025-07-10"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-282419": {
 "dictamenes": [
@@ -1343,6 +2089,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-282531": {
+"dictamenes": [
+[
+882,
+2025,
+"2025-06-13"
+]
+],
+"pid": "HCDN282531",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-282533": {
 "dictamenes": [
 [
@@ -1381,6 +2140,41 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-282563": {
+"dictamenes": [
+[
+4,
+2025,
+"2026-02-11"
+],
+[
+787,
+2025,
+"2025-05-09"
+]
+],
+"pid": "HCDN282563",
+"sanciones": [
+"2026-02-27"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-282571": {
+"dictamenes": [
+[
+791,
+2025,
+"2025-05-16"
+]
+],
+"pid": "HCDN282571",
+"sanciones": [
+"2025-07-10"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-282581": {
 "dictamenes": [
@@ -1458,7 +2252,7 @@
 "pid": "HCDN282680",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-282688": {
 "dictamenes": [
@@ -1527,6 +2321,34 @@
 "tipo": "LEY",
 "visto": "2026-11-16"
 },
+"pap-282737": {
+"dictamenes": [
+[
+790,
+2025,
+"2025-05-15"
+]
+],
+"pid": "HCDN282737",
+"sanciones": [
+"2025-07-10"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-282739": {
+"dictamenes": [
+[
+432,
+2026,
+"2026-09-30"
+]
+],
+"pid": "HCDN282739",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-282756": {
 "dictamenes": [
 [
@@ -1591,6 +2413,64 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-282801": {
+"dictamenes": [
+[
+791,
+2025,
+"2025-05-16"
+]
+],
+"pid": "HCDN282801",
+"sanciones": [
+"2025-07-10"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-282802": {
+"dictamenes": [
+[
+791,
+2025,
+"2025-05-16"
+]
+],
+"pid": "HCDN282802",
+"sanciones": [
+"2025-07-10"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-282806": {
+"dictamenes": [
+[
+790,
+2025,
+"2025-05-15"
+]
+],
+"pid": "HCDN282806",
+"sanciones": [
+"2025-07-10"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-282828": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN282828",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-282849": {
 "dictamenes": [
@@ -1685,6 +2565,36 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-282930": {
+"dictamenes": [
+[
+790,
+2025,
+"2025-05-15"
+]
+],
+"pid": "HCDN282930",
+"sanciones": [
+"2025-07-10"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-282932": {
+"dictamenes": [
+[
+791,
+2025,
+"2025-05-16"
+]
+],
+"pid": "HCDN282932",
+"sanciones": [
+"2025-07-10"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-282942": {
 "dictamenes": [
 [
@@ -1696,7 +2606,7 @@
 "pid": "HCDN282942",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-282951": {
 "dictamenes": [
@@ -1844,7 +2754,22 @@
 "pid": "HCDN283276",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
+},
+"pap-283285": {
+"dictamenes": [
+[
+790,
+2025,
+"2025-05-15"
+]
+],
+"pid": "HCDN283285",
+"sanciones": [
+"2025-07-10"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-283296": {
 "dictamenes": [
@@ -2033,6 +2958,36 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-283524": {
+"dictamenes": [
+[
+790,
+2025,
+"2025-05-15"
+]
+],
+"pid": "HCDN283524",
+"sanciones": [
+"2025-07-10"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-283532": {
+"dictamenes": [
+[
+791,
+2025,
+"2025-05-16"
+]
+],
+"pid": "HCDN283532",
+"sanciones": [
+"2025-07-10"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-283555": {
 "dictamenes": [
 [
@@ -2084,6 +3039,36 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-283612": {
+"dictamenes": [
+[
+790,
+2025,
+"2025-05-15"
+]
+],
+"pid": "HCDN283612",
+"sanciones": [
+"2025-07-10"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-283615": {
+"dictamenes": [
+[
+791,
+2025,
+"2025-05-16"
+]
+],
+"pid": "HCDN283615",
+"sanciones": [
+"2025-07-10"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-283636": {
 "dictamenes": [
@@ -2174,7 +3159,7 @@
 "pid": "HCDN283822",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-283825": {
 "dictamenes": [
@@ -2304,7 +3289,22 @@
 "pid": "HCDN283856",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
+},
+"pap-283866": {
+"dictamenes": [
+[
+924,
+2025,
+"2025-07-11"
+]
+],
+"pid": "HCDN283866",
+"sanciones": [
+"2025-08-21"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-283888": {
 "dictamenes": [
@@ -2447,7 +3447,22 @@
 "pid": "HCDN284011",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
+},
+"pap-284090": {
+"dictamenes": [
+[
+924,
+2025,
+"2025-07-11"
+]
+],
+"pid": "HCDN284090",
+"sanciones": [
+"2025-08-21"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-284096": {
 "dictamenes": [
@@ -2552,6 +3567,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-284272": {
+"dictamenes": [
+[
+650,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN284272",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-284286": {
 "dictamenes": [
@@ -2670,6 +3698,21 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-284353": {
+"dictamenes": [
+[
+924,
+2025,
+"2025-07-11"
+]
+],
+"pid": "HCDN284353",
+"sanciones": [
+"2025-08-21"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-284357": {
 "dictamenes": [
 [
@@ -2747,6 +3790,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-284457": {
+"dictamenes": [
+[
+314,
+2026,
+"2026-09-10"
+]
+],
+"pid": "HCDN284457",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-284463": {
 "dictamenes": [
@@ -2838,6 +3894,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-284578": {
+"dictamenes": [
+[
+882,
+2025,
+"2025-06-13"
+]
+],
+"pid": "HCDN284578",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-284581": {
 "dictamenes": [
@@ -3114,6 +4183,21 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-284846": {
+"dictamenes": [
+[
+924,
+2025,
+"2025-07-11"
+]
+],
+"pid": "HCDN284846",
+"sanciones": [
+"2025-08-21"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-284888": {
 "dictamenes": [
 [
@@ -3190,7 +4274,7 @@
 "pid": "HCDN284975",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-284982": {
 "dictamenes": [
@@ -3203,7 +4287,7 @@
 "pid": "HCDN284982",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-284990": {
 "dictamenes": [],
@@ -3492,6 +4576,21 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-285163": {
+"dictamenes": [
+[
+924,
+2025,
+"2025-07-11"
+]
+],
+"pid": "HCDN285163",
+"sanciones": [
+"2025-08-21"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-285170": {
 "dictamenes": [
 [
@@ -3542,7 +4641,7 @@
 "pid": "HCDN285182",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-285188": {
 "dictamenes": [
@@ -3582,6 +4681,26 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-285221": {
+"dictamenes": [
+[
+211,
+2026,
+"2026-08-18"
+],
+[
+513,
+2026,
+"2026-10-29"
+]
+],
+"pid": "HCDN285221",
+"sanciones": [
+"2026-11-26"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-285232": {
 "dictamenes": [
@@ -3767,6 +4886,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-285365": {
+"dictamenes": [
+[
+898,
+2025,
+"2025-06-27"
+]
+],
+"pid": "HCDN285365",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-285368": {
 "dictamenes": [
 [
@@ -3780,6 +4912,32 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-285369": {
+"dictamenes": [
+[
+898,
+2025,
+"2025-06-27"
+]
+],
+"pid": "HCDN285369",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-285370": {
+"dictamenes": [
+[
+898,
+2025,
+"2025-06-27"
+]
+],
+"pid": "HCDN285370",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-285375": {
 "dictamenes": [
 [
@@ -3792,6 +4950,32 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-285382": {
+"dictamenes": [
+[
+882,
+2025,
+"2025-06-13"
+]
+],
+"pid": "HCDN285382",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-285417": {
+"dictamenes": [
+[
+898,
+2025,
+"2025-06-27"
+]
+],
+"pid": "HCDN285417",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-285427": {
 "dictamenes": [
@@ -3832,6 +5016,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-285432": {
+"dictamenes": [
+[
+898,
+2025,
+"2025-06-27"
+]
+],
+"pid": "HCDN285432",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-285433": {
 "dictamenes": [
 [
@@ -3844,6 +5041,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-285435": {
+"dictamenes": [
+[
+1153,
+2025,
+"2025-10-23"
+]
+],
+"pid": "HCDN285435",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-285440": {
 "dictamenes": [
@@ -3897,6 +5107,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-285457": {
+"dictamenes": [
+[
+898,
+2025,
+"2025-06-27"
+]
+],
+"pid": "HCDN285457",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-285462": {
 "dictamenes": [
 [
@@ -3936,6 +5159,32 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-285465": {
+"dictamenes": [
+[
+898,
+2025,
+"2025-06-27"
+]
+],
+"pid": "HCDN285465",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-285471": {
+"dictamenes": [
+[
+925,
+2025,
+"2025-07-17"
+]
+],
+"pid": "HCDN285471",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-285474": {
 "dictamenes": [
 [
@@ -3973,7 +5222,20 @@
 "pid": "HCDN285483",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
+},
+"pap-285489": {
+"dictamenes": [
+[
+898,
+2025,
+"2025-06-27"
+]
+],
+"pid": "HCDN285489",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-285491": {
 "dictamenes": [
@@ -4000,6 +5262,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-285529": {
+"dictamenes": [
+[
+917,
+2025,
+"2025-07-03"
+]
+],
+"pid": "HCDN285529",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-285533": {
 "dictamenes": [
@@ -4339,6 +5614,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-285815": {
+"dictamenes": [
+[
+1129,
+2025,
+"2025-10-08"
+]
+],
+"pid": "HCDN285815",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-285843": {
 "dictamenes": [
 [
@@ -4350,7 +5638,7 @@
 "pid": "HCDN285843",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-285850": {
 "dictamenes": [
@@ -4469,6 +5757,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-285933": {
+"dictamenes": [
+[
+967,
+2025,
+"2025-09-12"
+]
+],
+"pid": "HCDN285933",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-285941": {
 "dictamenes": [
 [
@@ -4521,6 +5822,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-285974": {
+"dictamenes": [
+[
+926,
+2025,
+"2025-07-17"
+]
+],
+"pid": "HCDN285974",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-285979": {
 "dictamenes": [
 [
@@ -4533,6 +5847,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-285980": {
+"dictamenes": [
+[
+926,
+2025,
+"2025-07-17"
+]
+],
+"pid": "HCDN285980",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-286010": {
 "dictamenes": [
@@ -4662,7 +5989,7 @@
 "pid": "HCDN286130",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-286131": {
 "dictamenes": [
@@ -4691,6 +6018,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-286144": {
+"dictamenes": [
+[
+1174,
+2025,
+"2025-11-06"
+]
+],
+"pid": "HCDN286144",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-286197": {
 "dictamenes": [
@@ -4756,6 +6096,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-286255": {
+"dictamenes": [
+[
+1174,
+2025,
+"2025-11-06"
+]
+],
+"pid": "HCDN286255",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-286261": {
 "dictamenes": [
@@ -4861,6 +6214,32 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-286511": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN286511",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-286512": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN286512",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-286517": {
 "dictamenes": [
 [
@@ -4886,6 +6265,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-286525": {
+"dictamenes": [
+[
+1149,
+2025,
+"2025-10-20"
+]
+],
+"pid": "HCDN286525",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-286526": {
 "dictamenes": [
@@ -5017,6 +6409,32 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-286591": {
+"dictamenes": [
+[
+980,
+2025,
+"2025-09-18"
+]
+],
+"pid": "HCDN286591",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-286593": {
+"dictamenes": [
+[
+980,
+2025,
+"2025-09-18"
+]
+],
+"pid": "HCDN286593",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-286595": {
 "dictamenes": [
 [
@@ -5059,6 +6477,11 @@
 "pap-286617": {
 "dictamenes": [
 [
+561,
+2026,
+"2026-11-12"
+],
+[
 997,
 2025,
 "2025-09-19"
@@ -5067,7 +6490,7 @@
 "pid": "HCDN286617",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-286619": {
 "dictamenes": [
@@ -5280,7 +6703,7 @@
 "pid": "HCDN286723",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-286728": {
 "dictamenes": [
@@ -5307,6 +6730,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-286734": {
+"dictamenes": [
+[
+980,
+2025,
+"2025-09-18"
+]
+],
+"pid": "HCDN286734",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-286738": {
 "dictamenes": [
@@ -5503,6 +6939,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-286859": {
+"dictamenes": [
+[
+1086,
+2025,
+"2025-10-01"
+]
+],
+"pid": "HCDN286859",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-286868": {
 "dictamenes": [
 [
@@ -5594,6 +7043,45 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-286905": {
+"dictamenes": [
+[
+968,
+2025,
+"2025-09-12"
+]
+],
+"pid": "HCDN286905",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-286907": {
+"dictamenes": [
+[
+1078,
+2025,
+"2025-09-24"
+]
+],
+"pid": "HCDN286907",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-286911": {
+"dictamenes": [
+[
+1078,
+2025,
+"2025-09-24"
+]
+],
+"pid": "HCDN286911",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-286933": {
 "dictamenes": [
 [
@@ -5670,7 +7158,7 @@
 "pid": "HCDN286973",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-286978": {
 "dictamenes": [
@@ -5763,6 +7251,19 @@
 "tipo": "MENSAJE",
 "visto": "2026-11-16"
 },
+"pap-287052": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN287052",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-287061": {
 "dictamenes": [
 [
@@ -5813,7 +7314,7 @@
 "pid": "HCDN287109",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-287116": {
 "dictamenes": [
@@ -5853,6 +7354,37 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-287172": {
+"dictamenes": [
+[
+81,
+2026,
+"2026-05-15"
+],
+[
+1125,
+2025,
+"2025-10-03"
+]
+],
+"pid": "HCDN287172",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-287174": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN287174",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-287180": {
 "dictamenes": [
@@ -5906,6 +7438,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-287216": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN287216",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-287220": {
 "dictamenes": [
 [
@@ -5922,7 +7467,7 @@
 "pid": "HCDN287220",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-287224": {
 "dictamenes": [
@@ -6054,6 +7599,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-287415": {
+"dictamenes": [
+[
+983,
+2025,
+"2025-09-18"
+]
+],
+"pid": "HCDN287415",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-287416": {
 "dictamenes": [
 [
@@ -6111,7 +7669,7 @@
 "pid": "HCDN287448",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-287452": {
 "dictamenes": [
@@ -6139,6 +7697,58 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-287479": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN287479",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-287480": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN287480",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-287500": {
+"dictamenes": [
+[
+1156,
+2025,
+"2025-10-30"
+]
+],
+"pid": "HCDN287500",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-287501": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN287501",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-287503": {
 "dictamenes": [
 [
@@ -6151,6 +7761,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-287527": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN287527",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-287533": {
 "dictamenes": [
@@ -6215,7 +7838,7 @@
 "pid": "HCDN287545",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-287554": {
 "dictamenes": [
@@ -6243,6 +7866,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-287619": {
+"dictamenes": [
+[
+1143,
+2025,
+"2025-10-16"
+]
+],
+"pid": "HCDN287619",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-287623": {
 "dictamenes": [
 [
@@ -6255,6 +7891,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-287651": {
+"dictamenes": [
+[
+1143,
+2025,
+"2025-10-16"
+]
+],
+"pid": "HCDN287651",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-287653": {
 "dictamenes": [
@@ -6294,6 +7943,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-287692": {
+"dictamenes": [
+[
+1143,
+2025,
+"2025-10-16"
+]
+],
+"pid": "HCDN287692",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-287697": {
 "dictamenes": [
@@ -6659,6 +8321,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-288056": {
+"dictamenes": [
+[
+349,
+2026,
+"2026-09-25"
+]
+],
+"pid": "HCDN288056",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-288060": {
 "dictamenes": [
 [
@@ -6698,6 +8373,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-288104": {
+"dictamenes": [
+[
+1209,
+2025,
+"2025-11-13"
+]
+],
+"pid": "HCDN288104",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-288181": {
 "dictamenes": [
 [
@@ -6710,6 +8398,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-288203": {
+"dictamenes": [
+[
+1227,
+2025,
+"2025-11-14"
+]
+],
+"pid": "HCDN288203",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-288204": {
 "dictamenes": [
@@ -6879,6 +8580,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-288338": {
+"dictamenes": [
+[
+1239,
+2025,
+"2025-11-20"
+]
+],
+"pid": "HCDN288338",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-288341": {
 "dictamenes": [
@@ -7197,6 +8911,32 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-288702": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN288702",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-288968": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN288968",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-289082": {
 "dictamenes": [
 [
@@ -7227,6 +8967,32 @@
 "tipo": "MENSAJE",
 "visto": "2026-11-16"
 },
+"pap-289177": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN289177",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-289198": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN289198",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-289305": {
 "dictamenes": [
 [
@@ -7242,6 +9008,36 @@
 "tipo": "MENSAJE",
 "visto": "2026-11-16"
 },
+"pap-289386": {
+"dictamenes": [
+[
+4,
+2025,
+"2026-02-11"
+]
+],
+"pid": "HCDN289386",
+"sanciones": [
+"2026-02-27"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-289388": {
+"dictamenes": [
+[
+4,
+2025,
+"2026-02-11"
+]
+],
+"pid": "HCDN289388",
+"sanciones": [
+"2026-02-27"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-289401": {
 "dictamenes": [
 [
@@ -7251,9 +9047,11 @@
 ]
 ],
 "pid": "HCDN289401",
-"sanciones": [],
+"sanciones": [
+"2026-11-19"
+],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-289517": {
 "dictamenes": [
@@ -7333,6 +9131,32 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-289565": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN289565",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-289572": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN289572",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-289612": {
 "dictamenes": [
 [
@@ -7345,6 +9169,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-289620": {
+"dictamenes": [
+[
+40,
+2026,
+"2026-05-08"
+]
+],
+"pid": "HCDN289620",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-289623": {
 "dictamenes": [
@@ -7372,6 +9209,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-289631": {
+"dictamenes": [
+[
+40,
+2026,
+"2026-05-08"
+]
+],
+"pid": "HCDN289631",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-289638": {
 "dictamenes": [
 [
@@ -7383,7 +9233,7 @@
 "pid": "HCDN289638",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-289645": {
 "dictamenes": [
@@ -7554,6 +9404,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-289695": {
+"dictamenes": [
+[
+696,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN289695",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-289696": {
 "dictamenes": [
 [
@@ -7619,6 +9482,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-289740": {
+"dictamenes": [
+[
+343,
+2026,
+"2026-09-17"
+]
+],
+"pid": "HCDN289740",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-289763": {
 "dictamenes": [
 [
@@ -7630,7 +9506,7 @@
 "pid": "HCDN289763",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-289784": {
 "dictamenes": [
@@ -7709,6 +9585,32 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-289868": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN289868",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-289873": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN289873",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-289889": {
 "dictamenes": [
@@ -7827,7 +9729,7 @@
 "pid": "HCDN289915",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-289951": {
 "dictamenes": [
@@ -7894,6 +9796,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-289975": {
+"dictamenes": [
+[
+266,
+2026,
+"2026-08-21"
+]
+],
+"pid": "HCDN289975",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-289977": {
 "dictamenes": [
 [
@@ -7906,6 +9821,45 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-289986": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN289986",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-289987": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN289987",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-289995": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN289995",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-290007": {
 "dictamenes": [
@@ -7972,6 +9926,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-290074": {
+"dictamenes": [
+[
+55,
+2026,
+"2026-05-08"
+]
+],
+"pid": "HCDN290074",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-290108": {
 "dictamenes": [
 [
@@ -8024,6 +9991,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-290153": {
+"dictamenes": [
+[
+679,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN290153",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-290164": {
 "dictamenes": [
 [
@@ -8037,6 +10017,32 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-290169": {
+"dictamenes": [
+[
+60,
+2026,
+"2026-05-08"
+]
+],
+"pid": "HCDN290169",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-290221": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN290221",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-290229": {
 "dictamenes": [
 [
@@ -8049,6 +10055,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-290272": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN290272",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-290281": {
 "dictamenes": [
@@ -8223,6 +10242,19 @@
 "tipo": "LEY",
 "visto": "2026-11-16"
 },
+"pap-290444": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN290444",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-290469": {
 "dictamenes": [
 [
@@ -8313,6 +10345,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-290672": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN290672",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-290685": {
 "dictamenes": [
@@ -8442,9 +10487,11 @@
 ]
 ],
 "pid": "HCDN290785",
-"sanciones": [],
+"sanciones": [
+"2026-11-26"
+],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-290854": {
 "dictamenes": [
@@ -8458,6 +10505,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-290855": {
+"dictamenes": [
+[
+55,
+2026,
+"2026-05-08"
+]
+],
+"pid": "HCDN290855",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-290856": {
 "dictamenes": [
@@ -8484,6 +10544,32 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-290903": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN290903",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-290909": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN290909",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-290910": {
 "dictamenes": [
@@ -8576,6 +10662,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-290962": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN290962",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-290971": {
 "dictamenes": [
 [
@@ -8658,6 +10757,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-291015": {
+"dictamenes": [
+[
+163,
+2026,
+"2026-07-02"
+]
+],
+"pid": "HCDN291015",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-291017": {
 "dictamenes": [
 [
@@ -8709,6 +10821,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-291072": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN291072",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-291076": {
 "dictamenes": [
@@ -8789,6 +10914,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-291137": {
+"dictamenes": [
+[
+55,
+2026,
+"2026-05-08"
+]
+],
+"pid": "HCDN291137",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-291150": {
 "dictamenes": [
@@ -8920,6 +11058,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-291355": {
+"dictamenes": [
+[
+39,
+2026,
+"2026-05-08"
+]
+],
+"pid": "HCDN291355",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-291359": {
 "dictamenes": [
 [
@@ -8932,6 +11083,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-291360": {
+"dictamenes": [
+[
+74,
+2026,
+"2026-05-11"
+]
+],
+"pid": "HCDN291360",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
 },
 "pap-291362": {
 "dictamenes": [
@@ -9065,6 +11229,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-291494": {
+"dictamenes": [
+[
+529,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN291494",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-291500": {
 "dictamenes": [
 [
@@ -9129,6 +11306,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-291563": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN291563",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-291571": {
 "dictamenes": [
@@ -9220,6 +11410,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-291669": {
+"dictamenes": [
+[
+680,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN291669",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-291671": {
 "dictamenes": [
@@ -9470,6 +11673,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-291846": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN291846",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-291849": {
 "dictamenes": [
 [
@@ -9479,9 +11695,11 @@
 ]
 ],
 "pid": "HCDN291849",
-"sanciones": [],
+"sanciones": [
+"2026-11-26"
+],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-291859": {
 "dictamenes": [
@@ -9674,9 +11892,24 @@
 ]
 ],
 "pid": "HCDN292009",
+"sanciones": [
+"2026-11-26"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-292016": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN292016",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-292018": {
 "dictamenes": [
@@ -9742,6 +11975,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-292063": {
+"dictamenes": [
+[
+664,
+2026,
+"2026-11-19"
+]
+],
+"pid": "HCDN292063",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-292065": {
 "dictamenes": [
@@ -9832,7 +12078,7 @@
 "pid": "HCDN292078",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-292081": {
 "dictamenes": [
@@ -9950,6 +12196,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-292116": {
+"dictamenes": [
+[
+664,
+2026,
+"2026-11-19"
+]
+],
+"pid": "HCDN292116",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
 },
 "pap-292137": {
 "dictamenes": [
@@ -10172,6 +12431,32 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-292207": {
+"dictamenes": [
+[
+576,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN292207",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-292239": {
+"dictamenes": [
+[
+665,
+2026,
+"2026-11-19"
+]
+],
+"pid": "HCDN292239",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-292245": {
 "dictamenes": [
 [
@@ -10197,6 +12482,21 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-292303": {
+"dictamenes": [
+[
+84,
+2026,
+"2026-05-15"
+]
+],
+"pid": "HCDN292303",
+"sanciones": [
+"2026-09-24"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-292310": {
 "dictamenes": [
@@ -10359,6 +12659,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-292398": {
+"dictamenes": [
+[
+336,
+2026,
+"2026-09-17"
+]
+],
+"pid": "HCDN292398",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-292401": {
 "dictamenes": [
 [
@@ -10371,6 +12684,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-292403": {
+"dictamenes": [
+[
+336,
+2026,
+"2026-09-17"
+]
+],
+"pid": "HCDN292403",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-292412": {
 "dictamenes": [
@@ -10398,6 +12724,32 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-292419": {
+"dictamenes": [
+[
+555,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN292419",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-292442": {
+"dictamenes": [
+[
+227,
+2026,
+"2026-08-18"
+]
+],
+"pid": "HCDN292442",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-292443": {
 "dictamenes": [
 [
@@ -10423,6 +12775,45 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-292445": {
+"dictamenes": [
+[
+227,
+2026,
+"2026-08-18"
+]
+],
+"pid": "HCDN292445",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-292449": {
+"dictamenes": [
+[
+556,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN292449",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-292453": {
+"dictamenes": [
+[
+227,
+2026,
+"2026-08-18"
+]
+],
+"pid": "HCDN292453",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-292455": {
 "dictamenes": [
@@ -10475,6 +12866,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-292474": {
+"dictamenes": [
+[
+150,
+2026,
+"2026-06-25"
+]
+],
+"pid": "HCDN292474",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
 },
 "pap-292486": {
 "dictamenes": [
@@ -10554,6 +12958,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-292519": {
+"dictamenes": [
+[
+227,
+2026,
+"2026-08-18"
+]
+],
+"pid": "HCDN292519",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-292520": {
 "dictamenes": [
 [
@@ -10584,6 +13001,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-292547": {
+"dictamenes": [
+[
+557,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN292547",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-292548": {
 "dictamenes": [
@@ -10754,6 +13184,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-292624": {
+"dictamenes": [
+[
+681,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN292624",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-292639": {
 "dictamenes": [
 [
@@ -10819,6 +13262,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-292662": {
+"dictamenes": [
+[
+558,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN292662",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-292663": {
 "dictamenes": [
 [
@@ -10844,6 +13300,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-292666": {
+"dictamenes": [
+[
+364,
+2026,
+"2026-09-28"
+]
+],
+"pid": "HCDN292666",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
 },
 "pap-292668": {
 "dictamenes": [
@@ -10871,6 +13340,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-292670": {
+"dictamenes": [
+[
+366,
+2026,
+"2026-09-28"
+]
+],
+"pid": "HCDN292670",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-292672": {
 "dictamenes": [
 [
@@ -10896,6 +13378,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-292676": {
+"dictamenes": [
+[
+364,
+2026,
+"2026-09-28"
+]
+],
+"pid": "HCDN292676",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
 },
 "pap-292759": {
 "dictamenes": [
@@ -10936,6 +13431,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-292821": {
+"dictamenes": [
+[
+276,
+2026,
+"2026-08-24"
+]
+],
+"pid": "HCDN292821",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-292822": {
 "dictamenes": [
 [
@@ -10975,6 +13483,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-292833": {
+"dictamenes": [
+[
+276,
+2026,
+"2026-08-24"
+]
+],
+"pid": "HCDN292833",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-292842": {
 "dictamenes": [
 [
@@ -11000,6 +13521,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-292846": {
+"dictamenes": [
+[
+276,
+2026,
+"2026-08-24"
+]
+],
+"pid": "HCDN292846",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-292854": {
 "dictamenes": [
@@ -11027,6 +13561,45 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-292867": {
+"dictamenes": [
+[
+276,
+2026,
+"2026-08-24"
+]
+],
+"pid": "HCDN292867",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-292868": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN292868",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-292873": {
+"dictamenes": [
+[
+314,
+2026,
+"2026-09-10"
+]
+],
+"pid": "HCDN292873",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-292874": {
 "dictamenes": [
 [
@@ -11053,6 +13626,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-292880": {
+"dictamenes": [
+[
+609,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN292880",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-292883": {
 "dictamenes": [
 [
@@ -11065,6 +13651,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-292885": {
+"dictamenes": [
+[
+276,
+2026,
+"2026-08-24"
+]
+],
+"pid": "HCDN292885",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
 },
 "pap-292907": {
 "dictamenes": [
@@ -11261,6 +13860,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-293070": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293070",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-293077": {
 "dictamenes": [
 [
@@ -11339,6 +13951,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-293171": {
+"dictamenes": [
+[
+695,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN293171",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-293180": {
 "dictamenes": [
 [
@@ -11378,6 +14003,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-293187": {
+"dictamenes": [
+[
+286,
+2026,
+"2026-08-27"
+]
+],
+"pid": "HCDN293187",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-293189": {
 "dictamenes": [
 [
@@ -11390,6 +14028,32 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-293191": {
+"dictamenes": [
+[
+671,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN293191",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-293197": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293197",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-293202": {
 "dictamenes": [
@@ -11404,6 +14068,32 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-293204": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293204",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-293207": {
+"dictamenes": [
+[
+666,
+2026,
+"2026-11-19"
+]
+],
+"pid": "HCDN293207",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-293208": {
 "dictamenes": [
 [
@@ -11416,6 +14106,32 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-293214": {
+"dictamenes": [
+[
+682,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN293214",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-293217": {
+"dictamenes": [
+[
+695,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN293217",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-293224": {
 "dictamenes": [
@@ -11435,6 +14151,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-293234": {
+"dictamenes": [
+[
+667,
+2026,
+"2026-11-19"
+]
+],
+"pid": "HCDN293234",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-293244": {
 "dictamenes": [
 [
@@ -11446,7 +14175,7 @@
 "pid": "HCDN293244",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-293251": {
 "dictamenes": [
@@ -11526,6 +14255,32 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-293268": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293268",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-293275": {
+"dictamenes": [
+[
+462,
+2026,
+"2026-10-19"
+]
+],
+"pid": "HCDN293275",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-293278": {
 "dictamenes": [
 [
@@ -11577,6 +14332,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-293289": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293289",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-293298": {
 "dictamenes": [
@@ -11630,6 +14398,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-293320": {
+"dictamenes": [
+[
+244,
+2026,
+"2026-08-18"
+]
+],
+"pid": "HCDN293320",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-293323": {
 "dictamenes": [
 [
@@ -11642,6 +14423,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-293326": {
+"dictamenes": [
+[
+559,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN293326",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-293329": {
 "dictamenes": [
@@ -11681,6 +14475,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-293335": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293335",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-293344": {
 "dictamenes": [
@@ -11722,6 +14529,19 @@
 ],
 "tipo": "MENSAJE",
 "visto": "2026-11-16"
+},
+"pap-293386": {
+"dictamenes": [
+[
+668,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN293386",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-293392": {
 "dictamenes": [
@@ -11884,6 +14704,19 @@
 "tipo": "MENSAJE",
 "visto": "2026-11-16"
 },
+"pap-293446": {
+"dictamenes": [
+[
+443,
+2026,
+"2026-10-07"
+]
+],
+"pid": "HCDN293446",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-293459": {
 "dictamenes": [
 [
@@ -11923,6 +14756,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-293467": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293467",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-293479": {
 "dictamenes": [
 [
@@ -11935,6 +14781,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-293480": {
+"dictamenes": [
+[
+683,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN293480",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-293482": {
 "dictamenes": [
@@ -12194,7 +15053,7 @@
 "pid": "HCDN293528",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-293531": {
 "dictamenes": [
@@ -12207,7 +15066,7 @@
 "pid": "HCDN293531",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-293538": {
 "dictamenes": [
@@ -12248,6 +15107,58 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-293548": {
+"dictamenes": [
+[
+278,
+2026,
+"2026-08-24"
+]
+],
+"pid": "HCDN293548",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-293549": {
+"dictamenes": [
+[
+656,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN293549",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-293554": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293554",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-293567": {
+"dictamenes": [
+[
+278,
+2026,
+"2026-08-24"
+]
+],
+"pid": "HCDN293567",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-293572": {
 "dictamenes": [
 [
@@ -12286,6 +15197,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-293575": {
+"dictamenes": [
+[
+278,
+2026,
+"2026-08-24"
+]
+],
+"pid": "HCDN293575",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
 },
 "pap-293576": {
 "dictamenes": [
@@ -12326,6 +15250,32 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-293585": {
+"dictamenes": [
+[
+560,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN293585",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-293587": {
+"dictamenes": [
+[
+278,
+2026,
+"2026-08-24"
+]
+],
+"pid": "HCDN293587",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-293593": {
 "dictamenes": [
 [
@@ -12337,7 +15287,7 @@
 "pid": "HCDN293593",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-293611": {
 "dictamenes": [
@@ -12365,6 +15315,47 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-293623": {
+"dictamenes": [
+[
+210,
+2026,
+"2026-08-18"
+]
+],
+"pid": "HCDN293623",
+"sanciones": [
+"2026-11-26"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-293624": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293624",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-293628": {
+"dictamenes": [
+[
+654,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN293628",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-293634": {
 "dictamenes": [
 [
@@ -12378,6 +15369,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-293636": {
+"dictamenes": [
+[
+278,
+2026,
+"2026-08-24"
+]
+],
+"pid": "HCDN293636",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-293638": {
 "dictamenes": [
 [
@@ -12390,6 +15394,84 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-293641": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293641",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-293642": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293642",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-293643": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293643",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-293644": {
+"dictamenes": [
+[
+443,
+2026,
+"2026-10-07"
+]
+],
+"pid": "HCDN293644",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-293665": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293665",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-293680": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293680",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-293690": {
 "dictamenes": [
@@ -12430,6 +15512,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-293700": {
+"dictamenes": [
+[
+691,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN293700",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-293701": {
 "dictamenes": [
 [
@@ -12460,6 +15555,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-293704": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293704",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-293715": {
 "dictamenes": [
@@ -12499,6 +15607,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-293724": {
+"dictamenes": [
+[
+278,
+2026,
+"2026-08-24"
+]
+],
+"pid": "HCDN293724",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-293727": {
 "dictamenes": [
@@ -12613,9 +15734,37 @@
 ]
 ],
 "pid": "HCDN293768",
+"sanciones": [
+"2026-11-19"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-293769": {
+"dictamenes": [
+[
+349,
+2026,
+"2026-09-25"
+]
+],
+"pid": "HCDN293769",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
+},
+"pap-293771": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293771",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-293782": {
 "dictamenes": [
@@ -12630,6 +15779,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-293791": {
+"dictamenes": [
+[
+669,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN293791",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-293792": {
 "dictamenes": [
 [
@@ -12642,6 +15804,19 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-293828": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293828",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-293841": {
 "dictamenes": [
@@ -12734,6 +15909,32 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-293854": {
+"dictamenes": [
+[
+663,
+2026,
+"2026-11-19"
+]
+],
+"pid": "HCDN293854",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-293865": {
+"dictamenes": [
+[
+447,
+2026,
+"2026-10-09"
+]
+],
+"pid": "HCDN293865",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-293873": {
 "dictamenes": [
 [
@@ -12773,6 +15974,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-293876": {
+"dictamenes": [
+[
+610,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN293876",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-293882": {
 "dictamenes": [
 [
@@ -12798,6 +16012,32 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-293885": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293885",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-293892": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293892",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-293896": {
 "dictamenes": [
@@ -12825,6 +16065,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-293901": {
+"dictamenes": [
+[
+670,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN293901",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-293904": {
 "dictamenes": [
 [
@@ -12850,6 +16103,58 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-293908": {
+"dictamenes": [
+[
+636,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN293908",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-293909": {
+"dictamenes": [
+[
+637,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN293909",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-293910": {
+"dictamenes": [
+[
+635,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN293910",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-293911": {
+"dictamenes": [
+[
+684,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN293911",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
 },
 "pap-293928": {
 "dictamenes": [
@@ -12942,6 +16247,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-293946": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN293946",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-293976": {
 "dictamenes": [
 [
@@ -12977,9 +16295,24 @@
 ]
 ],
 "pid": "HCDN294006",
+"sanciones": [
+"2026-11-26"
+],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294024": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294024",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
 },
 "pap-294034": {
 "dictamenes": [
@@ -13006,6 +16339,32 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-294041": {
+"dictamenes": [
+[
+693,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN294041",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294042": {
+"dictamenes": [
+[
+611,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294042",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-294043": {
 "dictamenes": [
@@ -13046,6 +16405,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-294056": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294056",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-294082": {
 "dictamenes": [
 [
@@ -13057,7 +16429,85 @@
 "pid": "HCDN294082",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
+},
+"pap-294087": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294087",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294093": {
+"dictamenes": [
+[
+615,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294093",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294094": {
+"dictamenes": [
+[
+613,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294094",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294095": {
+"dictamenes": [
+[
+617,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294095",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294096": {
+"dictamenes": [
+[
+614,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294096",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294097": {
+"dictamenes": [
+[
+654,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN294097",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-294100": {
 "dictamenes": [
@@ -13071,6 +16521,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-294102": {
+"dictamenes": [
+[
+616,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294102",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-294103": {
 "dictamenes": [
@@ -13097,6 +16560,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-294105": {
+"dictamenes": [
+[
+612,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294105",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-294106": {
 "dictamenes": [
@@ -13163,6 +16639,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-294128": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294128",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-294132": {
 "dictamenes": [
 [
@@ -13175,6 +16664,45 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-294134": {
+"dictamenes": [
+[
+670,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN294134",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294141": {
+"dictamenes": [
+[
+672,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN294141",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294149": {
+"dictamenes": [
+[
+595,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294149",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
 },
 "pap-294150": {
 "dictamenes": [
@@ -13189,6 +16717,32 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-294151": {
+"dictamenes": [
+[
+596,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294151",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294152": {
+"dictamenes": [
+[
+597,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294152",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-294153": {
 "dictamenes": [
 [
@@ -13201,6 +16755,201 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-294198": {
+"dictamenes": [
+[
+642,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN294198",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294199": {
+"dictamenes": [
+[
+643,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN294199",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294200": {
+"dictamenes": [
+[
+644,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN294200",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294202": {
+"dictamenes": [
+[
+648,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN294202",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294203": {
+"dictamenes": [
+[
+649,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN294203",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294204": {
+"dictamenes": [
+[
+645,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN294204",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294205": {
+"dictamenes": [
+[
+646,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN294205",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294206": {
+"dictamenes": [
+[
+647,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN294206",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294207": {
+"dictamenes": [
+[
+651,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN294207",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294208": {
+"dictamenes": [
+[
+652,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN294208",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294209": {
+"dictamenes": [
+[
+653,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN294209",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294214": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294214",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294223": {
+"dictamenes": [
+[
+600,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294223",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294224": {
+"dictamenes": [
+[
+685,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN294224",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294225": {
+"dictamenes": [
+[
+487,
+2026,
+"2026-10-19"
+]
+],
+"pid": "HCDN294225",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-294226": {
 "dictamenes": [
@@ -13215,6 +16964,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-294229": {
+"dictamenes": [
+[
+598,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294229",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-294238": {
 "dictamenes": [
 [
@@ -13227,6 +16989,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-294243": {
+"dictamenes": [
+[
+599,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294243",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
 },
 "pap-294246": {
 "dictamenes": [
@@ -13280,6 +17055,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-294265": {
+"dictamenes": [
+[
+671,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN294265",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-294275": {
 "dictamenes": [
 [
@@ -13292,6 +17080,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-294276": {
+"dictamenes": [
+[
+487,
+2026,
+"2026-10-19"
+]
+],
+"pid": "HCDN294276",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-294278": {
 "dictamenes": [
@@ -13332,6 +17133,19 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-294281": {
+"dictamenes": [
+[
+601,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294281",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-294369": {
 "dictamenes": [
 [
@@ -13343,7 +17157,59 @@
 "pid": "HCDN294369",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
+},
+"pap-294371": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294371",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294373": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294373",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294389": {
+"dictamenes": [
+[
+671,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN294389",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294397": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294397",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
 },
 "pap-294407": {
 "dictamenes": [
@@ -13397,6 +17263,45 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-294435": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294435",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294436": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294436",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294441": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294441",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-294443": {
 "dictamenes": [
 [
@@ -13436,6 +17341,71 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-294454": {
+"dictamenes": [
+[
+518,
+2026,
+"2026-11-05"
+]
+],
+"pid": "HCDN294454",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294455": {
+"dictamenes": [
+[
+602,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294455",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294469": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294469",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294470": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294470",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294476": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294476",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-294478": {
 "dictamenes": [
 [
@@ -13461,6 +17431,19 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-294485": {
+"dictamenes": [
+[
+694,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN294485",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-294491": {
 "dictamenes": [
@@ -13540,6 +17523,123 @@
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
 },
+"pap-294581": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294581",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294582": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294582",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294583": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294583",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294587": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294587",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294588": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294588",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294589": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294589",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294591": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294591",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294643": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294643",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
+"pap-294644": {
+"dictamenes": [
+[
+433,
+2026,
+"2026-10-02"
+]
+],
+"pid": "HCDN294644",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-294646": {
 "dictamenes": [
 [
@@ -13553,6 +17653,19 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-294647": {
+"dictamenes": [
+[
+620,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294647",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-294651": {
 "dictamenes": [
 [
@@ -13565,6 +17678,84 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-294654": {
+"dictamenes": [
+[
+686,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN294654",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294655": {
+"dictamenes": [
+[
+618,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294655",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294656": {
+"dictamenes": [
+[
+619,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294656",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294657": {
+"dictamenes": [
+[
+621,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294657",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294658": {
+"dictamenes": [
+[
+562,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN294658",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294659": {
+"dictamenes": [
+[
+563,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN294659",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-294660": {
 "dictamenes": [
@@ -13605,6 +17796,227 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-294665": {
+"dictamenes": [
+[
+488,
+2026,
+"2026-10-19"
+]
+],
+"pid": "HCDN294665",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294686": {
+"dictamenes": [
+[
+661,
+2026,
+"2026-11-19"
+]
+],
+"pid": "HCDN294686",
+"sanciones": [],
+"tipo": "MENSAJE",
+"visto": "2026-12-11"
+},
+"pap-294702": {
+"dictamenes": [
+[
+604,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294702",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294707": {
+"dictamenes": [
+[
+603,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294707",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294708": {
+"dictamenes": [
+[
+565,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN294708",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294710": {
+"dictamenes": [
+[
+564,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN294710",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294712": {
+"dictamenes": [
+[
+566,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN294712",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294748": {
+"dictamenes": [
+[
+571,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN294748",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294750": {
+"dictamenes": [
+[
+673,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN294750",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294752": {
+"dictamenes": [
+[
+569,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN294752",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294753": {
+"dictamenes": [
+[
+570,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN294753",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294755": {
+"dictamenes": [
+[
+502,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN294755",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294756": {
+"dictamenes": [
+[
+692,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN294756",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294758": {
+"dictamenes": [
+[
+567,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN294758",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294759": {
+"dictamenes": [
+[
+605,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294759",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294760": {
+"dictamenes": [
+[
+655,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN294760",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294761": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN294761",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-294762": {
 "dictamenes": [
 [
@@ -13617,6 +18029,71 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-294763": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN294763",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294764": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN294764",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294765": {
+"dictamenes": [
+[
+568,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN294765",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294767": {
+"dictamenes": [
+[
+622,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294767",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294779": {
+"dictamenes": [
+[
+572,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294779",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-294784": {
 "dictamenes": [
@@ -13631,6 +18108,71 @@
 "tipo": "MENSAJE",
 "visto": "2026-11-16"
 },
+"pap-294797": {
+"dictamenes": [
+[
+671,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN294797",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294801": {
+"dictamenes": [
+[
+623,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294801",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294807": {
+"dictamenes": [
+[
+573,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294807",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294808": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN294808",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294814": {
+"dictamenes": [
+[
+443,
+2026,
+"2026-10-07"
+]
+],
+"pid": "HCDN294814",
+"sanciones": [],
+"tipo": "LEY",
+"visto": "2026-12-11"
+},
 "pap-294819": {
 "dictamenes": [
 [
@@ -13643,6 +18185,84 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-294820": {
+"dictamenes": [
+[
+574,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294820",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294822": {
+"dictamenes": [
+[
+522,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN294822",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294824": {
+"dictamenes": [
+[
+521,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN294824",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294828": {
+"dictamenes": [
+[
+528,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN294828",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294831": {
+"dictamenes": [
+[
+577,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294831",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294835": {
+"dictamenes": [
+[
+577,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294835",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-294836": {
 "dictamenes": [
@@ -13657,6 +18277,123 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-294841": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN294841",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294844": {
+"dictamenes": [
+[
+674,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN294844",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294856": {
+"dictamenes": [
+[
+523,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN294856",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294859": {
+"dictamenes": [
+[
+525,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN294859",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294861": {
+"dictamenes": [
+[
+687,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN294861",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294862": {
+"dictamenes": [
+[
+524,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN294862",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294864": {
+"dictamenes": [
+[
+603,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294864",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294888": {
+"dictamenes": [
+[
+526,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN294888",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294889": {
+"dictamenes": [
+[
+658,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN294889",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-294890": {
 "dictamenes": [
 [
@@ -13670,6 +18407,162 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-294894": {
+"dictamenes": [
+[
+527,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN294894",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294896": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN294896",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294897": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN294897",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294912": {
+"dictamenes": [
+[
+540,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN294912",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294966": {
+"dictamenes": [
+[
+624,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294966",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294967": {
+"dictamenes": [
+[
+541,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN294967",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294975": {
+"dictamenes": [
+[
+659,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN294975",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294977": {
+"dictamenes": [
+[
+575,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN294977",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294981": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN294981",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294982": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN294982",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294983": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN294983",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294984": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN294984",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-294985": {
 "dictamenes": [
 [
@@ -13682,6 +18575,812 @@
 "sanciones": [],
 "tipo": "DECLARACION",
 "visto": "2026-11-16"
+},
+"pap-294988": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN294988",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-294994": {
+"dictamenes": [
+[
+542,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN294994",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294995": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN294995",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-294998": {
+"dictamenes": [
+[
+545,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN294998",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295000": {
+"dictamenes": [
+[
+544,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN295000",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295001": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295001",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295006": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295006",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295007": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295007",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295008": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295008",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295009": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295009",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295010": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295010",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295011": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295011",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295012": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295012",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295013": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295013",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295014": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295014",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295015": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295015",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295016": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295016",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295017": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295017",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295018": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295018",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295019": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295019",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295020": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295020",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295021": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295021",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295022": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295022",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295023": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295023",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295024": {
+"dictamenes": [
+[
+546,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN295024",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295025": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295025",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295026": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295026",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295027": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295027",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295028": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295028",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295029": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295029",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295030": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295030",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295031": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295031",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295032": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295032",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295033": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295033",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295034": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295034",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295035": {
+"dictamenes": [
+[
+543,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN295035",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295036": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295036",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295037": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295037",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295038": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295038",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295039": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295039",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295040": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295040",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295041": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295041",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295042": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295042",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295043": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295043",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295061": {
+"dictamenes": [
+[
+625,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295061",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295062": {
+"dictamenes": [
+[
+626,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295062",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295064": {
+"dictamenes": [
+[
+627,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295064",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295065": {
+"dictamenes": [
+[
+628,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295065",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295066": {
+"dictamenes": [
+[
+547,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN295066",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295074": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295074",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295076": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295076",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295077": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295077",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295080": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295080",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295081": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295081",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295082": {
+"dictamenes": [
+[
+530,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN295082",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295083": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295083",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295085": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295085",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295086": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295086",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295089": {
+"dictamenes": [
+[
+531,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN295089",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295119": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295119",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295125": {
+"dictamenes": [
+[
+533,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN295125",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295126": {
+"dictamenes": [
+[
+532,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN295126",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 },
 "pap-295141": {
 "dictamenes": [
@@ -13709,6 +19408,32 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-295152": {
+"dictamenes": [
+[
+606,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295152",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295154": {
+"dictamenes": [
+[
+534,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN295154",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
 "pap-295192": {
 "dictamenes": [
 [
@@ -13722,6 +19447,58 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-295194": {
+"dictamenes": [
+[
+535,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN295194",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295202": {
+"dictamenes": [
+[
+629,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295202",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295203": {
+"dictamenes": [
+[
+608,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295203",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295204": {
+"dictamenes": [
+[
+688,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN295204",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-295206": {
 "dictamenes": [
 [
@@ -13734,6 +19511,97 @@
 "sanciones": [],
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
+},
+"pap-295209": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295209",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295214": {
+"dictamenes": [
+[
+536,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN295214",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295224": {
+"dictamenes": [
+[
+538,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN295224",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295228": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295228",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295230": {
+"dictamenes": [
+[
+537,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN295230",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295236": {
+"dictamenes": [
+[
+492,
+2026,
+"2026-10-20"
+]
+],
+"pid": "HCDN295236",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295237": {
+"dictamenes": [
+[
+657,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN295237",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
 },
 "pap-295318": {
 "dictamenes": [
@@ -13761,6 +19629,32 @@
 "tipo": "RESOLUCION",
 "visto": "2026-11-16"
 },
+"pap-295324": {
+"dictamenes": [
+[
+630,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295324",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295339": {
+"dictamenes": [
+[
+539,
+2026,
+"2026-11-06"
+]
+],
+"pid": "HCDN295339",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
 "pap-295358": {
 "dictamenes": [
 [
@@ -13772,7 +19666,553 @@
 "pid": "HCDN295358",
 "sanciones": [],
 "tipo": "LEY",
-"visto": "2026-11-16"
+"visto": "2026-12-11"
+},
+"pap-295372": {
+"dictamenes": [
+[
+548,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN295372",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295375": {
+"dictamenes": [
+[
+549,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN295375",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295379": {
+"dictamenes": [
+[
+607,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295379",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295381": {
+"dictamenes": [
+[
+579,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295381",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295382": {
+"dictamenes": [
+[
+578,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295382",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295392": {
+"dictamenes": [
+[
+631,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295392",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295393": {
+"dictamenes": [
+[
+689,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN295393",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295394": {
+"dictamenes": [
+[
+632,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295394",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295397": {
+"dictamenes": [
+[
+580,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295397",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295444": {
+"dictamenes": [
+[
+675,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN295444",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295455": {
+"dictamenes": [
+[
+582,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295455",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295456": {
+"dictamenes": [
+[
+550,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN295456",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295457": {
+"dictamenes": [
+[
+584,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295457",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295458": {
+"dictamenes": [
+[
+585,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295458",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295466": {
+"dictamenes": [
+[
+583,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295466",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295467": {
+"dictamenes": [
+[
+581,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295467",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295474": {
+"dictamenes": [
+[
+549,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN295474",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295491": {
+"dictamenes": [
+[
+633,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295491",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295492": {
+"dictamenes": [
+[
+660,
+2026,
+"2026-11-16"
+]
+],
+"pid": "HCDN295492",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295499": {
+"dictamenes": [
+[
+676,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN295499",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295502": {
+"dictamenes": [
+[
+587,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295502",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295532": {
+"dictamenes": [
+[
+588,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295532",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295535": {
+"dictamenes": [
+[
+589,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295535",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295536": {
+"dictamenes": [
+[
+677,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN295536",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295544": {
+"dictamenes": [
+[
+590,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295544",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295566": {
+"dictamenes": [
+[
+634,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295566",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295583": {
+"dictamenes": [
+[
+551,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN295583",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295630": {
+"dictamenes": [
+[
+640,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295630",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295631": {
+"dictamenes": [
+[
+638,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295631",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295632": {
+"dictamenes": [
+[
+639,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295632",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295636": {
+"dictamenes": [
+[
+591,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295636",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295637": {
+"dictamenes": [
+[
+552,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN295637",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295638": {
+"dictamenes": [
+[
+553,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN295638",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295639": {
+"dictamenes": [
+[
+554,
+2026,
+"2026-11-12"
+]
+],
+"pid": "HCDN295639",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295643": {
+"dictamenes": [
+[
+641,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295643",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295677": {
+"dictamenes": [
+[
+594,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295677",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295682": {
+"dictamenes": [
+[
+592,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295682",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295725": {
+"dictamenes": [
+[
+593,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295725",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295751": {
+"dictamenes": [
+[
+586,
+2026,
+"2026-11-13"
+]
+],
+"pid": "HCDN295751",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-295760": {
+"dictamenes": [
+[
+690,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN295760",
+"sanciones": [],
+"tipo": "DECLARACION",
+"visto": "2026-12-11"
+},
+"pap-295875": {
+"dictamenes": [
+[
+678,
+2026,
+"2026-11-20"
+]
+],
+"pid": "HCDN295875",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
+},
+"pap-296126": {
+"dictamenes": [
+[
+697,
+2026,
+"2026-11-30"
+]
+],
+"pid": "HCDN296126",
+"sanciones": [],
+"tipo": "RESOLUCION",
+"visto": "2026-12-11"
 }
 }
 }

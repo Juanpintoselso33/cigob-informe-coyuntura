@@ -22,9 +22,9 @@
         "cinturon": "macro",
         "color": "amarillo",
         "tension": 3.8,
-        "valor": 49167.0,
+        "valor": 49259.0,
         "unidad": "Millones de dólares",
-        "fecha_dato": "2026-12-03"
+        "fecha_dato": "2026-12-04"
       },
       "meta_reservas_fmi": {
         "cinturon": "macro",
@@ -141,10 +141,10 @@
       "costo_financiamiento_tesoro": {
         "cinturon": "macro",
         "color": "verde",
-        "tension": 0.8,
-        "valor": 4.87,
+        "tension": 1.2,
+        "valor": 5.94,
         "unidad": "% real anual (tasa efectiva anual frente a la inflación esperada)",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "resultado_primario": {
         "cinturon": "macro",
@@ -421,10 +421,10 @@
       "cepo_mulc": {
         "cinturon": "gestion",
         "color": "verde",
-        "tension": 1.7,
-        "valor": 7.9,
+        "tension": 1.6,
+        "valor": 7.83,
         "unidad": "% de brecha entre el contado con liquidación y el mayorista",
-        "fecha_dato": "2026-12-04"
+        "fecha_dato": "2026-12-11"
       },
       "apertura_comercial": {
         "cinturon": "gestion",
@@ -464,7 +464,7 @@
         "tension": 0.0,
         "valor": 90.0,
         "unidad": "Índice 0–100 (FAL: cinco hitos de construcción y adopción)",
-        "fecha_dato": "2026-12-05"
+        "fecha_dato": "2026-12-11"
       },
       "siniestralidad_laboral": {
         "cinturon": "gestion",
@@ -496,7 +496,7 @@
         "tension": 0.0,
         "valor": 130.4,
         "unidad": "% de la promesa de US$ 100.000 M aprobado",
-        "fecha_dato": "2026-12-05"
+        "fecha_dato": "2026-12-11"
       },
       "concesiones_infraestructura": {
         "cinturon": "gestion",
@@ -504,7 +504,7 @@
         "tension": 0.0,
         "valor": 100.0,
         "unidad": "% de km adjudicados / km del plan (Red Federal de Concesiones)",
-        "fecha_dato": "2026-12-05"
+        "fecha_dato": "2026-12-11"
       },
       "asistencia_directa": {
         "cinturon": "gestion",
@@ -512,7 +512,7 @@
         "tension": 0.0,
         "valor": 100.0,
         "unidad": "hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja)",
-        "fecha_dato": "2026-12-05"
+        "fecha_dato": "2026-12-11"
       },
       "protocolo_antipiquetes": {
         "cinturon": "gestion",
@@ -554,7 +554,7 @@
         "cinturon": "macro",
         "nombre": "Capacidad y costo del financiamiento",
         "color": "amarillo",
-        "tension": 3.4
+        "tension": 3.5
       },
       "macro.actividad": {
         "cinturon": "macro",
@@ -638,7 +638,7 @@
         "cinturon": "gestion",
         "nombre": "Reformas económicas fundamentales",
         "color": "amarillo",
-        "tension": 2.8
+        "tension": 2.7
       },
       "gestion.reforma_estado": {
         "cinturon": "gestion",
