@@ -8,7 +8,7 @@ author: "Fundación CIGOB"
 
 # Cinturón Impacto social — resumen
 
-Este documento tiene una ficha por indicador — son 19 en total, y cada una arranca en página nueva. Antes de las fichas, el cinturón completo de un vistazo.
+Este documento tiene una ficha por indicador — son 21 en total, y cada una arranca en página nueva. Antes de las fichas, el cinturón completo de un vistazo.
 
 ## Cómo se define el color
 
@@ -35,8 +35,8 @@ El ITVC no es un puntaje de 0 a 100: usa una escala continua donde 100 equivale 
 
 | | | | |
 |---|---|---|---|
-| **ITCIS: 102,3** | **AMARILLO** | Igual o algo mejor que al inicio del mandato | 19 indicadores: 5 en verde · 4 en amarillo · 5 en naranja · 5 en rojo |
-Componentes que puntúan en este corte: 19 de 19 publicados.
+| **ITCIS: 102,3** | **AMARILLO** | Igual o algo mejor que al inicio del mandato | 21 indicadores: 5 en verde · 4 en amarillo · 7 en naranja · 5 en rojo |
+Componentes que puntúan en este corte: 21 de 21 publicados.
 
 ## Dimensiones
 
@@ -47,7 +47,7 @@ Componentes que puntúan en este corte: 19 de 19 publicados.
 | Ingresos | Si el ingreso alcanza. | 106,1 | AMARILLO | 20,2 % |
 | Vulnerabilidad financiera | Cuán expuestas están las familias por su deuda de consumo. | 85,6 | ROJO | 10,0 % |
 | Confianza y percepción | La confianza de la población en el Gobierno nacional, medida preguntando. | 111,1 | AMARILLO | 8,3 % |
-| Consumo | Lo que efectivamente se compra. | 94,2 | NARANJA | 7,9 % |
+| Consumo | Lo que efectivamente se compra. | 94,6 | NARANJA | 7,9 % |
 | Seguridad | Combina tres medidas. | 136,8 | VERDE | 4,5 % |
 
 ```{=openxml}
@@ -79,17 +79,19 @@ Agrupados por dimensión. La columna de peso dice cuánto mueve cada indicador e
 | **DIMENSIÓN: Confianza y percepción** | | | | |
 | Confianza en el Gobierno | Cuánta confianza tiene la población en el Gobierno nacional, según la encuesta mensual de la Universidad Torcuato Di… | 2,04 índice 0-5 | AMARILLO | 8,3 % |
 | **DIMENSIÓN: Consumo** | | | | |
-| Consumo de carne vacuna per cápita | Consumo aparente de carne vacuna por habitante, en promedio móvil de doce meses, según la Secretaría de Agricultura… | 45,26 kg por habitante por año | ROJO | 0,4 % |
-| Consumo total de carnes per cápita | Consumo aparente por habitante de carne vacuna, aviar y porcina, en promedio móvil de doce meses, según la Secretaría… | 113,02 kg por habitante por año | NARANJA | 0,4 % |
-| Motorización total | Cuántos vehículos 0 kilómetro —autos y motos sumados— se incorporan por cada mil habitantes en una ventana móvil de… | 32,68 vehículos 0km por cada 1.000 habitantes (12 meses) | VERDE | 0,9 % |
-| Ratio motos/autos | Cuántas motos se patentan por cada auto patentado, en la misma ventana móvil de doce meses que la motorización total. | 1,64 motos por cada auto patentado (móvil de 12 meses) | ROJO | 0,7 % |
-| Ventas en supermercados | Cuánto compra la gente en los supermercados una vez descontada la inflación. | 79,6 índice (2017 = 100, desestacionalizado) | ROJO | 5,5 % |
+| Consumo de carne vacuna per cápita | Consumo aparente de carne vacuna por habitante, en promedio móvil de doce meses, según la Secretaría de Agricultura… | 45,26 kg por habitante por año | ROJO | 0,3 % |
+| Consumo total de carnes per cápita | Consumo aparente por habitante de carne vacuna, aviar y porcina, en promedio móvil de doce meses, según la Secretaría… | 113,02 kg por habitante por año | NARANJA | 0,3 % |
+| Motorización total | Cuántos vehículos 0 kilómetro —autos y motos sumados— se incorporan por cada mil habitantes en una ventana móvil de… | 32,68 vehículos 0km por cada 1.000 habitantes (12 meses) | VERDE | 0,7 % |
+| Ratio motos/autos | Cuántas motos se patentan por cada auto patentado, en la misma ventana móvil de doce meses que la motorización total. | 1,64 motos por cada auto patentado (móvil de 12 meses) | ROJO | 0,6 % |
+| Ventas en supermercados | Cuánto compra la gente en los supermercados una vez descontada la inflación. | 79,6 índice (2017 = 100, desestacionalizado) | ROJO | 4,4 % |
+| Consumo de nafta | Cuántos litros de nafta se venden en el mercado interno por habitante en una ventana móvil de doce meses. | 225 litros de nafta por habitante (12 meses) | NARANJA | 0,8 % |
+| Consumo de luz de los hogares | Cuántos kWh consumen los hogares por habitante en una ventana móvil de doce meses, según la demanda residencial de las… | 1.540,8 kWh residenciales por habitante (12 meses) | NARANJA | 0,8 % |
 | **DIMENSIÓN: Seguridad** | | | | |
 | Victimización | Qué porcentaje de los hogares sufrió al menos un delito en los últimos 12 meses, según la encuesta mensual de… | 21,8 % de hogares víctimas (últimos 12 meses) | VERDE | 2,7 % |
 | Tasa de homicidios dolosos | Homicidios dolosos cada 100.000 habitantes, tasa ya calculada por el Sistema Nacional de Información Criminal (SNIC)… | 3,48 homicidios dolosos cada 100.000 habitantes | VERDE | 1,2 % |
 | Tasa de robos (rapiñas) | Robos que excluyen los agravados por lesiones o muertes, cada 100.000 habitantes, tasa ya calculada por el Sistema… | 778,1 robos (sin los agravados) cada 100.000 habitantes | VERDE | 0,7 % |
 
-*Datos al 2026-12-11.*
+*Datos al 2026-12-12.*
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -115,7 +117,7 @@ Cuántas canastas básicas totales alcanza a cubrir el salario formal promedio.
 | **DIMENSIÓN EN EL ITCIS** | Ingresos | **UNIDAD DE MEDIDA** | canastas básicas totales |
 | **SERIE DISPONIBLE** | 2021-11 → 2026-09 (59 puntos) | **REZAGO DE PUBLICACIÓN** | El salario formal (remuneración imponible promedio de los trabajadores estables, RIPTE) corre un mes detrás de la canasta: el par común queda unos 2 meses atrás del calendario. |
 | **PRODUCTOR DEL DATO** | Secretaría de Trabajo (remuneración imponible promedio de los trabajadores estables, RIPTE) + Instituto Nacional de Estadística y Censos (INDEC: Canasta Básica Total) | **OPERACIÓN ESTADÍSTICA** | RIPTE — remuneración imponible promedio de los trabajadores estables ÷ Canasta Básica Total por adulto equivalente |
-| **MODO DE ACCESO** | Automático: descarga de la planilla oficial del RIPTE y API del propio INDEC para la canasta (si no responde, la copia de datos.gob.ar); el cociente se calcula alineando por mes común. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-09 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: descarga de la planilla oficial del RIPTE y API del propio INDEC para la canasta (si no responde, la copia de datos.gob.ar); el cociente se calcula alineando por mes común. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-09 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -208,7 +210,7 @@ Cuánto más subieron los precios de alimentos y bebidas que el índice de preci
 | **DIMENSIÓN EN EL ITCIS** | Presión de precios | **UNIDAD DE MEDIDA** | % frente al IPC general desde fines de 2023 |
 | **SERIE DISPONIBLE** | 2023-10 → 2026-10 (37 puntos) | **REZAGO DE PUBLICACIÓN** | El índice de precios al consumidor (IPC) se publica a mediados del mes siguiente. |
 | **PRODUCTOR DEL DATO** | Instituto Nacional de Estadística y Censos (INDEC) | **OPERACIÓN ESTADÍSTICA** | IPC — Alimentos y bebidas no alcohólicas, nivel nacional; el componente lo compara contra el IPC general |
-| **MODO DE ACCESO** | Automático: API del propio INDEC (Catálogo API-INDEC), con token. Si no responde, la copia de la API de series de tiempo de datos.gob.ar, que llega un mes más tarde. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: API del propio INDEC (Catálogo API-INDEC), con token. Si no responde, la copia de la API de series de tiempo de datos.gob.ar, que llega un mes más tarde. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -301,7 +303,7 @@ Qué porcentaje del salario registrado promedio (la remuneración imponible prom
 | **DIMENSIÓN EN EL ITCIS** | Presión de precios | **UNIDAD DE MEDIDA** | % del salario registrado promedio |
 | **SERIE DISPONIBLE** | 2025-12 → 2026-11 (12 puntos) | **REZAGO DE PUBLICACIÓN** | El Instituto Interdisciplinario de Economía Política (IIEP) publica durante el mismo mes una estimación de la canasta y de la remuneración imponible promedio de los trabajadores estables (RIPTE) del período. |
 | **PRODUCTOR DEL DATO** | Instituto Interdisciplinario de Economía Política (IIEP) de la Universidad de Buenos Aires y el Consejo Nacional de Investigaciones Científicas y Técnicas, Observatorio de Tarifas y Subsidios | **OPERACIÓN ESTADÍSTICA** | Canasta de Servicios Públicos del Área Metropolitana de Buenos Aires (AMBA) sobre salario RIPTE |
-| **MODO DE ACCESO** | Automático: páginas mensuales del reporte de Tarifas y Subsidios. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: páginas mensuales del reporte de Tarifas y Subsidios. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -391,7 +393,7 @@ Cuánto pagan los inquilinos que ya alquilan: el alquiler de los contratos vigen
 | **DIMENSIÓN EN EL ITCIS** | Presión de precios | **UNIDAD DE MEDIDA** | índice (fines de 2023 = 100) |
 | **SERIE DISPONIBLE** | 2023-10 → 2026-10 (37 puntos) | **REZAGO DE PUBLICACIÓN** | El índice de precios al consumidor del Gran Buenos Aires (IPC-GBA) se publica a mediados del mes siguiente (alrededor de 1 mes). |
 | **PRODUCTOR DEL DATO** | Instituto Nacional de Estadística y Censos (INDEC) | **OPERACIÓN ESTADÍSTICA** | Índice de Precios al Consumidor del Gran Buenos Aires — alquiler de la vivienda |
-| **MODO DE ACCESO** | Automático: planilla histórica original del INDEC, con validación de región, conceptos y continuidad mensual. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: planilla histórica original del INDEC, con validación de región, conceptos y continuidad mensual. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -486,7 +488,7 @@ Cuánto se pide a quien busca alquilar: el precio de los avisos de departamentos
 | **DIMENSIÓN EN EL ITCIS** | Presión de precios | **UNIDAD DE MEDIDA** | índice (fines de 2023 = 100) |
 | **SERIE DISPONIBLE** | 2023-10 → 2026-10 (30 puntos) | **REZAGO DE PUBLICACIÓN** | El informe del Área Metropolitana de Buenos Aires (AMBA) sale entre el último día del mes y los primeros del siguiente; el punto necesita además el índice de precios al consumidor (IPC) del mismo mes, que el Instituto Nacional de Estadística y Censos (INDEC) publica a mediados del mes siguiente (alrededor de 1,5 meses). |
 | **PRODUCTOR DEL DATO** | Universidad de San Andrés (Centro de Estudios Cuantitativos en Negocios) y Mercado Libre Inmuebles | **OPERACIÓN ESTADÍSTICA** | Indicadores UdeSA – Mercado Libre: relevamiento de precio de propiedad y alquileres, AMBA |
-| **MODO DE ACCESO** | Manual: una vez por mes se lee el PDF de AMBA y se carga la cifra con su frase textual y el enlace al informe en data/vida/alquiler_udesa.json (guía en scripts/vida_cotidiana/cargar_alquiler_udesa.py). Si pasan 45 días sin carga, el pipeline avisa. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Manual: una vez por mes se lee el PDF de AMBA y se carga la cifra con su frase textual y el enlace al informe en data/vida/alquiler_udesa.json (guía en scripts/vida_cotidiana/cargar_alquiler_udesa.py). Si pasan 45 días sin carga, el pipeline avisa. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -574,7 +576,7 @@ Consumo aparente de carne vacuna por habitante, en promedio móvil de doce meses
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 45,26 kg por habitante por año** (2026-10) | **ROJO** | Peso efectivo 0,4 % del ITCIS | Cinturón Impacto social |
+| **Hoy: 45,26 kg por habitante por año** (2026-10) | **ROJO** | Peso efectivo 0,3 % del ITCIS | Cinturón Impacto social |
 
 ## Identificación
 
@@ -584,7 +586,7 @@ Consumo aparente de carne vacuna por habitante, en promedio móvil de doce meses
 | **DIMENSIÓN EN EL ITCIS** | Consumo | **UNIDAD DE MEDIDA** | kg por habitante por año |
 | **SERIE DISPONIBLE** | 2023-10 → 2026-10 (37 puntos) | **REZAGO DE PUBLICACIÓN** | Las series mensuales de la Secretaría de Agricultura salen con unas semanas de demora (septiembre se publicó en octubre). El titular y el índice avanzan juntos: son el mismo dato. |
 | **PRODUCTOR DEL DATO** | Secretaría de Agricultura, Ganadería y Pesca (SAGYP) | **OPERACIÓN ESTADÍSTICA** | Consumo aparente de carne vacuna por habitante, promedio móvil de 12 meses, de la tabla «Comercialización carne bovina» de los «Principales indicadores del sector bovino» (mensual). Consumo aparente = producción − exportaciones + importaciones; per cápita con la población 2022-2040 del Instituto Nacional de Estadística y Censos (INDEC). |
-| **MODO DE ACCESO** | Automático: lectura mensual de los tres archivos; lo leído se acumula, así que un mes que la fuente deja de publicar se conserva. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: lectura mensual de los tres archivos; lo leído se acumula, así que un mes que la fuente deja de publicar se conserva. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -629,7 +631,7 @@ Consumo aparente de carne vacuna: 45,3 kg por habitante y año (−10,5% interan
 
 **Color vigente: ROJO**
 
-Ponderación vigente en el ITCIS: 0,4 % efectivo. El color es una lectura adicional — no reemplaza ni cambia esta ponderación.
+Ponderación vigente en el ITCIS: 0,3 % efectivo. El color es una lectura adicional — no reemplaza ni cambia esta ponderación.
 
 ## Transparencia — limitaciones declaradas
 
@@ -645,6 +647,8 @@ Ponderación vigente en el ITCIS: 0,4 % efectivo. El color es una lectura adicio
 - **Política de revisiones:** Los datos son provisorios. Cada lectura pisa los meses que la fuente revisó; los que ya no publica se conservan como estaban.
 
 ## Historial — cambios metodológicos documentados
+
+**2026-12-12** — Desde el informe de diciembre de 2026 (no hacia atrás) entran a la dimensión de consumo la nafta y la luz por habitante, con 10% cada una. El peso de la dimensión en el índice no cambia; el peso interno de este componente baja en la misma proporción que el de los demás (×0,80).
 
 **2026-10-26** — La dimensión «Ingresos y consumo» se parte en dos y éste queda en «Consumo». Su peso interno pasa de 1,53% a 5,44%; su peso en el índice no cambia (0,43%).
 
@@ -676,7 +680,7 @@ Consumo aparente por habitante de carne vacuna, aviar y porcina, en promedio mó
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 113,02 kg por habitante por año** (2026-10) | **NARANJA** | Peso efectivo 0,4 % del ITCIS | Cinturón Impacto social |
+| **Hoy: 113,02 kg por habitante por año** (2026-10) | **NARANJA** | Peso efectivo 0,3 % del ITCIS | Cinturón Impacto social |
 
 ## Identificación
 
@@ -686,7 +690,7 @@ Consumo aparente por habitante de carne vacuna, aviar y porcina, en promedio mó
 | **DIMENSIÓN EN EL ITCIS** | Consumo | **UNIDAD DE MEDIDA** | kg por habitante por año |
 | **SERIE DISPONIBLE** | 2023-10 → 2026-10 (37 puntos) | **REZAGO DE PUBLICACIÓN** | Las series mensuales de la Secretaría de Agricultura salen con unas semanas de demora (septiembre se publicó en octubre). El titular y el índice avanzan juntos: son el mismo dato. |
 | **PRODUCTOR DEL DATO** | Secretaría de Agricultura, Ganadería y Pesca (SAGYP) | **OPERACIÓN ESTADÍSTICA** | Suma del consumo aparente por habitante, promedio móvil de 12 meses, de las tres carnes: vacuna («Principales indicadores del sector bovino»), aviar («Indicadores de oferta y demanda» del área avícola) y porcina («Evolución mensual de los indicadores» del área porcina). Las tres usan la población 2022-2040 del Instituto Nacional de Estadística y Censos (INDEC) y su suma reproduce el total del tablero de consumo de carnes. |
-| **MODO DE ACCESO** | Automático: lectura mensual de los tres archivos; lo leído se acumula, así que un mes que la fuente deja de publicar se conserva. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: lectura mensual de los tres archivos; lo leído se acumula, así que un mes que la fuente deja de publicar se conserva. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -731,7 +735,7 @@ Consumo aparente de las tres carnes: 113,0 kg por habitante y año (−3,4% inte
 
 **Color vigente: NARANJA**
 
-Ponderación vigente en el ITCIS: 0,4 % efectivo. El color es una lectura adicional — no reemplaza ni cambia esta ponderación.
+Ponderación vigente en el ITCIS: 0,3 % efectivo. El color es una lectura adicional — no reemplaza ni cambia esta ponderación.
 
 ## Transparencia — limitaciones declaradas
 
@@ -747,6 +751,8 @@ Ponderación vigente en el ITCIS: 0,4 % efectivo. El color es una lectura adicio
 - **Política de revisiones:** Los datos son provisorios. Cada lectura pisa los meses que la fuente revisó; los que ya no publica se conservan como estaban.
 
 ## Historial — cambios metodológicos documentados
+
+**2026-12-12** — Desde el informe de diciembre de 2026 (no hacia atrás) entran a la dimensión de consumo la nafta y la luz por habitante, con 10% cada una. El peso de la dimensión en el índice no cambia; el peso interno de este componente baja en la misma proporción que el de los demás (×0,80).
 
 **2026-10-26** — La dimensión «Ingresos y consumo» se parte en dos y éste queda en «Consumo». Su peso interno pasa de 1,53% a 5,44%; su peso en el índice no cambia (0,43%). Sobre si mide consumo o producción: el nivel es el consumo aparente por habitante de la Secretaría de Agricultura —producción menos exportaciones más importaciones—, pero el movimiento mes a mes sale de la faena del INDEC, que es producción; un cambio en las exportaciones se lee como cambio de consumo hasta que la Secretaría actualiza su tablero.
 
@@ -788,7 +794,7 @@ Qué porcentaje de los asalariados trabaja sin descuento jubilatorio y sin pagar
 | **DIMENSIÓN EN EL ITCIS** | Empleo | **UNIDAD DE MEDIDA** | % |
 | **SERIE DISPONIBLE** | 2023-10 → 2026-04 (11 puntos) | **REZAGO DE PUBLICACIÓN** | El informe trimestral sale unos 80 días después del cierre del trimestre; la planilla anual de informalidad, una vez al año, con el cuarto trimestre. |
 | **PRODUCTOR DEL DATO** | Instituto Nacional de Estadística y Censos (INDEC) — Encuesta Permanente de Hogares (EPH) | **OPERACIÓN ESTADÍSTICA** | EPH — asalariados informales sin aportes propios, trimestral |
-| **MODO DE ACCESO** | Automático: se descargan las planillas Excel que el INDEC publica junto con los informes. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-04 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: se descargan las planillas Excel que el INDEC publica junto con los informes. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-04 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -883,7 +889,7 @@ Cuánto más alto o más bajo está el porcentaje de la población que tiene emp
 | **DIMENSIÓN EN EL ITCIS** | Empleo | **UNIDAD DE MEDIDA** | puntos porcentuales frente a 2023 |
 | **SERIE DISPONIBLE** | 2023-10 → 2026-04 (11 puntos) | **REZAGO DE PUBLICACIÓN** | Trimestral. El Instituto Nacional de Estadística y Censos (INDEC) publica el trimestre unos 80 días después de su cierre (el 2º trimestre de 2026 estaba en la interfaz de programación pública antes del 20 de septiembre de 2026); la fecha del dato es el inicio del trimestre, así que el tope de 280 días de la card cubre un ciclo completo de publicación. |
 | **PRODUCTOR DEL DATO** | Instituto Nacional de Estadística y Censos (INDEC) — Encuesta Permanente de Hogares (EPH) continua | **OPERACIÓN ESTADÍSTICA** | EPH — tasa de empleo, total de 31 aglomerados urbanos, trimestral |
-| **MODO DE ACCESO** | Automático: API pública de series de tiempo. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-04 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: API pública de series de tiempo. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-04 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -975,7 +981,7 @@ Qué porcentaje de los hogares sufrió al menos un delito en los últimos 12 mes
 | **DIMENSIÓN EN EL ITCIS** | Seguridad | **UNIDAD DE MEDIDA** | % de hogares víctimas (últimos 12 meses) |
 | **SERIE DISPONIBLE** | 2014-01 → 2026-10 (153 puntos) | **REZAGO DE PUBLICACIÓN** | La encuesta de victimización se publica con uno a dos meses de rezago. |
 | **PRODUCTOR DEL DATO** | Universidad Torcuato Di Tella — Laboratorio de Investigaciones sobre Crimen, Instituciones y Políticas (LICIP) (métrica) + Ministerio de Seguridad — Sistema Nacional de Información Criminal (SNIC) (contraste) | **OPERACIÓN ESTADÍSTICA** | IVI — Índice de Victimización: porcentaje de hogares de 40 centros urbanos que sufrieron al menos un delito en los últimos 12 meses, denunciado o no |
-| **MODO DE ACCESO** | Automático: los informes mensuales se descubren desde el listado de la universidad y cada uno se procesa una sola vez; el registro oficial de delitos (SNIC) se publica como serie de contraste. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: los informes mensuales se descubren desde el listado de la universidad y cada uno se procesa una sola vez; el registro oficial de delitos (SNIC) se publica como serie de contraste. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -1076,7 +1082,7 @@ Homicidios dolosos cada 100.000 habitantes, tasa ya calculada por el Sistema Nac
 | **DIMENSIÓN EN EL ITCIS** | Seguridad | **UNIDAD DE MEDIDA** | homicidios dolosos cada 100.000 habitantes |
 | **SERIE DISPONIBLE** | 2000-12 → 2025-12 (26 puntos) | **REZAGO DE PUBLICACIÓN** | ANUAL, con unos 8,5 meses de rezago desde el cierre del año: la planilla del año N aparece bien entrado N+1 (el de 2025 se verificó disponible el 16 de septiembre de 2026). Mismo ciclo que `iaf_transferencias`/`velocidad_resolucion`, que también son anuales con `fecha_dato` al 31 de diciembre. |
 | **PRODUCTOR DEL DATO** | SNIC — Sistema Nacional de Información Criminal, Ministerio de Seguridad | **OPERACIÓN ESTADÍSTICA** | Homicidios dolosos, tasa cada 100.000 habitantes YA CALCULADA por la fuente (columna `tasa_hechos` de snic-pais.csv, filtrada por `codigo_delito_snic_nombre = "Homicidios dolosos"`). No se reconstruye con población propia. |
-| **MODO DE ACCESO** | Automático: planilla pública sin credenciales. Con store persistente en `data/vida/snic_serie.json`: el host cae por días enteros y cada refresco exitoso pisa la serie completa porque la fuente revisa retroactivamente. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2025-12 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: planilla pública sin credenciales. Con store persistente en `data/vida/snic_serie.json`: el host cae por días enteros y cada refresco exitoso pisa la serie completa porque la fuente revisa retroactivamente. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2025-12 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -1168,7 +1174,7 @@ Robos que excluyen los agravados por lesiones o muertes, cada 100.000 habitantes
 | **DIMENSIÓN EN EL ITCIS** | Seguridad | **UNIDAD DE MEDIDA** | robos (sin los agravados) cada 100.000 habitantes |
 | **SERIE DISPONIBLE** | 2000-12 → 2025-12 (26 puntos) | **REZAGO DE PUBLICACIÓN** | ANUAL, unos 8,5 meses de rezago. Ver `tasa_homicidios`: mismo ciclo, mismo tope de 560 días. |
 | **PRODUCTOR DEL DATO** | SNIC — Sistema Nacional de Información Criminal, Ministerio de Seguridad | **OPERACIÓN ESTADÍSTICA** | Robos que excluyen los agravados por el resultado de lesiones o muertes, tasa cada 100.000 habitantes YA CALCULADA por la fuente (columna `tasa_hechos`, filtrada por `codigo_delito_snic_nombre = "Robos (excluye los agravados por el resultado de lesiones y/o muertes)"`). |
-| **MODO DE ACCESO** | Automático: mismo store persistente que `tasa_homicidios`. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2025-12 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: mismo store persistente que `tasa_homicidios`. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2025-12 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -1263,7 +1269,7 @@ El porcentaje de personas que viven en hogares urbanos pobres, estimado para el 
 | **DIMENSIÓN EN EL ITCIS** | Ingresos | **UNIDAD DE MEDIDA** | % de personas |
 | **SERIE DISPONIBLE** | 2025-01 → 2026-10 (22 puntos) | **REZAGO DE PUBLICACIÓN** | El informe mensual sale a mediados del mes siguiente al que describe. La referencia oficial del Instituto Nacional de Estadística y Censos (INDEC) llega dos veces al año y con más demora. |
 | **PRODUCTOR DEL DATO** | Universidad Torcuato Di Tella (estimación mensual) e INDEC (referencia oficial) | **OPERACIÓN ESTADÍSTICA** | Nowcast de pobreza: porcentaje de personas en hogares con ingresos por debajo de la línea, estimado mes a mes; y Encuesta Permanente de Hogares del INDEC para el contraste |
-| **MODO DE ACCESO** | Automático: los informes mensuales se descubren desde el listado de la universidad y cada uno se procesa una sola vez; la serie oficial sale de la interfaz pública de series de tiempo. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: los informes mensuales se descubren desde el listado de la universidad y cada uno se procesa una sola vez; la serie oficial sale de la interfaz pública de series de tiempo. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -1347,7 +1353,7 @@ Cuántos vehículos 0 kilómetro —autos y motos sumados— se incorporan por c
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 32,68 vehículos 0km por cada 1.000 habitantes (12 meses)** (2026-11) | **VERDE** | Peso efectivo 0,9 % del ITCIS | Cinturón Impacto social |
+| **Hoy: 32,68 vehículos 0km por cada 1.000 habitantes (12 meses)** (2026-11) | **VERDE** | Peso efectivo 0,7 % del ITCIS | Cinturón Impacto social |
 
 ## Identificación
 
@@ -1357,7 +1363,7 @@ Cuántos vehículos 0 kilómetro —autos y motos sumados— se incorporan por c
 | **DIMENSIÓN EN EL ITCIS** | Consumo | **UNIDAD DE MEDIDA** | vehículos 0km por cada 1.000 habitantes (12 meses) |
 | **SERIE DISPONIBLE** | 2023-01 → 2026-11 (47 puntos) | **REZAGO DE PUBLICACIÓN** | Menos de un mes: el registro publica cada mes en los primeros días del siguiente. Se toma el último mes calendario completo. |
 | **PRODUCTOR DEL DATO** | DNRPA — Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor y de Créditos Prendarios (unidades) e Instituto Nacional de Estadística y Censos (INDEC: población) | **OPERACIÓN ESTADÍSTICA** | Inscripciones iniciales de automotores y de motovehículos (0 kilómetro), por mes y jurisdicción del registro seccional, sumadas y divididas por la población urbana total proyectada del INDEC. |
-| **MODO DE ACCESO** | Automático: planilla abierta sin credenciales. La dirección de descarga lleva el período adentro y cambia todos los meses, así que se descubre por catálogo en cada corrida en lugar de fijarse. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: planilla abierta sin credenciales. La dirección de descarga lleva el período adentro y cambia todos los meses, así que se descubre por catálogo en cada corrida en lugar de fijarse. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -1404,7 +1410,7 @@ Más patentamientos y mayor participación de motos: en los últimos doce meses 
 
 **Color vigente: VERDE**
 
-Ponderación vigente en el ITCIS: 0,9 % efectivo. El color es una lectura adicional — no reemplaza ni cambia esta ponderación.
+Ponderación vigente en el ITCIS: 0,7 % efectivo. El color es una lectura adicional — no reemplaza ni cambia esta ponderación.
 
 ## Transparencia — limitaciones declaradas
 
@@ -1423,6 +1429,8 @@ Ponderación vigente en el ITCIS: 0,9 % efectivo. El color es una lectura adicio
 - **Política de revisiones:** Los dos archivos publican su histórico completo y se releen enteros en cada corrida, así que una corrección de la fuente se incorpora sola.
 
 ## Historial — cambios metodológicos documentados
+
+**2026-12-12** — Desde el informe de diciembre de 2026 (no hacia atrás) entran a la dimensión de consumo la nafta y la luz por habitante, con 10% cada una. El peso de la dimensión en el índice no cambia; el peso interno de este componente baja en la misma proporción que el de los demás (×0,80).
 
 **2026-10-26** — La dimensión «Ingresos y consumo» se parte en dos y éste queda en «Consumo». Su peso interno pasa de 3,09% a 10,98%; su peso en el índice no cambia (0,87%).
 
@@ -1454,7 +1462,7 @@ Cuántas motos se patentan por cada auto patentado, en la misma ventana móvil d
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 1,64 motos por cada auto patentado (móvil de 12 meses)** (2026-11) | **ROJO** | Peso efectivo 0,7 % del ITCIS | Cinturón Impacto social |
+| **Hoy: 1,64 motos por cada auto patentado (móvil de 12 meses)** (2026-11) | **ROJO** | Peso efectivo 0,6 % del ITCIS | Cinturón Impacto social |
 
 ## Identificación
 
@@ -1464,7 +1472,7 @@ Cuántas motos se patentan por cada auto patentado, en la misma ventana móvil d
 | **DIMENSIÓN EN EL ITCIS** | Consumo | **UNIDAD DE MEDIDA** | motos por cada auto patentado (móvil de 12 meses) |
 | **SERIE DISPONIBLE** | 2007-12 → 2026-11 (228 puntos) | **REZAGO DE PUBLICACIÓN** | Mismo calendario que `motorizacion_total`: menos de un mes, el registro publica cada mes en los primeros días del siguiente. |
 | **PRODUCTOR DEL DATO** | DNRPA — Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor y de Créditos Prendarios | **OPERACIÓN ESTADÍSTICA** | Inscripciones iniciales de motovehículos dividido inscripciones iniciales de automotores (0 kilómetro), acumulado móvil de 12 meses, sin Tierra del Fuego. Mismo colector y misma descarga que `motorizacion_total`. |
-| **MODO DE ACCESO** | Automático: planilla abierta sin credenciales, descubierto por catálogo en cada corrida. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: planilla abierta sin credenciales, descubierto por catálogo en cada corrida. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -1508,7 +1516,7 @@ Dato vigente: 1,64 motos por cada auto patentado (móvil de 12 meses) (2026-11).
 
 **Color vigente: ROJO**
 
-Ponderación vigente en el ITCIS: 0,7 % efectivo. El color es una lectura adicional — no reemplaza ni cambia esta ponderación.
+Ponderación vigente en el ITCIS: 0,6 % efectivo. El color es una lectura adicional — no reemplaza ni cambia esta ponderación.
 
 ## Transparencia — limitaciones declaradas
 
@@ -1525,13 +1533,15 @@ Ponderación vigente en el ITCIS: 0,7 % efectivo. El color es una lectura adicio
 
 ## Historial — cambios metodológicos documentados
 
+**2026-12-12** — Desde el informe de diciembre de 2026 (no hacia atrás) entran a la dimensión de consumo la nafta y la luz por habitante, con 10% cada una. El peso de la dimensión en el índice no cambia; el peso interno de este componente baja en la misma proporción que el de los demás (×0,80).
+
 **2026-10-26** — La dimensión «Ingresos y consumo» se parte en dos y éste queda en «Consumo», junto a la motorización que descompone. Su peso interno pasa de 2,5% a 8,88%; su peso en el índice no cambia (0,7%).
 
 **2026-09-15** — Nace como magnitud colgada de la tarjeta de `motorizacion_total`: control de lectura pedido por Juan, sin puntaje propio.
 
 **2026-09-16** — Corrección post-merge (revisión adversarial): se amortigua la distancia a 100 a la mitad (factor 0,5) porque el índice nacía saturado en el extremo de la escala con apenas +38,8% de crecimiento sobre la base; se declara la auto-cancelación medida contra `motorizacion_total` (r=+0,40 en niveles, r=−0,251 en la matriz de redundancia) y se cita como precedente la corrección de encuadre de `recaudacion`.
 
-**2026-09-16** — Se revierte la decisión anterior: pasa a puntuar como indicador propio, con tarjeta, ficha y peso propios (2,5% interno de la dimensión de ingresos y consumo · 0,7% del índice de impacto social). Polaridad confirmada por el usuario: más motos por auto es deterioro.
+**2026-09-16** — Se revierte la decisión anterior: pasa a puntuar como indicador propio, con tarjeta, ficha y peso propios (2,5% interno de la dimensión de ingresos y consumo; ese día, 0,7% en el índice de impacto social). Polaridad confirmada por el usuario: más motos por auto es deterioro.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -1547,7 +1557,7 @@ Cuánto compra la gente en los supermercados una vez descontada la inflación: e
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 79,6 índice (2017 = 100, desestacionalizado)** (2026-09) | **ROJO** | Peso efectivo 5,5 % del ITCIS | Cinturón Impacto social |
+| **Hoy: 79,6 índice (2017 = 100, desestacionalizado)** (2026-09) | **ROJO** | Peso efectivo 4,4 % del ITCIS | Cinturón Impacto social |
 
 ## Identificación
 
@@ -1557,7 +1567,7 @@ Cuánto compra la gente en los supermercados una vez descontada la inflación: e
 | **DIMENSIÓN EN EL ITCIS** | Consumo | **UNIDAD DE MEDIDA** | índice (2017 = 100, desestacionalizado) |
 | **SERIE DISPONIBLE** | 2017-01 → 2026-09 (117 puntos) | **REZAGO DE PUBLICACIÓN** | Medido sobre las 14 publicaciones del calendario del Instituto Nacional de Estadística y Censos (INDEC) entre julio de 2025 y agosto de 2026: el mes de referencia sale entre 48 y 57 días después de terminado, con una mediana de 53, y las publicaciones se separan entre 23 y 34 días. El último punto disponible tiene entonces entre dos meses y medio y casi cuatro, según en qué parte de ese ciclo caiga la corrida. Hasta agosto de 2026 la tarjeta sumaba encima el atraso del espejo de datos.gob.ar, unas dos semanas más; desde entonces la serie sale de la planilla del propio INDEC. |
 | **PRODUCTOR DEL DATO** | Instituto Nacional de Estadística y Censos (INDEC) | **OPERACIÓN ESTADÍSTICA** | Encuesta de supermercados — ventas a precios constantes, serie desestacionalizada |
-| **MODO DE ACCESO** | Automático: planilla pública sin credenciales. La misma serie espejada en la API de datos.gob.ar se sigue bajando en cada corrida, pero sólo como contraste del número leído. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-09 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: planilla pública sin credenciales. La misma serie espejada en la API de datos.gob.ar se sigue bajando en cada corrida, pero sólo como contraste del número leído. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-09 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -1602,7 +1612,7 @@ Dato vigente: 79,6 índice (2017 = 100, desestacionalizado) (2026-09).
 
 **Color vigente: ROJO**
 
-Ponderación vigente en el ITCIS: 5,5 % efectivo. El color es una lectura adicional — no reemplaza ni cambia esta ponderación.
+Ponderación vigente en el ITCIS: 4,4 % efectivo. El color es una lectura adicional — no reemplaza ni cambia esta ponderación.
 
 ## Transparencia — limitaciones declaradas
 
@@ -1619,6 +1629,8 @@ Ponderación vigente en el ITCIS: 5,5 % efectivo. El color es una lectura adicio
 
 ## Historial — cambios metodológicos documentados
 
+**2026-12-12** — Desde el informe de diciembre de 2026 (no hacia atrás) entran a la dimensión de consumo la nafta y la luz por habitante, con 10% cada una. El peso de la dimensión en el índice no cambia; el peso interno de este componente baja en la misma proporción que el de los demás (×0,80).
+
 **2026-10-26** — La dimensión «Ingresos y consumo» se parte en dos y éste queda en «Consumo», donde es el componente principal. Su peso interno pasa de 19,5% a 69,26%; su peso en el índice no cambia (5,47%).
 
 **2026-08-21** — Entra al índice de impacto social con 20% de la dimensión de ingresos y consumo, y los cinco componentes previos ceden proporcionalmente conservando su orden relativo. Venía de ser el ancla de validación externa del cinturón: mide condiciones materiales del hogar, así que integra el índice en vez de juzgarlo — la misma regla que había sacado a la confianza del consumidor de ese papel.
@@ -1626,6 +1638,180 @@ Ponderación vigente en el ITCIS: 5,5 % efectivo. El color es una lectura adicio
 **2026-08-25** — La base del índice se lee de los metadatos de la fuente en vez de escribirse a mano. La tarjeta la rotulaba «2004 = 100» y la Encuesta de Supermercados usa base 2017=100 —la serie ni siquiera tiene puntos antes de enero de 2017—. El valor y el puntaje no cambian: el rebase del cinturón es contra el 4º trimestre de 2023 y nunca usó la base de la fuente. Queda pendiente el rezago del espejo: el INDEC publicó junio de 2026 el 21 de agosto y la API de series todavía no lo refleja.
 
 **2026-08-25** — La serie deja de bajarse de la API de datos.gob.ar y sale de la planilla de serie histórica del propio INDEC (Cuadro 1, columna desestacionalizada). La API era un espejo con atraso propio y encadenaba dos rezagos: la tarjeta mostraba mayo de 2026 mientras el INDEC ya había publicado junio el día 21. Con el cambio la tarjeta pasa a junio (82,1) y el tope de rezago del gate baja de 140 a 130 días, ahora medido sobre 14 publicaciones reales del calendario del INDEC en vez de estimado. El espejo se conserva como contraste del número leído, no como fuente.
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+**CIGOB · INFORME DE COYUNTURA**
+
+*Ficha metodológica · Cinturón Impacto social · Capa de semáforo (4 colores)*
+
+# Consumo de nafta
+
+Cuántos litros de nafta se venden en el mercado interno por habitante en una ventana móvil de doce meses. En el índice de impacto social se compara contra el promedio del 4º trimestre de 2023.
+
+| | | | |
+|---|---|---|---|
+| **Hoy: 225 litros de nafta por habitante (12 meses)** (2026-10) | **NARANJA** | Peso efectivo 0,8 % del ITCIS | Cinturón Impacto social |
+
+## Identificación
+
+| | | | |
+|---|---|---|---|
+| **IDENTIFICADOR TÉCNICO** | consumo_naftas | **CINTURÓN** | Impacto social |
+| **DIMENSIÓN EN EL ITCIS** | Consumo | **UNIDAD DE MEDIDA** | litros de nafta por habitante (12 meses) |
+| **SERIE DISPONIBLE** | 2023-01 → 2026-10 (46 puntos) | **REZAGO DE PUBLICACIÓN** | Unos 45 días: la Secretaría de Energía publica las ventas de cada mes a mediados del segundo mes siguiente. Medido el 12 de diciembre de 2026, el último dato era octubre. |
+| **PRODUCTOR DEL DATO** | Secretaría de Energía (ventas al mercado interno) e Instituto Nacional de Estadística y Censos (INDEC: población) | **OPERACIÓN ESTADÍSTICA** | Ventas al mercado interno de naftas de producción nacional, en miles de metros cúbicos por mes, divididas por la población urbana total proyectada del INDEC. |
+| **MODO DE ACCESO** | Automático: el colector de consumo baja el archivo del catálogo de datos.gob.ar y lo guarda; el componente se arma con esa serie guardada. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-12 |
+
+## Definición — qué mide y por qué importa
+
+Cuántos litros de nafta se venden en el mercado interno por habitante en una ventana móvil de doce meses. En el índice de impacto social se compara contra el promedio del 4º trimestre de 2023.
+
+Mide cuánto se usa el auto: es el uso del vehículo que la motorización mide como compra. Incluye flotas de empresas y no las naftas importadas, así que es un proxy del consumo de los hogares, no una medición directa.
+
+**Dimensión que integra — Consumo.** Lo que efectivamente se compra: las ventas de supermercados a precios constantes, la motorización total —autos y motos 0 km por habitante— y cuántas motos se patentan por cada auto, y el consumo de carnes. Se mueven con el poder de compra, pero también con el crédito y los precios relativos.
+
+## Método de cómputo
+
+- Acumulado móvil de 12 meses, que saca la estación (vacaciones de verano, fin de año).
+- Pasaje a litros por habitante con la población urbana total proyectada del INDEC, interpolada a meses: la misma serie que usa la motorización.
+- Componente del índice: el resultado rebaseado a 100 = promedio del 4º trimestre de 2023 (menos litros por habitante = deterioro). Rige el techo de recorte de 140, como en el resto del índice.
+
+## Semáforo — valores que determinan el color
+
+Este cinturón no usa tablas de bandas por indicador: el componente entra como un número rebaseado a 100 frente al promedio del 4º trimestre de 2023, el arranque del mandato. Por encima de 100 hay mejora; por debajo, deterioro. El color se lee sobre ese número rebaseado, no sobre el valor en su unidad original.
+
+**Valores que definen cada color**
+
+| Rango (índice base 100 = 4º trim. 2023) | Color |
+|---|---|
+| 112,5 o más | VERDE |
+| de 100 a 112,5 | AMARILLO |
+| de 87,5 a 100 | NARANJA |
+| menos de 87,5 | ROJO |
+
+Este componente está hoy en **92,9**.
+
+## Datos concretos detrás del valor
+
+Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
+
+- El informe publica el valor (225 litros de nafta por habitante (12 meses)) pero no los números que lo componen. Para auditar el dato hay que ir a la fuente citada más arriba.
+
+## Color vigente y por qué
+
+Dato vigente: 225 litros de nafta por habitante (12 meses) (2026-10).
+
+92,9 en la escala del cinturón (100 = referencia) está en Naranja, a 5,4 del límite con Rojo (87,5).
+
+**Color vigente: NARANJA**
+
+Ponderación vigente en el ITCIS: 0,8 % efectivo. El color es una lectura adicional — no reemplaza ni cambia esta ponderación.
+
+## Transparencia — limitaciones declaradas
+
+- Incluye flotas de empresas, taxis y aplicaciones, y deja afuera las naftas importadas: es un proxy del consumo de los hogares, no una medición directa.
+- Responde al precio relativo de la nafta frente al GNC y al transporte público, no sólo al ingreso: una suba del litro puede bajar el consumo sin que los hogares estén peor, y una suba del boleto puede subirlo.
+- Es un volumen, no un gasto: no dice cuánto pesa la nafta en el presupuesto del hogar.
+
+## Si falta el dato / Política de revisiones
+
+- **Si falta el dato:** Si la serie guardada no llega a la base o tiene un hueco en el último año, el componente queda sin dato y la tarjeta mantiene el último valor como desactualizado.
+
+- **Política de revisiones:** El archivo trae la historia completa y se relee entero en cada corrida, así que una corrección de la fuente se incorpora sola.
+
+## Historial — cambios metodológicos documentados
+
+**2026-12-12** — Entra al índice de impacto social, en la dimensión de consumo, con 10% de la dimensión, desde el informe de diciembre de 2026: no se aplica a los meses ya publicados. Hasta ese día era un ancla del panel de validación externa; la reemplaza el GNC.
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+**CIGOB · INFORME DE COYUNTURA**
+
+*Ficha metodológica · Cinturón Impacto social · Capa de semáforo (4 colores)*
+
+# Consumo de luz de los hogares
+
+Cuántos kWh consumen los hogares por habitante en una ventana móvil de doce meses, según la demanda residencial de las distribuidoras. En el índice de impacto social se compara contra el promedio del 4º trimestre de 2023.
+
+| | | | |
+|---|---|---|---|
+| **Hoy: 1.540,8 kWh residenciales por habitante (12 meses)** (2026-09) | **NARANJA** | Peso efectivo 0,8 % del ITCIS | Cinturón Impacto social |
+
+## Identificación
+
+| | | | |
+|---|---|---|---|
+| **IDENTIFICADOR TÉCNICO** | consumo_electricidad | **CINTURÓN** | Impacto social |
+| **DIMENSIÓN EN EL ITCIS** | Consumo | **UNIDAD DE MEDIDA** | kWh residenciales por habitante (12 meses) |
+| **SERIE DISPONIBLE** | 2023-01 → 2026-09 (45 puntos) | **REZAGO DE PUBLICACIÓN** | Unos 45 días: la Compañía Administradora del Mercado Mayorista Eléctrico (CAMMESA) publica la demanda de cada mes durante el mes siguiente y datos.gob.ar la replica después. Medido el 12 de diciembre de 2026, el último dato era octubre. |
+| **PRODUCTOR DEL DATO** | Compañía Administradora del Mercado Mayorista Eléctrico (CAMMESA: demanda residencial) e Instituto Nacional de Estadística y Censos (INDEC: población) | **OPERACIÓN ESTADÍSTICA** | Demanda eléctrica de las distribuidoras en la categoría residencial, en GWh por mes, dividida por la población urbana total proyectada del INDEC. |
+| **MODO DE ACCESO** | Automático: el colector de consumo baja el archivo del catálogo de datos.gob.ar y lo guarda; el componente se arma con esa serie guardada. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-09 · informe generado el 2026-12-12 |
+
+## Definición — qué mide y por qué importa
+
+Cuántos kWh consumen los hogares por habitante en una ventana móvil de doce meses, según la demanda residencial de las distribuidoras. En el índice de impacto social se compara contra el promedio del 4º trimestre de 2023.
+
+Mide el uso de un servicio básico en volumen físico, sin deflactor. Responde al ingreso y a la tarifa, pero también al clima: la ventana de doce meses saca la estación, no un año entero más caluroso o más frío.
+
+**Dimensión que integra — Consumo.** Lo que efectivamente se compra: las ventas de supermercados a precios constantes, la motorización total —autos y motos 0 km por habitante— y cuántas motos se patentan por cada auto, y el consumo de carnes. Se mueven con el poder de compra, pero también con el crédito y los precios relativos.
+
+## Método de cómputo
+
+- Acumulado móvil de 12 meses: la demanda de enero y de julio es casi el doble que la de octubre, así que contra una base fija mediría el calendario.
+- Pasaje a kWh por habitante con la población urbana total proyectada del INDEC, interpolada a meses.
+- Componente del índice: el resultado rebaseado a 100 = promedio del 4º trimestre de 2023 (menos kWh por habitante = deterioro). Rige el techo de recorte de 140.
+
+## Semáforo — valores que determinan el color
+
+Este cinturón no usa tablas de bandas por indicador: el componente entra como un número rebaseado a 100 frente al promedio del 4º trimestre de 2023, el arranque del mandato. Por encima de 100 hay mejora; por debajo, deterioro. El color se lee sobre ese número rebaseado, no sobre el valor en su unidad original.
+
+**Valores que definen cada color**
+
+| Rango (índice base 100 = 4º trim. 2023) | Color |
+|---|---|
+| 112,5 o más | VERDE |
+| de 100 a 112,5 | AMARILLO |
+| de 87,5 a 100 | NARANJA |
+| menos de 87,5 | ROJO |
+
+Este componente está hoy en **99,7**.
+
+## Datos concretos detrás del valor
+
+Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
+
+- El informe publica el valor (1.540,8 kWh residenciales por habitante (12 meses)) pero no los números que lo componen. Para auditar el dato hay que ir a la fuente citada más arriba.
+
+## Color vigente y por qué
+
+Dato vigente: 1.540,8 kWh residenciales por habitante (12 meses) (2026-09).
+
+99,7 en la escala del cinturón (100 = referencia) está en Naranja, a 0,3 del límite con Amarillo (100,0).
+
+**Color vigente: NARANJA**
+
+Ponderación vigente en el ITCIS: 0,8 % efectivo. El color es una lectura adicional — no reemplaza ni cambia esta ponderación.
+
+## Transparencia — limitaciones declaradas
+
+- Depende del clima. La ventana de doce meses saca la estación y amortigua un mes de calor o de frío, pero no un año entero más caluroso o más frío que otro.
+- Responde a la tarifa además del ingreso: cuando sube la luz, los hogares ahorran consumo. Eso es una pérdida de bienestar, pero también puede ser eficiencia (equipos nuevos, iluminación LED), que el dato no separa.
+- La categoría residencial es la de las distribuidoras y puede incluir pequeños comercios en vivienda.
+
+## Si falta el dato / Política de revisiones
+
+- **Si falta el dato:** Si la serie guardada no llega a la base o tiene un hueco en el último año, el componente queda sin dato y la tarjeta mantiene el último valor como desactualizado.
+
+- **Política de revisiones:** El archivo trae la historia completa y se relee entero en cada corrida, así que una corrección de la fuente se incorpora sola.
+
+## Historial — cambios metodológicos documentados
+
+**2026-12-12** — Entra al índice de impacto social, en la dimensión de consumo, con 10% de la dimensión, desde el informe de diciembre de 2026: no se aplica a los meses ya publicados. Hasta ese día era un ancla del panel de validación externa; la reemplaza el despacho de yerba mate.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -1651,7 +1837,7 @@ Qué porcentaje del crédito de consumo de las familias (préstamos personales y
 | **DIMENSIÓN EN EL ITCIS** | Vulnerabilidad financiera | **UNIDAD DE MEDIDA** | % de la cartera en situación irregular |
 | **SERIE DISPONIBLE** | 2021-07 → 2026-09 (63 puntos) | **REZAGO DE PUBLICACIÓN** | El anexo del Informe sobre Bancos se publica con unos 2 meses de rezago. |
 | **PRODUCTOR DEL DATO** | Banco Central de la República Argentina (BCRA) | **OPERACIÓN ESTADÍSTICA** | Anexo del Informe sobre Bancos — planilla de calidad de cartera, sección Familias: ratio de irregularidad y saldos de préstamos personales y tarjetas |
-| **MODO DE ACCESO** | Automático: lectura de la planilla oficial; el titular es el último punto de la serie mensual. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-09 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: lectura de la planilla oficial; el titular es el último punto de la serie mensual. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-09 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -1742,7 +1928,7 @@ Qué porcentaje de la masa salarial registrada destinan las familias al pago men
 | **DIMENSIÓN EN EL ITCIS** | Vulnerabilidad financiera | **UNIDAD DE MEDIDA** | % de la masa salarial registrada |
 | **SERIE DISPONIBLE** | 2012-04 → 2026-04 (169 puntos) | **REZAGO DE PUBLICACIÓN** | La serie es mensual, pero el Banco Central de la República Argentina (BCRA) la publica por lotes con el Informe de Estabilidad Financiera semestral. |
 | **PRODUCTOR DEL DATO** | Banco Central de la República Argentina (BCRA) | **OPERACIÓN ESTADÍSTICA** | Informe de Estabilidad Financiera — estimación de la carga mensual de los servicios de deuda de las familias |
-| **MODO DE ACCESO** | Automático: lectura de la planilla oficial de series del informe. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-04 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: lectura de la planilla oficial de series del informe. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-04 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 
@@ -1830,7 +2016,7 @@ Cuánta confianza tiene la población en el Gobierno nacional, según la encuest
 | **DIMENSIÓN EN EL ITCIS** | Confianza y percepción | **UNIDAD DE MEDIDA** | índice 0-5 |
 | **SERIE DISPONIBLE** | 2001-11 → 2026-11 (301 puntos) | **REZAGO DE PUBLICACIÓN** | El dato se fecha el 1 de cada mes y la Universidad Torcuato Di Tella (UTDT) lo publica unas tres o cuatro semanas después: normalmente llega con unos 25 a 30 días de rezago (el dato de octubre ya estaba publicado el 28 de ese mes). |
 | **PRODUCTOR DEL DATO** | UTDT | **OPERACIÓN ESTADÍSTICA** | Universidad Torcuato Di Tella — Índice de Confianza en el Gobierno (encuesta mensual) |
-| **MODO DE ACCESO** | Automático: lectura de la planilla histórica que publica la universidad. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2026-12-11 |
+| **MODO DE ACCESO** | Automático: lectura de la planilla histórica que publica la universidad. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2026-12-12 |
 
 ## Definición — qué mide y por qué importa
 

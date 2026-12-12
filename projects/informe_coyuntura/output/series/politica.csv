@@ -1,5 +1,6 @@
 fecha,indicador,valor,unidad,fuente
-2026-11-16,votos_sobre_bancas,124.0,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
+2026-12-12,votos_sobre_bancas,138.3,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
+2026-11-30,votos_sobre_bancas,138.3,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
 2026-10-31,votos_sobre_bancas,124.0,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
 2026-09-30,votos_sobre_bancas,141.5,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
 2026-08-31,votos_sobre_bancas,141.5,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
@@ -21,7 +22,8 @@ fecha,indicador,valor,unidad,fuente
 2025-04-30,votos_sobre_bancas,147.8,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
 2025-03-31,votos_sobre_bancas,147.8,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
 2025-02-28,votos_sobre_bancas,147.8,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
-2026-11-16,veto_quorum,0.0,% sesiones en minoría (12m móviles),Cámara de Diputados — índice oficial de sesiones
+2026-12-12,veto_quorum,10.0,% sesiones en minoría (12m móviles),Cámara de Diputados — índice oficial de sesiones
+2026-11-30,veto_quorum,8.3,% sesiones en minoría (12m móviles),Cámara de Diputados — índice oficial de sesiones
 2026-10-31,veto_quorum,0.0,% sesiones en minoría (12m móviles),Cámara de Diputados — índice oficial de sesiones
 2026-09-30,veto_quorum,0.0,% sesiones en minoría (12m móviles),Cámara de Diputados — índice oficial de sesiones
 2026-08-31,veto_quorum,0.0,% sesiones en minoría (12m móviles),Cámara de Diputados — índice oficial de sesiones
@@ -669,7 +671,8 @@ fecha,indicador,valor,unidad,fuente
 2019-01-01,iaf_transferencias,5.9,% i.a. real (12m móviles),RON Hacienda (planilla mensual) + IPC INDEC deflactado mes a mes
 2018-12-01,iaf_transferencias,6.7,% i.a. real (12m móviles),RON Hacienda (planilla mensual) + IPC INDEC deflactado mes a mes
 2018-11-01,iaf_transferencias,7.6,% i.a. real (12m móviles),RON Hacienda (planilla mensual) + IPC INDEC deflactado mes a mes
-2026-11-01,eficacia_legislativa,27.3,% proyectos PE aprobados (12m móviles),Cámara de Diputados (datos abiertos)
+2026-12-01,eficacia_legislativa,22.2,% proyectos PE aprobados (12m móviles),Cámara de Diputados (datos abiertos)
+2026-11-01,eficacia_legislativa,22.2,% proyectos PE aprobados (12m móviles),Cámara de Diputados (datos abiertos)
 2026-10-01,eficacia_legislativa,27.3,% proyectos PE aprobados (12m móviles),Cámara de Diputados (datos abiertos)
 2026-09-01,eficacia_legislativa,20.0,% proyectos PE aprobados (12m móviles),Cámara de Diputados (datos abiertos)
 2026-08-01,eficacia_legislativa,14.3,% proyectos PE aprobados (12m móviles),Cámara de Diputados (datos abiertos)
@@ -705,7 +708,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,eficacia_legislativa,31.8,% proyectos PE aprobados (12m móviles),Cámara de Diputados (datos abiertos)
 2024-01-01,eficacia_legislativa,30.4,% proyectos PE aprobados (12m móviles),Cámara de Diputados (datos abiertos)
 2023-12-01,eficacia_legislativa,36.0,% proyectos PE aprobados (12m móviles),Cámara de Diputados (datos abiertos)
-2026-12-10,desafios_legislativos,0.0,normas desafiadas en el recinto (12m),Actas de Diputados y Senado + InfoLeg — elaboración CIGOB
+2026-12-12,desafios_legislativos,0.0,normas desafiadas en el recinto (12m),Actas de Diputados y Senado + InfoLeg — elaboración CIGOB
 2026-11-30,desafios_legislativos,0.0,normas desafiadas en el recinto (12m),Actas de Diputados y Senado + InfoLeg — elaboración CIGOB
 2026-10-31,desafios_legislativos,0.0,normas desafiadas en el recinto (12m),Actas de Diputados y Senado + InfoLeg — elaboración CIGOB
 2026-09-30,desafios_legislativos,0.0,normas desafiadas en el recinto (12m),Actas de Diputados y Senado + InfoLeg — elaboración CIGOB
@@ -742,7 +745,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-29,desafios_legislativos,0.0,normas desafiadas en el recinto (12m),Actas de Diputados y Senado + InfoLeg — elaboración CIGOB
 2024-01-31,desafios_legislativos,0.0,normas desafiadas en el recinto (12m),Actas de Diputados y Senado + InfoLeg — elaboración CIGOB
 2023-12-31,desafios_legislativos,0.0,normas desafiadas en el recinto (12m),Actas de Diputados y Senado + InfoLeg — elaboración CIGOB
-2026-12-10,derrotas_legislativas,0,derrotas del Ejecutivo en el recinto (12m móviles),InfoLeg + actas del Senado — elaboración CIGOB
+2026-12-12,derrotas_legislativas,0,derrotas del Ejecutivo en el recinto (12m móviles),InfoLeg + actas del Senado — elaboración CIGOB
 2026-11-30,derrotas_legislativas,0,derrotas del Ejecutivo en el recinto (12m móviles),InfoLeg + actas del Senado — elaboración CIGOB
 2026-10-31,derrotas_legislativas,0,derrotas del Ejecutivo en el recinto (12m móviles),InfoLeg + actas del Senado — elaboración CIGOB
 2026-09-30,derrotas_legislativas,2,derrotas del Ejecutivo en el recinto (12m móviles),InfoLeg + actas del Senado — elaboración CIGOB
@@ -815,17 +818,18 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,conflictividad_nacional,-0.1,% var. eventos de protesta y disturbios en el país vs 2023 (12m móviles),ACLED — agregado semanal por provincia (elaboración CIGOB)
 2024-01-01,conflictividad_nacional,2.7,% var. eventos de protesta y disturbios en el país vs 2023 (12m móviles),ACLED — agregado semanal por provincia (elaboración CIGOB)
 2023-12-01,conflictividad_nacional,0.0,% var. eventos de protesta y disturbios en el país vs 2023 (12m móviles),ACLED — agregado semanal por provincia (elaboración CIGOB)
-2026-11-01,comisiones_caidas,95.0,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
-2026-10-01,comisiones_caidas,95.5,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
-2026-09-01,comisiones_caidas,95.5,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
-2026-08-01,comisiones_caidas,95.9,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
-2026-07-01,comisiones_caidas,96.2,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
-2026-06-01,comisiones_caidas,95.9,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
-2026-05-01,comisiones_caidas,96.5,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
-2026-04-01,comisiones_caidas,97.7,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
-2026-03-01,comisiones_caidas,97.8,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
-2026-02-01,comisiones_caidas,97.9,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
-2026-01-01,comisiones_caidas,98.5,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
+2026-12-01,comisiones_caidas,94.3,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
+2026-11-01,comisiones_caidas,94.3,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
+2026-10-01,comisiones_caidas,94.8,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
+2026-09-01,comisiones_caidas,93.8,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
+2026-08-01,comisiones_caidas,94.2,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
+2026-07-01,comisiones_caidas,94.1,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
+2026-06-01,comisiones_caidas,93.1,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
+2026-05-01,comisiones_caidas,93.5,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
+2026-04-01,comisiones_caidas,92.2,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
+2026-03-01,comisiones_caidas,92.0,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
+2026-02-01,comisiones_caidas,92.4,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
+2026-01-01,comisiones_caidas,95.4,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
 2025-12-01,comisiones_caidas,99.8,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
 2025-11-01,comisiones_caidas,99.8,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
 2025-10-01,comisiones_caidas,99.8,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
@@ -851,7 +855,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,comisiones_caidas,98.9,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
 2024-01-01,comisiones_caidas,98.9,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
 2023-12-01,comisiones_caidas,98.6,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
-2026-12-10,cohesion_bloque,98.8,"% cohesión (índice de Rice bicameral 65/35, votaciones divididas)",Votaciones nominales de Diputados y Senado — elaboración CIGOB
+2026-12-12,cohesion_bloque,98.8,"% cohesión (índice de Rice bicameral 65/35, votaciones divididas)",Votaciones nominales de Diputados y Senado — elaboración CIGOB
 2026-11-30,cohesion_bloque,98.8,"% cohesión (índice de Rice bicameral 65/35, votaciones divididas)",Votaciones nominales de Diputados y Senado — elaboración CIGOB
 2026-10-31,cohesion_bloque,99.8,"% cohesión (índice de Rice bicameral 65/35, votaciones divididas)",Votaciones nominales de Diputados y Senado — elaboración CIGOB
 2026-09-30,cohesion_bloque,100.0,"% cohesión (índice de Rice bicameral 65/35, votaciones divididas)",Votaciones nominales de Diputados y Senado — elaboración CIGOB
@@ -888,6 +892,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-29,cohesion_bloque,100.0,"% cohesión (índice de Rice bicameral 65/35, votaciones divididas)",Votaciones nominales de Diputados y Senado — elaboración CIGOB
 2024-01-31,cohesion_bloque,100.0,"% cohesión (índice de Rice bicameral 65/35, votaciones divididas)",Votaciones nominales de Diputados y Senado — elaboración CIGOB
 2023-12-31,cohesion_bloque,100.0,"% cohesión (índice de Rice bicameral 65/35, votaciones divididas)",Votaciones nominales de Diputados y Senado — elaboración CIGOB
+2026-12-01,cobertura_judicial,74.76,% estimado de cargos con juez designado,"Ministerio de Justicia, Boletín Oficial y Consejo de la Magistratura — movimientos netos"
 2026-11-01,cobertura_judicial,73.72,% estimado de cargos con juez designado,"Ministerio de Justicia, Boletín Oficial y Consejo de la Magistratura — movimientos netos"
 2026-10-01,cobertura_judicial,73.72,% estimado de cargos con juez designado,"Ministerio de Justicia, Boletín Oficial y Consejo de la Magistratura — movimientos netos"
 2026-09-01,cobertura_judicial,73.93,% estimado de cargos con juez designado,"Ministerio de Justicia, Boletín Oficial y Consejo de la Magistratura — movimientos netos"
@@ -1156,6 +1161,7 @@ fecha,indicador,valor,unidad,fuente
 2024-04-01,apoyo_comercio,1.0,"saldo de postura (−1 a +1, 12m móviles)",Comunicados de la Cámara Argentina de Comercio y Servicios (CAC) — codificación CIGOB
 2024-03-01,apoyo_comercio,1.0,"saldo de postura (−1 a +1, 12m móviles)",Comunicados de la Cámara Argentina de Comercio y Servicios (CAC) — codificación CIGOB
 2024-02-01,apoyo_comercio,1.0,"saldo de postura (−1 a +1, 12m móviles)",Comunicados de la Cámara Argentina de Comercio y Servicios (CAC) — codificación CIGOB
+2026-12-01,apoyo_campo,-0.011,"saldo de postura (−1 a +1, 12m móviles)","Comunicados de Coninagro, la Sociedad Rural Argentina (SRA) y las Confederaciones Rurales Argentinas (CRA) — codificación CIGOB"
 2026-11-01,apoyo_campo,-0.163,"saldo de postura (−1 a +1, 12m móviles)","Comunicados de Coninagro, la Sociedad Rural Argentina (SRA) y las Confederaciones Rurales Argentinas (CRA) — codificación CIGOB"
 2026-10-01,apoyo_campo,-0.148,"saldo de postura (−1 a +1, 12m móviles)","Comunicados de Coninagro, la Sociedad Rural Argentina (SRA) y las Confederaciones Rurales Argentinas (CRA) — codificación CIGOB"
 2026-09-01,apoyo_campo,-0.152,"saldo de postura (−1 a +1, 12m móviles)","Comunicados de Coninagro, la Sociedad Rural Argentina (SRA) y las Confederaciones Rurales Argentinas (CRA) — codificación CIGOB"
@@ -1167,7 +1173,7 @@ fecha,indicador,valor,unidad,fuente
 2026-03-01,apoyo_campo,-0.455,"saldo de postura (−1 a +1, 12m móviles)","Comunicados de Coninagro, la Sociedad Rural Argentina (SRA) y las Confederaciones Rurales Argentinas (CRA) — codificación CIGOB"
 2026-02-01,apoyo_campo,-0.475,"saldo de postura (−1 a +1, 12m móviles)","Comunicados de Coninagro, la Sociedad Rural Argentina (SRA) y las Confederaciones Rurales Argentinas (CRA) — codificación CIGOB"
 2026-01-01,apoyo_campo,-0.537,"saldo de postura (−1 a +1, 12m móviles)","Comunicados de Coninagro, la Sociedad Rural Argentina (SRA) y las Confederaciones Rurales Argentinas (CRA) — codificación CIGOB"
-2026-12-10,alineamiento_senadores_prov,63.9,% votos de senadores no-LLA alineados con LLA,Votaciones nominales del Senado — elaboración CIGOB
+2026-12-12,alineamiento_senadores_prov,63.9,% votos de senadores no-LLA alineados con LLA,Votaciones nominales del Senado — elaboración CIGOB
 2026-11-30,alineamiento_senadores_prov,63.9,% votos de senadores no-LLA alineados con LLA,Votaciones nominales del Senado — elaboración CIGOB
 2026-10-31,alineamiento_senadores_prov,61.1,% votos de senadores no-LLA alineados con LLA,Votaciones nominales del Senado — elaboración CIGOB
 2026-09-30,alineamiento_senadores_prov,58.6,% votos de senadores no-LLA alineados con LLA,Votaciones nominales del Senado — elaboración CIGOB

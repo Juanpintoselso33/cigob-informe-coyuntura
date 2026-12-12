@@ -177,6 +177,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
 2024-01-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
 2023-12-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
+2026-12-11,tc_mayorista,1629.1393,ARS/USD,BCRA
 2026-12-10,tc_mayorista,1628.0915,ARS/USD,BCRA
 2026-12-09,tc_mayorista,1624.4364,ARS/USD,BCRA
 2026-12-04,tc_mayorista,1619.0835,ARS/USD,BCRA
@@ -1190,7 +1191,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,resultado_primario,-2.78,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
 2024-01-01,resultado_primario,-6.09,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
 2023-12-01,resultado_primario,-12.02,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
-2026-12-01,reservas_brutas,49259.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
+2026-12-01,reservas_brutas,49321.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-11-01,reservas_brutas,47434.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-10-01,reservas_brutas,48565.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-09-01,reservas_brutas,46092.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
@@ -1350,11 +1351,12 @@ fecha,indicador,valor,unidad,fuente
 2022-03-01,recaudacion,100.3,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2022-02-01,recaudacion,101.1,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2022-01-01,recaudacion,100.2,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
-2026-12-04,prestamos_privados,157303904.0,M ARS,BCRA
-2026-12-03,prestamos_privados,157231155.0,M ARS,BCRA
+2026-12-09,prestamos_privados,156967037.0,M ARS,BCRA
+2026-12-04,prestamos_privados,157326826.0,M ARS,BCRA
+2026-12-03,prestamos_privados,157232039.0,M ARS,BCRA
 2026-12-02,prestamos_privados,157630730.0,M ARS,BCRA
-2026-12-01,prestamos_privados,157989999.0,M ARS,BCRA
-2026-11-30,prestamos_privados,157479675.0,M ARS,BCRA
+2026-12-01,prestamos_privados,158089796.0,M ARS,BCRA
+2026-11-30,prestamos_privados,157477092.0,M ARS,BCRA
 2026-11-27,prestamos_privados,156654129.0,M ARS,BCRA
 2026-11-26,prestamos_privados,156164910.0,M ARS,BCRA
 2026-11-25,prestamos_privados,155839659.0,M ARS,BCRA
@@ -2556,6 +2558,7 @@ fecha,indicador,valor,unidad,fuente
 2024-04-01,costo_financiamiento_tesoro,-10.39,% real anual,Sec. de Finanzas (colocaciones) + BCRA (REM)
 2024-03-01,costo_financiamiento_tesoro,-13.58,% real anual,Sec. de Finanzas (colocaciones) + BCRA (REM)
 2023-12-01,costo_financiamiento_tesoro,-12.24,% real anual,Sec. de Finanzas (colocaciones) + BCRA (REM)
+2026-12-09,base_monetaria,50030927.0,M ARS,BCRA
 2026-12-04,base_monetaria,51934779.0,M ARS,BCRA
 2026-12-03,base_monetaria,49377237.0,M ARS,BCRA
 2026-12-02,base_monetaria,48644383.0,M ARS,BCRA
@@ -3283,6 +3286,7 @@ fecha,indicador,valor,unidad,fuente
 2023-12-05,base_monetaria,8913664.0,M ARS,BCRA
 2023-12-04,base_monetaria,8457920.0,M ARS,BCRA
 2023-12-01,base_monetaria,8510332.0,M ARS,BCRA
+2026-12-10,badlar,23.5,% anual,BCRA
 2026-12-09,badlar,22.375,% anual,BCRA
 2026-12-04,badlar,22.0625,% anual,BCRA
 2026-12-03,badlar,23.5625,% anual,BCRA

@@ -22,9 +22,9 @@
         "cinturon": "macro",
         "color": "amarillo",
         "tension": 3.8,
-        "valor": 49259.0,
+        "valor": 49321.0,
         "unidad": "Millones de dólares",
-        "fecha_dato": "2026-12-04"
+        "fecha_dato": "2026-12-09"
       },
       "meta_reservas_fmi": {
         "cinturon": "macro",
@@ -157,10 +157,10 @@
       "apoyo_empresario": {
         "cinturon": "politica",
         "color": "naranja",
-        "tension": 6.8,
-        "valor": -0.45,
+        "tension": 5.6,
+        "valor": -0.333,
         "unidad": "saldo de postura (−1 a +1, 12m móviles)",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "apoyo_comercio": {
         "cinturon": "politica",
@@ -173,10 +173,10 @@
       "apoyo_campo": {
         "cinturon": "politica",
         "color": "amarillo",
-        "tension": 4.4,
-        "valor": -0.148,
+        "tension": 3.6,
+        "valor": -0.011,
         "unidad": "saldo de postura (−1 a +1, 12m móviles)",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-12-01"
       },
       "apoyo_construccion": {
         "cinturon": "politica",
@@ -184,15 +184,15 @@
         "tension": 0.8,
         "valor": 0.5,
         "unidad": "saldo de postura (−1 a +1, 12m móviles)",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "conflictividad_nacional": {
         "cinturon": "politica",
         "color": "verde",
-        "tension": 1.1,
-        "valor": -24.6,
+        "tension": 0.9,
+        "valor": -25.6,
         "unidad": "% frente a 2023",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "jornadas_individuales_no_trabajadas_12m": {
         "cinturon": "politica",
@@ -205,10 +205,10 @@
       "eficacia_legislativa": {
         "cinturon": "politica",
         "color": "amarillo",
-        "tension": 3.0,
-        "valor": 27.3,
+        "tension": 3.6,
+        "valor": 22.2,
         "unidad": "% de proyectos",
-        "fecha_dato": "2026-11-16"
+        "fecha_dato": "2026-12-12"
       },
       "adhesion_reformas_provincial": {
         "cinturon": "politica",
@@ -216,23 +216,23 @@
         "tension": 0.8,
         "valor": 75.0,
         "unidad": "% de jurisdicciones (sobre 24) adheridas al RIGI",
-        "fecha_dato": "2026-11-27"
+        "fecha_dato": "2026-12-12"
       },
       "votos_sobre_bancas": {
         "cinturon": "politica",
-        "color": "amarillo",
-        "tension": 3.8,
-        "valor": 124.0,
+        "color": "verde",
+        "tension": 2.0,
+        "valor": 138.3,
         "unidad": "diputados a favor",
-        "fecha_dato": "2026-11-16"
+        "fecha_dato": "2026-12-12"
       },
       "cohesion_bloque": {
         "cinturon": "politica",
         "color": "verde",
-        "tension": 0.7,
-        "valor": 99.3,
+        "tension": 1.3,
+        "valor": 98.8,
         "unidad": "% cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días)",
-        "fecha_dato": "2026-11-26"
+        "fecha_dato": "2026-11-27"
       },
       "insistencias_vetos": {
         "cinturon": "politica",
@@ -240,7 +240,7 @@
         "tension": 0.0,
         "valor": 0.0,
         "unidad": "vetos insistidos por las dos cámaras, últimos 12 meses",
-        "fecha_dato": "2026-11-27"
+        "fecha_dato": "2026-12-12"
       },
       "rechazos_decretos": {
         "cinturon": "politica",
@@ -248,21 +248,21 @@
         "tension": 0.0,
         "valor": 0.0,
         "unidad": "decretos derogados por las dos cámaras, últimos 12 meses",
-        "fecha_dato": "2026-11-27"
+        "fecha_dato": "2026-12-12"
       },
       "cobertura_judicial": {
         "cinturon": "politica",
         "color": "amarillo",
-        "tension": 3.8,
-        "valor": 73.72,
+        "tension": 3.6,
+        "valor": 74.76,
         "unidad": "% estimado de cargos con juez designado",
-        "fecha_dato": "2026-11-01"
+        "fecha_dato": "2026-12-01"
       },
       "alineamiento_senadores_prov": {
         "cinturon": "politica",
         "color": "verde",
-        "tension": 1.8,
-        "valor": 63.0,
+        "tension": 1.7,
+        "valor": 63.9,
         "unidad": "% votos de senadores no-LLA alineados con LLA, por provincia",
         "fecha_dato": "2026-11-26"
       },
@@ -394,6 +394,22 @@
         "unidad": "índice (2017 = 100, desestacionalizado)",
         "fecha_dato": "2026-09-01"
       },
+      "consumo_naftas": {
+        "cinturon": "vida_cotidiana",
+        "color": "naranja",
+        "tension": 6.4,
+        "valor": 225.0,
+        "unidad": "litros de nafta por habitante (12 meses)",
+        "fecha_dato": "2026-10-01"
+      },
+      "consumo_electricidad": {
+        "cinturon": "vida_cotidiana",
+        "color": "naranja",
+        "tension": 5.1,
+        "valor": 1540.8,
+        "unidad": "kWh residenciales por habitante (12 meses)",
+        "fecha_dato": "2026-09-01"
+      },
       "mora_familias": {
         "cinturon": "vida_cotidiana",
         "color": "rojo",
@@ -421,8 +437,8 @@
       "cepo_mulc": {
         "cinturon": "gestion",
         "color": "verde",
-        "tension": 1.6,
-        "valor": 7.83,
+        "tension": 1.8,
+        "valor": 8.12,
         "unidad": "% de brecha entre el contado con liquidación y el mayorista",
         "fecha_dato": "2026-12-11"
       },
@@ -464,7 +480,7 @@
         "tension": 0.0,
         "valor": 90.0,
         "unidad": "Índice 0–100 (FAL: cinco hitos de construcción y adopción)",
-        "fecha_dato": "2026-12-11"
+        "fecha_dato": "2026-12-12"
       },
       "siniestralidad_laboral": {
         "cinturon": "gestion",
@@ -496,7 +512,7 @@
         "tension": 0.0,
         "valor": 130.4,
         "unidad": "% de la promesa de US$ 100.000 M aprobado",
-        "fecha_dato": "2026-12-11"
+        "fecha_dato": "2026-12-12"
       },
       "concesiones_infraestructura": {
         "cinturon": "gestion",
@@ -504,7 +520,7 @@
         "tension": 0.0,
         "valor": 100.0,
         "unidad": "% de km adjudicados / km del plan (Red Federal de Concesiones)",
-        "fecha_dato": "2026-12-11"
+        "fecha_dato": "2026-12-12"
       },
       "asistencia_directa": {
         "cinturon": "gestion",
@@ -512,7 +528,7 @@
         "tension": 0.0,
         "valor": 100.0,
         "unidad": "hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja)",
-        "fecha_dato": "2026-12-11"
+        "fecha_dato": "2026-12-12"
       },
       "protocolo_antipiquetes": {
         "cinturon": "gestion",
@@ -565,32 +581,32 @@
       "politica.poder_legislativo": {
         "cinturon": "politica",
         "nombre": "Poder legislativo",
-        "color": "verde",
-        "tension": 2.4
+        "color": "amarillo",
+        "tension": 2.7
       },
       "politica.alianzas_territoriales": {
         "cinturon": "politica",
         "nombre": "Alianzas territoriales",
         "color": "verde",
-        "tension": 1.3
+        "tension": 1.2
       },
       "politica.cohesion_interna": {
         "cinturon": "politica",
         "nombre": "Cohesión interna del oficialismo",
         "color": "verde",
-        "tension": 2.2
+        "tension": 1.6
       },
       "politica.conflicto_social": {
         "cinturon": "politica",
         "nombre": "Conflicto social",
         "color": "verde",
-        "tension": 1.2
+        "tension": 1.1
       },
       "politica.sector_privado": {
         "cinturon": "politica",
         "nombre": "Sector empresarial",
-        "color": "amarillo",
-        "tension": 3.0
+        "color": "verde",
+        "tension": 2.5
       },
       "vida_cotidiana.ingresos": {
         "cinturon": "vida_cotidiana",
@@ -602,7 +618,7 @@
         "cinturon": "vida_cotidiana",
         "nombre": "Consumo",
         "color": "naranja",
-        "tension": 6.2
+        "tension": 6.1
       },
       "vida_cotidiana.precios": {
         "cinturon": "vida_cotidiana",
@@ -638,7 +654,7 @@
         "cinturon": "gestion",
         "nombre": "Reformas económicas fundamentales",
         "color": "amarillo",
-        "tension": 2.7
+        "tension": 2.8
       },
       "gestion.reforma_estado": {
         "cinturon": "gestion",
@@ -675,7 +691,7 @@
         "estado": "en_tension"
       },
       "politica": {
-        "score": 2.1,
+        "score": 2.0,
         "estado": "estable"
       },
       "vida_cotidiana": {
