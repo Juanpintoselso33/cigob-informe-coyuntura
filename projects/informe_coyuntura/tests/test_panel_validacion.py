@@ -97,10 +97,12 @@ def _panel_consumo(base):
 
     El canal de comercio que se usa acá es el mayorista: las ventas en
     supermercados salieron del panel en ADR-0225, al pasar a componente."""
-    return {"electricidad_residencial": dict(base),
+    # ADR-0448: la luz y la nafta pasaron a componentes; las reemplazan el GNC
+    # y la yerba.
+    return {"yerba": dict(base),
             "gas_residencial": {k: v * 1.4 + 2 for k, v in base.items()},
             "transporte_pasajeros": {k: -v for k, v in base.items()},
-            "ventas_naftas": {k: v * 0.8 + 5 for k, v in base.items()},
+            "gnc": {k: v * 0.8 + 5 for k, v in base.items()},
             "consumo_mayoristas": {k: v * 1.1 for k, v in base.items()},
             "merval_usd": _serie([5, 6, 5, 7, 5, 8, 5, 9, 5, 10, 5, 11, 5, 12, 5, 13])}
 
@@ -124,7 +126,7 @@ def test_el_factor_deduce_solo_que_una_serie_va_invertida():
     base = _serie([1, 3, 2, 5, 4, 7, 6, 9, 8, 11, 10, 13, 12, 15, 14, 17])
     f = pv.perfil("itvc", base, _panel_consumo(base))["factor"]
     assert f["cargas"]["transporte_pasajeros"] < 0
-    assert f["cargas"]["electricidad_residencial"] > 0
+    assert f["cargas"]["yerba"] > 0
     # que el signo lo decida el cálculo se explica en la nota al pie de la tabla
     # de cargas, no en un párrafo aparte
     assert "carga negativa sola" in pv.NOTA_FACTOR

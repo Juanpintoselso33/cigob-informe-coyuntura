@@ -95,6 +95,11 @@ G3_EXCEPCIONES = {
     # DNRPA y de la misma serie de población del INDEC, así que no pueden
     # separarse. Es sólo un cambio de unidad, y por eso el par no coincide.
     "motorizacion_total": "card = vehículos 0km por mil habitantes; serie = índice base-100, misma fuente (ADR-0224)",
+    # ADR-0448: mismo caso que la motorización. Card en litros o kWh por
+    # habitante en 12 meses, serie en índice base-100; las dos salen de la
+    # misma serie guardada y de la misma población del INDEC.
+    "consumo_naftas": "card = litros de nafta por habitante (12 meses); serie = índice base-100, misma fuente (ADR-0448)",
+    "consumo_electricidad": "card = kWh residenciales por habitante (12 meses); serie = índice base-100, misma fuente (ADR-0448)",
     # Acá vivía la FAMILIA DE ANCLAJE: siete indicadores perdonados porque la
     # card evaluaba su ventana en date.today() y la serie a fin de mes cerrado.
     # Ya no queda ninguno. ADR-0172 les puso a las series un punto final
@@ -169,6 +174,11 @@ G7_MAX_DIAS = {
     # de la fuente era el mismo que el nuestro (2026-06). El congelamiento real
     # lo sigue agarrando G7_MAX_SIN_AVANZAR.
     "gas_residencial": 200,
+    # ADR-0448: el GNC sale de la misma fuente y con el mismo calendario que
+    # el gas residencial (ENARGAS vía datos.gob.ar; medido el 12-dic-2026:
+    # último dato 2026-09). La yerba (INYM) llega a 2026-10 y queda en el
+    # tope por defecto.
+    "gnc": 200,
 }
 
 # Prefijos que NO bloquean la publicación: son fuentes demoradas, no

@@ -170,19 +170,26 @@ def test_pesos_del_documento():
     # cada componente (los internos de arriba, reescalados a cada mitad).
     assert d["ingresos"]["indicadores"] == {"brecha_salario_cbt": 0.6469,
                                             "pobreza_nowcast": 0.3531}
-    assert d["consumo"]["indicadores"] == {"consumo_supermercados": 0.6926,
-                                           "motorizacion_total": 0.1098,
-                                           "ratio_motos_autos": 0.0888,
-                                           "consumo_carnes_total": 0.0544,
-                                           "consumo_carne_vacuna": 0.0544}
+    # ADR-0448: entran nafta y luz con 0,10 cada una; los cinco de antes ×0,80.
+    assert d["consumo"]["indicadores"] == {"consumo_supermercados": 0.5542,
+                                           "motorizacion_total": 0.0878,
+                                           "ratio_motos_autos": 0.0710,
+                                           "consumo_carnes_total": 0.0435,
+                                           "consumo_carne_vacuna": 0.0435,
+                                           "consumo_naftas": 0.10,
+                                           "consumo_electricidad": 0.10}
     antes = {"brecha_salario_cbt": 0.4648, "pobreza_nowcast": 0.2537,
              "consumo_carnes_total": 0.0153, "consumo_carne_vacuna": 0.0153,
              "motorizacion_total": 0.0309, "consumo_supermercados": 0.1950,
              "ratio_motos_autos": 0.0250}
+    # ADR-0373 conservó el peso efectivo de cada uno al partir la dimensión.
+    # ADR-0448 después hizo ceder ×0,80 a los de «Consumo» (entran nafta y luz);
+    # los de «Ingresos» siguen intactos.
     for k, v in antes.items():
         dim = "ingresos" if k in d["ingresos"]["indicadores"] else "consumo"
         efectivo = d[dim]["peso"] * d[dim]["indicadores"][k]
-        assert abs(efectivo - 0.2806 * v) < 5e-5, f"{k} cambió su peso efectivo"
+        cesion = 1.0 if dim == "ingresos" else 0.80
+        assert abs(efectivo - 0.2806 * v * cesion) < 2e-5, f"{k} cambió su peso efectivo"
     for dim in ("ingresos", "consumo"):
         assert abs(sum(d[dim]["indicadores"].values()) - 1.0) < 1e-9
     # ADR-0154 saca endeudamiento; ADR-0231 agrega carga del servicio de deuda,

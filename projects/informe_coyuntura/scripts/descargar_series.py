@@ -2537,6 +2537,24 @@ def fetch_motorizacion_total_serie() -> list:
     return [[f"{ym}-01", v] for ym, v in sorted(_motorizacion()["serie"].items())]
 
 
+def _consumo_indice_serie(ikey: str) -> list:
+    """ADR-0448: nafta y luz por habitante, acumulado móvil de 12 meses, YA en
+    base 100 = 4T-2023 (entran por `SERIES_REBASEADAS`, como la motorización).
+    Salen de la misma función que arma la card (`consumo_indices.componente`),
+    sobre la serie que guardó el colector de consumo (ADR-0447)."""
+    _entrar_a_vida_cotidiana()
+    from collectors.consumo_indices import componente
+    return [[f"{ym}-01", v] for ym, v in sorted(componente(ikey)["serie"].items())]
+
+
+def fetch_consumo_naftas_serie() -> list:
+    return _consumo_indice_serie("consumo_naftas")
+
+
+def fetch_consumo_electricidad_serie() -> list:
+    return _consumo_indice_serie("consumo_electricidad")
+
+
 def fetch_ratio_motos_autos_serie() -> list:
     """Motos patentadas por cada auto patentado, acumulado móvil de 12 meses
     (ADR-0328). Serie CRUDA (sin rebasear): `itvc.indices_desde_series` la
@@ -3249,6 +3267,14 @@ VIDA_DERIVADAS += [
      "DNRPA — inscripciones iniciales de automotores y motovehículos, "
      "sin Tierra del Fuego",
      fetch_ratio_motos_autos_serie),
+    # ADR-0448: nafta y luz por habitante entran a «Consumo» junto a la
+    # motorización, con la misma forma (móvil 12m per cápita, base 4T-2023).
+    ("consumo_naftas", "índice base 100 = 4T-2023",
+     "Secretaría de Energía — ventas al mercado interno de naftas, per cápita (INDEC)",
+     fetch_consumo_naftas_serie),
+    ("consumo_electricidad", "índice base 100 = 4T-2023",
+     "CAMMESA — demanda eléctrica residencial, per cápita (INDEC)",
+     fetch_consumo_electricidad_serie),
     ("patentamiento_motos", "unidades/mes",
      "DNRPA — inscripciones iniciales de motovehículos (CSV mensual por "
      "jurisdicción), sin Tierra del Fuego",

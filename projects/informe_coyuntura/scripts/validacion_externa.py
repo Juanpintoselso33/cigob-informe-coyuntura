@@ -76,12 +76,19 @@ CAPITAL_PRIVADO_IDS = {
     "financiamiento_externo_privado": "182.1_C_K_FINC_CRED_0_M_52",
 }
 
+# ADR-0448: la luz y la nafta salieron (pasaron a componentes del ITCIS) y
+# entró el GNC. La yerba no está en datos.gob.ar: se lee de lo que guarda el
+# colector de consumo (ADR-0447), ver CONSUMO_FISICO_GUARDADOS.
 CONSUMO_FISICO_IDS = {
-    "electricidad_residencial": "367.3_DEMANDA_REIAL__19",   # CAMMESA
     "gas_residencial": "364.3_RESIDENCIAIAL__11",            # Secretaría de Energía
     "transporte_pasajeros": "302.3_TRANSP_PASSAJ_0_S_29",    # INDEC
-    "ventas_naftas": "38.3_N_1994_M_6",                      # Secretaría de Energía
+    "gnc": "364.3_GNCGNC__3",                                # ENARGAS
 }
+# ancla del panel → clave de `data/vida/consumo/<clave>.json` (ADR-0447)
+CONSUMO_FISICO_GUARDADOS = {
+    "yerba": "yerba_mercado_interno",                        # INYM
+}
+CONSUMO_DIR = Path(__file__).resolve().parents[1] / "data" / "vida" / "consumo"
 SERIES_API = "https://apis.datos.gob.ar/series/api/series"
 MERVAL_YAHOO_URL = "https://query1.finance.yahoo.com/v8/finance/chart/%5EMERV"
 CCL_URL = "https://api.argentinadatos.com/v1/cotizaciones/dolares/contadoconliqui"
@@ -137,6 +144,10 @@ COMPONENTES = {
     # con el móvil de 12 meses aplicado a la suma, así que entra como la de
     # carnes: sin rebasear y sin pasar por MOVIL12.
     "motorizacion_total":     ("motorizacion_total", False, False, True),
+    # ADR-0448: nafta y luz por habitante, misma forma que la motorización
+    # (móvil 12m aplicado en el colector, ya en base 100).
+    "consumo_naftas":         ("consumo_naftas", False, False, True),
+    "consumo_electricidad":   ("consumo_electricidad", False, False, True),
     # ADR-0225: ventas en supermercados a precios constantes, serie
     # desestacionalizada del INDEC. Rebase normal a 4T-2023 y sin móvil 12m,
     # igual que en `itvc.indices_desde_series` — la fuente ya la desestacionalizó.
@@ -1614,9 +1625,17 @@ def main():
         # antes y después para que se vea que el ajuste hizo algo — y cuánto
         # queda sin explicar, que en el gas no es poco.
         import desestacionalizar as _des
-        for clave, sid in CONSUMO_FISICO_IDS.items():
+        def _guardada(clave_registro):
+            d = json.loads((CONSUMO_DIR / f"{clave_registro}.json").read_text(encoding="utf-8"))
+            return {m: v for m, v in (d.get("serie") or {}).items() if v}
+
+        fuentes_fisicas = [(c, lambda sid=sid: _serie_datos_gob(sid))
+                           for c, sid in CONSUMO_FISICO_IDS.items()]
+        fuentes_fisicas += [(c, lambda k=k: _guardada(k))
+                            for c, k in CONSUMO_FISICO_GUARDADOS.items()]
+        for clave, bajar in fuentes_fisicas:
             try:
-                cruda = _serie_datos_gob(sid)
+                cruda = bajar()
                 antes = _des.amplitud_estacional(cruda)
                 ajustada = _des.desestacionalizar(cruda)
                 panel[clave] = _rebase_4t23(ajustada)

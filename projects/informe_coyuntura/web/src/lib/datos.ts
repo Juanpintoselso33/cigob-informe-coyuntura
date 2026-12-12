@@ -466,6 +466,7 @@ export const LABELS: Record<string, string> = {
   subocupacion_demandante: "Subocupación demandante", inseguridad: "Victimización",
   icc_utdt: "Confianza del consumidor", sentimiento_digital: "Sentimiento digital (Trends)",
   motorizacion_total: "Motorización total",
+  consumo_naftas: "Consumo de nafta", consumo_electricidad: "Consumo de luz de los hogares",
   tasa_homicidios: "Tasa de homicidios dolosos", tasa_robos: "Tasa de robos (rapiñas)",
   ratio_motos_autos: "Ratio motos/autos",
   patentamiento_motos: "Patentamiento de motos", patentamiento_autos: "Patentamiento de autos",
@@ -556,6 +557,7 @@ export const UNIDADES_CORTAS: Record<string, string> = {
   despacho_cemento: "índice", subocupacion_demandante: "% de la población económicamente activa", inseguridad: "% hogares", icc_utdt: "índice",
   sentimiento_digital: "puntos", patentamiento_motos: "unidades", patentamiento_autos: "unidades",
   motorizacion_total: "cada 1.000 habitantes",
+  consumo_naftas: "litros por habitante", consumo_electricidad: "kWh por habitante",
   tasa_homicidios: "cada 100.000 habitantes", tasa_robos: "cada 100.000 habitantes",
   ratio_motos_autos: "motos/auto",
   consumo_supermercados: "índice",
@@ -646,6 +648,8 @@ export const UNIDADES_LARGAS: Record<string, string> = {
   patentamiento_motos: "Unidades",
   patentamiento_autos: "Unidades (autos 0km inscriptos en el mes)",
   motorizacion_total: "Vehículos 0km (autos + motos) por cada 1.000 habitantes, acumulado de 12 meses",
+  consumo_naftas: "Litros de nafta vendidos en el mercado interno por habitante, acumulado de 12 meses",
+  consumo_electricidad: "kWh de demanda eléctrica residencial por habitante, acumulado de 12 meses",
   tasa_homicidios: "Homicidios dolosos por cada 100.000 habitantes (tasa oficial del Sistema Nacional de Información Criminal, anual)",
   tasa_robos: "Robos, excluidos los agravados por lesiones o muertes, por cada 100.000 habitantes (tasa oficial del Sistema Nacional de Información Criminal, anual)",
   ratio_motos_autos: "Motos patentadas por cada auto patentado, acumulado móvil de 12 meses",
@@ -692,6 +696,9 @@ export const UNIDADES_SERIE: Record<string, string> = {
   // índice base-100 que es lo que puntúa. Acá las dos salen de la MISMA
   // descarga de la DNRPA: es sólo un cambio de unidad, no de fuente.
   motorizacion_total: "índice (100 = 4º trimestre de 2023)",
+  // ADR-0448: mismo caso que la motorización.
+  consumo_naftas: "índice (100 = 4º trimestre de 2023)",
+  consumo_electricidad: "índice (100 = 4º trimestre de 2023)",
 };
 
 // Datos duros de migración real. Acompañaban a indice_intencion_migratoria

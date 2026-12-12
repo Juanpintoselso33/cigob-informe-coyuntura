@@ -258,11 +258,18 @@ DIMENSIONES_ITVC = {
         # pesos son los internos de antes divididos por 0,2815, su suma, y
         # redondeados a cuatro decimales cerrando en 1,0 con el supermercado.
         "peso": 0.0790,
-        "indicadores": {"consumo_supermercados": 0.6926,
-                        "motorizacion_total": 0.1098,
-                        "ratio_motos_autos": 0.0888,
-                        "consumo_carnes_total": 0.0544,
-                        "consumo_carne_vacuna": 0.0544},
+        # ADR-0448 (pedido de Luis, 12-dic-2026): entran nafta y luz por
+        # habitante con 10% cada una, «sin cambiar los ponderadores»: el peso
+        # de la dimensión queda en 0,0790 y los cinco de antes ceden en
+        # proporción (×0,80), redondeados a cuatro decimales cerrando en 1,0
+        # con el supermercado.
+        "indicadores": {"consumo_supermercados": 0.5542,
+                        "motorizacion_total": 0.0878,
+                        "ratio_motos_autos": 0.0710,
+                        "consumo_carnes_total": 0.0435,
+                        "consumo_carne_vacuna": 0.0435,
+                        "consumo_naftas": 0.10,
+                        "consumo_electricidad": 0.10},
     },
     "precios": {
         "nombre": "Presión de precios",
@@ -830,6 +837,9 @@ SERIES_REBASEADAS = {
     # Autos + motos per cápita por acumulado móvil 12m: el colector ya la
     # entrega en base 100 = 4T-2023 (ADR-0224), como la de carnes.
     "motorizacion_total": "motorizacion_total",
+    # ADR-0448: misma forma que la motorización; llegan ya en base 100.
+    "consumo_naftas": "consumo_naftas",
+    "consumo_electricidad": "consumo_electricidad",
 }
 
 

@@ -416,6 +416,7 @@ Los ADR son inmutables en su decisión: si se revierte, se crea un ADR nuevo que
 | [0425](0425-pobreza-mora-y-carga-de-deuda-con-cortes-fijos.md) | Pobreza, mora y carga de la deuda con cortes fijos | `pobreza_nowcast`, `mora_familias`, `carga_servicio_deuda_hogares` | vigente |
 | [0430](0430-la-card-de-alimentos-muestra-cuanto-subio-sobre-el-ipc.md) | La card de alimentos muestra cuánto subió la comida por encima del IPC | `ipc_alimentos` | vigente |
 | [0447](0447-las-series-de-consumo-de-los-hogares-se-guardan-y-no-se-publican.md) | Las series de consumo de los hogares se guardan y no se publican |  | vigente |
+| [0448](0448-nafta-y-luz-entran-a-consumo.md) | Nafta y luz entran a «Consumo» | `consumo_naftas`, `consumo_electricidad`, `consumo_supermercados` | vigente |
 
 ### Espíritu de época
 

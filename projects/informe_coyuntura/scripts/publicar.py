@@ -464,6 +464,25 @@ def build_vida(raw):
          super_.get("unidad") or (None if super_.get("valor") is None else "índice (desestacionalizado)"),
          "Instituto Nacional de Estadística y Censos (INDEC) — Encuesta de supermercados (ventas a precios constantes)",
          f"{super_['fecha']}-01" if super_.get("fecha") else None)
+    # ADR-0448: nafta y luz por habitante, en «Consumo». Se llaman SIEMPRE,
+    # aunque el colector haya fallado: una clave ausente es invisible para
+    # `_carry_forward`. La card publica el NIVEL (litros, kWh por habitante en
+    # 12 meses) y la serie el índice base 100, como la motorización.
+    ci = raw.get("consumo_indices") or {}
+    for ikey, fuente in (
+        ("consumo_naftas",
+         "Secretaría de Energía — ventas al mercado interno de naftas de producción nacional, "
+         "por habitante (población del Instituto Nacional de Estadística y Censos)"),
+        ("consumo_electricidad",
+         "Compañía Administradora del Mercado Mayorista Eléctrico (CAMMESA) — demanda eléctrica "
+         "residencial, por habitante (población del Instituto Nacional de Estadística y Censos)"),
+    ):
+        d = ci.get(ikey) or {}
+        _add(out, ikey, d.get("valor"),
+             d.get("unidad") if d.get("valor") is not None else None,
+             fuente,
+             f"{d['fecha']}-01" if d.get("fecha") else None,
+             variacion_ia=d.get("variacion_ia"))
     return out
 
 

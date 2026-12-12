@@ -3649,6 +3649,7 @@ export const FICHAS: Record<string, Ficha> = {
     faltantes: "Si la fuente no publica o cambia de formato, el titular y el índice quedan en el último mes leído y se marcan desactualizados; el titular tiene respaldo en CICCRA.",
     revisiones: "Los datos son provisorios. Cada lectura pisa los meses que la fuente revisó; los que ya no publica se conservan como estaban.",
     cambios: [
+      { fecha: "2026-12-12", cambio: "Entran a la dimensión de consumo la nafta y la luz por habitante, con 10% cada una. El peso de la dimensión en el índice no cambia; el peso interno de este componente baja en la misma proporción que el de los demás (×0,80).", adr: "0448" },
       { fecha: "2026-10-26", cambio: "La dimensión «Ingresos y consumo» se parte en dos y éste queda en «Consumo». Su peso interno pasa de 1,53% a 5,44%; su peso en el índice no cambia (0,43%).", adr: "0373" },
       { fecha: "2026-07-03", cambio: "Entra al índice de impacto social el consumo de carne VACUNA (CICCRA), con línea de base documentada." },
       { fecha: "2026-08-12", cambio: "Se suma el consumo total de las tres carnes y la matriz que distingue sustitución de pérdida de acceso; el nivel pasa al tablero de SAGYP." },
@@ -3689,6 +3690,7 @@ export const FICHAS: Record<string, Ficha> = {
     faltantes: "Si una de las tres fuentes no publica, el total queda en el último mes con las tres y se marca desactualizado.",
     revisiones: "Los datos son provisorios. Cada lectura pisa los meses que la fuente revisó; los que ya no publica se conservan como estaban.",
     cambios: [
+      { fecha: "2026-12-12", cambio: "Entran a la dimensión de consumo la nafta y la luz por habitante, con 10% cada una. El peso de la dimensión en el índice no cambia; el peso interno de este componente baja en la misma proporción que el de los demás (×0,80).", adr: "0448" },
       { fecha: "2026-10-26", cambio: "La dimensión «Ingresos y consumo» se parte en dos y éste queda en «Consumo». Su peso interno pasa de 1,53% a 5,44%; su peso en el índice no cambia (0,43%). Sobre si mide consumo o producción: el nivel es el consumo aparente por habitante de la Secretaría de Agricultura —producción menos exportaciones más importaciones—, pero el movimiento mes a mes sale de la faena del INDEC, que es producción; un cambio en las exportaciones se lee como cambio de consumo hasta que la Secretaría actualiza su tablero.", adr: "0373" },
       { fecha: "2026-07-03", cambio: "Entra al índice de impacto social el consumo de carne VACUNA (CICCRA), con línea de base documentada." },
       { fecha: "2026-08-12", cambio: "Se suma el consumo total de las tres carnes y la matriz que distingue sustitución de pérdida de acceso; el nivel pasa al tablero de SAGYP." },
@@ -4209,6 +4211,7 @@ export const FICHAS: Record<string, Ficha> = {
     faltantes: "El colector levanta excepción ante cualquier cambio de forma de la fuente —una columna que falta, un mes a medio cargar, una jurisdicción que cambia de nombre— en vez de publicar una serie recortada. Con la fuente caída, la tarjeta mantiene el último valor como desactualizado y la serie conserva sus puntos anteriores.",
     revisiones: "Los dos archivos publican su histórico completo y se releen enteros en cada corrida, así que una corrección de la fuente se incorpora sola.",
     cambios: [
+      { fecha: "2026-12-12", cambio: "Entran a la dimensión de consumo la nafta y la luz por habitante, con 10% cada una. El peso de la dimensión en el índice no cambia; el peso interno de este componente baja en la misma proporción que el de los demás (×0,80).", adr: "0448" },
       { fecha: "2026-10-26", cambio: "La dimensión «Ingresos y consumo» se parte en dos y éste queda en «Consumo». Su peso interno pasa de 3,09% a 10,98%; su peso en el índice no cambia (0,87%).", adr: "0373" },
       { fecha: "2026-09-08", cambio: "Se limita la interpretación al flujo y la composición de patentamientos. El registro no identifica primeras compras ni transiciones entre vehículos de un mismo hogar. No cambian el cálculo, el peso ni la serie." },
       { fecha: "2026-07-03", cambio: "Entra al índice de impacto social el patentamiento de motos con rebase simple del flujo mensual; el mismo día pasa al acumulado móvil de 12 meses por la estacionalidad." },
@@ -4217,6 +4220,72 @@ export const FICHAS: Record<string, Ficha> = {
       { fecha: "2026-08-21", cambio: "Los dos vehículos se funden en la motorización total per cápita, que toma el peso combinado de ambos; autos y motos dejan de ser tarjetas y pasan a explicar el color desde adentro. La decisión original atribuyó al total la capacidad de distinguir acceso de descenso de categoría; esa interpretación se rectificó el 8 de septiembre de 2026 porque el registro no identifica trayectorias de hogares. Con el cambio, el componente deja de estar apoyado contra el techo de recorte —del que queda exento— y vuelve a moverse con la fuente. La fuente de motos pasa de la cámara al registro, que es lo único que permite excluir el movimiento registral de Tierra del Fuego.", adr: "0224" },
       { fecha: "2026-09-15", cambio: "Se agrega el ratio motos/autos a la composición publicada, pedido explícito de Juan como control de lectura. No cambia el puntaje, el peso ni la tarjeta: es una magnitud más dentro de la misma matriz.", adr: "0323" },
       { fecha: "2026-09-16", cambio: "Se revierte la decisión anterior: el ratio deja de ser una magnitud colgada de esta tarjeta y pasa a puntuar como indicador propio (`ratio_motos_autos`), con 2,5% de la dimensión de ingresos y consumo cedido proporcionalmente por los siete componentes que ya había. No cambia el cálculo ni el peso de ESTE indicador.", adr: "0328,0323" },
+    ],
+  },
+
+  consumo_naftas: {
+    tipo: "indicador",
+    id: "consumo_naftas",
+    cinturon: "vida_cotidiana",
+    rezago: "Unos 45 días: la Secretaría de Energía publica las ventas de cada mes a mediados del segundo mes siguiente. Medido el 12 de diciembre de 2026, el último dato era octubre.",
+    fuente: {
+      organismo: "Secretaría de Energía (ventas al mercado interno) e Instituto Nacional de Estadística y Censos (INDEC: población)",
+      operacion: "Ventas al mercado interno de naftas de producción nacional, en miles de metros cúbicos por mes, divididas por la población urbana total proyectada del INDEC.",
+      serie: "Ventas al Mercado Interno de Producción Nacional, base 1994, valores mensuales (desde 1994)",
+      url: "https://infra.datos.gob.ar/catalog/sspm/dataset/38/distribution/38.3/download/ventas-al-mercado-interno-produccion-nacional-base-1994-valores-mensuales.csv",
+      acceso: "Automático: el colector de consumo baja el archivo del catálogo de datos.gob.ar y lo guarda; el componente se arma con esa serie guardada.",
+    },
+    transformaciones: [
+      "Acumulado móvil de 12 meses, que saca la estación (vacaciones de verano, fin de año).",
+      "Pasaje a litros por habitante con la población urbana total proyectada del INDEC, interpolada a meses: la misma serie que usa la motorización.",
+      "Componente del índice: el resultado rebaseado a 100 = promedio del 4º trimestre de 2023 (menos litros por habitante = deterioro). Rige el techo de recorte de 140, como en el resto del índice.",
+    ],
+    incidenciaTexto: [
+      "Pertenece a la dimensión de consumo, junto a la motorización: ésta mide cuántos vehículos se compran y la nafta cuánto se los usa.",
+      "Entra con 10% del peso de la dimensión sin cambiar el peso de la dimensión en el índice (pedido de Luis, diciembre de 2026). Su peso en el índice está en la tabla de composición.",
+    ],
+    limitaciones: [
+      "Incluye flotas de empresas, taxis y aplicaciones, y deja afuera las naftas importadas: es un proxy del consumo de los hogares, no una medición directa.",
+      "Responde al precio relativo de la nafta frente al GNC y al transporte público, no sólo al ingreso: una suba del litro puede bajar el consumo sin que los hogares estén peor, y una suba del boleto puede subirlo.",
+      "Es un volumen, no un gasto: no dice cuánto pesa la nafta en el presupuesto del hogar.",
+    ],
+    faltantes: "Si la serie guardada no llega a la base o tiene un hueco en el último año, el componente queda sin dato y la tarjeta mantiene el último valor como desactualizado.",
+    revisiones: "El archivo trae la historia completa y se relee entero en cada corrida, así que una corrección de la fuente se incorpora sola.",
+    cambios: [
+      { fecha: "2026-12-12", cambio: "Entra al índice de impacto social, en la dimensión de consumo, con 10% de la dimensión. Hasta ese día era un ancla del panel de validación externa; la reemplaza el GNC.", adr: "0448" },
+    ],
+  },
+
+  consumo_electricidad: {
+    tipo: "indicador",
+    id: "consumo_electricidad",
+    cinturon: "vida_cotidiana",
+    rezago: "Unos 45 días: la Compañía Administradora del Mercado Mayorista Eléctrico (CAMMESA) publica la demanda de cada mes durante el mes siguiente y datos.gob.ar la replica después. Medido el 12 de diciembre de 2026, el último dato era octubre.",
+    fuente: {
+      organismo: "Compañía Administradora del Mercado Mayorista Eléctrico (CAMMESA: demanda residencial) e Instituto Nacional de Estadística y Censos (INDEC: población)",
+      operacion: "Demanda eléctrica de las distribuidoras en la categoría residencial, en GWh por mes, dividida por la población urbana total proyectada del INDEC.",
+      serie: "Demanda de electricidad, datos mensuales (desde 2005)",
+      url: "https://infra.datos.gob.ar/catalog/sspm/dataset/367/distribution/367.3/download/demanda-de-electricidad-datos-mensuales.csv",
+      acceso: "Automático: el colector de consumo baja el archivo del catálogo de datos.gob.ar y lo guarda; el componente se arma con esa serie guardada.",
+    },
+    transformaciones: [
+      "Acumulado móvil de 12 meses: la demanda de enero y de julio es casi el doble que la de octubre, así que contra una base fija mediría el calendario.",
+      "Pasaje a kWh por habitante con la población urbana total proyectada del INDEC, interpolada a meses.",
+      "Componente del índice: el resultado rebaseado a 100 = promedio del 4º trimestre de 2023 (menos kWh por habitante = deterioro). Rige el techo de recorte de 140.",
+    ],
+    incidenciaTexto: [
+      "Pertenece a la dimensión de consumo: es el uso de un servicio básico medido en volumen físico, sin deflactor.",
+      "Entra con 10% del peso de la dimensión sin cambiar el peso de la dimensión en el índice (pedido de Luis, diciembre de 2026). Su peso en el índice está en la tabla de composición.",
+    ],
+    limitaciones: [
+      "Depende del clima. La ventana de doce meses saca la estación y amortigua un mes de calor o de frío, pero no un año entero más caluroso o más frío que otro.",
+      "Responde a la tarifa además del ingreso: cuando sube la luz, los hogares ahorran consumo. Eso es una pérdida de bienestar, pero también puede ser eficiencia (equipos nuevos, iluminación LED), que el dato no separa.",
+      "La categoría residencial es la de las distribuidoras y puede incluir pequeños comercios en vivienda.",
+    ],
+    faltantes: "Si la serie guardada no llega a la base o tiene un hueco en el último año, el componente queda sin dato y la tarjeta mantiene el último valor como desactualizado.",
+    revisiones: "El archivo trae la historia completa y se relee entero en cada corrida, así que una corrección de la fuente se incorpora sola.",
+    cambios: [
+      { fecha: "2026-12-12", cambio: "Entra al índice de impacto social, en la dimensión de consumo, con 10% de la dimensión. Hasta ese día era un ancla del panel de validación externa; la reemplaza el despacho de yerba mate.", adr: "0448" },
     ],
   },
 
@@ -4252,10 +4321,11 @@ export const FICHAS: Record<string, Ficha> = {
     faltantes: "Mismo colector que `motorizacion_total`: el colector levanta excepción ante cualquier cambio de forma de la fuente en vez de publicar una serie recortada. Con la fuente caída, la tarjeta mantiene el último valor como desactualizado.",
     revisiones: "Los dos archivos de la DNRPA publican su histórico completo y se releen enteros en cada corrida.",
     cambios: [
+      { fecha: "2026-12-12", cambio: "Entran a la dimensión de consumo la nafta y la luz por habitante, con 10% cada una. El peso de la dimensión en el índice no cambia; el peso interno de este componente baja en la misma proporción que el de los demás (×0,80).", adr: "0448" },
       { fecha: "2026-10-26", cambio: "La dimensión «Ingresos y consumo» se parte en dos y éste queda en «Consumo», junto a la motorización que descompone. Su peso interno pasa de 2,5% a 8,88%; su peso en el índice no cambia (0,7%).", adr: "0373" },
       { fecha: "2026-09-15", cambio: "Nace como magnitud colgada de la tarjeta de `motorizacion_total`: control de lectura pedido por Juan, sin puntaje propio.", adr: "0323" },
       { fecha: "2026-09-16", cambio: "Corrección post-merge (revisión adversarial): se amortigua la distancia a 100 a la mitad (factor 0,5) porque el índice nacía saturado en el extremo de la escala con apenas +38,8% de crecimiento sobre la base; se declara la auto-cancelación medida contra `motorizacion_total` (r=+0,40 en niveles, r=−0,251 en la matriz de redundancia) y se cita como precedente la corrección de encuadre de `recaudacion`.", adr: "0321" },
-      { fecha: "2026-09-16", cambio: "Se revierte la decisión anterior: pasa a puntuar como indicador propio, con tarjeta, ficha y peso propios (2,5% interno de la dimensión de ingresos y consumo · 0,7% del índice de impacto social). Polaridad confirmada por el usuario: más motos por auto es deterioro.", adr: "0328,0323" },
+      { fecha: "2026-09-16", cambio: "Se revierte la decisión anterior: pasa a puntuar como indicador propio, con tarjeta, ficha y peso propios (2,5% interno de la dimensión de ingresos y consumo; ese día, 0,7% en el índice de impacto social). Polaridad confirmada por el usuario: más motos por auto es deterioro.", adr: "0328,0323" },
     ],
   },
 
@@ -4290,6 +4360,7 @@ export const FICHAS: Record<string, Ficha> = {
     faltantes: "El colector levanta excepción si la serie no trae los tres meses de la base del 4º trimestre de 2023, en lugar de rebasear contra lo que haya: sin base, el componente mediría contra otra cosa sin que nada avisara. Con la fuente caída, la tarjeta mantiene el último valor como desactualizado. No hay respaldo que lea el espejo: publicar desde ahí podría hacer RETROCEDER la tarjeta a un mes anterior, que es peor que no actualizarla.",
     revisiones: "La planilla trae el histórico completo en cada corrida, así que una revisión del INDEC —habituales en las series desestacionalizadas, que se recalculan al agregar meses— se incorpora sola y sin dejar huella de la versión anterior. Al publicar junio de 2026, por ejemplo, mayo pasó de 83,2 a 83,0.",
     cambios: [
+      { fecha: "2026-12-12", cambio: "Entran a la dimensión de consumo la nafta y la luz por habitante, con 10% cada una. El peso de la dimensión en el índice no cambia; el peso interno de este componente baja en la misma proporción que el de los demás (×0,80).", adr: "0448" },
       { fecha: "2026-10-26", cambio: "La dimensión «Ingresos y consumo» se parte en dos y éste queda en «Consumo», donde es el componente principal. Su peso interno pasa de 19,5% a 69,26%; su peso en el índice no cambia (5,47%).", adr: "0373" },
       { fecha: "2026-08-21", cambio: "Entra al índice de impacto social con 20% de la dimensión de ingresos y consumo, y los cinco componentes previos ceden proporcionalmente conservando su orden relativo. Venía de ser el ancla de validación externa del cinturón: mide condiciones materiales del hogar, así que integra el índice en vez de juzgarlo — la misma regla que había sacado a la confianza del consumidor de ese papel.", adr: "0225" },
       { fecha: "2026-08-25", cambio: "La base del índice se lee de los metadatos de la fuente en vez de escribirse a mano. La tarjeta la rotulaba «2004 = 100» y la Encuesta de Supermercados usa base 2017=100 —la serie ni siquiera tiene puntos antes de enero de 2017—. El valor y el puntaje no cambian: el rebase del cinturón es contra el 4º trimestre de 2023 y nunca usó la base de la fuente. Queda pendiente el rezago del espejo: el INDEC publicó junio de 2026 el 21 de agosto y la API de series todavía no lo refleja.", adr: "0243" },

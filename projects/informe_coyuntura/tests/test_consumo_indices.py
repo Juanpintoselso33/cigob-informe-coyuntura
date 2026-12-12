@@ -1,0 +1,107 @@
+"""ADR-0448: nafta y luz por habitante entran a «Consumo»."""
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+RAIZ = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(RAIZ / "scripts"))
+sys.path.insert(0, str(RAIZ / "scripts" / "vida_cotidiana" / "collectors"))
+
+import consumo_indices as ci  # noqa: E402
+import itvc  # noqa: E402
+import panel_validacion as pnl  # noqa: E402
+
+
+def _pob(_mes):
+    return 1_000_000.0
+
+
+def _registro(clave):
+    return json.dumps({"clave": clave, "nombre": clave, "fuente": "x", "url": "https://x.org/a.csv",
+                       "unidad": "u", "frecuencia": "mensual", "hogares": True,
+                       "carga": "automatica", "serie": _serie()})
+
+
+def _serie(desde_anio=2022, hasta="2026-10", valor=10.0):
+    out, a, m = {}, desde_anio, 1
+    while f"{a}-{m:02d}" <= hasta:
+        out[f"{a}-{m:02d}"] = valor
+        m += 1
+        if m == 13:
+            a, m = a + 1, 1
+    return out
+
+
+def test_nivel_por_habitante_y_base_100():
+    per_capita, indice = ci.calcular(_serie(), 1_000_000.0, _pob)
+    # 12 meses × 10 miles de m³ = 120 millones de litros / 1 millón de habitantes
+    assert per_capita["2026-10"] == pytest.approx(120.0)
+    assert indice["2023-11"] == pytest.approx(100.0)
+    assert indice["2026-10"] == pytest.approx(100.0)
+
+
+def test_una_caida_se_ve_en_el_indice():
+    s = _serie()
+    for m in [k for k in s if k >= "2025-11"]:
+        s[m] = 8.0
+    _, indice = ci.calcular(s, 1.0, _pob)
+    assert indice["2026-10"] == pytest.approx(80.0)
+
+
+def test_sin_base_levanta():
+    with pytest.raises(ValueError, match="4T-2023"):
+        ci.calcular(_serie(desde_anio=2023), 1.0, _pob)
+
+
+def test_un_hueco_en_el_ultimo_anio_levanta():
+    s = _serie()
+    del s["2026-05"]
+    with pytest.raises(ValueError, match="doce meses"):
+        ci.calcular(s, 1.0, _pob)
+
+
+def test_componente_lee_lo_guardado(tmp_path):
+    for clave in ("naftas_mercado_interno", "electricidad_residencial"):
+        (tmp_path / f"{clave}.json").write_text(_registro(clave), encoding="utf-8")
+    d = ci.componente("consumo_naftas", tmp_path, pob=_pob)
+    assert d["fecha"] == "2026-10" and d["valor"] == 120.0
+    assert d["variacion_ia"] == 0.0
+    assert min(d["serie"]) == "2023-01"
+
+
+def test_una_fuente_sin_guardar_no_tumba_la_otra(tmp_path, monkeypatch):
+    (tmp_path / "electricidad_residencial.json").write_text(
+        _registro("electricidad_residencial"), encoding="utf-8")
+    monkeypatch.setattr(ci, "_poblacion", lambda: _pob)
+    out = ci.fetch_consumo_indices(tmp_path)
+    assert "error" in out["consumo_naftas"]
+    assert out["consumo_electricidad"]["valor"] == 120.0
+
+
+def test_pesos_de_consumo_sin_cambiar_la_dimension():
+    dim = itvc.DIMENSIONES_ITVC["consumo"]
+    assert dim["peso"] == 0.0790
+    ind = dim["indicadores"]
+    assert ind["consumo_naftas"] == ind["consumo_electricidad"] == 0.10
+    assert sum(ind.values()) == pytest.approx(1.0)
+    # los cinco de antes cedieron en proporción (×0,80); el supermercado cierra
+    # el redondeo, así que se le tolera el último dígito
+    antes = {"consumo_supermercados": 0.6926, "motorizacion_total": 0.1098,
+             "ratio_motos_autos": 0.0888, "consumo_carnes_total": 0.0544}
+    for k, v in antes.items():
+        assert ind[k] == pytest.approx(v * 0.8, abs=2e-4), k
+
+
+def test_entran_por_series_rebaseadas():
+    assert itvc.SERIES_REBASEADAS["consumo_naftas"] == "consumo_naftas"
+    assert itvc.SERIES_REBASEADAS["consumo_electricidad"] == "consumo_electricidad"
+
+
+def test_luz_y_nafta_salieron_del_panel_de_validacion():
+    for viejo in ("electricidad_residencial", "ventas_naftas"):
+        assert viejo not in pnl.FAMILIA
+    assert set(pnl.FACTOR["itvc"]) == {"gas_residencial", "transporte_pasajeros", "gnc", "yerba"}
+    for k in ("gnc", "yerba"):
+        assert k in pnl.ETIQUETAS and k in pnl.FUENTES

@@ -256,8 +256,11 @@ def test_el_peso_es_la_suma_de_los_dos_que_reemplaza():
     # que puntúan por separado; la razón que importa es contra la SUMA, que es
     # lo que preserva el invariante de reparto que este test protege.
     carne_total = ingresos["consumo_carne_vacuna"] + ingresos["consumo_carnes_total"]
-    esperadas = {"brecha_salario_cbt": (0.0396 / 0.5959, ingresos["brecha_salario_cbt"]),
-                 "pobreza_nowcast": (0.0396 / 0.3253, ingresos["pobreza_nowcast"]),
+    # ADR-0448: nafta y luz entraron SÓLO a «Consumo», así que los de esa
+    # dimensión cedieron ×0,80 y los de «Ingresos» no: contra ellos la razón
+    # baja en la misma proporción. Contra la carne (misma dimensión) no cambia.
+    esperadas = {"brecha_salario_cbt": (0.0396 / 0.5959 * 0.80, ingresos["brecha_salario_cbt"]),
+                 "pobreza_nowcast": (0.0396 / 0.3253 * 0.80, ingresos["pobreza_nowcast"]),
                  "consumo_carnes (vacuna+total)": (0.0396 / 0.0392, carne_total)}
     for otro, (razon, valor) in esperadas.items():
         # rel=2e-3: el reescalado a cuatro decimales de ADR-0373 mueve 0,001.
@@ -427,9 +430,10 @@ def test_el_peso_acota_el_aporte_que_la_exencion_deja_por_encima_del_techo():
     el techo) sigue valiendo con el número nuevo."""
     dim = itvc.DIMENSIONES_ITVC["consumo"]   # ADR-0373
     peso_efectivo = dim["peso"] * dim["indicadores"]["motorizacion_total"]
-    assert peso_efectivo == pytest.approx(0.00867, abs=0.00005)
+    # ADR-0448: con nafta y luz en la dimensión, cede ×0,80: 0,87% → 0,69%.
+    assert peso_efectivo == pytest.approx(0.00694, abs=0.00005)
     exceso_si_llegara_a_170 = (170 - itvc.WINSOR_TOPE) * peso_efectivo
-    assert exceso_si_llegara_a_170 == pytest.approx(0.26, abs=0.005)
+    assert exceso_si_llegara_a_170 == pytest.approx(0.21, abs=0.005)
 
 
 # ── 8 · Serie, base y frescura ──────────────────────────────────────────────
