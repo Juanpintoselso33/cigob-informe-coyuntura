@@ -153,7 +153,7 @@ jobs:
             fi
           }
           correr scripts/macro.py               macro       8m
-          correr scripts/politica.py            politica    10m
+          correr scripts/politica.py            politica    20m
           correr scripts/gestion.py             gestion     12m
           correr scripts/vida_cotidiana/main.py vida_main   10m
           correr scripts/vida_cotidiana.py      vida_cache  5m

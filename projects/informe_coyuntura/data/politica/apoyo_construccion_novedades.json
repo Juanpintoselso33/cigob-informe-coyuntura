@@ -1,13 +1,13 @@
 {
  "_meta": {
-  "comunicados_vistos": 940,
+  "comunicados_vistos": 941,
   "descripcion": "Comunicados nuevos de las cámaras del perímetro (CAMARCO) pendientes de codificar (ADR-0391). Detección automática; la postura y el destinatario los asigna una persona con las reglas de apoyo_empresario_reglas.json. Los pendientes cortan la serie de apoyo_construccion en el mes anterior al más viejo, e `inventario_verificado` es la última corrida en la que respondieron todas las cámaras del perímetro. Sacar de 'pendientes' lo ya codificado.",
   "fuentes": {
    "CAMARCO": "https://www.camarco.org.ar/wp-json/wp/v2/posts"
   },
-  "inventario_verificado": "2026-12-11",
-  "nuevos_en_la_corrida": 0,
-  "ultima_corrida": "2026-12-11"
+  "inventario_verificado": "2026-12-12",
+  "nuevos_en_la_corrida": 1,
+  "ultima_corrida": "2026-12-12"
  },
  "pendientes": {
   "CAMARCO|50080": {
@@ -64,6 +64,17 @@
    "texto": "La Comisión de Insumos de Cámara Argentina de la Construcción realizó su última reunión del año con una exposición por parte del economista Federico González Rouco, quien brindó un panorama de la economía argentina y su impacto sobre la construcción y el mercado inmobiliario.\n El encuentro fue encabezado por el Presidente de la Comisión, Tristán De Villalobos y permitió analizar la evolución de la actividad, la demanda de insumos, el acceso al crédito hipotecario y las perspectivas para el sector en un contexto de cambios macroeconómicos.\n Durante la exposición se destacó que la economía argentina atraviesa un escenario de “dos velocidades”, con sectores como minería, hidrocarburos y agro mostrando crecimiento, mientras que actividades como la construcción, la industria y el comercio continúan enfrentando desafíos. En este contexto, se remarcó el rol clave de la construcción por su capacidad de generación de empleo y por su impacto sobre numerosas cadenas productivas vinculadas a la actividad.\n Otro de los ejes abordados fue el comportamiento actual de la demanda de insumos, que refleja una mayor concentración en obras en etapa de terminación, que en nuevos desarrollos. Según se explicó, muchos desarrolladores priorizan completar proyectos ya iniciados mientras esperan condiciones más favorables para comenzar nuevas inversiones.\n Entre los temas centrales se incluyó también un análisis de la evolución de los costos de construcción y su incidencia sobre los emprendimientos inmobiliarios; así como también la reactivación del crédito hipotecario y su impacto sobre el mercado residencial.",
    "titulo": "La Comisión de Insumos cerró el año con un análisis sobre la actualidad económica",
    "url": "https://www.camarco.org.ar/2026/12/09/la-comision-de-insumos-cerro-el-ano-con-un-analisis-sobre-la-actualidad-economica/"
+  },
+  "CAMARCO|50222": {
+   "camara": "CAMARCO",
+   "destinatario": null,
+   "fecha": "2026-12-11",
+   "id": "50222",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "postura": null,
+   "texto": "Se realizó la inauguración del nuevo Centro de Formación Capital Humano – Espacio Unzué, en la ciudad de Mar del Plata. El acto fue encabezado por el Presidente de la Nación, Javier Milei, y la Ministra de Capital Humano, Sandra Pettovello, junto a otros funcionarios de gobierno, representantes del sector empresario y organizaciones que colaboran con la iniciativa.\n Por parte de CAMARCO, estuvo presente su Presidente, Ing. Gustavo Weiss. La institución formó parte de este proyecto mediante la donación de cemento, pintura, sellador y otros materiales destinados al reacondicionamiento del inmueble.\n El nuevo Centro de Formación funcionará en el Palacio Unzué, originalmente conocido como Asilo Saturnino Unzué, un edificio histórico construido en 1912 con el objetivo de albergar y educar a niñas de bajos recursos.\n A través de un proceso de restauración y puesta en valor, se buscó recuperar su función social y educativa. La recuperación del espacio fue posible gracias al trabajo conjunto entre organismos públicos, empresas y entidades comprometidas con la formación para el trabajo y la preservación del patrimonio arquitectónico.\n Los Centros de Formación Capital Humano promueven una oferta de capacitación orientada a fortalecer competencias técnicas y facilitar la inserción laboral en distintos sectores de la actividad económica. En este marco, la sede de Mar del Plata ofrecerá cursos y programas de formación desarrollados junto a empresas, cámaras y organismos de la región.",
+   "titulo": "CAMARCO participó de la inauguración del nuevo Centro de Formación de Capital Humano",
+   "url": "https://www.camarco.org.ar/2026/12/11/camarco-participo-de-la-inauguracion-del-nuevo-centro-de-formacion-de-capital-humano/"
   }
  },
  "revisadas": {
@@ -3036,6 +3047,10 @@
   "CAMARCO|50174": {
    "fecha": "2026-12-09",
    "titulo": "La Comisión de Insumos cerró el año con un análisis sobre la actualidad económica"
+  },
+  "CAMARCO|50222": {
+   "fecha": "2026-12-11",
+   "titulo": "CAMARCO participó de la inauguración del nuevo Centro de Formación de Capital Humano"
   }
  }
 }

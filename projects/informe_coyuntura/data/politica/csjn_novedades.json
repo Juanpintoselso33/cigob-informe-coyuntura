@@ -2,9 +2,9 @@
  "_meta": {
   "descripcion": "Fallos de la CSJN que declaran inconstitucionalidad o tienen al Estado como parte. Detección automática; la lectura y la clasificación las hace el analista (ADR-0140). NO es un contador: el endpoint abierto topea en 10 registros por consulta y no pagina. Sacar de 'pendientes' lo ya revisado.",
   "fuente": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/buscar.html",
-  "nuevas_en_la_corrida": 3,
+  "nuevas_en_la_corrida": 4,
   "registros_vistos_en_la_corrida": 40,
-  "ultima_corrida": "2026-11-27"
+  "ultima_corrida": "2026-12-12"
  },
  "pendientes": {
   "825492": {
@@ -77,6 +77,20 @@
    "titulo": "Bonificación por zona austral y adicional por zona desfavorable: distinta naturaleza jurídica ",
    "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/fallos/getSintesisAnalisis.html?idAnalisis=835042"
   },
+  "835577": {
+   "caratula": "Recurso Queja Nº 1 - ARAMOUNI, ALBERTO c/ AFIP s/ACCION MERE DECLARATIVA DE INCONSTITUCIONALIDAD",
+   "expediente": "FLP 018264/2022/1/RH001",
+   "fecha": "03/12/2026",
+   "fuero": "FLP",
+   "inconstitucional": false,
+   "materia": "PREVISIONAL - TRIBUTARIO/ADUANERO",
+   "motivos": [
+    "el Estado es parte"
+   ],
+   "sentencia_arbitraria": false,
+   "titulo": "Impuesto a las ganancias: haber jubilatorio y condiciones de vulnerabilidad",
+   "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/fallos/getSintesisAnalisis.html?idAnalisis=835577"
+  },
   "835804": {
    "caratula": "ESTABLECIMIENTO LAS MARIAS S.A.C.I.F.A. Y OTRO c/ ESTADO NACIONAL s/NULIDAD DE ACTO ADMINISTRATIVO",
    "expediente": "E. 245. XLVIII. ORI",
@@ -118,6 +132,48 @@
    "sentencia_arbitraria": false,
    "titulo": "Cuotas de los planes de medicina prepaga y decreto de necesidad y urgencia",
    "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/fallos/getSintesisAnalisis.html?idAnalisis=835986"
+  },
+  "836558": {
+   "caratula": "BUSTOS HORACIO RICARDO c/ ANSES s/REAJUSTES VARIOS",
+   "expediente": "CSS 024780/2006/CS001",
+   "fecha": "10/12/2026",
+   "fuero": "CSS",
+   "inconstitucional": false,
+   "materia": "PREVISIONAL",
+   "motivos": [
+    "el Estado es parte"
+   ],
+   "sentencia_arbitraria": true,
+   "titulo": "Topes máximos sobre el haber previsional",
+   "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/fallos/getSintesisAnalisis.html?idAnalisis=836558"
+  },
+  "836560": {
+   "caratula": "Recurso Queja Nº 2 - ESTADO NACIONAL - PREFECTURA NAVAL ARGENTINA c/ RODRIGUEZ, GUADALUPE MARIA s/COBRO DE PESOS/SUMAS DE DINERO",
+   "expediente": "FPA 006629/2025/2/RH002",
+   "fecha": "10/12/2026",
+   "fuero": "FPA",
+   "inconstitucional": false,
+   "materia": "RECURSO EXTRAORDINARIO",
+   "motivos": [
+    "el Estado es parte"
+   ],
+   "sentencia_arbitraria": false,
+   "titulo": "Artículo 242 del Código Procesal Civil y Comercial de la Nación y superior tribunal de la causa\r\n",
+   "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/fallos/getSintesisAnalisis.html?idAnalisis=836560"
+  },
+  "837308": {
+   "caratula": "SAPIA, ARMANDO JAVIER Y OTROS c/ EN-M SEGURIDAD-PNA s/PERSONAL MILITAR Y CIVIL DE LAS FFAA Y DE SEG",
+   "expediente": "CAF 010823/2020/CS001",
+   "fecha": "10/12/2026",
+   "fuero": "CAF",
+   "inconstitucional": false,
+   "materia": "ADMINISTRATIVO",
+   "motivos": [
+    "el Estado es parte"
+   ],
+   "sentencia_arbitraria": false,
+   "titulo": "Compensación por traslado del personal de la Prefectura Naval Argentina: incorporación de adicionales y suplementos",
+   "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/fallos/getSintesisAnalisis.html?idAnalisis=837308"
   }
  },
  "revisadas": {
@@ -711,6 +767,11 @@
    "marcado": false,
    "termino": "inconstitucionalidad"
   },
+  "835577": {
+   "fecha": "03/12/2026",
+   "marcado": true,
+   "termino": "inconstitucionalidad"
+  },
   "835584": {
    "fecha": "05/11/2026",
    "marcado": false,
@@ -735,6 +796,26 @@
    "fecha": "19/11/2026",
    "marcado": true,
    "termino": "inconstitucionalidad"
+  },
+  "836558": {
+   "fecha": "10/12/2026",
+   "marcado": true,
+   "termino": "inconstitucionalidad"
+  },
+  "836560": {
+   "fecha": "10/12/2026",
+   "marcado": true,
+   "termino": "estado nacional"
+  },
+  "836729": {
+   "fecha": "03/12/2026",
+   "marcado": false,
+   "termino": "inconstitucionalidad"
+  },
+  "837308": {
+   "fecha": "10/12/2026",
+   "marcado": true,
+   "termino": "estado nacional"
   }
  }
 }

@@ -7,7 +7,7 @@
       "senado.gob.ar/votaciones — actas con la fórmula 'en los términos de la ley 26.122' (tallies contados del detalleActa)",
       "votaciones.hcdn.gob.ar/pdf/acta/{id} — actas de Diputados (solo semilla histórica: la detección automática de decretos usa el Senado)"
     ],
-    "actualizado": "2026-12-11"
+    "actualizado": "2026-12-12"
   },
   "vetos": [
     {
@@ -382,7 +382,7 @@
     "2597": "27.796: insistencia votada (58-7)"
   },
   "actas_diputados_bloqueo": {
-    "clasificadas_hasta_id": 6026,
+    "clasificadas_hasta_id": 6091,
     "pendientes": {},
     "notas": {
       "5354": "27.756: insistencia rechazada (veto sostenido) (153 afirmativos - 87 negativos - 8 abst.)",

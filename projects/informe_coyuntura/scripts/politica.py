@@ -9611,7 +9611,12 @@ def main() -> None:
     ]
 
     for nombre, fetcher in colectores:
+        # Cuánto tarda cada colector, para que el log de GitHub diga cuál se
+        # come el presupuesto del script: desde el 23-nov se corta a los 10 min
+        # todas las noches y desde la Mac no se reproduce (12-dic-2026).
+        _t0 = time.monotonic()
         resultado = fetcher()
+        print(f"  [TIEMPO] {nombre}: {time.monotonic() - _t0:.0f}s", flush=True)
         if nombre == "derrotas_legislativas":
             registro_eventos_actualizado = _resultado_utilizable(nombre, resultado)
         if _resultado_utilizable(nombre, resultado):

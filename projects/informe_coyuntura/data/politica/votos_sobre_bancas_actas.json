@@ -2049,6 +2049,298 @@
    "fecha": "2026-10-22",
    "resultado": "AFIRMATIVO",
    "titulo": "MOCIÓN SOLICITADA POR LA DIP. GIUDICI, SILVANA."
+  },
+  "6042": {
+   "afirmativos_encabezado": 111,
+   "bancas_camara": 257,
+   "fecha": "2026-10-21",
+   "resultado": "NEGATIVO",
+   "titulo": "APARTAMIENTO DE REGLAMENTO SOLICITADO POR LA DIP. SILEY, VANESA RAQUEL."
+  },
+  "6059": {
+   "afirmativos_encabezado": 122,
+   "bancas_camara": 257,
+   "fecha": "2026-11-26",
+   "resultado": "NEGATIVO",
+   "titulo": "APARTAMIENTO DE REGLAMENTO SOLICITADO POR EL DIP. GIORDANO, JUAN CARLOS."
+  },
+  "6060": {
+   "afirmativos_encabezado": 124,
+   "bancas_camara": 257,
+   "fecha": "2026-11-26",
+   "resultado": "NEGATIVO",
+   "titulo": "APARTAMIENTO DE REGLAMENTO SOLICITADO POR EL DIP. ROSSI, AGUSTÍN OSCAR."
+  },
+  "6061": {
+   "afirmativos_encabezado": 151,
+   "bancas_camara": 257,
+   "fecha": "2026-11-26",
+   "resultado": "NEGATIVO",
+   "titulo": "APARTAMIENTO DE REGLAMENTO SOLICITADO POR EL DIP. JULIANO, PABLO."
+  },
+  "6062": {
+   "afirmativos_encabezado": 123,
+   "bancas_camara": 257,
+   "fecha": "2026-11-26",
+   "resultado": "NEGATIVO",
+   "titulo": "APARTAMIENTO DE REGLAMENTO SOLICITADO POR LA DIP. DEL PLA, ROMINA."
+  },
+  "6063": {
+   "afirmativos_encabezado": 129,
+   "bancas_camara": 257,
+   "fecha": "2026-11-26",
+   "resultado": "NEGATIVO",
+   "titulo": "APARTAMIENTO DE REGLAMENTO SOLICITADO POR EL DIP. MARTÍNEZ, GERMÁN PEDRO."
+  },
+  "6064": {
+   "afirmativos_encabezado": 130,
+   "bancas_camara": 257,
+   "fecha": "2026-11-26",
+   "resultado": "NEGATIVO",
+   "titulo": "APARTAMIENTO DE REGLAMENTO SOLICITADO POR EL DIP. PICHETTO, MIGUEL ANGEL."
+  },
+  "6065": {
+   "afirmativos_encabezado": 131,
+   "bancas_camara": 257,
+   "fecha": "2026-11-26",
+   "resultado": "NEGATIVO",
+   "titulo": "APARTAMIENTO DE REGLAMENTO SOLICITADO POR EL DIP. MASSOT, NICOLÁS."
+  },
+  "6066": {
+   "afirmativos": 141,
+   "afirmativos_encabezado": 141,
+   "bancas_camara": 257,
+   "bancas_lla": 93,
+   "fecha": "2026-11-26",
+   "lla_afirm": 93,
+   "lla_neg": 0,
+   "n_filas": 157,
+   "origen_pe": true,
+   "resultado": "AFIRMATIVO",
+   "titulo": "O.D. 513 - CARTA ORGÁNICA DEL B.C.R.A., LEY 23.928 Y SUS MODIF., LEY 11.672 Y LEY 24.156 Y SUS MODIF. MODIFICACIÓN. VOT. EN GRAL. Y PART."
+  },
+  "6067": {
+   "afirmativos": 246,
+   "afirmativos_encabezado": 246,
+   "bancas_camara": 257,
+   "bancas_lla": 93,
+   "fecha": "2026-11-26",
+   "lla_afirm": 93,
+   "lla_neg": 0,
+   "n_filas": 256,
+   "origen_pe": false,
+   "resultado": "AFIRMATIVO",
+   "titulo": "O.D. 443 - LEY 24.467, MARCO REGULATORIO DE LAS PEQUEÑAS Y MEDIANAS EMPRESAS. MODIF. DEL ART. 2°. VOT. EN GRAL. Y PART."
+  },
+  "6068": {
+   "afirmativos": 137,
+   "afirmativos_encabezado": 137,
+   "bancas_camara": 257,
+   "bancas_lla": 93,
+   "fecha": "2026-11-27",
+   "lla_afirm": 93,
+   "lla_neg": 0,
+   "n_filas": 253,
+   "origen_pe": true,
+   "resultado": "AFIRMATIVO",
+   "titulo": "O.D. 661 - PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027. DICT. DE MAY. VOT. EN GRAL."
+  },
+  "6069": {
+   "afirmativos_encabezado": 140,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "AFIRMATIVO",
+   "titulo": "O.D. 661 - PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027. DICT. DE MAY. TÍTULO I. CAP. I."
+  },
+  "6070": {
+   "afirmativos": 137,
+   "afirmativos_encabezado": 137,
+   "bancas_camara": 257,
+   "bancas_lla": 93,
+   "fecha": "2026-11-27",
+   "lla_afirm": 93,
+   "lla_neg": 0,
+   "n_filas": 253,
+   "origen_pe": true,
+   "resultado": "AFIRMATIVO",
+   "titulo": "O.D. 661 - PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027. DICT. DE MAY. VOT. EN GRAL."
+  },
+  "6071": {
+   "afirmativos_encabezado": 121,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "NEGATIVO",
+   "titulo": "O.D. 661 - PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027. DICT. DE MAY. TÍTULO I. CAP. II."
+  },
+  "6072": {
+   "afirmativos_encabezado": 138,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "AFIRMATIVO",
+   "titulo": "MODIFICACIÓN PROPUESTA POR LA DIP. COLETTA AL CAPÍTULO II. OD 661- PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027."
+  },
+  "6073": {
+   "afirmativos_encabezado": 138,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "AFIRMATIVO",
+   "titulo": "MODIFICACIÓN PROPUESTA POR LA DIP. COLETTA AL CAPÍTULO II. OD 661- PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027."
+  },
+  "6074": {
+   "afirmativos_encabezado": 140,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "AFIRMATIVO",
+   "titulo": "O.D. 661 - PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027. DICT. DE MAY. TÍTULO I. CAP. III."
+  },
+  "6075": {
+   "afirmativos_encabezado": 123,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "NEGATIVO",
+   "titulo": "O.D. 661 - PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027. DICT. DE MAY. TÍTULO I. CAP. IV."
+  },
+  "6076": {
+   "afirmativos_encabezado": 130,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "AFIRMATIVO",
+   "titulo": "MODIFICACIÓN PROPUESTA POR EL DIP. MARTINEZ, GERMÁN AL CAPÍTULO IV. OD 661- PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027."
+  },
+  "6077": {
+   "afirmativos_encabezado": 152,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "AFIRMATIVO",
+   "titulo": "O.D. 661 - PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027. DICT. DE MAY. TÍTULO I. CAP. V."
+  },
+  "6078": {
+   "afirmativos_encabezado": 140,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "AFIRMATIVO",
+   "titulo": "O.D. 661 - PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027. DICT. DE MAY. TÍTULO I. CAP. VII."
+  },
+  "6079": {
+   "afirmativos_encabezado": 138,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "AFIRMATIVO",
+   "titulo": "MODIFICACIÓN PROPUESTA POR LA DIP. COLETTA AL CAPÍTULO II. OD 661- PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027."
+  },
+  "6080": {
+   "afirmativos_encabezado": 133,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "AFIRMATIVO",
+   "titulo": "O.D. 661 - PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027. DICT. DE MAY. TÍTULO I. CAP. IX."
+  },
+  "6081": {
+   "afirmativos_encabezado": 141,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "AFIRMATIVO",
+   "titulo": "O.D. 661 - PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027. DICT. DE MAY. TÍTULO I. CAP. X."
+  },
+  "6082": {
+   "afirmativos_encabezado": 140,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "AFIRMATIVO",
+   "titulo": "O.D. 661 - PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027. DICT. DE MAY. TÍTULO I. CAP. XI."
+  },
+  "6083": {
+   "afirmativos_encabezado": 207,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "AFIRMATIVO",
+   "titulo": "EXPTE. 71-S-2026. DESIGNACIÓN DE LOS INTEGRANTES DEL COMITÉ NACIONAL PARA LA PREVENCIÓN DE LA TORTURA, LEY 26.827."
+  },
+  "6084": {
+   "afirmativos_encabezado": 138,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "AFIRMATIVO",
+   "titulo": "MODIFICACIÓN PROPUESTA POR LA DIP. COLETTA AL CAPÍTULO II. OD 661- PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027."
+  },
+  "6085": {
+   "afirmativos_encabezado": 130,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "AFIRMATIVO",
+   "titulo": "MODIFICACIÓN PROPUESTA POR EL DIP. MARTINEZ, GERMÁN AL CAPÍTULO IV. OD 661- PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027."
+  },
+  "6086": {
+   "afirmativos_encabezado": 130,
+   "bancas_camara": 257,
+   "fecha": "2026-11-27",
+   "resultado": "AFIRMATIVO",
+   "titulo": "MODIFICACIÓN PROPUESTA POR EL DIP. MARTINEZ, GERMÁN AL CAPÍTULO IV. OD 661- PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL CORRESPONDIENTE AL AÑO 2027."
+  },
+  "6087": {
+   "afirmativos": 215,
+   "afirmativos_encabezado": 215,
+   "bancas_camara": 257,
+   "bancas_lla": 93,
+   "fecha": "2026-11-27",
+   "lla_afirm": 92,
+   "lla_neg": 0,
+   "n_filas": 256,
+   "origen_pe": true,
+   "resultado": "AFIRMATIVO",
+   "titulo": "O.D. 510 - ACUERDO DE LIBRE COMERCIO ENTRE LOS ESTADOS DE LA ASCOCIACIÓN EUROPEA DE LIBRE COMERCIO Y EL MERCADO COMÚN DEL SUR. VOT. EN GRAL. Y PART."
+  },
+  "6088": {
+   "afirmativos": 215,
+   "afirmativos_encabezado": 215,
+   "bancas_camara": 257,
+   "bancas_lla": 93,
+   "fecha": "2026-11-27",
+   "lla_afirm": 92,
+   "lla_neg": 0,
+   "n_filas": 256,
+   "origen_pe": true,
+   "resultado": "AFIRMATIVO",
+   "titulo": "O.D. 509 - ENMIENDA AL PROTOCOLO DE MONTEVIDEO SOBRE EL COMERCIO DE SERVICIOS DEL MERCOSUR- LISTA DE COMPROMISOS ESPECÍFICOS. VOT. EN GRAL. Y PART."
+  },
+  "6089": {
+   "afirmativos": 136,
+   "afirmativos_encabezado": 136,
+   "bancas_camara": 257,
+   "bancas_lla": 93,
+   "fecha": "2026-11-27",
+   "lla_afirm": 92,
+   "lla_neg": 0,
+   "n_filas": 189,
+   "origen_pe": false,
+   "resultado": "AFIRMATIVO",
+   "titulo": "O.D. 511 - ACUERDO DE TRANSF. DE LA FUNCIÓN JUD. EN MATERIA CRIMINAL Y CORRECCIONAL DE MENORES DEL ÁMBITO NACIONAL A LA C.A.B.A. VOT. EN GRAL Y PART."
+  },
+  "6090": {
+   "afirmativos": 203,
+   "afirmativos_encabezado": 203,
+   "bancas_camara": 257,
+   "bancas_lla": 93,
+   "fecha": "2026-11-27",
+   "lla_afirm": 92,
+   "lla_neg": 0,
+   "n_filas": 256,
+   "origen_pe": false,
+   "resultado": "AFIRMATIVO",
+   "titulo": "O.D. 512 - CUARTO CONVENIO DE TRANSF. PROGRESIVA DE COMPETENCIAS PENALES DE LA JUSTICIA NACIONAL AL PODER JUDICIAL DE LA C.A.B.A. VOT EN GRAL. Y PART."
+  },
+  "6091": {
+   "afirmativos": 200,
+   "afirmativos_encabezado": 200,
+   "bancas_camara": 257,
+   "bancas_lla": 93,
+   "fecha": "2026-11-27",
+   "lla_afirm": 88,
+   "lla_neg": 0,
+   "n_filas": 256,
+   "origen_pe": false,
+   "resultado": "AFIRMATIVO",
+   "titulo": "O.D. 515 - DIA NACIONAL EN HONOR AL ALMIRANTE GUILLERMO BROWN. VOT. EN GRAL. Y PART."
   }
  },
  "diputados_ausentes": [
@@ -2709,7 +3001,52 @@
   5963,
   5964,
   5965,
-  5993
+  5993,
+  5996,
+  5997,
+  5998,
+  6001,
+  6002,
+  6003,
+  6004,
+  6005,
+  6006,
+  6007,
+  6008,
+  6009,
+  6010,
+  6024,
+  6027,
+  6028,
+  6029,
+  6030,
+  6031,
+  6032,
+  6033,
+  6034,
+  6035,
+  6036,
+  6037,
+  6038,
+  6039,
+  6040,
+  6041,
+  6043,
+  6044,
+  6045,
+  6046,
+  6047,
+  6048,
+  6049,
+  6050,
+  6051,
+  6052,
+  6053,
+  6054,
+  6055,
+  6056,
+  6057,
+  6058
  ],
  "diputados_piso": 5567,
  "senado": {
@@ -10281,6 +10618,74 @@
    "origen_pe": null,
    "resultado": "AFIRMATIVO",
    "titulo": "Creación del Registro Nacional Único de Alimentantes Morosos.",
+   "v": 3
+  },
+  "2913": {
+   "afirmativos": 66,
+   "afirmativos_encabezado": 66,
+   "bancas_camara": 72,
+   "bancas_lla": 21,
+   "etapa": "EN GENERAL Y EN PARTICULAR",
+   "expedientes": [],
+   "expedientes_od": [
+    "CD-21/26-PL"
+   ],
+   "fecha": "2026-11-26",
+   "lla_afirm": 19,
+   "lla_neg": 0,
+   "n_filas": 72,
+   "ods": [
+    "O.D. 433/2026"
+   ],
+   "origen_pe": null,
+   "resultado": "AFIRMATIVO",
+   "titulo": "Transferencia de un inmueble a la provincia de Chaco.",
+   "v": 3
+  },
+  "2914": {
+   "afirmativos": 67,
+   "afirmativos_encabezado": 67,
+   "bancas_camara": 72,
+   "bancas_lla": 21,
+   "etapa": "EN GENERAL Y EN PARTICULAR",
+   "expedientes": [],
+   "expedientes_od": [
+    "S-319/25-PL",
+    "S-596/26-PL"
+   ],
+   "fecha": "2026-11-26",
+   "lla_afirm": 20,
+   "lla_neg": 0,
+   "n_filas": 72,
+   "ods": [
+    "O.D. 138/2026",
+    "O.D. 357/2026"
+   ],
+   "origen_pe": null,
+   "resultado": "AFIRMATIVO",
+   "titulo": "Establecimiento del 2 de mayo como Día Nacional para la Prevención del Bullying y otras formas de violencia y acoso escolar.",
+   "v": 3
+  },
+  "2915": {
+   "afirmativos": 49,
+   "afirmativos_encabezado": 49,
+   "bancas_camara": 72,
+   "bancas_lla": 21,
+   "etapa": "EN GENERAL Y EN PARTICULAR",
+   "expedientes": [],
+   "expedientes_od": [
+    "CD-19/26-PL"
+   ],
+   "fecha": "2026-11-26",
+   "lla_afirm": 20,
+   "lla_neg": 0,
+   "n_filas": 72,
+   "ods": [
+    "O.D. 430/2026"
+   ],
+   "origen_pe": null,
+   "resultado": "AFIRMATIVO",
+   "titulo": "Modificación del Código Penal sobre vandalismo rural.",
    "v": 3
   }
  }
