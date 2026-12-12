@@ -6,7 +6,7 @@ fecha: 2026-12-12
 cinturon: 'vida'
 indice: 'ITCIS'
 indicadores: [consumo_naftas, consumo_electricidad, consumo_supermercados, motorizacion_total, ratio_motos_autos, consumo_carnes_total, consumo_carne_vacuna]
-archivos: ['scripts/vida_cotidiana/collectors/consumo_indices.py', 'scripts/vida_cotidiana/main.py', 'scripts/descargar_series.py', 'scripts/itvc.py', 'scripts/publicar.py', 'scripts/validacion_externa.py', 'scripts/panel_validacion.py', 'scripts/gate_calidad.py', 'scripts/procedencia_anclas.py', 'config.py', 'web/src/lib/fichas.ts', 'web/src/lib/descripciones.ts', 'web/src/lib/datos.ts', 'web/src/lib/formulas.ts', 'web/src/lib/seo.ts', 'tests/test_consumo_indices.py']
+archivos: ['scripts/vida_cotidiana/collectors/consumo_indices.py', 'scripts/generar_informe.py', 'scripts/vida_cotidiana/main.py', 'scripts/descargar_series.py', 'scripts/itvc.py', 'scripts/publicar.py', 'scripts/validacion_externa.py', 'scripts/panel_validacion.py', 'scripts/gate_calidad.py', 'scripts/procedencia_anclas.py', 'config.py', 'web/src/lib/fichas.ts', 'web/src/lib/descripciones.ts', 'web/src/lib/datos.ts', 'web/src/lib/formulas.ts', 'web/src/lib/seo.ts', 'tests/test_consumo_indices.py']
 relacionado: ['0447', '0373', '0224', '0163']
 ambito: 'Cinturón de impacto social · ITCIS · dimensión Consumo'
 origen: 'Luis, audio del 12-dic-2026: «incorporar, sin cambiar los ponderadores ni nada, el tema de combustible […] poner en esa dimensión el consumo de naftas y de electricidad». Juan, el mismo día: «hacé la propuesta e implementamos».'
@@ -72,8 +72,12 @@ Medido al 12-dic-2026 con el dato a octubre: nafta 225,0 litros por habitante
   los dos nuevos.
 - Cambian las correlaciones publicadas del panel de validación del ITCIS, porque
   cambian dos de las cuatro series del factor común.
-- Por ADR-0359, el mes publicado se rehace con el método nuevo en el próximo
-  rearmado de la rama `mensual`.
+- **No va hacia atrás** (decisión de Juan, 12-dic-2026). Nafta y luz integran el
+  índice desde 2026-12 (`itvc.VIGENTES_DESDE`). Para un período anterior no son
+  card ni componente y la dimensión renormaliza a los pesos de antes, así que el
+  mes publicado y el archivo, que se rearman con el método vigente (ADR-0359), no
+  cambian. La reconstrucción mensual («Cómo va la película») usa en cada mes los
+  componentes que integraban el índice ese mes.
 - La luz depende del clima: la ventana de 12 meses saca la estación, no un año
   entero más caluroso. Lo dice su ficha.
 
