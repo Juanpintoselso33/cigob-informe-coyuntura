@@ -105,3 +105,42 @@ def test_luz_y_nafta_salieron_del_panel_de_validacion():
     assert set(pnl.FACTOR["itvc"]) == {"gas_residencial", "transporte_pasajeros", "gnc", "yerba"}
     for k in ("gnc", "yerba"):
         assert k in pnl.ETIQUETAS and k in pnl.FUENTES
+
+
+# ── No van hacia atrás (decisión de Juan, 12-dic-2026) ──────────────────────
+def _indices_de_prueba():
+    comps = {k for d in itvc.DIMENSIONES_ITVC.values() for k in d["indicadores"]}
+    out = {k: 100.0 for k in comps}
+    out.update({"consumo_supermercados": 90.0, "motorizacion_total": 130.0,
+                "ratio_motos_autos": 110.0, "consumo_carnes_total": 95.0,
+                "consumo_carne_vacuna": 85.0, "consumo_naftas": 60.0,
+                "consumo_electricidad": 140.0})
+    return out
+
+
+def test_antes_de_diciembre_no_integran_el_indice():
+    assert itvc.fuera_de_vigencia("2026-11") == {"consumo_naftas", "consumo_electricidad"}
+    assert itvc.fuera_de_vigencia("2026-12") == set()
+    assert itvc.fuera_de_vigencia("2027-03") == set()
+    assert itvc.fuera_de_vigencia(None) == set()
+    nov = itvc.calcular_itvc(_indices_de_prueba(), periodo="2026-11")
+    dic = itvc.calcular_itvc(_indices_de_prueba(), periodo="2026-12")
+    assert "consumo_naftas" not in nov["dimensiones"]["consumo"]["indicadores"]
+    assert "consumo_naftas" in dic["dimensiones"]["consumo"]["indicadores"]
+    assert nov["valor"] != dic["valor"]
+
+
+def test_noviembre_da_lo_mismo_que_con_los_pesos_de_antes(monkeypatch):
+    """El mes publicado y el archivo se rearman con el método vigente
+    (ADR-0359): sin nafta y luz, la dimensión renormaliza y los cinco de antes
+    vuelven a sus pesos de entonces (salvo el último decimal del redondeo)."""
+    nov = itvc.calcular_itvc(_indices_de_prueba(), periodo="2026-11")
+    viejos = {"consumo_supermercados": 0.6926, "motorizacion_total": 0.1098,
+              "ratio_motos_autos": 0.0888, "consumo_carnes_total": 0.0544,
+              "consumo_carne_vacuna": 0.0544}
+    dims = {k: dict(d) for k, d in itvc.DIMENSIONES_ITVC.items()}
+    dims["consumo"] = {**dims["consumo"], "indicadores": viejos}
+    monkeypatch.setattr(itvc, "DIMENSIONES_ITVC", dims)
+    antes = itvc.calcular_itvc({k: v for k, v in _indices_de_prueba().items()
+                                if k not in ("consumo_naftas", "consumo_electricidad")})
+    assert nov["valor"] == pytest.approx(antes["valor"], abs=0.05)

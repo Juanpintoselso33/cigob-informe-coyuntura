@@ -469,6 +469,11 @@ def build_vida(raw):
     # `_carry_forward`. La card publica el NIVEL (litros, kWh por habitante en
     # 12 meses) y la serie el índice base 100, como la motorización.
     ci = raw.get("consumo_indices") or {}
+    # ADR-0448: no van hacia atrás. Un mes anterior a su vigencia (el mes
+    # publicado o el archivo, que se rearman con el reloj de ese mes) sale sin
+    # estas cards: o integra el índice, o no es card (ADR-0153).
+    from datetime import datetime as _dt
+    fuera = itvc.fuera_de_vigencia(_dt.now().strftime("%Y-%m"))
     for ikey, fuente in (
         ("consumo_naftas",
          "Secretaría de Energía — ventas al mercado interno de naftas de producción nacional, "
@@ -477,6 +482,8 @@ def build_vida(raw):
          "Compañía Administradora del Mercado Mayorista Eléctrico (CAMMESA) — demanda eléctrica "
          "residencial, por habitante (población del Instituto Nacional de Estadística y Censos)"),
     ):
+        if ikey in fuera:
+            continue
         d = ci.get(ikey) or {}
         _add(out, ikey, d.get("valor"),
              d.get("unidad") if d.get("valor") is not None else None,
@@ -2282,8 +2289,9 @@ def _scoring_vida_itvc(c, series):
     series_indice = _series_tarifas_alineadas_con_card(c, series)
     indices = _itvc_indices(c["indicadores"], series_indice)
     winsorizados = indices.pop("_winsor", {})
-    ajustes = itvc.cargar_ajustes(AJUSTES_ITVC_PATH, _dt.now().strftime("%Y-%m"))
-    resultado = itvc.calcular_itvc(indices, ajustes)
+    periodo = _dt.now().strftime("%Y-%m")
+    ajustes = itvc.cargar_ajustes(AJUSTES_ITVC_PATH, periodo)
+    resultado = itvc.calcular_itvc(indices, ajustes, periodo)
     c["itvc"] = resultado
     if resultado:
         c["score"] = itvc.tension_de_itvc(resultado["valor"])

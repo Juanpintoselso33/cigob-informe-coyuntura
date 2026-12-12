@@ -699,7 +699,26 @@ def cargar_ajustes(path, periodo: str) -> dict:
     return parametrica.cargar_ajustes(path, periodo)
 
 
-def calcular_itvc(indices: dict, ajustes: dict | None = None) -> dict | None:
+# Componentes que entran al índice desde un mes dado y NO hacia atrás
+# (ADR-0448, decisión de Juan del 12-dic-2026). Para un período anterior se
+# sacan, y la dimensión renormaliza entre los que quedan: los cinco de antes
+# vuelven a sus pesos relativos de entonces. Por eso el mes publicado y el
+# archivo, que se rearman con el método vigente (ADR-0359), no cambian.
+VIGENTES_DESDE = {
+    "consumo_naftas": "2026-12",
+    "consumo_electricidad": "2026-12",
+}
+
+
+def fuera_de_vigencia(periodo: str | None) -> set:
+    """Componentes que todavía no integraban el índice en `periodo` (AAAA-MM)."""
+    if not periodo:
+        return set()
+    return {k for k, desde in VIGENTES_DESDE.items() if periodo[:7] < desde}
+
+
+def calcular_itvc(indices: dict, ajustes: dict | None = None,
+                  periodo: str | None = None) -> dict | None:
     """Agrega los índices base-100 por componente ({clave: índice} — None se
     ignora) en el ITVC-B100, renormalizando pesos ante faltantes (dentro de
     cada dimensión y entre dimensiones), con overrides del analista.
@@ -715,6 +734,9 @@ def calcular_itvc(indices: dict, ajustes: dict | None = None) -> dict | None:
     """
     ajustes = ajustes or {}
     indices = parametrica.sin_suspendidos(indices, INDICADORES_SUSPENDIDOS)
+    fuera = fuera_de_vigencia(periodo)
+    if fuera:
+        indices = {k: v for k, v in indices.items() if k not in fuera}
     resultado_dims = {}
     ajustes_aplicados = []
 

@@ -384,7 +384,9 @@ def construir_series_itvc(dimensiones: dict | None = None) -> tuple:
             previos = [k for k in vals if k <= ym]
             if previos:
                 punto[comp] = vals[max(previos)]     # último dato disponible (doc IV.2.1)
-        r = itvc.calcular_itvc(punto)
+        # ADR-0448: cada mes con los componentes que integraban el índice ESE
+        # mes; nafta y luz no van hacia atrás.
+        r = itvc.calcular_itvc(punto, periodo=ym)
         if r:
             itvc_full[ym] = r["valor"]
             if dimensiones is not None:
@@ -1567,7 +1569,7 @@ def main():
             _vals = {c: v for c, v in _por_mes[_mes].items() if v is not None}
             if len(_vals) < 8:
                 continue
-            _r = itvc.calcular_itvc(dict(_vals))
+            _r = itvc.calcular_itvc(dict(_vals), periodo=_mes)
             if not _r:
                 continue
             _lo = min(_vals, key=_vals.get)
