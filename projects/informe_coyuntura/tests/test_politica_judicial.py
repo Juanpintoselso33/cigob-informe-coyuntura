@@ -515,3 +515,24 @@ def test_el_inventario_versionado_cierra_con_la_serie_publicada():
     assert store["serie_12m"]["puntos"]["2026-08"] == 14
     for fecha in ("2026-03-17", "2026-05-28"):
         assert (fecha, "acusacion") in claves
+
+
+def test_serie_judicial_sale_de_la_card(tmp_path, monkeypatch):
+    """La serie toma la que trae la card de esta corrida: si datos.jus no
+    responde en el paso de series, igual coincide con la card (G3, 12-dic-2026)."""
+    import json
+    import descargar_series as ds
+    cache = tmp_path / "politica.json"
+    cache.write_text(json.dumps({"indicadores": {"cobertura_judicial": {
+        "valor": 74.76, "serie_reconstruida": {"2026-11": 73.72, "2026-12": 74.76}}}}))
+    monkeypatch.setattr(ds, "POLITICA_CACHE", cache)
+    monkeypatch.setattr(ds.politica, "cobertura_judicial_serie",
+                        lambda: (_ for _ in ()).throw(AssertionError("no debe bajar los CSV")))
+    assert ds._cobertura_judicial_de_la_card() == {"2026-11": 73.72, "2026-12": 74.76}
+
+
+def test_serie_judicial_sin_card_calcula(tmp_path, monkeypatch):
+    import descargar_series as ds
+    monkeypatch.setattr(ds, "POLITICA_CACHE", tmp_path / "no_existe.json")
+    monkeypatch.setattr(ds.politica, "cobertura_judicial_serie", lambda: ({"2026-12": 70.0}, {}))
+    assert ds._cobertura_judicial_de_la_card() == {"2026-12": 70.0}

@@ -4808,6 +4808,11 @@ def fetch_cobertura_judicial() -> dict | None:
         _avisar_vencimiento_judicial(meta["fecha_corte"])
         return {
             "valor":          serie[ym],
+            # La serie viaja con la card: descargar_series la toma de acá en vez
+            # de volver a bajar los CSV de Justicia. Si datos.jus respondía en un
+            # paso y no en el otro, card y serie quedaban desparejas y G3 cortaba
+            # la publicación (12-dic-2026, dos corridas seguidas).
+            "serie_reconstruida": {k: serie[k] for k in sorted(serie)},
             "unidad":         "% estimado de cargos con juez designado",
             "fuente":         "Ministerio de Justicia — padrón de magistrados, "
                               "designaciones y renuncias; Boletín Oficial y Consejo de la Magistratura",

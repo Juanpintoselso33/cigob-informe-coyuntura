@@ -421,6 +421,24 @@ def _netas_de_la_card() -> tuple[str, float] | None:
         return None
 
 
+POLITICA_CACHE = Path(__file__).resolve().parents[1] / "output" / "cache" / "politica.json"
+
+
+def _cobertura_judicial_de_la_card() -> dict:
+    """{YYYY-MM: %} de la card de cobertura judicial que `politica.py` escribió
+    en esta corrida. Bajar de nuevo los CSV de Justicia acá dejaba card y serie
+    desparejas cuando datos.jus respondía en un paso y no en el otro (G3,
+    12-dic-2026). Sin la serie en la card (caché viejo), se calcula."""
+    try:
+        card = json.loads(POLITICA_CACHE.read_text(encoding="utf-8"))["indicadores"]["cobertura_judicial"]
+        serie = card.get("serie_reconstruida")
+        if serie:
+            return {ym: float(v) for ym, v in serie.items()}
+    except (OSError, ValueError, KeyError, TypeError):
+        pass
+    return politica.cobertura_judicial_serie()[0]
+
+
 def _netas_por_mes(meses: int) -> dict:
     """{YYYY-MM: netas estrictas}: las planillas de la serie, más el mes de la
     card si la serie no lo trajo."""
@@ -1975,7 +1993,7 @@ POLITICA_DERIVADAS = [
     ("cobertura_judicial", "% estimado de cargos con juez designado",
      "Ministerio de Justicia, Boletín Oficial y Consejo de la Magistratura — movimientos netos",
      lambda: [[f"{ym}-01", v]
-              for ym, v in sorted(politica.cobertura_judicial_serie()[0].items())]),
+              for ym, v in sorted(_cobertura_judicial_de_la_card().items())]),
     # La serie la calcula el propio colector: la card de politica.py devuelve el
     # último punto de esta misma lista, así que no pueden divergir (ADR-0088;
     # el patrón contrario causó ADR-0086 y ADR-0087 el día anterior).
