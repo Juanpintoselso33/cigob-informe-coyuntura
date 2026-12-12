@@ -2537,6 +2537,7 @@ def fetch_motorizacion_total_serie() -> list:
     return [[f"{ym}-01", v] for ym, v in sorted(_motorizacion()["serie"].items())]
 
 
+@_con_config_de_vida
 def _consumo_indice_serie(ikey: str) -> list:
     """ADR-0448: nafta y luz por habitante, acumulado móvil de 12 meses, YA en
     base 100 = 4T-2023 (entran por `SERIES_REBASEADAS`, como la motorización).

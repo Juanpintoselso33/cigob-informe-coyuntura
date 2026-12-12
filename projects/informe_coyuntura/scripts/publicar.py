@@ -482,7 +482,11 @@ def build_vida(raw):
              d.get("unidad") if d.get("valor") is not None else None,
              fuente,
              f"{d['fecha']}-01" if d.get("fecha") else None,
-             variacion_ia=d.get("variacion_ia"))
+             variacion_ia=d.get("variacion_ia"),
+             # El sello es el día en que el colector de consumo bajó la serie,
+             # no el de esta corrida: si esa descarga falló, la card sale de lo
+             # guardado y G2b tiene que verlo (revisión de Codex, ADR-0448).
+             obtenido_en=d.get("obtenido_en"))
     return out
 
 
@@ -1276,8 +1280,8 @@ def _validacion_itvc(bloque, series):
         "referencia que va a reemplazar a este panel cuando tenga historia, con el umbral "
         "fijado de antemano para que la decisión no dependa de mirar el número.",
         "Mientras tanto el contraste es el panel completo, y el gráfico compara el índice "
-        "contra el factor común de lo que el hogar consume en volumen físico —luz, gas, "
-        "transporte, combustible—, que es lo que esas series comparten en vez de cualquiera "
+        "contra el factor común de lo que el hogar consume en volumen físico —gas, "
+        "transporte, gas natural comprimido de los autos, yerba—, que es lo que esas series comparten en vez de cualquiera "
         "de ellas suelta.",
     ]
     if icc_niv is not None:
@@ -1301,7 +1305,7 @@ def _validacion_itvc(bloque, series):
                 "todavía tiene nueve trimestres—, así que se compara contra un panel de "
                 "estadísticas externas y se mira si acompaña más a las de su propio terreno que "
                 "a las ajenas. El gráfico muestra el factor común de las que miden volúmenes "
-                "consumidos por los hogares —luz, gas, transporte, combustible—: lo que todas "
+                "consumidos por los hogares —gas, transporte, gas natural comprimido de los autos, yerba—: lo que todas "
                 "ellas comparten, en vez de una sola. Para discriminar sí hay una serie externa "
                 "dedicada, el Índice de Confianza del Consumidor de la Universidad Torcuato Di Tella, que salió del índice y "
                 "pasó a ser su ancla. El detalle —las cargas de cada una, el panel completo y "
@@ -2047,7 +2051,7 @@ def _validacion_cruzada(informe):
                 "comparan contra los tres contrastes a la vez. Cada uno tiene el propio: la "
                 "macroeconomía con la marcha de la actividad, el impacto social "
                 "con el factor común de los "
-                "volúmenes que el hogar consume —luz, gas, transporte, combustible—, la política "
+                "volúmenes que el hogar consume —gas, transporte, gas natural comprimido de los autos, yerba—, la política "
                 "con la incertidumbre de política que mide la prensa argentina (el índice de "
                 "incertidumbre de política económica, EPU por su sigla en inglés). La gestión no "
                 "figura: mide lo que el gobierno "

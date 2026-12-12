@@ -89,6 +89,9 @@ def componente(ikey: str, directorio=reg.DIR, pob=None) -> dict:
         "fuente": meta["fuente"],
         "variacion_ia": round(var, 1) if var is not None else None,
         "url": guardado.get("url"),
+        # Día de la última descarga exitosa de la serie guardada (ADR-0447):
+        # una card armada con datos viejos no se sella como fresca.
+        "obtenido_en": f"{guardado['actualizado']}T00:00:00" if guardado.get("actualizado") else None,
         "serie": {m: round(v, 1) for m, v in sorted(indice.items()) if m >= DESDE_SERIE},
     }
 
