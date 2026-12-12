@@ -778,7 +778,9 @@ def test_vida_itvc_reconcilia():
     # 18 → 19 (ADR-0386): entra `alquiler_udesa_real` a precios. Este test lee
     # el snapshot versionado: queda rojo hasta la próxima corrida que lo
     # regenere (no hay nada que arreglar en el código).
-    assert len(en_indice) == 19, f"esperaba 19 componentes en el índice, hay {len(en_indice)}"
+    # 19 → 21 (ADR-0448): entran `consumo_naftas` y `consumo_electricidad` a
+    # consumo, desde el informe de diciembre de 2026.
+    assert len(en_indice) == 21, f"esperaba 21 componentes en el índice, hay {len(en_indice)}"
 
     ponderado = sum(i["indice_itvc"] * i["peso_efectivo"] for i in en_indice.values())
     assert abs(ponderado - itvc_val) <= 0.2, f"ponderado {ponderado} != ITVC {itvc_val}"
