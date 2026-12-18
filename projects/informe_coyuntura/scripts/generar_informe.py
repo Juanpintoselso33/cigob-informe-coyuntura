@@ -95,9 +95,8 @@ def _recalcular_itvc(indicadores: dict) -> tuple[float | None, dict | None]:
         baselines = {}
     indices = itvc.indices_desde_series(indicadores, series, baselines)
     indices.pop("_winsor", None)
-    periodo = datetime.now().strftime("%Y-%m")
-    ajustes = itvc.cargar_ajustes(AJUSTES_ITVC_PATH, periodo)
-    resultado = itvc.calcular_itvc(indices, ajustes, periodo)
+    ajustes = itvc.cargar_ajustes(AJUSTES_ITVC_PATH, datetime.now().strftime("%Y-%m"))
+    resultado = itvc.calcular_itvc(indices, ajustes)
     if not resultado:
         return None, None
     return itvc.tension_de_itvc(resultado["valor"]), resultado

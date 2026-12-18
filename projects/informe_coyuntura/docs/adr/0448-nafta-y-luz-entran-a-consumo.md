@@ -1,13 +1,15 @@
 ---
 madr: 4
 id: '0448'
-estado: 'aceptado'
+estado: 'superado'
+nota_estado: 'SUPERSEDIDO por el [ADR-0450](0450-nafta-y-luz-vuelven-a-guardarse-sin-publicarse.md) el 2026-12-18 (se publicó antes de llevarle la propuesta a Luis y Diego; nafta y luz vuelven a guardarse sin publicarse)'
 fecha: 2026-12-12
 cinturon: 'vida'
 indice: 'ITCIS'
 indicadores: [consumo_naftas, consumo_electricidad, consumo_supermercados, motorizacion_total, ratio_motos_autos, consumo_carnes_total, consumo_carne_vacuna]
 archivos: ['scripts/vida_cotidiana/collectors/consumo_indices.py', 'scripts/generar_informe.py', 'scripts/vida_cotidiana/main.py', 'scripts/descargar_series.py', 'scripts/itvc.py', 'scripts/publicar.py', 'scripts/validacion_externa.py', 'scripts/panel_validacion.py', 'scripts/gate_calidad.py', 'scripts/procedencia_anclas.py', 'config.py', 'web/src/lib/fichas.ts', 'web/src/lib/descripciones.ts', 'web/src/lib/datos.ts', 'web/src/lib/formulas.ts', 'web/src/lib/seo.ts', 'tests/test_consumo_indices.py']
-relacionado: ['0447', '0373', '0224', '0163']
+relacionado: ['0163', '0224', '0373', '0447', '0450']
+superado_por: ['0450']
 ambito: 'Cinturón de impacto social · ITCIS · dimensión Consumo'
 origen: 'Luis, audio del 12-dic-2026: «incorporar, sin cambiar los ponderadores ni nada, el tema de combustible […] poner en esa dimensión el consumo de naftas y de electricidad». Juan, el mismo día: «hacé la propuesta e implementamos».'
 ---

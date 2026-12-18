@@ -418,16 +418,6 @@ export const DESCRIPCIONES: Record<string, Descripcion> = {
     aporta: "Mide patentamientos totales por habitante y muestra la composición entre autos y motos. Es un proxy de consumo durable: el registro no distingue primeras compras, reposición, flotas ni sustitución entre vehículos de un mismo hogar.",
     frecuencia: "Mensual (primeros días del mes siguiente)", tipo: "Nivel per cápita · índice base-100 en el gráfico",
   },
-  consumo_naftas: {
-    que: "Cuántos litros de nafta se venden en el mercado interno por habitante en una ventana móvil de doce meses. En el índice de impacto social se compara contra el promedio del 4º trimestre de 2023.",
-    aporta: "Mide cuánto se usa el auto: es el uso del vehículo que la motorización mide como compra. Incluye flotas de empresas y no las naftas importadas, así que es un proxy del consumo de los hogares, no una medición directa.",
-    frecuencia: "Mensual (con unos 45 días de rezago)", tipo: "Nivel per cápita · índice base-100 en el gráfico",
-  },
-  consumo_electricidad: {
-    que: "Cuántos kWh consumen los hogares por habitante en una ventana móvil de doce meses, según la demanda residencial de las distribuidoras. En el índice de impacto social se compara contra el promedio del 4º trimestre de 2023.",
-    aporta: "Mide el uso de un servicio básico en volumen físico, sin deflactor. Responde al ingreso y a la tarifa, pero también al clima: la ventana de doce meses saca la estación, no un año entero más caluroso o más frío.",
-    frecuencia: "Mensual (con unos 45 días de rezago)", tipo: "Nivel per cápita · índice base-100 en el gráfico",
-  },
   ratio_motos_autos: {
     que: "Cuántas motos se patentan por cada auto patentado, en la misma ventana móvil de doce meses que la motorización total. Puntúa invertido: más motos por auto es deterioro.",
     aporta: "Aísla la composición del flujo de patentamientos que la motorización total mide en nivel: un total que crece mientras este ratio también sube dice que el crecimiento viene de la moto —el vehículo más barato— y no de una mejora pareja. La polaridad es una decisión de contenido, no un hecho aritmético.",

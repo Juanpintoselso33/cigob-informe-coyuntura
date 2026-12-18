@@ -226,11 +226,6 @@ MAX_DIAS = {
     # Bajó de 140 al dejar de encadenar el rezago del espejo de datos.gob.ar:
     # desde ADR-0256 la serie sale de la planilla del propio INDEC.
     "consumo_supermercados": 130,
-    # ADR-0448: medido el 12-dic-2026, las dos llegan a oct-2026 (72 días
-    # desde el mes del dato); el mes siguiente entra con ~45 días. 120 deja
-    # pasar una publicación demorada sin marcar una demora falsa.
-    "consumo_naftas": 120,
-    "consumo_electricidad": 120,
     "endeudamiento_familiar": 140, "inseguridad": 150,
     # ADR-0327: SNIC, ANUAL con `fecha_dato` = 31-dic del año de referencia —
     # mismo ciclo que `iaf_transferencias`/`velocidad_resolucion` (560 más

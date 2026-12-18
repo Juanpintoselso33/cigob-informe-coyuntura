@@ -218,9 +218,7 @@ def test_entra_con_20_por_ciento_y_los_previos_cedieron():
     19,5%. ADR-0373 partió la dimensión conservando los pesos efectivos, así
     que lo que se verifica es que siga aportando 0,2806 × 0,195 del índice."""
     d = itvc.DIMENSIONES_ITVC["consumo"]
-    # ADR-0448: entran nafta y luz y los cinco de antes ceden ×0,80 (el
-    # supermercado cierra el redondeo a cuatro decimales, de ahí la tolerancia).
-    assert abs(d["peso"] * d["indicadores"][CLAVE] - 0.2806 * round(0.20 * 0.975, 4) * 0.80) < 2e-5
+    assert abs(d["peso"] * d["indicadores"][CLAVE] - 0.2806 * round(0.20 * 0.975, 4)) < 5e-5
     assert abs(sum(d["indicadores"].values()) - 1.0) < 1e-9
 
 

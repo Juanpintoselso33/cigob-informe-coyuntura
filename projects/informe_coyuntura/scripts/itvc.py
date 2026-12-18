@@ -258,18 +258,11 @@ DIMENSIONES_ITVC = {
         # pesos son los internos de antes divididos por 0,2815, su suma, y
         # redondeados a cuatro decimales cerrando en 1,0 con el supermercado.
         "peso": 0.0790,
-        # ADR-0448 (pedido de Luis, 12-dic-2026): entran nafta y luz por
-        # habitante con 10% cada una, «sin cambiar los ponderadores»: el peso
-        # de la dimensión queda en 0,0790 y los cinco de antes ceden en
-        # proporción (×0,80), redondeados a cuatro decimales cerrando en 1,0
-        # con el supermercado.
-        "indicadores": {"consumo_supermercados": 0.5542,
-                        "motorizacion_total": 0.0878,
-                        "ratio_motos_autos": 0.0710,
-                        "consumo_carnes_total": 0.0435,
-                        "consumo_carne_vacuna": 0.0435,
-                        "consumo_naftas": 0.10,
-                        "consumo_electricidad": 0.10},
+        "indicadores": {"consumo_supermercados": 0.6926,
+                        "motorizacion_total": 0.1098,
+                        "ratio_motos_autos": 0.0888,
+                        "consumo_carnes_total": 0.0544,
+                        "consumo_carne_vacuna": 0.0544},
     },
     "precios": {
         "nombre": "Presión de precios",
@@ -699,26 +692,7 @@ def cargar_ajustes(path, periodo: str) -> dict:
     return parametrica.cargar_ajustes(path, periodo)
 
 
-# Componentes que entran al índice desde un mes dado y NO hacia atrás
-# (ADR-0448, decisión de Juan del 12-dic-2026). Para un período anterior se
-# sacan, y la dimensión renormaliza entre los que quedan: los cinco de antes
-# vuelven a sus pesos relativos de entonces. Por eso el mes publicado y el
-# archivo, que se rearman con el método vigente (ADR-0359), no cambian.
-VIGENTES_DESDE = {
-    "consumo_naftas": "2026-12",
-    "consumo_electricidad": "2026-12",
-}
-
-
-def fuera_de_vigencia(periodo: str | None) -> set:
-    """Componentes que todavía no integraban el índice en `periodo` (AAAA-MM)."""
-    if not periodo:
-        return set()
-    return {k for k, desde in VIGENTES_DESDE.items() if periodo[:7] < desde}
-
-
-def calcular_itvc(indices: dict, ajustes: dict | None = None,
-                  periodo: str | None = None) -> dict | None:
+def calcular_itvc(indices: dict, ajustes: dict | None = None) -> dict | None:
     """Agrega los índices base-100 por componente ({clave: índice} — None se
     ignora) en el ITVC-B100, renormalizando pesos ante faltantes (dentro de
     cada dimensión y entre dimensiones), con overrides del analista.
@@ -734,9 +708,6 @@ def calcular_itvc(indices: dict, ajustes: dict | None = None,
     """
     ajustes = ajustes or {}
     indices = parametrica.sin_suspendidos(indices, INDICADORES_SUSPENDIDOS)
-    fuera = fuera_de_vigencia(periodo)
-    if fuera:
-        indices = {k: v for k, v in indices.items() if k not in fuera}
     resultado_dims = {}
     ajustes_aplicados = []
 
@@ -859,9 +830,6 @@ SERIES_REBASEADAS = {
     # Autos + motos per cápita por acumulado móvil 12m: el colector ya la
     # entrega en base 100 = 4T-2023 (ADR-0224), como la de carnes.
     "motorizacion_total": "motorizacion_total",
-    # ADR-0448: misma forma que la motorización; llegan ya en base 100.
-    "consumo_naftas": "consumo_naftas",
-    "consumo_electricidad": "consumo_electricidad",
 }
 
 

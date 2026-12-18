@@ -103,10 +103,6 @@ def run_all() -> dict:
     from collectors.trabajo_independiente import fetch_trabajo_independiente
     from collectors.iiep_tarifas import fetch_iiep_tarifas
 
-    def _consumo_indices():
-        from collectors.consumo_indices import fetch_consumo_indices
-        return fetch_consumo_indices()
-
     def _empleadores_sin_serie():
         """La card sólo necesita el último mes. La serie completa (359
         puntos) la baja `descargar_series.py` del mismo colector, así que
@@ -233,10 +229,6 @@ def run_all() -> dict:
         # y NO se publican ni puntúan. Cada fuente falla suave por separado y
         # acá sólo viaja el último período de cada una, no las series.
         "consumo_hogares": _consumo_hogares(),
-        # ADR-0448: nafta y luz por habitante, que SÍ puntúan en «Consumo». Se
-        # arman con lo que `consumo_hogares` acaba de guardar, así que va
-        # después. Cada una falla suave por su cuenta (queda un "error").
-        "consumo_indices": _seguro(_consumo_indices, "consumo_indices"),
         "snic":   fetch_snic(),
         "salud":  fetch_salud(),
         "trends": fetch_trends(),

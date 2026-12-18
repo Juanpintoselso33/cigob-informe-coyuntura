@@ -267,14 +267,6 @@ export const FORMULAS: Record<string, Formula> = {
     latex: String.raw`100\cdot\frac{\left[\left(\sum_{\text{12 meses}}\text{autos}+\sum_{\text{12 meses}}\text{motos}\right)\,/\,\text{población}\right]_{\text{hoy}}}{\left[\left(\sum_{\text{12 meses}}\text{autos}+\sum_{\text{12 meses}}\text{motos}\right)\,/\,\text{población}\right]_{\text{4º trimestre 2023}}}`,
     leyenda: "Inscripciones iniciales de autos y motos sumadas en una ventana móvil de doce meses, por habitante y rebaseadas a 100 = promedio del 4º trimestre de 2023. Tierra del Fuego se excluye de ambas patas por el movimiento registral documentado en la ficha.",
   },
-  consumo_naftas: {
-    latex: String.raw`100\cdot\frac{\left[\sum_{\text{12 meses}}\text{naftas}\,/\,\text{población}\right]_{\text{hoy}}}{\left[\sum_{\text{12 meses}}\text{naftas}\,/\,\text{población}\right]_{\text{4º trimestre 2023}}}`,
-    leyenda: "Ventas al mercado interno de naftas de producción nacional sumadas en una ventana móvil de doce meses, por habitante y rebaseadas a 100 = promedio del 4º trimestre de 2023.",
-  },
-  consumo_electricidad: {
-    latex: String.raw`100\cdot\frac{\left[\sum_{\text{12 meses}}\text{demanda residencial}\,/\,\text{población}\right]_{\text{hoy}}}{\left[\sum_{\text{12 meses}}\text{demanda residencial}\,/\,\text{población}\right]_{\text{4º trimestre 2023}}}`,
-    leyenda: "Demanda eléctrica residencial sumada en una ventana móvil de doce meses, por habitante y rebaseada a 100 = promedio del 4º trimestre de 2023. La ventana saca la estación; un año más caluroso o más frío que otro sigue moviendo el dato.",
-  },
   patentamiento_motos: {
     latex: String.raw`100\cdot\frac{\text{patentamientos, promedio 12 meses}_{\text{hoy}}}{\text{promedio 12 meses}_{\text{4º trimestre 2023}}}`,
     leyenda: "Motos patentadas, según la Cámara de Fabricantes de Motovehículos (CAFAM), en promedio móvil anual — desestacionalizado: enero patenta ≈ el doble que junio. La tarjeta muestra el mes crudo.",

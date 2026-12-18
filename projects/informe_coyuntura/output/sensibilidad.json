@@ -114,40 +114,38 @@
     "n_draws": 2000,
     "experimentos": {
       "pesos": {
-        "media": 102.3,
+        "media": 102.2,
         "p05": 101.6,
         "p95": 102.9,
-        "desvio": 0.39
+        "desvio": 0.41
       },
       "combinado": {
-        "media": 102.3,
-        "p05": 101.6,
+        "media": 102.2,
+        "p05": 101.5,
         "p95": 102.9,
-        "desvio": 0.4
+        "desvio": 0.42
       }
     },
     "leave_one_out": {
       "brecha_salario_cbt": 100.5,
       "ocupacion_eph": 100.8,
       "alquiler_real": 103.7,
+      "consumo_supermercados": 103.5,
       "alquiler_udesa_real": 101.2,
-      "pobreza_nowcast": 103.3,
-      "informalidad": 103.3,
       "ipc_alimentos": 101.3,
+      "pobreza_nowcast": 103.2,
       "mora_familias": 103.2,
+      "informalidad": 103.2,
       "icg_utdt": 101.5,
-      "consumo_supermercados": 103.0,
+      "motorizacion_total": 101.7,
       "peso_tarifas": 102.8,
-      "motorizacion_total": 101.9,
       "carga_servicio_deuda_hogares": 101.9,
       "inseguridad": 102.1,
-      "ratio_motos_autos": 102.4,
       "tasa_robos": 102.4,
-      "consumo_electricidad": 102.2,
+      "consumo_carnes_total": 102.2,
       "tasa_homicidios": 102.2,
-      "consumo_carnes_total": 102.3,
-      "consumo_carne_vacuna": 102.3,
-      "consumo_naftas": 102.3
+      "ratio_motos_autos": 102.3,
+      "consumo_carne_vacuna": 102.3
     },
     "tension": {
       "base": 4.5,

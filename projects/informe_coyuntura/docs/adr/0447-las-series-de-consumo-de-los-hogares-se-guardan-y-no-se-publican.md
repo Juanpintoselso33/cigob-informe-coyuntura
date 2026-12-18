@@ -5,7 +5,7 @@ estado: 'aceptado'
 fecha: 2026-12-04
 cinturon: 'vida'
 archivos: ['scripts/vida_cotidiana/collectors/consumo_registro.py', 'scripts/vida_cotidiana/collectors/consumo_api.py', 'scripts/vida_cotidiana/collectors/consumo_archivos.py', 'scripts/vida_cotidiana/collectors/consumo_informes.py', 'scripts/vida_cotidiana/main.py', 'tests/test_consumo_registro.py', 'tests/test_consumo_api.py', 'tests/test_consumo_archivos.py', 'tests/test_consumo_informes.py']
-relacionado: ['0163', '0412', '0448']
+relacionado: ['0163', '0412', '0448', '0450']
 ambito: 'Cinturón de impacto social · series de consumo de los hogares que se recolectan sin publicarse'
 origen: 'Juan, 4-dic-2026: indicadores de consumo de energía, gas, agua, combustible y servicios públicos, y de consumo en general; «hacé todo menos mostrarlos, los dejamos prontos».'
 ---

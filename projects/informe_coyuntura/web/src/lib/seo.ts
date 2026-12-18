@@ -107,8 +107,6 @@ export const BUSQUEDA: Record<string, string> = {
   sentimiento_digital: "Sentimiento digital: búsquedas en Google Trends",
   motorizacion_total: "Patentamientos de autos y motos por habitante",
   ratio_motos_autos: "Motos por cada auto patentado en Argentina",
-  consumo_naftas: "Consumo de nafta por habitante en Argentina",
-  consumo_electricidad: "Consumo eléctrico residencial por habitante en Argentina",
   consumo_supermercados: "Ventas en supermercados en Argentina (INDEC)",
 };
 

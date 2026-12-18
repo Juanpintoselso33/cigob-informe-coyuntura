@@ -46,14 +46,11 @@ FAMILIA = {
     "consumo_mayoristas": "itvc",
     "consumo_shoppings": "itvc",
     # vida material de los hogares medida en VOLÚMENES FÍSICOS (ADR-0163):
-    # cuánto gas consumen, cuánto se mueven. La luz y la nafta salieron en
-    # ADR-0448 porque pasaron a COMPONENTES del ITCIS (misma regla que sacó al
-    # supermercado); las reemplazan el GNC (ENARGAS) y la yerba (INYM), otros
-    # dos volúmenes físicos que no integran ningún índice.
+    # cuánta luz y gas consumen, cuánto se mueven, cuánto combustible cargan
+    "electricidad_residencial": "itvc",
     "gas_residencial": "itvc",
     "transporte_pasajeros": "itvc",
-    "gnc": "itvc",
-    "yerba": "itvc",
+    "ventas_naftas": "itvc",
     # respuesta del capital privado al programa: cuánto vale lo que ya está
     # instalado en el país y cuánto capital de afuera decide entrar (ADR-0164)
     "merval_usd": "itcg",
@@ -82,10 +79,10 @@ FAMILIA = {
 ETIQUETAS = {
     "consumo_mayoristas": "Ventas en autoservicios mayoristas",
     "consumo_shoppings": "Ventas en centros de compras",
+    "electricidad_residencial": "Demanda eléctrica residencial",
     "gas_residencial": "Consumo residencial de gas",
     "transporte_pasajeros": "Pasajeros en transporte público",
-    "gnc": "Consumo de gas natural comprimido (GNC)",
-    "yerba": "Despacho de yerba mate al mercado interno",
+    "ventas_naftas": "Ventas de naftas",
     "merval_usd": "Merval en dólares",
     "inversion_directa_externa": "Inversión directa de no residentes",
     "inversion_portafolio_externa": "Inversión de cartera de no residentes",
@@ -98,10 +95,10 @@ ETIQUETAS = {
 FUENTES = {
     "consumo_mayoristas": "INDEC",
     "consumo_shoppings": "INDEC",
+    "electricidad_residencial": "CAMMESA",
     "gas_residencial": "Sec. de Energía",
     "transporte_pasajeros": "INDEC",
-    "gnc": "ENARGAS",
-    "yerba": "INYM",
+    "ventas_naftas": "Sec. de Energía",
     "merval_usd": "BYMA / CCL",
     "inversion_directa_externa": "BCRA",
     "inversion_portafolio_externa": "BCRA",
@@ -139,7 +136,8 @@ FUENTES = {
 # adentro del ITCIS y el clima electoral fuera con el Votómetro, le queda una
 # sola estadística propia (EPU), que se sigue publicando como correlación.
 FACTOR = {
-    "itvc": ["gas_residencial", "transporte_pasajeros", "gnc", "yerba"],
+    "itvc": ["electricidad_residencial", "gas_residencial",
+             "transporte_pasajeros", "ventas_naftas"],
 }
 
 

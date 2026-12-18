@@ -315,13 +315,6 @@ PROCEDENCIA = {
                           "a 0,89% de peso el techo acota una compensación que el "
                           "peso ya acota, y contra esta base —deprimida— 140 es el "
                           "nivel de un año normal, no un outlier"),
-    "consumo_naftas": ("conceptual",
-                       "litros de nafta por habitante, móvil 12m rebaseado a 4T-2023 "
-                       "(ADR-0448, misma forma que `motorizacion_total`); ancla en fecha fija"),
-    "consumo_electricidad": ("conceptual",
-                             "kWh residenciales por habitante, móvil 12m rebaseado a 4T-2023 "
-                             "(ADR-0448); ancla en fecha fija. El móvil saca la estación pero "
-                             "no un año entero más caluroso o más frío"),
     "consumo_supermercados": ("conceptual", "serie desestacionalizada del INDEC rebaseada a 4T-2023 (ADR-0225); ancla en fecha fija, sin móvil 12m porque la fuente ya la desestacionalizó"),
     "inseguridad": ("conceptual", "IVI rebaseado a 4T-2023 (ADR-0393; antes ene-2024, ADR-0032); ancla en fecha fija, no rango observado"),
     "tasa_homicidios": ("historia_larga",
