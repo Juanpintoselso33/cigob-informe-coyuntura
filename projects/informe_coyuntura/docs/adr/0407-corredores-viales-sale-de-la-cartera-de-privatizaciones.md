@@ -7,7 +7,7 @@ cinturon: 'gestion'
 indice: 'ITCG'
 indicadores: [privatizaciones, concesiones_infraestructura]
 archivos: ['data/gestion/privatizaciones.json', 'data/gestion/privatizaciones_fechas.json', 'scripts/gestion.py', 'web/src/lib/descripciones.ts', 'web/src/lib/fichas.ts', 'tests/test_gestion_privatizaciones_novedades.py', 'tests/test_gestion_adr0405_0407.py']
-relacionado: ['0016', '0101', '0129', '0244', '0405', '0406']
+relacionado: ['0016', '0101', '0129', '0244', '0405', '0406', '0449']
 ambito: 'ITCG · dimensión Privatizaciones e inversión · cartera de `privatizaciones`'
 origen: 'Revisión del 28-oct-2026, a pedido de Juan, de los dobles conteos del cinturón de gestión.'
 ---

@@ -3174,6 +3174,7 @@ export const FICHAS: Record<string, Ficha> = {
       { fecha: "2026-10-24", cambio: "Se explicita que el indicador mide la adjudicación formal de las etapas licitadas y se corrige la ficha, que todavía describía la regla anterior (CONTRAT.AR ya no cuenta como adjudicación desde el 10 de octubre). Se agrega la toma de posesión comprobada como reserva: 7.885 de 9.133 km. No cambia el valor.", adr: "0361" },
       { fecha: "2026-10-26", cambio: "Se corrigen los km de la Etapa III: 3.920,21, no 3.962,49. Desde octubre la página oficial da 371,37 km para el tramo Cuyo, que es la Ruta 7 de punta a punta con los 42,28 km entre Palmira y la Ruta 40 que no se concesionan; lo concesionado son 329,09 km. Los km verificados a mano mandan sobre la página. El plan queda en 9.091 km y la posesión comprobada en 7.843 (86,3%, igual que antes). No cambia el valor.", adr: "0361" },
       { fecha: "2026-10-28", cambio: "Corredores Viales sale de la cartera de privatizaciones, así que las adjudicaciones de la Red Federal de Concesiones dejan de contarse dos veces dentro de la dimensión: cuentan sólo acá. No cambia el valor de este indicador.", adr: "0407" },
+      { fecha: "2026-12-18", cambio: "Con las cuatro etapas adjudicadas, el indicador ya no se marca desactualizado cuando CONTRAT.AR no responde: no queda ninguna adjudicación por venir y la fecha de la última resolución (24 de agosto de 2026) sólo envejece. Con alguna etapa sin adjudicar sigue valiendo el tope de 110 días. No cambia el valor.", adr: "0449" },
     ],
   },
 

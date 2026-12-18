@@ -3417,7 +3417,9 @@ def fetch_concesiones_infraestructura() -> dict | None:
             sys.path.insert(0, str(PROJECT_DIR))
             from config import MAX_DIAS, MAX_DIAS_DEFAULT
             tope = MAX_DIAS.get("concesiones_infraestructura", MAX_DIAS_DEFAULT)
-            desactualizado = (date.today() - date.fromisoformat(fecha_dato)).days > tope
+            # ADR-0449: con el plan entero adjudicado no queda estado que pueda cambiar; la fecha de la
+            # última resolución sólo envejece y no dice que el dato esté viejo.
+            desactualizado = avance < 100.0 and (date.today() - date.fromisoformat(fecha_dato)).days > tope
         return {
             "valor":          avance,
             "unidad":         "% de km adjudicados / km del plan (Red Federal de Concesiones)",

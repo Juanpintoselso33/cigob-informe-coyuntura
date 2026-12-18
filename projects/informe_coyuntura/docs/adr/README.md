@@ -337,6 +337,7 @@ Los ADR son inmutables en su decisión: si se revierte, se crea un ADR nuevo que
 | [0408](0408-los-piquetes-vuelven-a-la-ciudad.md) | Los piquetes vuelven a la Ciudad de Buenos Aires | `protocolo_antipiquetes` | vigente |
 | [0414](0414-el-gasto-de-funcionamiento-se-compara-con-todo-2023.md) | El gasto de funcionamiento se compara con todo 2023 | `gasto_funcionamiento` | vigente |
 | [0419](0419-el-rigi-se-mide-contra-la-promesa-de-100000-millones.md) | El RIGI se mide contra la promesa de US$ 100.000 millones | `rigi_inversiones` | vigente |
+| [0449](0449-concesiones-con-el-plan-entero-adjudicado-no-envejece.md) | Concesiones: con el plan entero adjudicado, la card no envejece | `concesiones_infraestructura` | vigente |
 
 ### Vida cotidiana (ITVC)
 

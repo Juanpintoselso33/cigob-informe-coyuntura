@@ -226,17 +226,18 @@ def test_contratar_caido_la_fecha_es_la_de_la_ultima_resolucion(sin_red, monkeyp
     card = gestion.fetch_concesiones_infraestructura()
     assert card["fecha_dato"] == "2026-08-24"          # Res. 1379/2026, la última
     assert card["fecha_dato"] != date.today().isoformat()
-    antig = (date.today() - date(2026, 8, 24)).days
-    assert card["desactualizado"] is (antig > 110)
+    assert card["desactualizado"] is False              # plan entero adjudicado (ADR-0449)
 
 
 def test_contratar_caido_y_store_viejo_queda_desactualizado(sin_red, monkeypatch):
+    """Con una etapa sin adjudicar, una resolución vieja sí marca el dato viejo (ADR-0449)."""
     import requests
 
     def _timeout():
         raise requests.exceptions.ConnectTimeout("t")
     monkeypatch.setattr(gestion, "_contratar_procesos_rfc", _timeout)
-    viejo = {e: {**d, "fecha_pub": "2025-01-01"} for e, d in gestion._etapas_adjudicadas_store().items()}
+    viejo = {e: {**d, "fecha_pub": "2025-01-01"} for e, d in gestion._etapas_adjudicadas_store().items()
+             if e != "III"}
     monkeypatch.setattr(gestion, "_etapas_adjudicadas_store", lambda: viejo)
     card = gestion.fetch_concesiones_infraestructura()
     assert card["fecha_dato"] == "2025-01-01" and card["desactualizado"] is True
@@ -327,3 +328,29 @@ def test_el_store_fija_la_etapa_iii_verificada():
     iii = store["etapas"]["III"]
     assert iii["km_verificado"] == iii["km"] == 3920.21
     assert store["km_totales"] == round(sum(e["km"] for e in store["etapas"].values()))
+
+
+class _Hoy(gestion.date):
+    """Un «hoy» fijo y lejano: la prueba no puede depender del día en que corre (ADR-0449)."""
+    @classmethod
+    def today(cls):
+        return cls(2030, 1, 1)
+
+
+def _contratar_caido(monkeypatch):
+    import requests
+
+    def _timeout():
+        raise requests.exceptions.ConnectTimeout("contratar.gob.ar timeout")
+    monkeypatch.setattr(gestion, "_contratar_procesos_rfc", _timeout)
+    monkeypatch.setattr(gestion, "_adjudicacion_publicada", lambda proc: None)
+    monkeypatch.setattr(gestion, "date", _Hoy)
+
+
+def test_plan_entero_adjudicado_no_envejece_aunque_pasen_anios(sin_red, monkeypatch):
+    """Del 13 al 18-dic-2026 la corrida nocturna cayó porque la última resolución (24-ago) pasó los 110 días."""
+    _contratar_caido(monkeypatch)
+    card = gestion.fetch_concesiones_infraestructura()
+    assert card["valor"] == 100.0
+    assert card["desactualizado"] is False
+
