@@ -477,6 +477,49 @@ def test_la_sra_rechaza_una_pagina_cuyo_titulo_no_es_el_de_la_tarjeta():
     assert politica._sra_comunicado({"id": "1", "titulo": "Comunicado", "fecha": "2026-01-01", "url": "u"}, S()) is None
 
 
+def test_el_sitio_nuevo_de_la_sra_lista_sin_fecha_y_la_fecha_sale_de_la_nota():
+    """Rediseño de dic-2026: la tarjeta ya no trae datePublished. Del 9-nov al 18-dic el
+    colector descartó todas las tarjetas y dio a la SRA por leída sin leer nada."""
+    tarjeta = ('<article class="article-card astro-x" itemscope itemtype="https://schema.org/NewsArticle">'
+               '<a href="/259-recomposicion-salarial" itemprop="url"><div class="card-body"><h2 class="card-title">'
+               '<span itemprop="headline">Recomposición salarial</span></h2></div></a></article>')
+
+    class R:
+        def __init__(self, text):
+            self.text, self.status_code = text, 200
+
+        def raise_for_status(self):
+            pass
+
+    class S:
+        def __init__(self, text):
+            self.t = text
+
+        def get(self, *a, **k):
+            return R(self.t)
+    out = politica._sra_listado(S(tarjeta), paginas=1)
+    assert out == [{"id": "259", "titulo": "Recomposición salarial", "url": "https://www.sra.ar/259-recomposicion-salarial"}]
+    nota = ('<script type="application/ld+json">{"datePublished":"2026-12-05T01:30:00.000Z"}</script>'
+            '<h1>Recomposición salarial</h1><p>Informamos a nuestros socios.</p></article>')
+    leida = politica._sra_comunicado(out[0], S(nota))
+    assert leida["fecha"] == "2026-12-04"          # 01:30 UTC del 5 = 22:30 del 4 en Argentina
+    assert "Informamos" in leida["texto"]
+
+
+def test_un_listado_de_la_sra_con_tarjetas_ilegibles_es_un_error_y_no_una_semana_vacia():
+    class R:
+        text = '<article class="otra-cosa"><div>sin enlace ni título</div></article>'
+
+        def raise_for_status(self):
+            pass
+
+    class S:
+        def get(self, *a, **k):
+            return R()
+    with pytest.raises(ValueError, match="cambió el HTML"):
+        politica._sra_listado(S(), paginas=1)
+
+
 def test_la_cra_lee_el_json_ld_y_descarta_lo_que_no_es_prensa():
     def pagina(seccion):
         ld = json.dumps({"@type": "NewsArticle", "headline": "CRA pide X", "datePublished": "2026-10-20T10:00:00-03:00",

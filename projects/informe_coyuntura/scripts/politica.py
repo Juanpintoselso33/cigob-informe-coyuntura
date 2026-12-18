@@ -3465,16 +3465,30 @@ def _sra_listado(session: requests.Session, paginas: int = 2) -> list[dict]:
     for p in range(1, paginas + 1):
         r = session.get(SRA_COMUNICACION_URL, params={"page": p}, timeout=HTTP_TIMEOUT)
         r.raise_for_status()
-        for tarjeta in re.findall(r"<article .*?</article>", r.text, re.S):
+        r.encoding = "utf-8"          # el sitio nuevo no declara charset: requests leía latin-1
+        tarjetas = re.findall(r"<article .*?</article>", r.text, re.S)
+        leidas = 0
+        for tarjeta in tarjetas:
             t = unescape(tarjeta)
             href = re.search(r'<a href="\s*(/[^"]+)"', t)
             tit = re.search(r"<h2[^>]*>(.*?)</h2>", t, re.S)
-            fec = re.search(r'itemprop="datePublished" content="(\d{4}-\d{2}-\d{2})', t)
-            if not (href and tit and fec):
+            if not (href and tit):
                 continue
             ruta = href.group(1).strip()
-            salida.append({"id": ruta.strip("/").split("-")[0], "titulo": _texto_limpio_html(tit.group(1)),
-                           "fecha": fec.group(1), "url": "https://www.sra.ar" + ruta})
+            c = {"id": ruta.strip("/").split("-")[0], "titulo": _texto_limpio_html(tit.group(1)),
+                 "url": "https://www.sra.ar" + ruta}
+            # Desde el rediseño de dic-2026 la tarjeta no trae la fecha: la lee
+            # `_sra_comunicado` de la nota. Sin «fecha» la nota se baja siempre.
+            fec = re.search(r'itemprop="datePublished" content="(\d{4}-\d{2}-\d{2})', t)
+            if fec:
+                c["fecha"] = fec.group(1)
+            salida.append(c)
+            leidas += 1
+        # Un listado con tarjetas y ninguna legible es un cambio de HTML, no una
+        # semana sin comunicados: sin esto la SRA contaba como leída sin leer nada
+        # (9-nov al 18-dic-2026).
+        if tarjetas and not leidas:
+            raise ValueError("listado de la SRA con tarjetas que no se pueden leer: cambió el HTML")
     return list({c["id"]: c for c in salida}.values())
 
 
@@ -3482,6 +3496,7 @@ def _sra_comunicado(c: dict, session: requests.Session) -> dict | None:
     r = session.get(c["url"], timeout=HTTP_TIMEOUT)
     if r.status_code != 200:
         return None
+    r.encoding = "utf-8"
     h1 = re.search(r"<h1[^>]*>(.*?)</h1>", r.text, re.S)
     if not h1:
         return None
@@ -3491,7 +3506,14 @@ def _sra_comunicado(c: dict, session: requests.Session) -> dict | None:
         return None
     fin = r.text.find("</article>", h1.end())
     texto = _texto_limpio_html(r.text[h1.end():fin if fin != -1 else h1.end() + 60000])
-    return {"camara": "SRA", "id": c["id"], "fecha": c["fecha"], "titulo": titulo, "texto": texto, "url": c["url"]}
+    fecha = c.get("fecha")
+    if not fecha:
+        # JSON-LD de la nota, en UTC: se pasa a la hora de Argentina (UTC−3).
+        iso = re.search(r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2}T\d{2}:\d{2})', r.text)
+        if not iso:
+            return None
+        fecha = (datetime.fromisoformat(iso.group(1)) - timedelta(hours=3)).date().isoformat()
+    return {"camara": "SRA", "id": c["id"], "fecha": fecha, "titulo": titulo, "texto": texto, "url": c["url"]}
 
 
 def _cra_listado(session: requests.Session, paginas: int = 1) -> list[dict]:
@@ -3568,7 +3590,7 @@ def detectar_novedades_campo() -> dict:
         if clave in revisadas or c.get("fecha", "9999") < APOYO_CAMPO_DESDE:
             return
         if c.get("texto") is None and (motivo := _es_archivable_campo(c.get("titulo", ""))):
-            revisadas[clave] = {"fecha": c["fecha"], "titulo": c.get("titulo", "")[:160],
+            revisadas[clave] = {"fecha": c.get("fecha"), "titulo": c.get("titulo", "")[:160],
                                 "origen": f"no se codifica (ADR-0384): {motivo}"}
             return
         completo = c if c.get("texto") is not None else bajar(c)
