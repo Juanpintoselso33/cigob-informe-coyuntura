@@ -117,9 +117,14 @@ def test_el_techo_solo_se_alcanza_con_fondos_operando():
 
 
 # ── 2 · La serie puede bajar ────────────────────────────────────────────────
-def test_la_serie_registra_la_caida_de_marzo():
+def test_la_serie_registra_la_caida_de_marzo(monkeypatch):
     """La propiedad que ADR-0142 hizo imposible. La serie se evalúa al cierre de
-    cada mes: el 31-mar-2026 la ley llevaba un día suspendida."""
+    cada mes: el 31-mar-2026 la ley llevaba un día suspendida.
+
+    Sin red: el registro de la CNV sólo suma fondos FAL (hoy cero) y no toca los
+    meses que se controlan acá. El 18-dic-2026 la corrida nocturna cayó porque
+    el runner no resolvió www.cnv.gov.ar."""
+    monkeypatch.setattr(gestion, "_cnv_registro_fci", lambda: [])
     por_fecha = dict(descargar_series.fetch_fal_serie())
     assert por_fecha["2026-02-01"] == 0.0, "antes de la ley"
     assert por_fecha["2026-03-01"] == 0.0, "ley publicada el 6 y suspendida el 30"
