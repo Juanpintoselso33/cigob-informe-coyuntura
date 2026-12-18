@@ -1,13 +1,13 @@
 {
  "_meta": {
-  "comunicados_vistos": 941,
+  "comunicados_vistos": 946,
   "descripcion": "Comunicados nuevos de las cámaras del perímetro (CAMARCO) pendientes de codificar (ADR-0391). Detección automática; la postura y el destinatario los asigna una persona con las reglas de apoyo_empresario_reglas.json. Los pendientes cortan la serie de apoyo_construccion en el mes anterior al más viejo, e `inventario_verificado` es la última corrida en la que respondieron todas las cámaras del perímetro. Sacar de 'pendientes' lo ya codificado.",
   "fuentes": {
    "CAMARCO": "https://www.camarco.org.ar/wp-json/wp/v2/posts"
   },
-  "inventario_verificado": "2026-12-12",
-  "nuevos_en_la_corrida": 0,
-  "ultima_corrida": "2026-12-12"
+  "inventario_verificado": "2026-12-18",
+  "nuevos_en_la_corrida": 2,
+  "ultima_corrida": "2026-12-18"
  },
  "pendientes": {
   "CAMARCO|50080": {
@@ -75,6 +75,28 @@
    "texto": "Se realizó la inauguración del nuevo Centro de Formación Capital Humano – Espacio Unzué, en la ciudad de Mar del Plata. El acto fue encabezado por el Presidente de la Nación, Javier Milei, y la Ministra de Capital Humano, Sandra Pettovello, junto a otros funcionarios de gobierno, representantes del sector empresario y organizaciones que colaboran con la iniciativa.\n Por parte de CAMARCO, estuvo presente su Presidente, Ing. Gustavo Weiss. La institución formó parte de este proyecto mediante la donación de cemento, pintura, sellador y otros materiales destinados al reacondicionamiento del inmueble.\n El nuevo Centro de Formación funcionará en el Palacio Unzué, originalmente conocido como Asilo Saturnino Unzué, un edificio histórico construido en 1912 con el objetivo de albergar y educar a niñas de bajos recursos.\n A través de un proceso de restauración y puesta en valor, se buscó recuperar su función social y educativa. La recuperación del espacio fue posible gracias al trabajo conjunto entre organismos públicos, empresas y entidades comprometidas con la formación para el trabajo y la preservación del patrimonio arquitectónico.\n Los Centros de Formación Capital Humano promueven una oferta de capacitación orientada a fortalecer competencias técnicas y facilitar la inserción laboral en distintos sectores de la actividad económica. En este marco, la sede de Mar del Plata ofrecerá cursos y programas de formación desarrollados junto a empresas, cámaras y organismos de la región.",
    "titulo": "CAMARCO participó de la inauguración del nuevo Centro de Formación de Capital Humano",
    "url": "https://www.camarco.org.ar/2026/12/11/camarco-participo-de-la-inauguracion-del-nuevo-centro-de-formacion-de-capital-humano/"
+  },
+  "CAMARCO|50259": {
+   "camara": "CAMARCO",
+   "destinatario": null,
+   "fecha": "2026-12-17",
+   "id": "50259",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "postura": null,
+   "texto": "A partir del 16 de diciembre de 2026, el IERIC puso a disposición IERIC Cobros , una nueva plataforma digital con confirmación inmediata de pagos que permite generar y consultar boletas para distintos trámites y deudas.\n Importante: con motivo de la implementación de IERIC Cobros, el anterior Sistema de Pagos dejó de funcionar el martes 15 de diciembre a las 18 h.\n IERIC Cobros permite:\n Consultar las boletas pendientes y abonar las correspondientes a distintos trámites en un solo sitio.\n Generar y pagar boletas de las contribuciones del 1% IERIC y del 1% FODECO.\n Seleccionar y pagar una o varias cuotas de convenios de pago.\n Consultar y pagar sumarios.\n Consultar sumarios en instancia judicial.\n Generar y pagar la boleta de renovación anual de inscripción.\n Generar y pagar boletas de otros trámites habilitados.\n Pagar de manera conjunta varias boletas, incluso de distintos trámites.\n Acceder a una pasarela de pagos y elegir entre los distintos medios de pago habilitados.\n Una vez generadas las boletas o seleccionadas las pendientes, se podrá revisar el importe total y elegir entre los distintos medios de pago habilitados, tanto en línea como por ventanilla.\n Para más información, mirar el siguiente VIDEO EXPLICATIVO .\n Para dudas o consultas, comunicarse a: ieric-cobros@ieric.org.ar",
+   "titulo": "IERIC Cobros: nueva plataforma de pagos",
+   "url": "https://www.camarco.org.ar/2026/12/17/ieric-cobros-nueva-plataforma-de-pagos/"
+  },
+  "CAMARCO|50277": {
+   "camara": "CAMARCO",
+   "destinatario": null,
+   "fecha": "2026-12-17",
+   "id": "50277",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "postura": null,
+   "texto": "Con el objetivo de seguir fortaleciendo la integridad y la prevención de la corrupción en la industria de la construcción en toda la región, la Federación Interamericana de la Industria de la Construcción (FIIC) realizará un Taller de Integridad . Este espacio fue pensado para aprender a implementar el modelo de integridad y promover la cultura de transparencia, la prevención de riesgos de corrupción y las buenas prácticas empresariales en el sector.\n Fechas: 20 y 27 de enero, y 3 y 10 de febrero de 2027\n Horario: 9:00 a 10:30 h (Tiempo CDMX)\n Horarios por país :\n 9:00 h | México, Costa Rica, El Salvador, Honduras, Guatemala, Nicaragua\n10:00 h | Colombia, Ecuador, Perú, Panamá\n11:00 h | Bolivia, Venezuela, República Dominicana\n12:00 h | Brasil, Uruguay, Paraguay, Chile, Argentina\n Para participar, registrarse AQUÍ .",
+   "titulo": "La FIIC brindará un Taller de Integridad",
+   "url": "https://www.camarco.org.ar/2026/12/17/la-fiic-brindara-un-taller-de-integridad/"
   }
  },
  "revisadas": {
@@ -3048,9 +3070,32 @@
    "fecha": "2026-12-09",
    "titulo": "La Comisión de Insumos cerró el año con un análisis sobre la actualidad económica"
   },
+  "CAMARCO|50212": {
+   "fecha": "2026-12-14",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "En Primera Persona, historias que también construyen la industria"
+  },
+  "CAMARCO|50219": {
+   "fecha": "2026-12-14",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "Charlas de Obra Ep. 23 | Con Joaquín María de Arístegui Laborde, Embajador de España en la Argentina"
+  },
   "CAMARCO|50222": {
    "fecha": "2026-12-11",
    "titulo": "CAMARCO participó de la inauguración del nuevo Centro de Formación de Capital Humano"
+  },
+  "CAMARCO|50228": {
+   "fecha": "2026-12-14",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "Ya está disponible la nueva edición de Revista Construcciones"
+  },
+  "CAMARCO|50259": {
+   "fecha": "2026-12-17",
+   "titulo": "IERIC Cobros: nueva plataforma de pagos"
+  },
+  "CAMARCO|50277": {
+   "fecha": "2026-12-17",
+   "titulo": "La FIIC brindará un Taller de Integridad"
   }
  }
 }

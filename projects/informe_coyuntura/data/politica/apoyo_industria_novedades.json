@@ -1,13 +1,13 @@
 {
  "_meta": {
-  "comunicados_vistos": 41,
+  "comunicados_vistos": 42,
   "descripcion": "Comunicados nuevos de las cámaras del perímetro (AFAC) pendientes de codificar (ADR-0391). Detección automática; la postura y el destinatario los asigna una persona con las reglas de apoyo_empresario_reglas.json. Los pendientes cortan la serie de apoyo_empresario en el mes anterior al más viejo, e `inventario_verificado` es la última corrida en la que respondieron todas las cámaras del perímetro. Sacar de 'pendientes' lo ya codificado.",
   "fuentes": {
    "AFAC": "https://afac.org.ar/Api/api/Noticias/GetByFilter"
   },
-  "inventario_verificado": "2026-12-12",
+  "inventario_verificado": "2026-12-18",
   "nuevos_en_la_corrida": 0,
-  "ultima_corrida": "2026-12-12"
+  "ultima_corrida": "2026-12-18"
  },
  "pendientes": {},
  "revisadas": {
@@ -133,6 +133,11 @@
   },
   "AFAC|6244": {
    "origen": "no se codifica (ADR-0391): informe estadístico periódico"
+  },
+  "AFAC|6269": {
+   "fecha": "2026-12-14",
+   "origen": "no se codifica (ADR-0391): informe estadístico periódico",
+   "titulo": "Informe de Actividad del Sector Autopartista (octubre 2026)"
   }
  }
 }

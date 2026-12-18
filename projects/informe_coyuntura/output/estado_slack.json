@@ -4,11 +4,11 @@
     "cards": {
       "ipc_total": {
         "cinturon": "macro",
-        "color": "naranja",
-        "tension": 5.4,
-        "valor": 2.17,
+        "color": "amarillo",
+        "tension": 3.8,
+        "valor": 1.52,
         "unidad": "% mensual",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "reservas_bcra": {
         "cinturon": "macro",
@@ -21,10 +21,10 @@
       "reservas_brutas": {
         "cinturon": "macro",
         "color": "amarillo",
-        "tension": 3.8,
-        "valor": 49321.0,
+        "tension": 3.7,
+        "valor": 50127.0,
         "unidad": "Millones de dólares",
-        "fecha_dato": "2026-12-09"
+        "fecha_dato": "2026-12-15"
       },
       "meta_reservas_fmi": {
         "cinturon": "macro",
@@ -40,7 +40,7 @@
         "tension": 5.2,
         "valor": -0.35,
         "unidad": "σ frente a su historia",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "emae_ia": {
         "cinturon": "macro",
@@ -118,7 +118,7 @@
         "cinturon": "macro",
         "color": "naranja",
         "tension": 7.4,
-        "valor": 74.35,
+        "valor": 74.24,
         "unidad": "puntos de tensión (0-100)",
         "fecha_dato": "2026-10-01"
       },
@@ -133,10 +133,10 @@
       "credito_privado": {
         "cinturon": "macro",
         "color": "amarillo",
-        "tension": 4.7,
-        "valor": -1.1,
+        "tension": 4.6,
+        "valor": -0.9,
         "unidad": "% interanual real (crédito en pesos)",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "costo_financiamiento_tesoro": {
         "cinturon": "macro",
@@ -269,18 +269,18 @@
       "brecha_salario_cbt": {
         "cinturon": "vida_cotidiana",
         "color": "amarillo",
-        "tension": 2.7,
-        "valor": 3.83,
+        "tension": 3.0,
+        "valor": 3.79,
         "unidad": "canastas básicas totales",
-        "fecha_dato": "2026-09-01"
+        "fecha_dato": "2026-10-01"
       },
       "ipc_alimentos": {
         "cinturon": "vida_cotidiana",
         "color": "amarillo",
-        "tension": 3.4,
-        "valor": -7.2,
+        "tension": 3.1,
+        "valor": -8.5,
         "unidad": "% frente al IPC general desde fines de 2023",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "peso_tarifas": {
         "cinturon": "vida_cotidiana",
@@ -294,17 +294,17 @@
         "cinturon": "vida_cotidiana",
         "color": "rojo",
         "tension": 10.0,
-        "valor": 200.75,
+        "valor": 201.05,
         "unidad": "índice (fines de 2023 = 100)",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "alquiler_udesa_real": {
         "cinturon": "vida_cotidiana",
         "color": "verde",
         "tension": 0.0,
-        "valor": 56.42,
+        "valor": 56.51,
         "unidad": "índice (fines de 2023 = 100)",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "consumo_carne_vacuna": {
         "cinturon": "vida_cotidiana",
@@ -437,10 +437,10 @@
       "cepo_mulc": {
         "cinturon": "gestion",
         "color": "verde",
-        "tension": 1.8,
-        "valor": 8.12,
+        "tension": 1.6,
+        "valor": 7.65,
         "unidad": "% de brecha entre el contado con liquidación y el mayorista",
-        "fecha_dato": "2026-12-11"
+        "fecha_dato": "2026-12-18"
       },
       "apertura_comercial": {
         "cinturon": "gestion",
@@ -470,9 +470,9 @@
         "cinturon": "gestion",
         "color": "verde",
         "tension": 0.0,
-        "valor": -28.19,
+        "valor": -27.71,
         "unidad": "% de variación real: promedio de los últimos 12 meses frente al promedio de 2023",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "fal_modernizacion_laboral": {
         "cinturon": "gestion",
@@ -480,7 +480,7 @@
         "tension": 0.0,
         "valor": 90.0,
         "unidad": "Índice 0–100 (FAL: cinco hitos de construcción y adopción)",
-        "fecha_dato": "2026-12-12"
+        "fecha_dato": "2026-12-18"
       },
       "siniestralidad_laboral": {
         "cinturon": "gestion",
@@ -512,7 +512,7 @@
         "tension": 0.0,
         "valor": 130.4,
         "unidad": "% de la promesa de US$ 100.000 M aprobado",
-        "fecha_dato": "2026-12-12"
+        "fecha_dato": "2026-12-18"
       },
       "concesiones_infraestructura": {
         "cinturon": "gestion",
@@ -520,7 +520,7 @@
         "tension": 0.0,
         "valor": 100.0,
         "unidad": "% de km adjudicados / km del plan (Red Federal de Concesiones)",
-        "fecha_dato": "2026-12-12"
+        "fecha_dato": "2026-08-24"
       },
       "asistencia_directa": {
         "cinturon": "gestion",
@@ -528,7 +528,7 @@
         "tension": 0.0,
         "valor": 100.0,
         "unidad": "hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja)",
-        "fecha_dato": "2026-12-12"
+        "fecha_dato": "2026-12-18"
       },
       "protocolo_antipiquetes": {
         "cinturon": "gestion",
@@ -551,8 +551,8 @@
       "macro.estabilidad_monetaria": {
         "cinturon": "macro",
         "nombre": "Estabilidad monetaria-inflacionaria",
-        "color": "naranja",
-        "tension": 5.2
+        "color": "amarillo",
+        "tension": 4.3
       },
       "macro.cuentas_fiscales": {
         "cinturon": "macro",
@@ -612,7 +612,7 @@
         "cinturon": "vida_cotidiana",
         "nombre": "Ingresos",
         "color": "amarillo",
-        "tension": 3.8
+        "tension": 3.9
       },
       "vida_cotidiana.consumo": {
         "cinturon": "vida_cotidiana",
@@ -624,7 +624,7 @@
         "cinturon": "vida_cotidiana",
         "nombre": "Presión de precios",
         "color": "amarillo",
-        "tension": 4.7
+        "tension": 4.6
       },
       "vida_cotidiana.vulnerabilidad": {
         "cinturon": "vida_cotidiana",
@@ -654,7 +654,7 @@
         "cinturon": "gestion",
         "nombre": "Reformas económicas fundamentales",
         "color": "amarillo",
-        "tension": 2.8
+        "tension": 2.7
       },
       "gestion.reforma_estado": {
         "cinturon": "gestion",
@@ -681,13 +681,13 @@
         "tension": 0.0
       }
     },
-    "score_global": 3.2,
+    "score_global": 3.1,
     "cinturon_dominante": "macro",
     "riesgo": "tecnocrático",
     "multicinturon": false,
     "cinturones": {
       "macro": {
-        "score": 4.8,
+        "score": 4.5,
         "estado": "en_tension"
       },
       "politica": {

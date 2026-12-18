@@ -1,13 +1,13 @@
 {
  "_meta": {
-  "comunicados_vistos": 0,
+  "comunicados_vistos": 2,
   "descripcion": "Comunicados nuevos de las cámaras del perímetro del comercio (hoy la CAC) pendientes de codificar (ADR-0380). Detección automática; la postura y el destinatario los asigna una persona con las reglas de apoyo_empresario_reglas.json. Los pendientes cortan la serie de apoyo_comercio en el mes anterior al más viejo, e `inventario_verificado` es la última corrida en la que respondieron todas las cámaras del perímetro. Sacar de 'pendientes' lo ya codificado.",
   "fuentes": {
    "CAC": "https://www.cac.com.ar/categoria/comunicados-de-prensa"
   },
-  "inventario_verificado": "2026-12-12",
-  "nuevos_en_la_corrida": 0,
-  "ultima_corrida": "2026-12-12"
+  "inventario_verificado": "2026-12-18",
+  "nuevos_en_la_corrida": 1,
+  "ultima_corrida": "2026-12-18"
  },
  "pendientes": {
   "CAC|la-cac-asumio-la-presidencia-del-consejo-de-camaras-del-mercosur-y-pidio-menos-burocracia-y-mas-apertura-comercial": {
@@ -20,6 +20,17 @@
    "texto": "En la cumbre en Uruguay, Natalio Mario Grinman reclamó eliminar trabas innecesarias, modernizar el funcionamiento regional y agilizar la articulación público-privada para aprovechar al máximo el acuerdo con la Unión Europea.\nLa Cámara Argentina de Comercio y Servicios (CAC) asumió la presidencia pro tempore del Consejo de Cámaras de Comercio del Mercosur (CCCM) para el próximo semestre, en un encuentro en el que su titular, Natalio Mario Grinman , instó a modernizar el bloque regional y a profundizar la inserción internacional para impulsar el desarrollo económico de la región.\n Durante su intervención ante los representantes empresariales de los países miembros en Punta del Este, Grinman ratificó el histórico compromiso de la Entidad con el proceso de integración, aunque reiteró la necesidad de introducir reformas estructurales en su funcionamiento. “En más de una ocasión señalamos la imperiosa necesidad de que el Mercosur no sea un corsé que limite el vínculo con otros países, sino una verdadera plataforma para proyectarnos al mundo” , afirmó.\n En esa línea, el presidente de la CAC tomó como referencia las reformas implementadas a nivel local por el Presidente Javier Milei y propuso replicar ese rumbo a escala regional: “La Argentina viene atravesando en estos años un profundo proceso de ordenamiento macroeconómico, desburocratización y apertura. Estoy convencido de que son cambios saludables y necesarios, y considero que el Mercosur en su conjunto debe profundizar ese mismo camino: menos trabas innecesarias y mayor integración con el resto del planeta” .\n Uno de los ejes centrales de su mensaje estuvo puesto en la puesta en marcha del entendimiento comercial con Europa y en el rol que deben cumplir tanto los gobiernos como las empresas en esta etapa. “El acuerdo con la Unión Europea ya dejó de ser una promesa para convertirse en una realidad operativa. Sin embargo, el éxito definitivo del entendimiento no está garantizado por sí solo: hoy más que nunca es indispensable una articulación ágil y efectiva entre los sectores público y privado para quitar cualquier traba burocrática que impida que nuestras empresas, especialmente las pymes, aprovechen ese mercado” , sostuvo Grinman.\n Asimismo, remarcó la urgencia de resolver los aspectos técnicos pendientes para capitalizar las oportunidades de negocios: “Vemos con entusiasmo cómo crecen las exportaciones del bloque hacia Europa, pero no podemos quedarnos a mitad de camino. Los gobiernos del Mercosur deben resolver con rapidez y criterio comercial cuestiones operativas clave, como la administración transparente de las cuotas de exportación y la simplificación aduanera, para que el acuerdo derrame en más inversiones y empleo” .\n De cara al semestre en el que una vez más la CAC estará al frente del CCCM (espacio reactivado en 2019 por iniciativa de la Entidad), Grinman sostuvo que el organismo regional trabajará sobre una agenda concreta que incluye la lucha frontal contra el contrabando y la informalidad, el apoyo a la internacionalización de las pequeñas y medianas empresas y la mejora en la integración física y logística entre las economías del bloque.\n Si bien reconoció que la ejecución de estas medidas corresponde a los Estados, subrayó el peso del sector privado organizado: “Lo que las entidades sí podemos y debemos hacer, coordinando esfuerzos a través de este Consejo, es hacer oír con fuerza y claridad la voz del empresariado ante las autoridades del bloque, acercando soluciones técnicas y marcando objeciones cuando sea necesario” .\n Finalmente, convocó a sus pares de la región a sostener un diálogo pragmático y ejecutivo durante los próximos seis meses para trasladar propuestas concretas a los gobiernos y transformar las oportunidades comerciales en resultados reales para las empresas y los ciudadanos del Mercosur.\n Seguir leyendo\n Jueves 2 de noviembre de 2026",
    "titulo": "La CAC asumió la presidencia del Consejo de Cámaras del Mercosur y pidió menos burocracia y más apertura comercial",
    "url": "https://www.cac.com.ar/noticias/la-cac-asumio-la-presidencia-del-consejo-de-camaras-del-mercosur-y-pidio-menos-burocracia-y-mas-apertura-comercial"
+  },
+  "CAC|la-carga-de-ingresos-brutos-sobre-el-comercio-crecio-casi-50-entre-2010-y-2026": {
+   "camara": "CAC",
+   "destinatario": null,
+   "fecha": "2026-12-07",
+   "id": "la-carga-de-ingresos-brutos-sobre-el-comercio-crecio-casi-50-entre-2010-y-2026",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "postura": null,
+   "texto": "La CAC analizó la evolución del tributo provincial en las 24 jurisdicciones del país. En el período estudiado, la alícuota efectiva promedio pasó de 2,62% a 3,92% en el comercio mayorista y de 2,71% a 3,83% en el minorista.\nLa Cámara Argentina de Comercio y Servicios (CAC) publicó un informe sobre la evolución del Impuesto sobre los Ingresos Brutos (IIBB) para el período 2010–2026 , en el que se observa un aumento significativo de la alícuota efectiva que grava al sector comercial.\n De acuerdo con el estudio de la CAC, cuya elaboración técnica estuvo a cargo del Instituto Argentino de Análisis Fiscal (IARAF) , en lo que refiere al mencionado tributo provincial la carga sobre las ventas netas de IVA pasó, en promedio, de 2,62% a 3,92% en el comercio mayorista -lo que representa un incremento del 49,6%, o 1,30 puntos porcentuales (p.p.)- y de 2,71% a 3,83% en el comercio minorista -una suba del 41,5%, equivalente a 1,12 p.p.-.\n El relevamiento señala que entre el 40% y el 50% de este aumento se produjo antes del Consenso Fiscal 2017: entre 2010 y 2017, la carga promedio subió 0,63 p.p. en el segmento mayorista y 0,46 p.p. en el minorista; mientras que, entre 2017 y 2026 la carga promedio sumó otros 0,67 p.p. en el comercio mayorista y 0,66 p.p. en el minorista. Asimismo, muestra que en 2026, entre 10 y 11 de las 24 jurisdicciones (según la actividad) aplican una alícuota del 5% o más al comercio mayorista de tamaño grande, y entre 9 y 11 al minorista, mientras que en 2010 ninguna provincia alcanzaba ese nivel.\n Dispersión entre jurisdicciones y disparidad provincial \n El estudio evidencia una marcada y persistente heterogeneidad en el mapa tributario del país: en 2026, las alícuotas efectivas oscilan entre el 2% y el 5,5%. Mientras que Formosa, Santiago del Estero y San Juan mantuvieron su carga sin cambios durante todo el período analizado —y San Luis incluso la redujo en el segmento de tamaño grande—, Río Negro, Chubut y Jujuy registraron los mayores aumentos, con subas de entre 2,8 y 3,7 puntos porcentuales en la venta mayorista de alimentos.\n Es de remarcar que la aplicación de alícuotas diferenciales según el tramo de facturación genera una mayor presión sobre las empresas de mayor porte. Como resultado de este esquema, la carga efectiva de una empresa grande supera en 0,6 p.p. (en el sector mayorista) y en 0,9 p.p. (en el minorista) a la de una microempresa. Asimismo, el informe destaca que desde 2014 la alícuota promedio del comercio mayorista supera a la del minorista, un fenómeno que acentúa el efecto cascada de este impuesto cuestionado por la CAC en repetidas ocasiones, cuyo incremento termina trasladándose a los precios que pagan los consumidores.\n El titular de la Entidad, Natalio Mario Grinman , reflexionó al respecto: “ Reiteradamente señalamos a la excesiva carga tributaria como uno de los grandes males que afectan a las empresas argentinas, que limita severamente sus posibilidades de crecimiento. Si bien en los últimos años se han logrado avances con la reducción o eliminación de algunos tributos nacionales, vemos que a nivel nacional el panorama es bastante desalentador, tal como lo evidencia los números de este reporte ”. \n “ Es imprescindible que los fiscos provinciales comprendan que la constante asfixia a las empresas acaba por perjudicar el progreso económico y social de sus respectivos territorios, y que hagan sus mayores esfuerzos por eficientizar el gasto y así reducir esta carga ”, concluyó. \n Por último, el relevamiento señala que, si bien los descuentos y sobrecargos de alcance general tienen actualmente un efecto promedio casi nulo, resultan decisivos en determinadas jurisdicciones. Un ejemplo concreto se registró en Río Negro, donde en 2025 la eliminación de la bonificación por cumplimiento elevó la alícuota efectiva de los comercios de los tramos de facturación micro, pequeño y mediano de 3,5% a 5%, sin necesidad de modificar la alícuota legal. En paralelo, se observa la difusión de beneficios condicionados —orientados en especial al empleo y la inversión— que pueden reducir sustancialmente la carga de los contribuyentes que acceden a ellos, pero que no modifican la alícuota del contribuyente típico.\n Se adjunta informe completo junto con los datos por sector y actividad entre 2010 y 2026.\n ‍\n Mapa tributario\n Seguir leyendo\n Jueves 17 de noviembre de 2026",
+   "titulo": "La carga de Ingresos Brutos sobre el comercio creció casi 50% entre 2010 y 2026",
+   "url": "https://www.cac.com.ar/noticias/la-carga-de-ingresos-brutos-sobre-el-comercio-crecio-casi-50-entre-2010-y-2026"
   },
   "CAC|proyecto-de-ley-de-competitividad-financiera---consideraciones-de-la-cac": {
    "camara": "CAC",
@@ -276,6 +287,11 @@
   "CAC|en-mayo-se-registro-una-nueva-suba-del-consumo-de-hogares-en-bienes-y-servicios": {
    "origen": "informe estadístico periódico, no se codifica (ADR-0380)"
   },
+  "CAC|en-noviembre-la-venta-ilegal-callejera-en-caba-bajo-22-6-en-relacion-al-ano-pasado": {
+   "fecha": "2026-12-14",
+   "origen": "informe estadístico periódico, no se codifica (ADR-0380)",
+   "titulo": "en noviembre la venta ilegal callejera en caba bajo 22 6 en relacion al ano pasado"
+  },
   "CAC|en-noviembre-la-venta-ilegal-callejera-en-caba-bajo-51-2-en-relacion-a-2023": {
    "origen": "informe estadístico periódico, no se codifica (ADR-0380)"
   },
@@ -460,6 +476,10 @@
   },
   "CAC|la-cac-se-reunio-con-el-jefe-de-gabinete-manuel-adorni": {
    "origen": "codificacion ADR-0380"
+  },
+  "CAC|la-carga-de-ingresos-brutos-sobre-el-comercio-crecio-casi-50-entre-2010-y-2026": {
+   "fecha": "2026-12-07",
+   "titulo": "La carga de Ingresos Brutos sobre el comercio creció casi 50% entre 2010 y 2026"
   },
   "CAC|la-defensa-a-ultranza-del-equilibrio-en-las-cuentas-publicas-es-muy-saludable": {
    "origen": "codificacion ADR-0380"

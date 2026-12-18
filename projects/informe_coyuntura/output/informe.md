@@ -1,7 +1,7 @@
 ---
 periodo: "2026-12"
-generado: "2026-12-12 23:53:15"
-score_global: 3.2
+generado: "2026-12-18 16:04:07"
+score_global: 3.1
 barbarismo_activo: "tecnocrático"
 cinturon_dominante: "macro"
 alerta_multicinturon: false
@@ -10,21 +10,21 @@ schema_version: "1.2.0"
 
 # Informe de Coyuntura — 2026-12
 
-**Score global:** 3.2/10  |  **Riesgo dominante:** tecnocrático (macro, 4.8/10)
+**Score global:** 3.1/10  |  **Riesgo dominante:** tecnocrático (macro, 4.5/10)
 
 ## Cinturones
 
-### 🟡 Macro — score 4.8/10 (en_tension)
+### 🟡 Macro — score 4.5/10 (en_tension)
 *Riesgo de barbarismo: tecnocrático*
 
 | Indicador | Valor | Unidad | Fecha | Estado |
 |---|---|---|---|---|
-| ipc_total | 2.17 | % mensual | 2026-10-01 | fresco |
+| ipc_total | 1.52 | % mensual | 2026-11-01 | fresco |
 | reservas_bcra | 6427.0 | Millones de dólares | 2026-10-31 | fresco |
-| reservas_brutas | 49321.0 | Millones de dólares | 2026-12-09 | fresco |
+| reservas_brutas | 50127.0 | Millones de dólares | 2026-12-15 | fresco |
 | meta_reservas_fmi | 137.1 | % de la meta prorrateada | 2026-10-31 | fresco |
-| idc | -0.35 | σ frente a su historia | 2026-10-01 | fresco |
-| badlar | 23.5 | % anual | 2026-12-10 | fresco |
+| idc | -0.35 | σ frente a su historia | 2026-11-01 | fresco |
+| badlar | 23.94 | % anual | 2026-12-16 | fresco |
 | emae_ia | -1.2 | % interanual | 2026-09-01 | fresco |
 | emae_difusion | 33.33 | % de sectores en crecimiento interanual | 2026-09-01 | fresco |
 | ipi_manufacturero | -2.46 | % interanual (promedio de 3 meses) | 2026-10-01 | fresco |
@@ -35,16 +35,16 @@ schema_version: "1.2.0"
 | terminos_intercambio | 143.86 | índice (base 2004 = 100) | 2026-07-01 | fresco |
 | tcr_terminos_intercambio | 49.8 | puntaje (0-100) | 2026-09-01 | ⚠ cache |
 | rem_ipc_12m | 23.5 | % anual esperado | 2026-11-30 | fresco |
-| idm | 1.57 | puntos porcentuales (brecha interanual real) | 2026-10-01 | fresco |
-| desequilibrio_monetario | 74.35 | puntos de tensión (0-100) | 2026-10-01 | fresco |
+| idm | -0.89 | puntos porcentuales (brecha interanual real) | 2026-11-01 | fresco |
+| desequilibrio_monetario | 74.24 | puntos de tensión (0-100) | 2026-10-01 | fresco |
 | iai | -1.05 | % interanual ponderado | 2026-10-01 | fresco |
 | icip | 14.79 | % interanual ponderado | 2026-08-01 | fresco |
-| credito_privado | -1.1 | % interanual real (crédito en pesos) | 2026-10-01 | fresco |
+| credito_privado | -0.9 | % interanual real (crédito en pesos) | 2026-11-01 | fresco |
 | costo_financiamiento_tesoro | 5.94 | % real anual (tasa efectiva anual frente a la inflación esperada) | 2026-11-01 | fresco |
 | resultado_primario | 6.53 | % de la recaudación (acumulado de 12 meses) | 2026-10-01 | fresco |
-| prestamos_privados | 2.96 | % mensual nominal | 2026-12-04 | fresco |
-| base_monetaria | -3.05 | % mensual nominal | 2026-12-09 | fresco |
-| tc_mayorista | 5.31 | % mensual | 2026-12-11 | fresco |
+| prestamos_privados | 3.35 | % mensual nominal | 2026-12-14 | fresco |
+| base_monetaria | 11.17 | % mensual nominal | 2026-12-15 | fresco |
+| tc_mayorista | 3.5 | % mensual | 2026-12-17 | fresco |
 
 ### 🟢 Politica — score 2.0/10 (estable)
 *Riesgo de barbarismo: político*
@@ -92,7 +92,7 @@ schema_version: "1.2.0"
 
 | Indicador | Valor | Unidad | Fecha | Estado |
 |---|---|---|---|---|
-| ipc_total | 2.17 | % mensual | 2026-10-01 | fresco |
+| ipc_total | 1.52 | % mensual | 2026-11-01 | fresco |
 | desocupacion | 0.1 | % | 2026-04-01 | fresco |
 
 **Retirados del índice — el colector lo sigue relevando pero ya NO compone el índice ni el score de arriba** (distinto de suspendido: no tiene motivo de reingreso porque no va a volver a puntuar; puede ser ancla de validación externa. Ver `publicar.VIDA_OCULTOS` y la ficha metodológica del indicador):
@@ -106,34 +106,35 @@ schema_version: "1.2.0"
 
 | Indicador | Valor | Unidad | Fecha | Estado |
 |---|---|---|---|---|
-| cepo_mulc | 8.12 | % de brecha entre el contado con liquidación y el mayorista | 2026-12-11 | fresco |
+| cepo_mulc | 7.65 | % de brecha entre el contado con liquidación y el mayorista | 2026-12-18 | fresco |
 | apertura_comercial | 6.24 | % del intercambio (alícuota efectiva) | 2026-10-01 | fresco |
 | desregulacion_normativa | 19775.0 | artículos de normas modificados o eliminados, acumulados desde dic-2023 | 2026-11-01 | fresco |
 | reduccion_estado | -22.92 | % de variación frente a diciembre de 2023 (dotación de la Administración Pública Nacional) | 2026-10-01 | fresco |
-| gasto_funcionamiento | -28.19 | % de variación real: promedio de los últimos 12 meses frente al promedio de 2023 | 2026-10-01 | fresco |
-| fal_modernizacion_laboral | 90.0 | Índice 0–100 (FAL: cinco hitos de construcción y adopción) | 2026-12-12 | fresco |
-| siniestralidad_laboral | -5.0 | % variación del índice de incidencia (mismo período, contra el año anterior) | 2026-06-01 | fresco |
+| gasto_funcionamiento | -27.71 | % de variación real: promedio de los últimos 12 meses frente al promedio de 2023 | 2026-11-01 | fresco |
+| fal_modernizacion_laboral | 90.0 | Índice 0–100 (FAL: cinco hitos de construcción y adopción) | 2026-12-18 | fresco |
+| siniestralidad_laboral | -5.0 | % variación del índice de incidencia (mismo período, contra el año anterior) | 2026-06-01 | ⚠ cache |
 | juicios_trabajo_capital | 12.4 | % variación juicios entrados (12 meses frente a los 12 meses previos) | 2026-06-01 | fresco |
 | privatizaciones | 53.1 | % de avance (etapas 0-4, cartera Ley Bases) | 2026-11-07 | fresco |
-| rigi_inversiones | 130.4 | % de la promesa de US$ 100.000 M aprobado | 2026-12-12 | fresco |
-| concesiones_infraestructura | 100.0 | % de km adjudicados / km del plan (Red Federal de Concesiones) | 2026-12-12 | fresco |
-| asistencia_directa | 100.0 | hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja) | 2026-12-12 | fresco |
+| rigi_inversiones | 130.4 | % de la promesa de US$ 100.000 M aprobado | 2026-12-18 | fresco |
+| concesiones_infraestructura | 100.0 | % de km adjudicados / km del plan (Red Federal de Concesiones) | 2026-08-24 | fresco |
+| asistencia_directa | 100.0 | hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja) | 2026-12-18 | fresco |
 | protocolo_antipiquetes | 74.2 | % de reducción de cortes por manifestación en la Ciudad de Buenos Aires frente a 2023 | 2025-12-31 | fresco |
 | libertad_opcion_salud | 100.0 | Avance de la libre elección de cobertura de salud (hitos 0–100) | 2026-09-01 | fresco |
-| alertas_manifestacion | 0 | alertas de manifestación (mes corriente, GTFS-RT) | 2026-12-12 | fresco |
-| protestas_caba | 280 | eventos de protesta en 12 meses (CABA, ACLED) | 2026-11-01 | fresco |
+| alertas_manifestacion | 0 | alertas de manifestación (mes corriente, GTFS-RT) | 2026-12-18 | fresco |
+| protestas_caba | 285 | eventos de protesta en 12 meses (CABA, ACLED) | 2026-11-01 | fresco |
 
 **Suspendidos — archivo histórico, NO integran el índice ni el score de arriba:**
 
 | Indicador | Último valor | Unidad | Fecha | Suspendido desde | Motivo |
 |---|---|---|---|---|---|
 | masa_salarial | -29.69 | % de variación real frente a 2023-09 (remuneraciones del sector público nacional) | 2026-09-01 | agosto de 2026 | CIGOB pidió sacarlo del índice: la forma de exponer estos datos genera dudas sobre las afirmaciones que permiten sostener, y no conviene incluirlo hasta tener certeza. El dato se sigue relevando cada mes, pero no puntúa ni se publica como tarjeta. |
-| reestructuracion_organismos | 24.4 | % de avance (proxy InfoLeg, caso por caso) | 2026-12-12 | agosto de 2026 (ADR-0247) | El porcentaje dividía cosas de unidades distintas: 11 son NORMAS —que afectan unas 18 entidades— y 45 es una convención documental, no una meta oficial. Además el buscador se salteaba cierres conocidos como el del ENOHSA. Un avance sobre un denominador que nadie fijó no es un porcentaje de avance. |
+| reestructuracion_organismos | 24.4 | % de avance (proxy InfoLeg, caso por caso) | 2026-12-18 | agosto de 2026 (ADR-0247) | El porcentaje dividía cosas de unidades distintas: 11 son NORMAS —que afectan unas 18 entidades— y 45 es una convención documental, no una meta oficial. Además el buscador se salteaba cierres conocidos como el del ENOHSA. Un avance sobre un denominador que nadie fijó no es un porcentaje de avance. |
 | litigiosidad_laboral | 1.1 | % variación de juicios del sistema de riesgos del trabajo (12 meses frente a los 12 meses previos) | 2026-08-01 | octubre de 2026 (ADR-0385) | Contaba los juicios que llegan al sistema de riesgos del trabajo, no los accidentes y enfermedades que el sistema registra, que es lo que pidió medir la dirección de CiGob. Lo reemplaza la siniestralidad registrada, con el mismo peso en la dimensión. El dato se sigue calculando. |
 
 ## Advertencias
 
 - `desactualizado:politica:apoyo_empresario,apoyo_comercio,apoyo_construccion`
+- `desactualizado:gestion:siniestralidad_laboral`
 
 ---
-*Generado por CIGOB — 2026-12-12 23:53:15 — schema 1.2.0*
+*Generado por CIGOB — 2026-12-18 16:04:07 — schema 1.2.0*

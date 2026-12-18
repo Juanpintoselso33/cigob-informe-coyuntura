@@ -177,6 +177,10 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
 2024-01-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
 2023-12-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
+2026-12-17,tc_mayorista,1617.6793,ARS/USD,BCRA
+2026-12-16,tc_mayorista,1620.6107,ARS/USD,BCRA
+2026-12-15,tc_mayorista,1627.9758,ARS/USD,BCRA
+2026-12-14,tc_mayorista,1629.4082,ARS/USD,BCRA
 2026-12-11,tc_mayorista,1629.1393,ARS/USD,BCRA
 2026-12-10,tc_mayorista,1628.0915,ARS/USD,BCRA
 2026-12-09,tc_mayorista,1624.4364,ARS/USD,BCRA
@@ -1191,7 +1195,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,resultado_primario,-2.78,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
 2024-01-01,resultado_primario,-6.09,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
 2023-12-01,resultado_primario,-12.02,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
-2026-12-01,reservas_brutas,49321.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
+2026-12-01,reservas_brutas,50127.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-11-01,reservas_brutas,47434.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-10-01,reservas_brutas,48565.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-09-01,reservas_brutas,46092.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
@@ -1351,71 +1355,75 @@ fecha,indicador,valor,unidad,fuente
 2022-03-01,recaudacion,100.3,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2022-02-01,recaudacion,101.1,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2022-01-01,recaudacion,100.2,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
-2026-12-09,prestamos_privados,156967037.0,M ARS,BCRA
-2026-12-04,prestamos_privados,157326826.0,M ARS,BCRA
-2026-12-03,prestamos_privados,157232039.0,M ARS,BCRA
-2026-12-02,prestamos_privados,157630730.0,M ARS,BCRA
-2026-12-01,prestamos_privados,158089796.0,M ARS,BCRA
-2026-11-30,prestamos_privados,157477092.0,M ARS,BCRA
-2026-11-27,prestamos_privados,156654129.0,M ARS,BCRA
-2026-11-26,prestamos_privados,156164910.0,M ARS,BCRA
-2026-11-25,prestamos_privados,155839659.0,M ARS,BCRA
-2026-11-24,prestamos_privados,154613763.0,M ARS,BCRA
-2026-11-20,prestamos_privados,153254722.0,M ARS,BCRA
-2026-11-19,prestamos_privados,152416226.0,M ARS,BCRA
-2026-11-18,prestamos_privados,152067058.0,M ARS,BCRA
-2026-11-17,prestamos_privados,151578656.0,M ARS,BCRA
-2026-11-16,prestamos_privados,151049770.0,M ARS,BCRA
-2026-11-13,prestamos_privados,150910674.0,M ARS,BCRA
-2026-11-12,prestamos_privados,151511256.0,M ARS,BCRA
-2026-11-11,prestamos_privados,150281471.0,M ARS,BCRA
-2026-11-05,prestamos_privados,151215919.0,M ARS,BCRA
-2026-11-04,prestamos_privados,151452947.0,M ARS,BCRA
-2026-11-03,prestamos_privados,152044082.0,M ARS,BCRA
-2026-11-02,prestamos_privados,151694920.0,M ARS,BCRA
-2026-10-30,prestamos_privados,152657574.0,M ARS,BCRA
-2026-10-29,prestamos_privados,151406005.0,M ARS,BCRA
-2026-10-28,prestamos_privados,151176541.0,M ARS,BCRA
-2026-10-27,prestamos_privados,150907991.0,M ARS,BCRA
-2026-10-26,prestamos_privados,150366599.0,M ARS,BCRA
-2026-10-23,prestamos_privados,149698560.0,M ARS,BCRA
-2026-10-22,prestamos_privados,149314451.0,M ARS,BCRA
-2026-10-21,prestamos_privados,149019809.0,M ARS,BCRA
-2026-10-20,prestamos_privados,148486026.0,M ARS,BCRA
-2026-10-19,prestamos_privados,147768166.0,M ARS,BCRA
-2026-10-16,prestamos_privados,147325663.0,M ARS,BCRA
-2026-10-15,prestamos_privados,146877273.0,M ARS,BCRA
-2026-10-14,prestamos_privados,147535704.0,M ARS,BCRA
-2026-10-13,prestamos_privados,147190496.0,M ARS,BCRA
-2026-10-09,prestamos_privados,146565075.0,M ARS,BCRA
-2026-10-08,prestamos_privados,147680227.0,M ARS,BCRA
-2026-10-07,prestamos_privados,147707199.0,M ARS,BCRA
-2026-10-06,prestamos_privados,148561032.0,M ARS,BCRA
-2026-10-05,prestamos_privados,148310317.0,M ARS,BCRA
-2026-10-02,prestamos_privados,148943123.0,M ARS,BCRA
-2026-10-01,prestamos_privados,148971365.0,M ARS,BCRA
-2026-09-30,prestamos_privados,149496494.0,M ARS,BCRA
-2026-09-29,prestamos_privados,148773048.0,M ARS,BCRA
-2026-09-28,prestamos_privados,147907702.0,M ARS,BCRA
-2026-09-25,prestamos_privados,147167172.0,M ARS,BCRA
-2026-09-24,prestamos_privados,147477069.0,M ARS,BCRA
-2026-09-23,prestamos_privados,146519408.0,M ARS,BCRA
-2026-09-22,prestamos_privados,146197993.0,M ARS,BCRA
-2026-09-21,prestamos_privados,145756503.0,M ARS,BCRA
-2026-09-18,prestamos_privados,145285025.0,M ARS,BCRA
-2026-09-17,prestamos_privados,144589624.0,M ARS,BCRA
-2026-09-16,prestamos_privados,144424056.0,M ARS,BCRA
-2026-09-15,prestamos_privados,144232667.0,M ARS,BCRA
-2026-09-14,prestamos_privados,143792109.0,M ARS,BCRA
-2026-09-11,prestamos_privados,143179685.0,M ARS,BCRA
-2026-09-10,prestamos_privados,142925677.0,M ARS,BCRA
-2026-09-09,prestamos_privados,142740088.0,M ARS,BCRA
-2026-09-08,prestamos_privados,142214311.0,M ARS,BCRA
-2026-09-07,prestamos_privados,141806208.0,M ARS,BCRA
-2026-09-04,prestamos_privados,143634982.0,M ARS,BCRA
-2026-09-03,prestamos_privados,143691262.0,M ARS,BCRA
-2026-09-02,prestamos_privados,144125790.0,M ARS,BCRA
-2026-09-01,prestamos_privados,144738918.0,M ARS,BCRA
+2026-12-15,prestamos_privados,158453189.0,M ARS,BCRA
+2026-12-14,prestamos_privados,157572957.0,M ARS,BCRA
+2026-12-11,prestamos_privados,157545860.0,M ARS,BCRA
+2026-12-10,prestamos_privados,158025119.0,M ARS,BCRA
+2026-12-09,prestamos_privados,157338727.0,M ARS,BCRA
+2026-12-04,prestamos_privados,157433656.0,M ARS,BCRA
+2026-12-03,prestamos_privados,157308396.0,M ARS,BCRA
+2026-12-02,prestamos_privados,158096920.0,M ARS,BCRA
+2026-12-01,prestamos_privados,158458989.0,M ARS,BCRA
+2026-11-30,prestamos_privados,157829823.0,M ARS,BCRA
+2026-11-27,prestamos_privados,157017442.0,M ARS,BCRA
+2026-11-26,prestamos_privados,156525065.0,M ARS,BCRA
+2026-11-25,prestamos_privados,156201599.0,M ARS,BCRA
+2026-11-24,prestamos_privados,154971969.0,M ARS,BCRA
+2026-11-20,prestamos_privados,153615617.0,M ARS,BCRA
+2026-11-19,prestamos_privados,152771024.0,M ARS,BCRA
+2026-11-18,prestamos_privados,152423896.0,M ARS,BCRA
+2026-11-17,prestamos_privados,151934124.0,M ARS,BCRA
+2026-11-16,prestamos_privados,151404645.0,M ARS,BCRA
+2026-11-13,prestamos_privados,151264944.0,M ARS,BCRA
+2026-11-12,prestamos_privados,151863386.0,M ARS,BCRA
+2026-11-11,prestamos_privados,150635943.0,M ARS,BCRA
+2026-11-05,prestamos_privados,151569815.0,M ARS,BCRA
+2026-11-04,prestamos_privados,151806004.0,M ARS,BCRA
+2026-11-03,prestamos_privados,152398967.0,M ARS,BCRA
+2026-11-02,prestamos_privados,152050190.0,M ARS,BCRA
+2026-10-30,prestamos_privados,152670723.0,M ARS,BCRA
+2026-10-29,prestamos_privados,151767664.0,M ARS,BCRA
+2026-10-28,prestamos_privados,151540503.0,M ARS,BCRA
+2026-10-27,prestamos_privados,151271586.0,M ARS,BCRA
+2026-10-26,prestamos_privados,150728932.0,M ARS,BCRA
+2026-10-23,prestamos_privados,150057824.0,M ARS,BCRA
+2026-10-22,prestamos_privados,149679452.0,M ARS,BCRA
+2026-10-21,prestamos_privados,149380496.0,M ARS,BCRA
+2026-10-20,prestamos_privados,148849436.0,M ARS,BCRA
+2026-10-19,prestamos_privados,148131818.0,M ARS,BCRA
+2026-10-16,prestamos_privados,147687549.0,M ARS,BCRA
+2026-10-15,prestamos_privados,147247916.0,M ARS,BCRA
+2026-10-14,prestamos_privados,147906525.0,M ARS,BCRA
+2026-10-13,prestamos_privados,147563952.0,M ARS,BCRA
+2026-10-09,prestamos_privados,146931832.0,M ARS,BCRA
+2026-10-08,prestamos_privados,148050691.0,M ARS,BCRA
+2026-10-07,prestamos_privados,148082919.0,M ARS,BCRA
+2026-10-06,prestamos_privados,148938018.0,M ARS,BCRA
+2026-10-05,prestamos_privados,148685560.0,M ARS,BCRA
+2026-10-02,prestamos_privados,149304540.0,M ARS,BCRA
+2026-10-01,prestamos_privados,149342680.0,M ARS,BCRA
+2026-09-30,prestamos_privados,149491075.0,M ARS,BCRA
+2026-09-29,prestamos_privados,149150993.0,M ARS,BCRA
+2026-09-28,prestamos_privados,148285305.0,M ARS,BCRA
+2026-09-25,prestamos_privados,147545115.0,M ARS,BCRA
+2026-09-24,prestamos_privados,147853717.0,M ARS,BCRA
+2026-09-23,prestamos_privados,146895450.0,M ARS,BCRA
+2026-09-22,prestamos_privados,146573387.0,M ARS,BCRA
+2026-09-21,prestamos_privados,146133716.0,M ARS,BCRA
+2026-09-18,prestamos_privados,145661596.0,M ARS,BCRA
+2026-09-17,prestamos_privados,144965615.0,M ARS,BCRA
+2026-09-16,prestamos_privados,144798314.0,M ARS,BCRA
+2026-09-15,prestamos_privados,144606325.0,M ARS,BCRA
+2026-09-14,prestamos_privados,144166669.0,M ARS,BCRA
+2026-09-11,prestamos_privados,143554142.0,M ARS,BCRA
+2026-09-10,prestamos_privados,143300900.0,M ARS,BCRA
+2026-09-09,prestamos_privados,143115835.0,M ARS,BCRA
+2026-09-08,prestamos_privados,142588817.0,M ARS,BCRA
+2026-09-07,prestamos_privados,142209686.0,M ARS,BCRA
+2026-09-04,prestamos_privados,144008810.0,M ARS,BCRA
+2026-09-03,prestamos_privados,144063790.0,M ARS,BCRA
+2026-09-02,prestamos_privados,144499163.0,M ARS,BCRA
+2026-09-01,prestamos_privados,145112563.0,M ARS,BCRA
 2026-08-31,prestamos_privados,145776210.0,M ARS,BCRA
 2026-08-28,prestamos_privados,144470695.0,M ARS,BCRA
 2026-08-27,prestamos_privados,144423617.0,M ARS,BCRA
@@ -2124,6 +2132,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,ipi_manufacturero,-11.65,% i.a. (promedio 3 meses),INDEC — IPI manufacturero (planilla original vigente)
 2024-01-01,ipi_manufacturero,-10.03,% i.a. (promedio 3 meses),INDEC — IPI manufacturero (planilla original vigente)
 2023-12-01,ipi_manufacturero,-6.17,% i.a. (promedio 3 meses),INDEC — IPI manufacturero (planilla original vigente)
+2026-11-01,ipc_total,1.52,% mensual,INDEC (derivado del nivel del IPC)
 2026-10-01,ipc_total,2.17,% mensual,INDEC (derivado del nivel del IPC)
 2026-09-01,ipc_total,1.93,% mensual,INDEC (derivado del nivel del IPC)
 2026-08-01,ipc_total,1.66,% mensual,INDEC (derivado del nivel del IPC)
@@ -2182,7 +2191,7 @@ fecha,indicador,valor,unidad,fuente
 2022-03-01,ipc_total,6.73,% mensual,INDEC (derivado del nivel del IPC)
 2022-02-01,ipc_total,4.69,% mensual,INDEC (derivado del nivel del IPC)
 2022-01-01,ipc_total,3.88,% mensual,INDEC (derivado del nivel del IPC)
-2021-12-01,ipc_total,3.84,% mensual,INDEC (derivado del nivel del IPC)
+2026-11-01,ipc_nucleo,1.45,% mensual,INDEC — IPC núcleo nacional (vía datos.gob.ar)
 2026-10-01,ipc_nucleo,1.5,% mensual,INDEC — IPC núcleo nacional (vía datos.gob.ar)
 2026-09-01,ipc_nucleo,1.68,% mensual,INDEC — IPC núcleo nacional (vía datos.gob.ar)
 2026-08-01,ipc_nucleo,1.81,% mensual,INDEC — IPC núcleo nacional (vía datos.gob.ar)
@@ -2218,7 +2227,8 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,ipc_nucleo,12.29,% mensual,INDEC — IPC núcleo nacional (vía datos.gob.ar)
 2024-01-01,ipc_nucleo,20.22,% mensual,INDEC — IPC núcleo nacional (vía datos.gob.ar)
 2023-12-01,ipc_nucleo,28.26,% mensual,INDEC — IPC núcleo nacional (vía datos.gob.ar)
-2026-10-01,idm,1.57,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
+2026-11-01,idm,-0.89,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
+2026-10-01,idm,1.52,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
 2026-09-01,idm,1.62,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
 2026-08-01,idm,2.15,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
 2026-07-01,idm,4.47,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
@@ -2254,44 +2264,43 @@ fecha,indicador,valor,unidad,fuente
 2024-01-01,idm,4.35,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
 2023-12-01,idm,4.23,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
 2023-11-01,idm,-5.24,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
-2023-10-01,idm,3.21,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
-2026-10-01,idc,-0.35,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2026-09-01,idc,-0.39,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2026-11-01,idc,-0.35,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2026-10-01,idc,-0.34,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2026-09-01,idc,-0.38,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-08-01,idc,-0.29,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2026-07-01,idc,-0.37,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2026-07-01,idc,-0.36,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-06-01,idc,-0.28,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-05-01,idc,-0.35,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2026-04-01,idc,-0.34,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2026-03-01,idc,-0.46,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2026-04-01,idc,-0.33,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2026-03-01,idc,-0.45,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-02-01,idc,-0.3,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-01-01,idc,-0.23,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2025-12-01,idc,-0.14,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2025-11-01,idc,-0.05,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2025-12-01,idc,-0.13,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2025-11-01,idc,-0.04,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2025-10-01,idc,-0.01,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2025-09-01,idc,0.37,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2025-08-01,idc,0.51,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2025-07-01,idc,0.36,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2025-06-01,idc,0.46,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2025-05-01,idc,0.47,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2025-07-01,idc,0.37,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2025-06-01,idc,0.47,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2025-05-01,idc,0.48,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2025-04-01,idc,0.43,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2025-03-01,idc,0.25,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2025-02-01,idc,0.36,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2025-01-01,idc,0.14,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2024-12-01,idc,-0.18,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2024-12-01,idc,-0.17,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2024-11-01,idc,-0.03,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2024-10-01,idc,-0.44,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2024-10-01,idc,-0.43,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2024-09-01,idc,-0.64,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2024-08-01,idc,-0.76,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2024-07-01,idc,-0.79,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2024-07-01,idc,-0.78,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2024-06-01,idc,-0.75,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2024-05-01,idc,-0.69,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2024-04-01,idc,-1.13,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2024-03-01,idc,-1.18,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2024-05-01,idc,-0.7,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2024-04-01,idc,-1.14,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2024-03-01,idc,-1.19,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2024-02-01,idc,-1.05,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2024-01-01,idc,-1.83,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2023-12-01,idc,-2.25,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2023-11-01,idc,-0.63,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2023-10-01,idc,0.47,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2024-01-01,idc,-1.84,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2023-12-01,idc,-2.26,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2023-11-01,idc,-0.64,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-08-01,icip,14.79,% i.a. ponderado,INDEC (servicios informática + productividad)
 2026-07-01,icip,13.63,% i.a. ponderado,INDEC (servicios informática + productividad)
 2026-06-01,icip,2.89,% i.a. ponderado,INDEC (servicios informática + productividad)
@@ -2460,7 +2469,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,emae_difusion,46.67,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
 2024-01-01,emae_difusion,40.0,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
 2023-12-01,emae_difusion,53.33,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
-2026-10-01,desequilibrio_monetario,74.35,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
+2026-10-01,desequilibrio_monetario,74.24,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
 2026-09-01,desequilibrio_monetario,67.52,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
 2026-08-01,desequilibrio_monetario,64.02,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
 2026-07-01,desequilibrio_monetario,58.2,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
@@ -2489,6 +2498,7 @@ fecha,indicador,valor,unidad,fuente
 2024-07-01,cuenta_corriente,927.0,M USD (acum. 4 trimestres),INDEC — balanza de pagos (vía datos.gob.ar)
 2024-04-01,cuenta_corriente,-6099.5,M USD (acum. 4 trimestres),INDEC — balanza de pagos (vía datos.gob.ar)
 2024-01-01,cuenta_corriente,-16422.5,M USD (acum. 4 trimestres),INDEC — balanza de pagos (vía datos.gob.ar)
+2026-11-01,credito_privado,-0.9,% i.a. real (crédito en pesos),"BCRA (préstamos al sector privado en pesos, var. 117) + IPC INDEC"
 2026-10-01,credito_privado,-1.1,% i.a. real (crédito en pesos),"BCRA (préstamos al sector privado en pesos, var. 117) + IPC INDEC"
 2026-09-01,credito_privado,-0.5,% i.a. real (crédito en pesos),"BCRA (préstamos al sector privado en pesos, var. 117) + IPC INDEC"
 2026-08-01,credito_privado,-0.3,% i.a. real (crédito en pesos),"BCRA (préstamos al sector privado en pesos, var. 117) + IPC INDEC"
@@ -2558,6 +2568,10 @@ fecha,indicador,valor,unidad,fuente
 2024-04-01,costo_financiamiento_tesoro,-10.39,% real anual,Sec. de Finanzas (colocaciones) + BCRA (REM)
 2024-03-01,costo_financiamiento_tesoro,-13.58,% real anual,Sec. de Finanzas (colocaciones) + BCRA (REM)
 2023-12-01,costo_financiamiento_tesoro,-12.24,% real anual,Sec. de Finanzas (colocaciones) + BCRA (REM)
+2026-12-15,base_monetaria,52506360.0,M ARS,BCRA
+2026-12-14,base_monetaria,52219994.0,M ARS,BCRA
+2026-12-11,base_monetaria,51677879.0,M ARS,BCRA
+2026-12-10,base_monetaria,50380164.0,M ARS,BCRA
 2026-12-09,base_monetaria,50030927.0,M ARS,BCRA
 2026-12-04,base_monetaria,51934779.0,M ARS,BCRA
 2026-12-03,base_monetaria,49377237.0,M ARS,BCRA
@@ -3286,6 +3300,10 @@ fecha,indicador,valor,unidad,fuente
 2023-12-05,base_monetaria,8913664.0,M ARS,BCRA
 2023-12-04,base_monetaria,8457920.0,M ARS,BCRA
 2023-12-01,base_monetaria,8510332.0,M ARS,BCRA
+2026-12-16,badlar,23.9375,% anual,BCRA
+2026-12-15,badlar,23.6875,% anual,BCRA
+2026-12-14,badlar,22.8125,% anual,BCRA
+2026-12-11,badlar,22.875,% anual,BCRA
 2026-12-10,badlar,23.5,% anual,BCRA
 2026-12-09,badlar,22.375,% anual,BCRA
 2026-12-04,badlar,22.0625,% anual,BCRA

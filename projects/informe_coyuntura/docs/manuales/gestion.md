@@ -184,7 +184,7 @@ Suma de pesos: 100%.
 
 **Bandas**: > 75 → 100 · 55–75 → 85 · 35–55 → 65 · 15–35 → 40 · ≤ 15 → 10
 
-**Lo gobiernan**: [ADR-0087](../adr/0087-preadjudicado-no-es-adjudicado.md) "Preadjudicado" contiene "Adjudicado" · [ADR-0244](../adr/0244-el-acto-juridico-manda-sobre-el-estado-del-portal.md) El acto jurídico manda sobre el estado del portal · [ADR-0269](../adr/0269-la-semilla-a-mano-no-le-gana-al-ultimo-valor-bueno.md) La semilla escrita a mano no le gana al último valor bueno · [ADR-0361](../adr/0361-respuesta-a-la-auditoria-del-cinturon-de-gestion.md) Respuesta a la auditoría del cinturón de Gestión (septiembre de 2026) · [ADR-0407](../adr/0407-corredores-viales-sale-de-la-cartera-de-privatizaciones.md) Corredores Viales sale de la cartera de privatizaciones
+**Lo gobiernan**: [ADR-0087](../adr/0087-preadjudicado-no-es-adjudicado.md) "Preadjudicado" contiene "Adjudicado" · [ADR-0244](../adr/0244-el-acto-juridico-manda-sobre-el-estado-del-portal.md) El acto jurídico manda sobre el estado del portal · [ADR-0269](../adr/0269-la-semilla-a-mano-no-le-gana-al-ultimo-valor-bueno.md) La semilla escrita a mano no le gana al último valor bueno · [ADR-0361](../adr/0361-respuesta-a-la-auditoria-del-cinturon-de-gestion.md) Respuesta a la auditoría del cinturón de Gestión (septiembre de 2026) · [ADR-0407](../adr/0407-corredores-viales-sale-de-la-cartera-de-privatizaciones.md) Corredores Viales sale de la cartera de privatizaciones · [ADR-0449](../adr/0449-concesiones-con-el-plan-entero-adjudicado-no-envejece.md) Concesiones: con el plan entero adjudicado, la card no envejece
 
 ### Dimensión `social_orden` (10%)
 
@@ -256,7 +256,7 @@ histórica.
 
 ## Todos los ADR vigentes de este cinturón
 
-59 en total. El índice completo, con los superados y rechazados, está en [docs/adr/README.md](../adr/README.md).
+60 en total. El índice completo, con los superados y rechazados, está en [docs/adr/README.md](../adr/README.md).
 
 - [0006](../adr/0006-brecha-cambiaria-ccl-mayorista.md) — La brecha cambiaria (cepo_mulc) se mide CCL/mayorista, no CCL/oficial-minorista
 - [0011](../adr/0011-rigi-plataforma-oficial.md) — El RIGI se mide desde la plataforma oficial (inversión aprobada/pipeline), no por conteo de normas
@@ -317,3 +317,4 @@ histórica.
 - [0408](../adr/0408-los-piquetes-vuelven-a-la-ciudad.md) — Los piquetes vuelven a la Ciudad de Buenos Aires
 - [0414](../adr/0414-el-gasto-de-funcionamiento-se-compara-con-todo-2023.md) — El gasto de funcionamiento se compara con todo 2023
 - [0419](../adr/0419-el-rigi-se-mide-contra-la-promesa-de-100000-millones.md) — El RIGI se mide contra la promesa de US$ 100.000 millones
+- [0449](../adr/0449-concesiones-con-el-plan-entero-adjudicado-no-envejece.md) — Concesiones: con el plan entero adjudicado, la card no envejece
