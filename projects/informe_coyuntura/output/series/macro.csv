@@ -177,6 +177,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
 2024-01-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
 2023-12-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
+2026-12-18,tc_mayorista,1622.943,ARS/USD,BCRA
 2026-12-17,tc_mayorista,1617.6793,ARS/USD,BCRA
 2026-12-16,tc_mayorista,1620.6107,ARS/USD,BCRA
 2026-12-15,tc_mayorista,1627.9758,ARS/USD,BCRA
@@ -911,7 +912,8 @@ fecha,indicador,valor,unidad,fuente
 2023-12-05,tc_mayorista,363.025,ARS/USD,BCRA
 2023-12-04,tc_mayorista,362.525,ARS/USD,BCRA
 2023-12-01,tc_mayorista,361.025,ARS/USD,BCRA
-2026-10-01,saldo_comercial_impo_12m,73914.1,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
+2026-11-01,saldo_comercial_impo_12m,74266.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
+2026-10-01,saldo_comercial_impo_12m,73921.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-09-01,saldo_comercial_impo_12m,74396.3,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-08-01,saldo_comercial_impo_12m,74504.3,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-07-01,saldo_comercial_impo_12m,74260.4,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
@@ -961,7 +963,8 @@ fecha,indicador,valor,unidad,fuente
 2022-11-01,saldo_comercial_impo_12m,82721.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2022-10-01,saldo_comercial_impo_12m,82726.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2022-09-01,saldo_comercial_impo_12m,81894.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
-2026-10-01,saldo_comercial_expo_12m,102943.2,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
+2026-11-01,saldo_comercial_expo_12m,104068.9,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
+2026-10-01,saldo_comercial_expo_12m,102999.8,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-09-01,saldo_comercial_expo_12m,100844.5,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-08-01,saldo_comercial_expo_12m,98937.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-07-01,saldo_comercial_expo_12m,97974.2,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
@@ -1011,7 +1014,8 @@ fecha,indicador,valor,unidad,fuente
 2022-11-01,saldo_comercial_expo_12m,88913.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2022-10-01,saldo_comercial_expo_12m,87982.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2022-09-01,saldo_comercial_expo_12m,86883.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
-2026-10-01,saldo_comercial_12m_usd,29029.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
+2026-11-01,saldo_comercial_12m_usd,29802.9,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
+2026-10-01,saldo_comercial_12m_usd,29078.8,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-09-01,saldo_comercial_12m_usd,26448.1,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-08-01,saldo_comercial_12m_usd,24432.7,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-07-01,saldo_comercial_12m_usd,23713.7,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
@@ -1061,7 +1065,8 @@ fecha,indicador,valor,unidad,fuente
 2022-11-01,saldo_comercial_12m_usd,6192.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2022-10-01,saldo_comercial_12m_usd,5256.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2022-09-01,saldo_comercial_12m_usd,4989.0,M USD (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
-2026-10-01,saldo_comercial_12m,16.41,% del comercio (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
+2026-11-01,saldo_comercial_12m,16.71,% del comercio (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
+2026-10-01,saldo_comercial_12m,16.44,% del comercio (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-09-01,saldo_comercial_12m,15.09,% del comercio (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-08-01,saldo_comercial_12m,14.09,% del comercio (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2026-07-01,saldo_comercial_12m,13.77,% del comercio (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
@@ -1111,7 +1116,8 @@ fecha,indicador,valor,unidad,fuente
 2022-11-01,saldo_comercial_12m,3.61,% del comercio (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2022-10-01,saldo_comercial_12m,3.08,% del comercio (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
 2022-09-01,saldo_comercial_12m,2.96,% del comercio (acum. 12 meses),INDEC — cuadro original ICA + historia datos.gob.ar
-2026-10-01,saldo_comercial,3393.560891620001,M USD,INDEC — cuadro original ICA + historia datos.gob.ar
+2026-11-01,saldo_comercial,3258.846660110001,M USD,INDEC — cuadro original ICA + historia datos.gob.ar
+2026-10-01,saldo_comercial,3443.292912069999,M USD,INDEC — cuadro original ICA + historia datos.gob.ar
 2026-09-01,saldo_comercial,2952.45680729,M USD,INDEC — cuadro original ICA + historia datos.gob.ar
 2026-08-01,saldo_comercial,2159.29184934,M USD,INDEC — cuadro original ICA + historia datos.gob.ar
 2026-07-01,saldo_comercial,2098.1280866399993,M USD,INDEC — cuadro original ICA + historia datos.gob.ar
@@ -1195,7 +1201,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,resultado_primario,-2.78,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
 2024-01-01,resultado_primario,-6.09,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
 2023-12-01,resultado_primario,-12.02,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
-2026-12-01,reservas_brutas,50127.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
+2026-12-01,reservas_brutas,50251.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-11-01,reservas_brutas,47434.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-10-01,reservas_brutas,48565.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-09-01,reservas_brutas,46092.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
@@ -1355,16 +1361,17 @@ fecha,indicador,valor,unidad,fuente
 2022-03-01,recaudacion,100.3,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2022-02-01,recaudacion,101.1,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2022-01-01,recaudacion,100.2,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
-2026-12-15,prestamos_privados,158453189.0,M ARS,BCRA
-2026-12-14,prestamos_privados,157572957.0,M ARS,BCRA
-2026-12-11,prestamos_privados,157545860.0,M ARS,BCRA
-2026-12-10,prestamos_privados,158025119.0,M ARS,BCRA
-2026-12-09,prestamos_privados,157338727.0,M ARS,BCRA
+2026-12-16,prestamos_privados,158411352.0,M ARS,BCRA
+2026-12-15,prestamos_privados,158467061.0,M ARS,BCRA
+2026-12-14,prestamos_privados,157555466.0,M ARS,BCRA
+2026-12-11,prestamos_privados,157545587.0,M ARS,BCRA
+2026-12-10,prestamos_privados,158181806.0,M ARS,BCRA
+2026-12-09,prestamos_privados,157342846.0,M ARS,BCRA
 2026-12-04,prestamos_privados,157433656.0,M ARS,BCRA
 2026-12-03,prestamos_privados,157308396.0,M ARS,BCRA
 2026-12-02,prestamos_privados,158096920.0,M ARS,BCRA
 2026-12-01,prestamos_privados,158458989.0,M ARS,BCRA
-2026-11-30,prestamos_privados,157829823.0,M ARS,BCRA
+2026-11-30,prestamos_privados,157825438.0,M ARS,BCRA
 2026-11-27,prestamos_privados,157017442.0,M ARS,BCRA
 2026-11-26,prestamos_privados,156525065.0,M ARS,BCRA
 2026-11-25,prestamos_privados,156201599.0,M ARS,BCRA
@@ -2268,7 +2275,7 @@ fecha,indicador,valor,unidad,fuente
 2026-10-01,idc,-0.34,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-09-01,idc,-0.38,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-08-01,idc,-0.29,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
-2026-07-01,idc,-0.36,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2026-07-01,idc,-0.37,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-06-01,idc,-0.28,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-05-01,idc,-0.35,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-04-01,idc,-0.33,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
@@ -2469,10 +2476,10 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,emae_difusion,46.67,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
 2024-01-01,emae_difusion,40.0,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
 2023-12-01,emae_difusion,53.33,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
-2026-10-01,desequilibrio_monetario,74.24,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
-2026-09-01,desequilibrio_monetario,67.52,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
+2026-10-01,desequilibrio_monetario,74.23,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
+2026-09-01,desequilibrio_monetario,67.51,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
 2026-08-01,desequilibrio_monetario,64.02,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
-2026-07-01,desequilibrio_monetario,58.2,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
+2026-07-01,desequilibrio_monetario,58.19,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
 2026-06-01,desequilibrio_monetario,37.97,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
 2026-05-01,desequilibrio_monetario,52.65,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
 2026-04-01,desequilibrio_monetario,61.63,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
@@ -2568,6 +2575,7 @@ fecha,indicador,valor,unidad,fuente
 2024-04-01,costo_financiamiento_tesoro,-10.39,% real anual,Sec. de Finanzas (colocaciones) + BCRA (REM)
 2024-03-01,costo_financiamiento_tesoro,-13.58,% real anual,Sec. de Finanzas (colocaciones) + BCRA (REM)
 2023-12-01,costo_financiamiento_tesoro,-12.24,% real anual,Sec. de Finanzas (colocaciones) + BCRA (REM)
+2026-12-16,base_monetaria,51575276.0,M ARS,BCRA
 2026-12-15,base_monetaria,52506360.0,M ARS,BCRA
 2026-12-14,base_monetaria,52219994.0,M ARS,BCRA
 2026-12-11,base_monetaria,51677879.0,M ARS,BCRA
@@ -3300,6 +3308,7 @@ fecha,indicador,valor,unidad,fuente
 2023-12-05,base_monetaria,8913664.0,M ARS,BCRA
 2023-12-04,base_monetaria,8457920.0,M ARS,BCRA
 2023-12-01,base_monetaria,8510332.0,M ARS,BCRA
+2026-12-17,badlar,23.9375,% anual,BCRA
 2026-12-16,badlar,23.9375,% anual,BCRA
 2026-12-15,badlar,23.6875,% anual,BCRA
 2026-12-14,badlar,22.8125,% anual,BCRA

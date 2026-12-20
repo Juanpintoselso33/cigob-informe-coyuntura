@@ -1,7 +1,7 @@
 {
   "_meta": {
     "fuente": "UTDT — Nowcast de Pobreza (González-Rozada), informes mensuales PDF",
-    "actualizado": "2026-11-15",
+    "actualizado": "2026-12-20",
     "nota": "Cada informe se lee una sola vez en su vida (ADR-0113); cada corrida valida las URL ya conocidas con un HEAD (Content-Length) y sólo re-lee la que cambió de tamaño — ver docstring de fetch_pobreza_nowcast_serie en descargar_series.py."
   },
   "informes": {
@@ -139,6 +139,11 @@
       "periodo": "2026-10",
       "valor": 32.7,
       "content_length": 998039
+    },
+    "_179768720317695000.pdf": {
+      "periodo": "2026-11",
+      "valor": 33.1,
+      "content_length": 988208
     }
   }
 }

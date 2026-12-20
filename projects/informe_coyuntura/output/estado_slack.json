@@ -21,10 +21,10 @@
       "reservas_brutas": {
         "cinturon": "macro",
         "color": "amarillo",
-        "tension": 3.7,
-        "valor": 50127.0,
+        "tension": 3.6,
+        "valor": 50251.0,
         "unidad": "Millones de dólares",
-        "fecha_dato": "2026-12-15"
+        "fecha_dato": "2026-12-16"
       },
       "meta_reservas_fmi": {
         "cinturon": "macro",
@@ -77,10 +77,10 @@
       "saldo_comercial_12m": {
         "cinturon": "macro",
         "color": "verde",
-        "tension": 1.8,
-        "valor": 16.41,
+        "tension": 1.6,
+        "valor": 16.71,
         "unidad": "% del comercio (exportaciones + importaciones, acumulado de 12 meses)",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "recaudacion": {
         "cinturon": "macro",
@@ -118,7 +118,7 @@
         "cinturon": "macro",
         "color": "naranja",
         "tension": 7.4,
-        "valor": 74.24,
+        "valor": 74.23,
         "unidad": "puntos de tensión (0-100)",
         "fecha_dato": "2026-10-01"
       },
@@ -288,7 +288,7 @@
         "tension": 5.1,
         "valor": 14.0,
         "unidad": "% del salario registrado promedio",
-        "fecha_dato": "2026-11-01"
+        "fecha_dato": "2026-12-01"
       },
       "alquiler_real": {
         "cinturon": "vida_cotidiana",
@@ -325,10 +325,10 @@
       "informalidad": {
         "cinturon": "vida_cotidiana",
         "color": "naranja",
-        "tension": 6.2,
-        "valor": 31.9,
+        "tension": 5.4,
+        "valor": 30.6,
         "unidad": "%",
-        "fecha_dato": "2026-04-01"
+        "fecha_dato": "2026-07-01"
       },
       "ocupacion_eph": {
         "cinturon": "vida_cotidiana",
@@ -365,10 +365,10 @@
       "pobreza_nowcast": {
         "cinturon": "vida_cotidiana",
         "color": "naranja",
-        "tension": 5.7,
-        "valor": 32.7,
+        "tension": 5.8,
+        "valor": 33.1,
         "unidad": "% de personas",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "motorizacion_total": {
         "cinturon": "vida_cotidiana",
@@ -394,29 +394,13 @@
         "unidad": "índice (2017 = 100, desestacionalizado)",
         "fecha_dato": "2026-09-01"
       },
-      "consumo_naftas": {
-        "cinturon": "vida_cotidiana",
-        "color": "naranja",
-        "tension": 6.4,
-        "valor": 225.0,
-        "unidad": "litros de nafta por habitante (12 meses)",
-        "fecha_dato": "2026-10-01"
-      },
-      "consumo_electricidad": {
-        "cinturon": "vida_cotidiana",
-        "color": "naranja",
-        "tension": 5.1,
-        "valor": 1540.8,
-        "unidad": "kWh residenciales por habitante (12 meses)",
-        "fecha_dato": "2026-09-01"
-      },
       "mora_familias": {
         "cinturon": "vida_cotidiana",
         "color": "rojo",
-        "tension": 8.7,
-        "valor": 13.86,
+        "tension": 8.2,
+        "valor": 13.17,
         "unidad": "% de la cartera en situación irregular",
-        "fecha_dato": "2026-09"
+        "fecha_dato": "2026-10"
       },
       "carga_servicio_deuda_hogares": {
         "cinturon": "vida_cotidiana",
@@ -437,8 +421,8 @@
       "cepo_mulc": {
         "cinturon": "gestion",
         "color": "verde",
-        "tension": 1.6,
-        "valor": 7.65,
+        "tension": 1.5,
+        "valor": 7.58,
         "unidad": "% de brecha entre el contado con liquidación y el mayorista",
         "fecha_dato": "2026-12-18"
       },
@@ -446,7 +430,7 @@
         "cinturon": "gestion",
         "color": "amarillo",
         "tension": 4.2,
-        "valor": 6.24,
+        "valor": 6.22,
         "unidad": "% del intercambio (alícuota efectiva)",
         "fecha_dato": "2026-10-01"
       },
@@ -480,7 +464,7 @@
         "tension": 0.0,
         "valor": 90.0,
         "unidad": "Índice 0–100 (FAL: cinco hitos de construcción y adopción)",
-        "fecha_dato": "2026-12-18"
+        "fecha_dato": "2026-12-20"
       },
       "siniestralidad_laboral": {
         "cinturon": "gestion",
@@ -512,7 +496,7 @@
         "tension": 0.0,
         "valor": 130.4,
         "unidad": "% de la promesa de US$ 100.000 M aprobado",
-        "fecha_dato": "2026-12-18"
+        "fecha_dato": "2026-12-20"
       },
       "concesiones_infraestructura": {
         "cinturon": "gestion",
@@ -520,7 +504,7 @@
         "tension": 0.0,
         "valor": 100.0,
         "unidad": "% de km adjudicados / km del plan (Red Federal de Concesiones)",
-        "fecha_dato": "2026-08-24"
+        "fecha_dato": "2026-12-20"
       },
       "asistencia_directa": {
         "cinturon": "gestion",
@@ -528,7 +512,7 @@
         "tension": 0.0,
         "valor": 100.0,
         "unidad": "hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja)",
-        "fecha_dato": "2026-12-18"
+        "fecha_dato": "2026-12-20"
       },
       "protocolo_antipiquetes": {
         "cinturon": "gestion",
@@ -564,7 +548,7 @@
         "cinturon": "macro",
         "nombre": "Sector externo",
         "color": "amarillo",
-        "tension": 4.2
+        "tension": 4.1
       },
       "macro.financiamiento": {
         "cinturon": "macro",
@@ -612,13 +596,13 @@
         "cinturon": "vida_cotidiana",
         "nombre": "Ingresos",
         "color": "amarillo",
-        "tension": 3.9
+        "tension": 4.0
       },
       "vida_cotidiana.consumo": {
         "cinturon": "vida_cotidiana",
         "nombre": "Consumo",
         "color": "naranja",
-        "tension": 6.1
+        "tension": 6.2
       },
       "vida_cotidiana.precios": {
         "cinturon": "vida_cotidiana",
@@ -630,13 +614,13 @@
         "cinturon": "vida_cotidiana",
         "nombre": "Vulnerabilidad financiera",
         "color": "rojo",
-        "tension": 7.9
+        "tension": 7.6
       },
       "vida_cotidiana.empleo": {
         "cinturon": "vida_cotidiana",
         "nombre": "Empleo",
         "color": "amarillo",
-        "tension": 5.0
+        "tension": 4.7
       },
       "vida_cotidiana.percepcion": {
         "cinturon": "vida_cotidiana",
@@ -695,7 +679,7 @@
         "estado": "estable"
       },
       "vida_cotidiana": {
-        "score": 4.5,
+        "score": 4.4,
         "estado": "en_tension"
       },
       "gestion": {

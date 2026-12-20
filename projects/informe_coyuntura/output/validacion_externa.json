@@ -1,7 +1,7 @@
 {
   "_meta": {
     "adr": "0019 Decisión 6",
-    "generated_at": "2026-12-18T13:16:50.613267-03:00",
+    "generated_at": "2026-12-20T03:57:18.517060+00:00",
     "nota": "Ancla externa: ICC UTDT (ADR-0314). También panel y factor común"
   },
   "serie_itvc": {
@@ -36,19 +36,20 @@
     "2026-04": 103.8,
     "2026-05": 102.6,
     "2026-06": 104.1,
-    "2026-07": 102.9,
-    "2026-08": 103.5,
-    "2026-09": 101.8,
-    "2026-10": 103.1,
-    "2026-11": 102.3
+    "2026-07": 103.3,
+    "2026-08": 103.9,
+    "2026-09": 102.2,
+    "2026-10": 103.6,
+    "2026-11": 102.8,
+    "2026-12": 102.8
   },
   "correlaciones": {
     "ITCIS vs ICC UTDT (niveles)": {
-      "r": 0.445,
+      "r": 0.455,
       "n": 35
     },
     "ITCIS vs ICC UTDT (diferencias)": {
-      "r": 0.57,
+      "r": 0.564,
       "n": 33
     }
   },
@@ -291,12 +292,6 @@
         "total": 0
       },
       {
-        "componente": "saldo_comercial_12m",
-        "falsas": 0,
-        "perdidos": 0,
-        "total": 0
-      },
-      {
         "componente": "actividad_tributaria",
         "falsas": 0,
         "perdidos": 1,
@@ -357,6 +352,12 @@
         "total": 2
       },
       {
+        "componente": "saldo_comercial_12m",
+        "falsas": 1,
+        "perdidos": 1,
+        "total": 2
+      },
+      {
         "componente": "credito_privado",
         "falsas": 1,
         "perdidos": 2,
@@ -389,8 +390,8 @@
     ],
     "evaluables": 17,
     "peores": 5,
-    "iguales": 6,
-    "mejores": 6
+    "iguales": 7,
+    "mejores": 5
   },
   "redundancia_itcm": {
     "diferencias": {
@@ -403,7 +404,7 @@
     "n_pares": 171,
     "r_abs_medio": 0.428,
     "share_altos": 0.205,
-    "share_bajos": 0.357,
+    "share_bajos": 0.363,
     "matriz": {
       "actividad_tributaria": {
         "costo_financiamiento_tesoro": 0.232,
@@ -441,7 +442,7 @@
         "reservas_bcra": 0.05,
         "reservas_brutas": 0.341,
         "resultado_primario": 0.379,
-        "saldo_comercial_12m": 0.65,
+        "saldo_comercial_12m": 0.646,
         "tcrm": -0.623,
         "terminos_intercambio": 0.062
       },
@@ -461,7 +462,7 @@
         "reservas_bcra": -0.274,
         "reservas_brutas": 0.335,
         "resultado_primario": 0.779,
-        "saldo_comercial_12m": 0.342,
+        "saldo_comercial_12m": 0.285,
         "tcrm": -0.545,
         "terminos_intercambio": 0.029
       },
@@ -555,15 +556,15 @@
         "iai": 0.821,
         "ipc_total": 0.692,
         "ipi_manufacturero": 0.739,
-        "meta_reservas_fmi": -0.011,
-        "recaudacion": -0.252,
-        "rem_ipc_12m": 0.836,
-        "reservas_bcra": -0.039,
-        "reservas_brutas": 0.428,
-        "resultado_primario": 0.828,
-        "saldo_comercial_12m": 0.433,
+        "meta_reservas_fmi": -0.027,
+        "recaudacion": -0.253,
+        "rem_ipc_12m": 0.835,
+        "reservas_bcra": -0.04,
+        "reservas_brutas": 0.427,
+        "resultado_primario": 0.827,
+        "saldo_comercial_12m": 0.393,
         "tcrm": -0.624,
-        "terminos_intercambio": 0.26
+        "terminos_intercambio": 0.259
       },
       "ipc_total": {
         "actividad_tributaria": 0.579,
@@ -581,7 +582,7 @@
         "reservas_bcra": 0.549,
         "reservas_brutas": 0.704,
         "resultado_primario": 0.546,
-        "saldo_comercial_12m": 0.556,
+        "saldo_comercial_12m": 0.599,
         "tcrm": -0.401,
         "terminos_intercambio": 0.52
       },
@@ -613,7 +614,7 @@
         "emae_difusion": -0.434,
         "emae_ia": -0.421,
         "iai": -0.04,
-        "idc": -0.011,
+        "idc": -0.027,
         "ipc_total": 0.804,
         "ipi_manufacturero": 0.323,
         "recaudacion": -0.23,
@@ -633,7 +634,7 @@
         "emae_difusion": -0.527,
         "emae_ia": -0.262,
         "iai": -0.477,
-        "idc": -0.252,
+        "idc": -0.253,
         "ipc_total": -0.371,
         "ipi_manufacturero": -0.288,
         "meta_reservas_fmi": -0.23,
@@ -653,7 +654,7 @@
         "emae_difusion": 0.616,
         "emae_ia": 0.662,
         "iai": 0.762,
-        "idc": 0.836,
+        "idc": 0.835,
         "ipc_total": 0.797,
         "ipi_manufacturero": 0.534,
         "meta_reservas_fmi": 0.58,
@@ -661,7 +662,7 @@
         "reservas_bcra": 0.372,
         "reservas_brutas": 0.74,
         "resultado_primario": 0.743,
-        "saldo_comercial_12m": 0.585,
+        "saldo_comercial_12m": 0.569,
         "tcrm": -0.533,
         "terminos_intercambio": 0.352
       },
@@ -673,7 +674,7 @@
         "emae_difusion": -0.161,
         "emae_ia": -0.31,
         "iai": -0.083,
-        "idc": -0.039,
+        "idc": -0.04,
         "ipc_total": 0.549,
         "ipi_manufacturero": -0.2,
         "meta_reservas_fmi": 0.846,
@@ -681,7 +682,7 @@
         "rem_ipc_12m": 0.372,
         "reservas_brutas": 0.784,
         "resultado_primario": -0.388,
-        "saldo_comercial_12m": 0.274,
+        "saldo_comercial_12m": 0.275,
         "tcrm": 0.473,
         "terminos_intercambio": 0.701
       },
@@ -693,7 +694,7 @@
         "emae_difusion": 0.296,
         "emae_ia": 0.225,
         "iai": 0.335,
-        "idc": 0.428,
+        "idc": 0.427,
         "ipc_total": 0.704,
         "ipi_manufacturero": 0.072,
         "meta_reservas_fmi": 0.529,
@@ -701,7 +702,7 @@
         "rem_ipc_12m": 0.74,
         "reservas_bcra": 0.784,
         "resultado_primario": 0.476,
-        "saldo_comercial_12m": 0.511,
+        "saldo_comercial_12m": 0.546,
         "tcrm": -0.227,
         "terminos_intercambio": 0.576
       },
@@ -713,7 +714,7 @@
         "emae_difusion": 0.372,
         "emae_ia": 0.647,
         "iai": 0.533,
-        "idc": 0.828,
+        "idc": 0.827,
         "ipc_total": 0.546,
         "ipi_manufacturero": 0.435,
         "meta_reservas_fmi": -0.759,
@@ -721,29 +722,29 @@
         "rem_ipc_12m": 0.743,
         "reservas_bcra": -0.388,
         "reservas_brutas": 0.476,
-        "saldo_comercial_12m": 0.66,
+        "saldo_comercial_12m": 0.659,
         "tcrm": -0.794,
         "terminos_intercambio": 0.122
       },
       "saldo_comercial_12m": {
         "actividad_tributaria": 0.376,
-        "costo_financiamiento_tesoro": 0.65,
-        "credito_privado": 0.342,
+        "costo_financiamiento_tesoro": 0.646,
+        "credito_privado": 0.285,
         "desequilibrio_monetario": -0.263,
         "emae_difusion": 0.058,
         "emae_ia": 0.319,
         "iai": 0.266,
-        "idc": 0.433,
-        "ipc_total": 0.556,
+        "idc": 0.393,
+        "ipc_total": 0.599,
         "ipi_manufacturero": 0.213,
         "meta_reservas_fmi": 0.855,
         "recaudacion": 0.037,
-        "rem_ipc_12m": 0.585,
-        "reservas_bcra": 0.274,
-        "reservas_brutas": 0.511,
-        "resultado_primario": 0.66,
+        "rem_ipc_12m": 0.569,
+        "reservas_bcra": 0.275,
+        "reservas_brutas": 0.546,
+        "resultado_primario": 0.659,
         "tcrm": -0.832,
-        "terminos_intercambio": 0.229
+        "terminos_intercambio": 0.275
       },
       "tcrm": {
         "actividad_tributaria": -0.572,
@@ -773,7 +774,7 @@
         "emae_difusion": 0.059,
         "emae_ia": 0.103,
         "iai": 0.274,
-        "idc": 0.26,
+        "idc": 0.259,
         "ipc_total": 0.52,
         "ipi_manufacturero": 0.326,
         "meta_reservas_fmi": 0.92,
@@ -782,7 +783,7 @@
         "reservas_bcra": 0.701,
         "reservas_brutas": 0.576,
         "resultado_primario": 0.122,
-        "saldo_comercial_12m": 0.229,
+        "saldo_comercial_12m": 0.275,
         "tcrm": -0.094
       }
     },
@@ -850,7 +851,7 @@
       {
         "a": "idc",
         "b": "rem_ipc_12m",
-        "r": 0.836,
+        "r": 0.835,
         "n": 36,
         "dimension_a": "financiamiento",
         "dimension_b": "estabilidad_monetaria",
@@ -870,7 +871,7 @@
       {
         "a": "idc",
         "b": "resultado_primario",
-        "r": 0.828,
+        "r": 0.827,
         "n": 35,
         "dimension_a": "financiamiento",
         "dimension_b": "cuentas_fiscales",
@@ -1150,16 +1151,16 @@
     "umbral": 0.7,
     "n_indicadores": 13,
     "n_pares": 75,
-    "r_abs_medio": 0.556,
+    "r_abs_medio": 0.557,
     "share_altos": 0.387,
     "share_bajos": 0.213,
     "matriz": {
       "apertura_comercial": {
         "asistencia_directa": 0.334,
-        "cepo_mulc": 0.346,
+        "cepo_mulc": 0.347,
         "concesiones_infraestructura": 0.097,
         "desregulacion_normativa": 0.461,
-        "fal_modernizacion_laboral": 0.118,
+        "fal_modernizacion_laboral": 0.119,
         "gasto_funcionamiento": 0.367,
         "juicios_trabajo_capital": -0.302,
         "libertad_opcion_salud": 0.366,
@@ -1181,15 +1182,15 @@
         "siniestralidad_laboral": 0.285
       },
       "cepo_mulc": {
-        "apertura_comercial": 0.346,
+        "apertura_comercial": 0.347,
         "asistencia_directa": 0.532,
-        "concesiones_infraestructura": 0.328,
+        "concesiones_infraestructura": 0.329,
         "desregulacion_normativa": 0.898,
-        "fal_modernizacion_laboral": 0.278,
+        "fal_modernizacion_laboral": 0.279,
         "gasto_funcionamiento": 0.851,
-        "juicios_trabajo_capital": -0.376,
+        "juicios_trabajo_capital": -0.377,
         "libertad_opcion_salud": 0.902,
-        "privatizaciones": 0.788,
+        "privatizaciones": 0.789,
         "protocolo_antipiquetes": 0.264,
         "reduccion_estado": 0.843,
         "siniestralidad_laboral": 0.415
@@ -1197,7 +1198,7 @@
       "concesiones_infraestructura": {
         "apertura_comercial": 0.097,
         "asistencia_directa": 0.172,
-        "cepo_mulc": 0.328,
+        "cepo_mulc": 0.329,
         "desregulacion_normativa": 0.574,
         "fal_modernizacion_laboral": 0.919,
         "gasto_funcionamiento": 0.418,
@@ -1223,9 +1224,9 @@
         "siniestralidad_laboral": 0.198
       },
       "fal_modernizacion_laboral": {
-        "apertura_comercial": 0.118,
+        "apertura_comercial": 0.119,
         "asistencia_directa": 0.159,
-        "cepo_mulc": 0.278,
+        "cepo_mulc": 0.279,
         "concesiones_infraestructura": 0.919,
         "desregulacion_normativa": 0.54,
         "gasto_funcionamiento": 0.387,
@@ -1252,7 +1253,7 @@
       },
       "juicios_trabajo_capital": {
         "apertura_comercial": -0.302,
-        "cepo_mulc": -0.376,
+        "cepo_mulc": -0.377,
         "concesiones_infraestructura": -0.813,
         "desregulacion_normativa": -0.899,
         "fal_modernizacion_laboral": -0.747,
@@ -1279,7 +1280,7 @@
       "privatizaciones": {
         "apertura_comercial": 0.498,
         "asistencia_directa": 0.353,
-        "cepo_mulc": 0.788,
+        "cepo_mulc": 0.789,
         "concesiones_infraestructura": 0.66,
         "desregulacion_normativa": 0.948,
         "fal_modernizacion_laboral": 0.613,
@@ -1555,7 +1556,7 @@
       {
         "a": "cepo_mulc",
         "b": "privatizaciones",
-        "r": 0.788,
+        "r": 0.789,
         "n": 37,
         "dimension_a": "reformas_economicas",
         "dimension_b": "privatizaciones_inversion",
@@ -1629,15 +1630,15 @@
   "redundancia_itcp": {
     "diferencias": {
       "n_pares": 78,
-      "r_abs_medio": 0.198,
+      "r_abs_medio": 0.197,
       "share_altos": 0.0
     },
     "umbral": 0.7,
     "n_indicadores": 14,
     "n_pares": 78,
-    "r_abs_medio": 0.401,
+    "r_abs_medio": 0.398,
     "share_altos": 0.115,
-    "share_bajos": 0.372,
+    "share_bajos": 0.397,
     "matriz": {
       "adhesion_reformas_provincial": {
         "alineamiento_senadores_prov": -0.038,
@@ -1649,7 +1650,7 @@
         "conflictividad_nacional": -0.267,
         "eficacia_legislativa": -0.553,
         "insistencias_vetos": -0.455,
-        "jornadas_individuales_no_trabajadas_12m": 0.303,
+        "jornadas_individuales_no_trabajadas_12m": 0.289,
         "rechazos_decretos": -0.416,
         "votos_sobre_bancas": -0.478
       },
@@ -1661,9 +1662,9 @@
         "cobertura_judicial": 0.363,
         "cohesion_bloque": 0.302,
         "conflictividad_nacional": -0.399,
-        "eficacia_legislativa": -0.658,
+        "eficacia_legislativa": -0.657,
         "insistencias_vetos": 0.255,
-        "jornadas_individuales_no_trabajadas_12m": -0.243,
+        "jornadas_individuales_no_trabajadas_12m": -0.24,
         "rechazos_decretos": 0.507,
         "votos_sobre_bancas": -0.111
       },
@@ -1677,7 +1678,7 @@
         "conflictividad_nacional": -0.812,
         "eficacia_legislativa": -0.502,
         "insistencias_vetos": 0.406,
-        "jornadas_individuales_no_trabajadas_12m": -0.49,
+        "jornadas_individuales_no_trabajadas_12m": -0.588,
         "rechazos_decretos": 0.558,
         "votos_sobre_bancas": -0.13
       },
@@ -1691,7 +1692,7 @@
         "conflictividad_nacional": 0.282,
         "eficacia_legislativa": 0.238,
         "insistencias_vetos": 0.727,
-        "jornadas_individuales_no_trabajadas_12m": -0.405,
+        "jornadas_individuales_no_trabajadas_12m": -0.403,
         "rechazos_decretos": 0.43,
         "votos_sobre_bancas": 0.066
       },
@@ -1705,7 +1706,7 @@
         "conflictividad_nacional": 0.216,
         "eficacia_legislativa": -0.166,
         "insistencias_vetos": 0.896,
-        "jornadas_individuales_no_trabajadas_12m": -0.547,
+        "jornadas_individuales_no_trabajadas_12m": -0.539,
         "rechazos_decretos": 0.502,
         "votos_sobre_bancas": 0.432
       },
@@ -1719,7 +1720,7 @@
         "conflictividad_nacional": -0.441,
         "eficacia_legislativa": -0.113,
         "insistencias_vetos": 0.723,
-        "jornadas_individuales_no_trabajadas_12m": -0.558,
+        "jornadas_individuales_no_trabajadas_12m": -0.52,
         "rechazos_decretos": 0.848,
         "votos_sobre_bancas": -0.255
       },
@@ -1733,7 +1734,7 @@
         "conflictividad_nacional": -0.337,
         "eficacia_legislativa": 0.114,
         "insistencias_vetos": -0.372,
-        "jornadas_individuales_no_trabajadas_12m": 0.25,
+        "jornadas_individuales_no_trabajadas_12m": 0.246,
         "rechazos_decretos": -0.058,
         "votos_sobre_bancas": -0.388
       },
@@ -1747,13 +1748,13 @@
         "cohesion_bloque": -0.337,
         "eficacia_legislativa": 0.689,
         "insistencias_vetos": -0.248,
-        "jornadas_individuales_no_trabajadas_12m": 0.185,
+        "jornadas_individuales_no_trabajadas_12m": 0.189,
         "rechazos_decretos": -0.487,
         "votos_sobre_bancas": 0.228
       },
       "eficacia_legislativa": {
         "adhesion_reformas_provincial": -0.553,
-        "alineamiento_senadores_prov": -0.658,
+        "alineamiento_senadores_prov": -0.657,
         "apoyo_campo": -0.502,
         "apoyo_construccion": 0.238,
         "apoyo_empresario": -0.166,
@@ -1761,7 +1762,7 @@
         "cohesion_bloque": 0.114,
         "conflictividad_nacional": 0.689,
         "insistencias_vetos": 0.256,
-        "jornadas_individuales_no_trabajadas_12m": 0.483,
+        "jornadas_individuales_no_trabajadas_12m": 0.299,
         "rechazos_decretos": -0.118,
         "votos_sobre_bancas": -0.393
       },
@@ -1775,23 +1776,23 @@
         "cohesion_bloque": -0.372,
         "conflictividad_nacional": -0.248,
         "eficacia_legislativa": 0.256,
-        "jornadas_individuales_no_trabajadas_12m": -0.609,
+        "jornadas_individuales_no_trabajadas_12m": -0.604,
         "rechazos_decretos": 0.686,
         "votos_sobre_bancas": 0.093
       },
       "jornadas_individuales_no_trabajadas_12m": {
-        "adhesion_reformas_provincial": 0.303,
-        "alineamiento_senadores_prov": -0.243,
-        "apoyo_campo": -0.49,
-        "apoyo_construccion": -0.405,
-        "apoyo_empresario": -0.547,
-        "cobertura_judicial": -0.558,
-        "cohesion_bloque": 0.25,
-        "conflictividad_nacional": 0.185,
-        "eficacia_legislativa": 0.483,
-        "insistencias_vetos": -0.609,
-        "rechazos_decretos": -0.466,
-        "votos_sobre_bancas": -0.205
+        "adhesion_reformas_provincial": 0.289,
+        "alineamiento_senadores_prov": -0.24,
+        "apoyo_campo": -0.588,
+        "apoyo_construccion": -0.403,
+        "apoyo_empresario": -0.539,
+        "cobertura_judicial": -0.52,
+        "cohesion_bloque": 0.246,
+        "conflictividad_nacional": 0.189,
+        "eficacia_legislativa": 0.299,
+        "insistencias_vetos": -0.604,
+        "rechazos_decretos": -0.425,
+        "votos_sobre_bancas": 0.104
       },
       "rechazos_decretos": {
         "adhesion_reformas_provincial": -0.416,
@@ -1804,7 +1805,7 @@
         "conflictividad_nacional": -0.487,
         "eficacia_legislativa": -0.118,
         "insistencias_vetos": 0.686,
-        "jornadas_individuales_no_trabajadas_12m": -0.466,
+        "jornadas_individuales_no_trabajadas_12m": -0.425,
         "votos_sobre_bancas": -0.193
       },
       "votos_sobre_bancas": {
@@ -1818,7 +1819,7 @@
         "conflictividad_nacional": 0.228,
         "eficacia_legislativa": -0.393,
         "insistencias_vetos": 0.093,
-        "jornadas_individuales_no_trabajadas_12m": -0.205,
+        "jornadas_individuales_no_trabajadas_12m": 0.104,
         "rechazos_decretos": -0.193
       }
     },
@@ -1920,393 +1921,393 @@
   "redundancia_itvc": {
     "diferencias": {
       "n_pares": 166,
-      "r_abs_medio": 0.176,
+      "r_abs_medio": 0.172,
       "share_altos": 0.006
     },
     "umbral": 0.7,
     "n_indicadores": 19,
     "n_pares": 166,
-    "r_abs_medio": 0.452,
-    "share_altos": 0.211,
-    "share_bajos": 0.361,
+    "r_abs_medio": 0.444,
+    "share_altos": 0.175,
+    "share_bajos": 0.349,
     "matriz": {
       "alquiler_real": {
-        "alquiler_udesa_real": -0.421,
-        "brecha_salario_cbt": -0.953,
-        "carga_servicio_deuda_hogares": 0.911,
-        "consumo_carne_vacuna": 0.394,
-        "consumo_carnes_total": -0.293,
-        "consumo_supermercados": -0.245,
-        "icg_utdt": 0.578,
-        "informalidad": 0.598,
-        "inseguridad": 0.013,
-        "ipc_alimentos": -0.906,
-        "mora_familias": 0.703,
+        "alquiler_udesa_real": -0.422,
+        "brecha_salario_cbt": -0.951,
+        "carga_servicio_deuda_hogares": 0.913,
+        "consumo_carne_vacuna": 0.412,
+        "consumo_carnes_total": -0.277,
+        "consumo_supermercados": -0.198,
+        "icg_utdt": 0.587,
+        "informalidad": 0.484,
+        "inseguridad": -0.017,
+        "ipc_alimentos": -0.907,
+        "mora_familias": 0.71,
         "motorizacion_total": -0.797,
-        "ocupacion_eph": -0.24,
-        "peso_tarifas": 0.674,
-        "pobreza_nowcast": -0.746,
-        "ratio_motos_autos": 0.291,
-        "tasa_homicidios": -0.884,
-        "tasa_robos": -0.486
+        "ocupacion_eph": -0.26,
+        "peso_tarifas": 0.724,
+        "pobreza_nowcast": -0.69,
+        "ratio_motos_autos": 0.317,
+        "tasa_homicidios": -0.886,
+        "tasa_robos": -0.499
       },
       "alquiler_udesa_real": {
-        "alquiler_real": -0.421,
-        "brecha_salario_cbt": 0.47,
-        "carga_servicio_deuda_hogares": -0.349,
-        "consumo_carne_vacuna": -0.459,
-        "consumo_carnes_total": -0.242,
-        "consumo_supermercados": 0.059,
-        "icg_utdt": -0.268,
-        "informalidad": -0.265,
-        "inseguridad": 0.199,
-        "ipc_alimentos": 0.61,
-        "mora_familias": -0.245,
-        "motorizacion_total": 0.221,
-        "ocupacion_eph": 0.089,
-        "ratio_motos_autos": -0.14,
-        "tasa_homicidios": 0.349,
-        "tasa_robos": 0.158
+        "alquiler_real": -0.422,
+        "brecha_salario_cbt": 0.471,
+        "carga_servicio_deuda_hogares": -0.351,
+        "consumo_carne_vacuna": -0.448,
+        "consumo_carnes_total": -0.244,
+        "consumo_supermercados": 0.045,
+        "icg_utdt": -0.27,
+        "informalidad": -0.241,
+        "inseguridad": 0.203,
+        "ipc_alimentos": 0.608,
+        "mora_familias": -0.249,
+        "motorizacion_total": 0.223,
+        "ocupacion_eph": 0.096,
+        "ratio_motos_autos": -0.145,
+        "tasa_homicidios": 0.351,
+        "tasa_robos": 0.163
       },
       "brecha_salario_cbt": {
-        "alquiler_real": -0.953,
-        "alquiler_udesa_real": 0.47,
-        "carga_servicio_deuda_hogares": -0.857,
-        "consumo_carne_vacuna": -0.25,
-        "consumo_carnes_total": 0.343,
-        "consumo_supermercados": 0.374,
-        "icg_utdt": -0.522,
-        "informalidad": -0.534,
-        "inseguridad": 0.091,
-        "ipc_alimentos": 0.916,
-        "mora_familias": -0.577,
-        "motorizacion_total": 0.695,
-        "ocupacion_eph": 0.206,
-        "peso_tarifas": 0.062,
-        "pobreza_nowcast": 0.204,
-        "ratio_motos_autos": -0.108,
+        "alquiler_real": -0.951,
+        "alquiler_udesa_real": 0.471,
+        "carga_servicio_deuda_hogares": -0.854,
+        "consumo_carne_vacuna": -0.256,
+        "consumo_carnes_total": 0.335,
+        "consumo_supermercados": 0.342,
+        "icg_utdt": -0.523,
+        "informalidad": -0.498,
+        "inseguridad": 0.103,
+        "ipc_alimentos": 0.912,
+        "mora_familias": -0.579,
+        "motorizacion_total": 0.686,
+        "ocupacion_eph": 0.214,
+        "peso_tarifas": 0.166,
+        "pobreza_nowcast": 0.226,
+        "ratio_motos_autos": -0.124,
         "tasa_homicidios": 0.854,
-        "tasa_robos": 0.285
+        "tasa_robos": 0.291
       },
       "carga_servicio_deuda_hogares": {
-        "alquiler_real": 0.911,
-        "alquiler_udesa_real": -0.349,
-        "brecha_salario_cbt": -0.857,
-        "consumo_carne_vacuna": 0.308,
-        "consumo_carnes_total": -0.514,
-        "consumo_supermercados": -0.016,
-        "icg_utdt": 0.663,
-        "informalidad": 0.746,
-        "inseguridad": -0.143,
-        "ipc_alimentos": -0.745,
-        "mora_familias": 0.879,
-        "motorizacion_total": -0.95,
-        "ocupacion_eph": -0.315,
-        "peso_tarifas": 0.597,
-        "pobreza_nowcast": -0.829,
-        "ratio_motos_autos": 0.288,
-        "tasa_homicidios": -0.915,
-        "tasa_robos": -0.64
+        "alquiler_real": 0.913,
+        "alquiler_udesa_real": -0.351,
+        "brecha_salario_cbt": -0.854,
+        "consumo_carne_vacuna": 0.338,
+        "consumo_carnes_total": -0.491,
+        "consumo_supermercados": 0.027,
+        "icg_utdt": 0.673,
+        "informalidad": 0.607,
+        "inseguridad": -0.173,
+        "ipc_alimentos": -0.751,
+        "mora_familias": 0.883,
+        "motorizacion_total": -0.947,
+        "ocupacion_eph": -0.338,
+        "peso_tarifas": 0.593,
+        "pobreza_nowcast": -0.794,
+        "ratio_motos_autos": 0.323,
+        "tasa_homicidios": -0.916,
+        "tasa_robos": -0.651
       },
       "consumo_carne_vacuna": {
-        "alquiler_real": 0.394,
-        "alquiler_udesa_real": -0.459,
-        "brecha_salario_cbt": -0.25,
-        "carga_servicio_deuda_hogares": 0.308,
-        "consumo_carnes_total": 0.608,
-        "consumo_supermercados": 0.419,
-        "icg_utdt": 0.556,
-        "informalidad": 0.426,
-        "inseguridad": -0.014,
-        "ipc_alimentos": -0.436,
-        "mora_familias": 0.519,
-        "motorizacion_total": -0.418,
-        "ocupacion_eph": -0.589,
-        "peso_tarifas": 0.863,
-        "pobreza_nowcast": -0.096,
-        "ratio_motos_autos": 0.856,
-        "tasa_homicidios": -0.192,
-        "tasa_robos": -0.64
+        "alquiler_real": 0.412,
+        "alquiler_udesa_real": -0.448,
+        "brecha_salario_cbt": -0.256,
+        "carga_servicio_deuda_hogares": 0.338,
+        "consumo_carnes_total": 0.604,
+        "consumo_supermercados": 0.468,
+        "icg_utdt": 0.582,
+        "informalidad": 0.072,
+        "inseguridad": -0.084,
+        "ipc_alimentos": -0.46,
+        "mora_familias": 0.536,
+        "motorizacion_total": -0.464,
+        "ocupacion_eph": -0.614,
+        "peso_tarifas": 0.879,
+        "pobreza_nowcast": -0.035,
+        "ratio_motos_autos": 0.871,
+        "tasa_homicidios": -0.217,
+        "tasa_robos": -0.663
       },
       "consumo_carnes_total": {
-        "alquiler_real": -0.293,
-        "alquiler_udesa_real": -0.242,
-        "brecha_salario_cbt": 0.343,
-        "carga_servicio_deuda_hogares": -0.514,
-        "consumo_carne_vacuna": 0.608,
-        "consumo_supermercados": 0.193,
-        "icg_utdt": -0.116,
-        "informalidad": -0.249,
-        "inseguridad": 0.179,
-        "ipc_alimentos": 0.076,
-        "mora_familias": -0.322,
-        "motorizacion_total": 0.456,
-        "ocupacion_eph": -0.228,
-        "peso_tarifas": 0.848,
-        "pobreza_nowcast": 0.317,
-        "ratio_motos_autos": 0.403,
-        "tasa_homicidios": 0.518,
-        "tasa_robos": 0.044
+        "alquiler_real": -0.277,
+        "alquiler_udesa_real": -0.244,
+        "brecha_salario_cbt": 0.335,
+        "carga_servicio_deuda_hogares": -0.491,
+        "consumo_carne_vacuna": 0.604,
+        "consumo_supermercados": 0.21,
+        "icg_utdt": -0.093,
+        "informalidad": -0.365,
+        "inseguridad": 0.152,
+        "ipc_alimentos": 0.06,
+        "mora_familias": -0.303,
+        "motorizacion_total": 0.415,
+        "ocupacion_eph": -0.242,
+        "peso_tarifas": 0.862,
+        "pobreza_nowcast": 0.344,
+        "ratio_motos_autos": 0.406,
+        "tasa_homicidios": 0.502,
+        "tasa_robos": 0.022
       },
       "consumo_supermercados": {
-        "alquiler_real": -0.245,
-        "alquiler_udesa_real": 0.059,
-        "brecha_salario_cbt": 0.374,
-        "carga_servicio_deuda_hogares": -0.016,
-        "consumo_carne_vacuna": 0.419,
-        "consumo_carnes_total": 0.193,
-        "icg_utdt": 0.242,
-        "informalidad": 0.251,
-        "inseguridad": -0.289,
-        "ipc_alimentos": 0.279,
-        "mora_familias": 0.363,
-        "motorizacion_total": -0.219,
-        "ocupacion_eph": -0.402,
-        "peso_tarifas": 0.575,
-        "pobreza_nowcast": -0.435,
-        "ratio_motos_autos": 0.498,
-        "tasa_homicidios": 0.208,
-        "tasa_robos": -0.463
+        "alquiler_real": -0.198,
+        "alquiler_udesa_real": 0.045,
+        "brecha_salario_cbt": 0.342,
+        "carga_servicio_deuda_hogares": 0.027,
+        "consumo_carne_vacuna": 0.468,
+        "consumo_carnes_total": 0.21,
+        "icg_utdt": 0.284,
+        "informalidad": -0.055,
+        "inseguridad": -0.333,
+        "ipc_alimentos": 0.221,
+        "mora_familias": 0.388,
+        "motorizacion_total": -0.273,
+        "ocupacion_eph": -0.437,
+        "peso_tarifas": 0.645,
+        "pobreza_nowcast": -0.359,
+        "ratio_motos_autos": 0.547,
+        "tasa_homicidios": 0.168,
+        "tasa_robos": -0.496
       },
       "icg_utdt": {
-        "alquiler_real": 0.578,
-        "alquiler_udesa_real": -0.268,
-        "brecha_salario_cbt": -0.522,
-        "carga_servicio_deuda_hogares": 0.663,
-        "consumo_carne_vacuna": 0.556,
-        "consumo_carnes_total": -0.116,
-        "consumo_supermercados": 0.242,
-        "informalidad": 0.728,
-        "inseguridad": -0.116,
-        "ipc_alimentos": -0.46,
-        "mora_familias": 0.767,
-        "motorizacion_total": -0.76,
-        "ocupacion_eph": -0.593,
-        "peso_tarifas": 0.809,
-        "pobreza_nowcast": -0.398,
-        "ratio_motos_autos": 0.565,
-        "tasa_homicidios": -0.494,
-        "tasa_robos": -0.597
+        "alquiler_real": 0.587,
+        "alquiler_udesa_real": -0.27,
+        "brecha_salario_cbt": -0.523,
+        "carga_servicio_deuda_hogares": 0.673,
+        "consumo_carne_vacuna": 0.582,
+        "consumo_carnes_total": -0.093,
+        "consumo_supermercados": 0.284,
+        "informalidad": 0.453,
+        "inseguridad": -0.157,
+        "ipc_alimentos": -0.477,
+        "mora_familias": 0.774,
+        "motorizacion_total": -0.772,
+        "ocupacion_eph": -0.612,
+        "peso_tarifas": 0.768,
+        "pobreza_nowcast": -0.361,
+        "ratio_motos_autos": 0.59,
+        "tasa_homicidios": -0.504,
+        "tasa_robos": -0.616
       },
       "informalidad": {
-        "alquiler_real": 0.598,
-        "alquiler_udesa_real": -0.265,
-        "brecha_salario_cbt": -0.534,
-        "carga_servicio_deuda_hogares": 0.746,
-        "consumo_carne_vacuna": 0.426,
-        "consumo_carnes_total": -0.249,
-        "consumo_supermercados": 0.251,
-        "icg_utdt": 0.728,
-        "inseguridad": -0.063,
-        "ipc_alimentos": -0.374,
-        "mora_familias": 0.816,
-        "motorizacion_total": -0.809,
-        "ocupacion_eph": -0.659,
-        "peso_tarifas": 0.381,
-        "pobreza_nowcast": -0.49,
-        "ratio_motos_autos": 0.456,
-        "tasa_homicidios": -0.581,
-        "tasa_robos": -0.719
+        "alquiler_real": 0.484,
+        "alquiler_udesa_real": -0.241,
+        "brecha_salario_cbt": -0.498,
+        "carga_servicio_deuda_hogares": 0.607,
+        "consumo_carne_vacuna": 0.072,
+        "consumo_carnes_total": -0.365,
+        "consumo_supermercados": -0.055,
+        "icg_utdt": 0.453,
+        "inseguridad": 0.028,
+        "ipc_alimentos": -0.272,
+        "mora_familias": 0.586,
+        "motorizacion_total": -0.559,
+        "ocupacion_eph": -0.411,
+        "peso_tarifas": -0.382,
+        "pobreza_nowcast": -0.553,
+        "ratio_motos_autos": 0.006,
+        "tasa_homicidios": -0.486,
+        "tasa_robos": -0.464
       },
       "inseguridad": {
-        "alquiler_real": 0.013,
-        "alquiler_udesa_real": 0.199,
-        "brecha_salario_cbt": 0.091,
-        "carga_servicio_deuda_hogares": -0.143,
-        "consumo_carne_vacuna": -0.014,
-        "consumo_carnes_total": 0.179,
-        "consumo_supermercados": -0.289,
-        "icg_utdt": -0.116,
-        "informalidad": -0.063,
-        "ipc_alimentos": 0.111,
-        "mora_familias": -0.18,
-        "motorizacion_total": 0.177,
-        "ocupacion_eph": 0.049,
-        "peso_tarifas": -0.215,
-        "pobreza_nowcast": 0.21,
-        "ratio_motos_autos": 0.023,
-        "tasa_homicidios": 0.116,
-        "tasa_robos": -0.007
+        "alquiler_real": -0.017,
+        "alquiler_udesa_real": 0.203,
+        "brecha_salario_cbt": 0.103,
+        "carga_servicio_deuda_hogares": -0.173,
+        "consumo_carne_vacuna": -0.084,
+        "consumo_carnes_total": 0.152,
+        "consumo_supermercados": -0.333,
+        "icg_utdt": -0.157,
+        "informalidad": 0.028,
+        "ipc_alimentos": 0.144,
+        "mora_familias": -0.208,
+        "motorizacion_total": 0.225,
+        "ocupacion_eph": 0.096,
+        "peso_tarifas": -0.369,
+        "pobreza_nowcast": 0.16,
+        "ratio_motos_autos": -0.066,
+        "tasa_homicidios": 0.138,
+        "tasa_robos": 0.044
       },
       "ipc_alimentos": {
-        "alquiler_real": -0.906,
-        "alquiler_udesa_real": 0.61,
-        "brecha_salario_cbt": 0.916,
-        "carga_servicio_deuda_hogares": -0.745,
-        "consumo_carne_vacuna": -0.436,
-        "consumo_carnes_total": 0.076,
-        "consumo_supermercados": 0.279,
-        "icg_utdt": -0.46,
-        "informalidad": -0.374,
-        "inseguridad": 0.111,
-        "mora_familias": -0.493,
-        "motorizacion_total": 0.584,
-        "ocupacion_eph": 0.183,
-        "peso_tarifas": -0.553,
-        "pobreza_nowcast": -0.038,
-        "ratio_motos_autos": -0.231,
-        "tasa_homicidios": 0.77,
-        "tasa_robos": 0.267
+        "alquiler_real": -0.907,
+        "alquiler_udesa_real": 0.608,
+        "brecha_salario_cbt": 0.912,
+        "carga_servicio_deuda_hogares": -0.751,
+        "consumo_carne_vacuna": -0.46,
+        "consumo_carnes_total": 0.06,
+        "consumo_supermercados": 0.221,
+        "icg_utdt": -0.477,
+        "informalidad": -0.272,
+        "inseguridad": 0.144,
+        "mora_familias": -0.508,
+        "motorizacion_total": 0.599,
+        "ocupacion_eph": 0.211,
+        "peso_tarifas": -0.664,
+        "pobreza_nowcast": -0.082,
+        "ratio_motos_autos": -0.274,
+        "tasa_homicidios": 0.774,
+        "tasa_robos": 0.293
       },
       "mora_familias": {
-        "alquiler_real": 0.703,
-        "alquiler_udesa_real": -0.245,
-        "brecha_salario_cbt": -0.577,
-        "carga_servicio_deuda_hogares": 0.879,
-        "consumo_carne_vacuna": 0.519,
-        "consumo_carnes_total": -0.322,
-        "consumo_supermercados": 0.363,
-        "icg_utdt": 0.767,
-        "informalidad": 0.816,
-        "inseguridad": -0.18,
-        "ipc_alimentos": -0.493,
-        "motorizacion_total": -0.96,
-        "ocupacion_eph": -0.493,
-        "peso_tarifas": 0.689,
-        "pobreza_nowcast": -0.717,
-        "ratio_motos_autos": 0.512,
-        "tasa_homicidios": -0.691,
-        "tasa_robos": -0.88
+        "alquiler_real": 0.71,
+        "alquiler_udesa_real": -0.249,
+        "brecha_salario_cbt": -0.579,
+        "carga_servicio_deuda_hogares": 0.883,
+        "consumo_carne_vacuna": 0.536,
+        "consumo_carnes_total": -0.303,
+        "consumo_supermercados": 0.388,
+        "icg_utdt": 0.774,
+        "informalidad": 0.586,
+        "inseguridad": -0.208,
+        "ipc_alimentos": -0.508,
+        "motorizacion_total": -0.958,
+        "ocupacion_eph": -0.51,
+        "peso_tarifas": 0.477,
+        "pobreza_nowcast": -0.689,
+        "ratio_motos_autos": 0.528,
+        "tasa_homicidios": -0.696,
+        "tasa_robos": -0.883
       },
       "motorizacion_total": {
         "alquiler_real": -0.797,
-        "alquiler_udesa_real": 0.221,
-        "brecha_salario_cbt": 0.695,
-        "carga_servicio_deuda_hogares": -0.95,
-        "consumo_carne_vacuna": -0.418,
-        "consumo_carnes_total": 0.456,
-        "consumo_supermercados": -0.219,
-        "icg_utdt": -0.76,
-        "informalidad": -0.809,
-        "inseguridad": 0.177,
-        "ipc_alimentos": 0.584,
-        "mora_familias": -0.96,
-        "ocupacion_eph": 0.449,
-        "peso_tarifas": -0.9,
-        "pobreza_nowcast": 0.633,
-        "ratio_motos_autos": -0.483,
-        "tasa_homicidios": 0.816,
-        "tasa_robos": 0.778
+        "alquiler_udesa_real": 0.223,
+        "brecha_salario_cbt": 0.686,
+        "carga_servicio_deuda_hogares": -0.947,
+        "consumo_carne_vacuna": -0.464,
+        "consumo_carnes_total": 0.415,
+        "consumo_supermercados": -0.273,
+        "icg_utdt": -0.772,
+        "informalidad": -0.559,
+        "inseguridad": 0.225,
+        "ipc_alimentos": 0.599,
+        "mora_familias": -0.958,
+        "ocupacion_eph": 0.479,
+        "peso_tarifas": -0.918,
+        "pobreza_nowcast": 0.553,
+        "ratio_motos_autos": -0.53,
+        "tasa_homicidios": 0.813,
+        "tasa_robos": 0.791
       },
       "ocupacion_eph": {
-        "alquiler_real": -0.24,
-        "alquiler_udesa_real": 0.089,
-        "brecha_salario_cbt": 0.206,
-        "carga_servicio_deuda_hogares": -0.315,
-        "consumo_carne_vacuna": -0.589,
-        "consumo_carnes_total": -0.228,
-        "consumo_supermercados": -0.402,
-        "icg_utdt": -0.593,
-        "informalidad": -0.659,
-        "inseguridad": 0.049,
-        "ipc_alimentos": 0.183,
-        "mora_familias": -0.493,
-        "motorizacion_total": 0.449,
-        "peso_tarifas": -0.77,
-        "pobreza_nowcast": 0.233,
-        "ratio_motos_autos": -0.655,
-        "tasa_homicidios": 0.197,
-        "tasa_robos": 0.528
+        "alquiler_real": -0.26,
+        "alquiler_udesa_real": 0.096,
+        "brecha_salario_cbt": 0.214,
+        "carga_servicio_deuda_hogares": -0.338,
+        "consumo_carne_vacuna": -0.614,
+        "consumo_carnes_total": -0.242,
+        "consumo_supermercados": -0.437,
+        "icg_utdt": -0.612,
+        "informalidad": -0.411,
+        "inseguridad": 0.096,
+        "ipc_alimentos": 0.211,
+        "mora_familias": -0.51,
+        "motorizacion_total": 0.479,
+        "peso_tarifas": -0.749,
+        "pobreza_nowcast": 0.19,
+        "ratio_motos_autos": -0.674,
+        "tasa_homicidios": 0.217,
+        "tasa_robos": 0.551
       },
       "peso_tarifas": {
-        "alquiler_real": 0.674,
-        "brecha_salario_cbt": 0.062,
-        "carga_servicio_deuda_hogares": 0.597,
-        "consumo_carne_vacuna": 0.863,
-        "consumo_carnes_total": 0.848,
-        "consumo_supermercados": 0.575,
-        "icg_utdt": 0.809,
-        "informalidad": 0.381,
-        "inseguridad": -0.215,
-        "ipc_alimentos": -0.553,
-        "mora_familias": 0.689,
-        "motorizacion_total": -0.9,
-        "ocupacion_eph": -0.77,
-        "pobreza_nowcast": 0.477,
-        "ratio_motos_autos": 0.859
+        "alquiler_real": 0.724,
+        "brecha_salario_cbt": 0.166,
+        "carga_servicio_deuda_hogares": 0.593,
+        "consumo_carne_vacuna": 0.879,
+        "consumo_carnes_total": 0.862,
+        "consumo_supermercados": 0.645,
+        "icg_utdt": 0.768,
+        "informalidad": -0.382,
+        "inseguridad": -0.369,
+        "ipc_alimentos": -0.664,
+        "mora_familias": 0.477,
+        "motorizacion_total": -0.918,
+        "ocupacion_eph": -0.749,
+        "pobreza_nowcast": 0.604,
+        "ratio_motos_autos": 0.875
       },
       "pobreza_nowcast": {
-        "alquiler_real": -0.746,
-        "brecha_salario_cbt": 0.204,
-        "carga_servicio_deuda_hogares": -0.829,
-        "consumo_carne_vacuna": -0.096,
-        "consumo_carnes_total": 0.317,
-        "consumo_supermercados": -0.435,
-        "icg_utdt": -0.398,
-        "informalidad": -0.49,
-        "inseguridad": 0.21,
-        "ipc_alimentos": -0.038,
-        "mora_familias": -0.717,
-        "motorizacion_total": 0.633,
-        "ocupacion_eph": 0.233,
-        "peso_tarifas": 0.477,
-        "ratio_motos_autos": 0.088,
-        "tasa_robos": 0.5
+        "alquiler_real": -0.69,
+        "brecha_salario_cbt": 0.226,
+        "carga_servicio_deuda_hogares": -0.794,
+        "consumo_carne_vacuna": -0.035,
+        "consumo_carnes_total": 0.344,
+        "consumo_supermercados": -0.359,
+        "icg_utdt": -0.361,
+        "informalidad": -0.553,
+        "inseguridad": 0.16,
+        "ipc_alimentos": -0.082,
+        "mora_familias": -0.689,
+        "motorizacion_total": 0.553,
+        "ocupacion_eph": 0.19,
+        "peso_tarifas": 0.604,
+        "ratio_motos_autos": 0.138,
+        "tasa_robos": 0.456
       },
       "ratio_motos_autos": {
-        "alquiler_real": 0.291,
-        "alquiler_udesa_real": -0.14,
-        "brecha_salario_cbt": -0.108,
-        "carga_servicio_deuda_hogares": 0.288,
-        "consumo_carne_vacuna": 0.856,
-        "consumo_carnes_total": 0.403,
-        "consumo_supermercados": 0.498,
-        "icg_utdt": 0.565,
-        "informalidad": 0.456,
-        "inseguridad": 0.023,
-        "ipc_alimentos": -0.231,
-        "mora_familias": 0.512,
-        "motorizacion_total": -0.483,
-        "ocupacion_eph": -0.655,
-        "peso_tarifas": 0.859,
-        "pobreza_nowcast": 0.088,
-        "tasa_homicidios": -0.221,
-        "tasa_robos": -0.64
+        "alquiler_real": 0.317,
+        "alquiler_udesa_real": -0.145,
+        "brecha_salario_cbt": -0.124,
+        "carga_servicio_deuda_hogares": 0.323,
+        "consumo_carne_vacuna": 0.871,
+        "consumo_carnes_total": 0.406,
+        "consumo_supermercados": 0.547,
+        "icg_utdt": 0.59,
+        "informalidad": 0.006,
+        "inseguridad": -0.066,
+        "ipc_alimentos": -0.274,
+        "mora_familias": 0.528,
+        "motorizacion_total": -0.53,
+        "ocupacion_eph": -0.674,
+        "peso_tarifas": 0.875,
+        "pobreza_nowcast": 0.138,
+        "tasa_homicidios": -0.247,
+        "tasa_robos": -0.663
       },
       "tasa_homicidios": {
-        "alquiler_real": -0.884,
-        "alquiler_udesa_real": 0.349,
+        "alquiler_real": -0.886,
+        "alquiler_udesa_real": 0.351,
         "brecha_salario_cbt": 0.854,
-        "carga_servicio_deuda_hogares": -0.915,
-        "consumo_carne_vacuna": -0.192,
-        "consumo_carnes_total": 0.518,
-        "consumo_supermercados": 0.208,
-        "icg_utdt": -0.494,
-        "informalidad": -0.581,
-        "inseguridad": 0.116,
-        "ipc_alimentos": 0.77,
-        "mora_familias": -0.691,
-        "motorizacion_total": 0.816,
-        "ocupacion_eph": 0.197,
-        "ratio_motos_autos": -0.221,
-        "tasa_robos": 0.453
+        "carga_servicio_deuda_hogares": -0.916,
+        "consumo_carne_vacuna": -0.217,
+        "consumo_carnes_total": 0.502,
+        "consumo_supermercados": 0.168,
+        "icg_utdt": -0.504,
+        "informalidad": -0.486,
+        "inseguridad": 0.138,
+        "ipc_alimentos": 0.774,
+        "mora_familias": -0.696,
+        "motorizacion_total": 0.813,
+        "ocupacion_eph": 0.217,
+        "ratio_motos_autos": -0.247,
+        "tasa_robos": 0.464
       },
       "tasa_robos": {
-        "alquiler_real": -0.486,
-        "alquiler_udesa_real": 0.158,
-        "brecha_salario_cbt": 0.285,
-        "carga_servicio_deuda_hogares": -0.64,
-        "consumo_carne_vacuna": -0.64,
-        "consumo_carnes_total": 0.044,
-        "consumo_supermercados": -0.463,
-        "icg_utdt": -0.597,
-        "informalidad": -0.719,
-        "inseguridad": -0.007,
-        "ipc_alimentos": 0.267,
-        "mora_familias": -0.88,
-        "motorizacion_total": 0.778,
-        "ocupacion_eph": 0.528,
-        "pobreza_nowcast": 0.5,
-        "ratio_motos_autos": -0.64,
-        "tasa_homicidios": 0.453
+        "alquiler_real": -0.499,
+        "alquiler_udesa_real": 0.163,
+        "brecha_salario_cbt": 0.291,
+        "carga_servicio_deuda_hogares": -0.651,
+        "consumo_carne_vacuna": -0.663,
+        "consumo_carnes_total": 0.022,
+        "consumo_supermercados": -0.496,
+        "icg_utdt": -0.616,
+        "informalidad": -0.464,
+        "inseguridad": 0.044,
+        "ipc_alimentos": 0.293,
+        "mora_familias": -0.883,
+        "motorizacion_total": 0.791,
+        "ocupacion_eph": 0.551,
+        "pobreza_nowcast": 0.456,
+        "ratio_motos_autos": -0.663,
+        "tasa_homicidios": 0.464
       }
     },
     "pares_altos": [
       {
         "a": "mora_familias",
         "b": "motorizacion_total",
-        "r": -0.96,
-        "n": 36,
+        "r": -0.958,
+        "n": 37,
         "dimension_a": "vulnerabilidad",
         "dimension_b": "consumo",
         "misma_dimension": false,
@@ -2315,8 +2316,8 @@
       {
         "a": "alquiler_real",
         "b": "brecha_salario_cbt",
-        "r": -0.953,
-        "n": 36,
+        "r": -0.951,
+        "n": 37,
         "dimension_a": "precios",
         "dimension_b": "ingresos",
         "misma_dimension": false,
@@ -2325,19 +2326,19 @@
       {
         "a": "carga_servicio_deuda_hogares",
         "b": "motorizacion_total",
-        "r": -0.95,
-        "n": 36,
+        "r": -0.947,
+        "n": 37,
         "dimension_a": "vulnerabilidad",
         "dimension_b": "consumo",
         "misma_dimension": false,
         "por_diseno": null
       },
       {
-        "a": "brecha_salario_cbt",
-        "b": "ipc_alimentos",
-        "r": 0.916,
-        "n": 36,
-        "dimension_a": "ingresos",
+        "a": "motorizacion_total",
+        "b": "peso_tarifas",
+        "r": -0.918,
+        "n": 13,
+        "dimension_a": "consumo",
         "dimension_b": "precios",
         "misma_dimension": false,
         "por_diseno": null
@@ -2345,8 +2346,8 @@
       {
         "a": "carga_servicio_deuda_hogares",
         "b": "tasa_homicidios",
-        "r": -0.915,
-        "n": 36,
+        "r": -0.916,
+        "n": 37,
         "dimension_a": "vulnerabilidad",
         "dimension_b": "seguridad",
         "misma_dimension": false,
@@ -2355,49 +2356,39 @@
       {
         "a": "alquiler_real",
         "b": "carga_servicio_deuda_hogares",
-        "r": 0.911,
-        "n": 36,
+        "r": 0.913,
+        "n": 37,
         "dimension_a": "precios",
         "dimension_b": "vulnerabilidad",
         "misma_dimension": false,
         "por_diseno": null
       },
       {
+        "a": "brecha_salario_cbt",
+        "b": "ipc_alimentos",
+        "r": 0.912,
+        "n": 37,
+        "dimension_a": "ingresos",
+        "dimension_b": "precios",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
         "a": "alquiler_real",
         "b": "ipc_alimentos",
-        "r": -0.906,
-        "n": 36,
+        "r": -0.907,
+        "n": 37,
         "dimension_a": "precios",
         "dimension_b": "precios",
         "misma_dimension": true,
         "por_diseno": null
       },
       {
-        "a": "motorizacion_total",
-        "b": "peso_tarifas",
-        "r": -0.9,
-        "n": 12,
-        "dimension_a": "consumo",
-        "dimension_b": "precios",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
         "a": "alquiler_real",
         "b": "tasa_homicidios",
-        "r": -0.884,
-        "n": 36,
+        "r": -0.886,
+        "n": 37,
         "dimension_a": "precios",
-        "dimension_b": "seguridad",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "mora_familias",
-        "b": "tasa_robos",
-        "r": -0.88,
-        "n": 36,
-        "dimension_a": "vulnerabilidad",
         "dimension_b": "seguridad",
         "misma_dimension": false,
         "por_diseno": null
@@ -2405,18 +2396,28 @@
       {
         "a": "carga_servicio_deuda_hogares",
         "b": "mora_familias",
-        "r": 0.879,
-        "n": 36,
+        "r": 0.883,
+        "n": 37,
         "dimension_a": "vulnerabilidad",
         "dimension_b": "vulnerabilidad",
         "misma_dimension": true,
         "por_diseno": null
       },
       {
+        "a": "mora_familias",
+        "b": "tasa_robos",
+        "r": -0.883,
+        "n": 37,
+        "dimension_a": "vulnerabilidad",
+        "dimension_b": "seguridad",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
         "a": "consumo_carne_vacuna",
         "b": "peso_tarifas",
-        "r": 0.863,
-        "n": 12,
+        "r": 0.879,
+        "n": 13,
         "dimension_a": "consumo",
         "dimension_b": "precios",
         "misma_dimension": false,
@@ -2425,100 +2426,60 @@
       {
         "a": "peso_tarifas",
         "b": "ratio_motos_autos",
-        "r": 0.859,
-        "n": 12,
+        "r": 0.875,
+        "n": 13,
         "dimension_a": "precios",
         "dimension_b": "consumo",
         "misma_dimension": false,
         "por_diseno": null
       },
       {
-        "a": "brecha_salario_cbt",
-        "b": "carga_servicio_deuda_hogares",
-        "r": -0.857,
-        "n": 36,
-        "dimension_a": "ingresos",
-        "dimension_b": "vulnerabilidad",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
         "a": "consumo_carne_vacuna",
         "b": "ratio_motos_autos",
-        "r": 0.856,
-        "n": 36,
+        "r": 0.871,
+        "n": 37,
         "dimension_a": "consumo",
         "dimension_b": "consumo",
         "misma_dimension": true,
         "por_diseno": null
       },
       {
+        "a": "consumo_carnes_total",
+        "b": "peso_tarifas",
+        "r": 0.862,
+        "n": 13,
+        "dimension_a": "consumo",
+        "dimension_b": "precios",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
+        "a": "brecha_salario_cbt",
+        "b": "carga_servicio_deuda_hogares",
+        "r": -0.854,
+        "n": 37,
+        "dimension_a": "ingresos",
+        "dimension_b": "vulnerabilidad",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
         "a": "brecha_salario_cbt",
         "b": "tasa_homicidios",
         "r": 0.854,
-        "n": 36,
+        "n": 37,
         "dimension_a": "ingresos",
         "dimension_b": "seguridad",
         "misma_dimension": false,
         "por_diseno": null
       },
       {
-        "a": "consumo_carnes_total",
-        "b": "peso_tarifas",
-        "r": 0.848,
-        "n": 12,
-        "dimension_a": "consumo",
-        "dimension_b": "precios",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "carga_servicio_deuda_hogares",
-        "b": "pobreza_nowcast",
-        "r": -0.829,
-        "n": 23,
-        "dimension_a": "vulnerabilidad",
-        "dimension_b": "ingresos",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "informalidad",
-        "b": "mora_familias",
-        "r": 0.816,
-        "n": 36,
-        "dimension_a": "empleo",
-        "dimension_b": "vulnerabilidad",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
         "a": "motorizacion_total",
         "b": "tasa_homicidios",
-        "r": 0.816,
-        "n": 36,
+        "r": 0.813,
+        "n": 37,
         "dimension_a": "consumo",
         "dimension_b": "seguridad",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "icg_utdt",
-        "b": "peso_tarifas",
-        "r": 0.809,
-        "n": 12,
-        "dimension_a": "percepcion",
-        "dimension_b": "precios",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "informalidad",
-        "b": "motorizacion_total",
-        "r": -0.809,
-        "n": 36,
-        "dimension_a": "empleo",
-        "dimension_b": "consumo",
         "misma_dimension": false,
         "por_diseno": null
       },
@@ -2526,135 +2487,115 @@
         "a": "alquiler_real",
         "b": "motorizacion_total",
         "r": -0.797,
-        "n": 36,
+        "n": 37,
         "dimension_a": "precios",
         "dimension_b": "consumo",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
+        "a": "carga_servicio_deuda_hogares",
+        "b": "pobreza_nowcast",
+        "r": -0.794,
+        "n": 24,
+        "dimension_a": "vulnerabilidad",
+        "dimension_b": "ingresos",
         "misma_dimension": false,
         "por_diseno": null
       },
       {
         "a": "motorizacion_total",
         "b": "tasa_robos",
-        "r": 0.778,
-        "n": 36,
+        "r": 0.791,
+        "n": 37,
         "dimension_a": "consumo",
         "dimension_b": "seguridad",
         "misma_dimension": false,
         "por_diseno": null
       },
       {
-        "a": "ipc_alimentos",
-        "b": "tasa_homicidios",
-        "r": 0.77,
-        "n": 36,
-        "dimension_a": "precios",
-        "dimension_b": "seguridad",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "ocupacion_eph",
-        "b": "peso_tarifas",
-        "r": -0.77,
-        "n": 12,
-        "dimension_a": "empleo",
-        "dimension_b": "precios",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
         "a": "icg_utdt",
         "b": "mora_familias",
-        "r": 0.767,
-        "n": 36,
+        "r": 0.774,
+        "n": 37,
         "dimension_a": "percepcion",
         "dimension_b": "vulnerabilidad",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
+        "a": "ipc_alimentos",
+        "b": "tasa_homicidios",
+        "r": 0.774,
+        "n": 37,
+        "dimension_a": "precios",
+        "dimension_b": "seguridad",
         "misma_dimension": false,
         "por_diseno": null
       },
       {
         "a": "icg_utdt",
         "b": "motorizacion_total",
-        "r": -0.76,
-        "n": 36,
+        "r": -0.772,
+        "n": 37,
         "dimension_a": "percepcion",
         "dimension_b": "consumo",
         "misma_dimension": false,
         "por_diseno": null
       },
       {
-        "a": "alquiler_real",
-        "b": "pobreza_nowcast",
-        "r": -0.746,
-        "n": 23,
-        "dimension_a": "precios",
-        "dimension_b": "ingresos",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "carga_servicio_deuda_hogares",
-        "b": "informalidad",
-        "r": 0.746,
-        "n": 36,
-        "dimension_a": "vulnerabilidad",
-        "dimension_b": "empleo",
+        "a": "icg_utdt",
+        "b": "peso_tarifas",
+        "r": 0.768,
+        "n": 13,
+        "dimension_a": "percepcion",
+        "dimension_b": "precios",
         "misma_dimension": false,
         "por_diseno": null
       },
       {
         "a": "carga_servicio_deuda_hogares",
         "b": "ipc_alimentos",
-        "r": -0.745,
-        "n": 36,
+        "r": -0.751,
+        "n": 37,
         "dimension_a": "vulnerabilidad",
         "dimension_b": "precios",
         "misma_dimension": false,
         "por_diseno": null
       },
       {
-        "a": "icg_utdt",
-        "b": "informalidad",
-        "r": 0.728,
-        "n": 36,
-        "dimension_a": "percepcion",
-        "dimension_b": "empleo",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "informalidad",
-        "b": "tasa_robos",
-        "r": -0.719,
-        "n": 36,
+        "a": "ocupacion_eph",
+        "b": "peso_tarifas",
+        "r": -0.749,
+        "n": 13,
         "dimension_a": "empleo",
-        "dimension_b": "seguridad",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "mora_familias",
-        "b": "pobreza_nowcast",
-        "r": -0.717,
-        "n": 23,
-        "dimension_a": "vulnerabilidad",
-        "dimension_b": "ingresos",
+        "dimension_b": "precios",
         "misma_dimension": false,
         "por_diseno": null
       },
       {
         "a": "alquiler_real",
+        "b": "peso_tarifas",
+        "r": 0.724,
+        "n": 13,
+        "dimension_a": "precios",
+        "dimension_b": "precios",
+        "misma_dimension": true,
+        "por_diseno": null
+      },
+      {
+        "a": "alquiler_real",
         "b": "mora_familias",
-        "r": 0.703,
-        "n": 36,
+        "r": 0.71,
+        "n": 37,
         "dimension_a": "precios",
         "dimension_b": "vulnerabilidad",
         "misma_dimension": false,
         "por_diseno": null
       }
     ],
-    "pares_cruzados": 32,
-    "pares_no_explicados": 32
+    "pares_cruzados": 25,
+    "pares_no_explicados": 25
   },
   "serie_itcg": {
     "2023-12": 15.3,
@@ -2718,9 +2659,9 @@
     "2026-05": 65.0,
     "2026-06": 66.6,
     "2026-07": 66.6,
-    "2026-08": 71.3,
-    "2026-09": 76.1,
-    "2026-10": 79.4,
+    "2026-08": 71.2,
+    "2026-09": 75.8,
+    "2026-10": 79.0,
     "2026-11": 78.4
   },
   "series_dimensiones": {
@@ -2764,7 +2705,8 @@
           "2026-08": 106.5,
           "2026-09": 106.1,
           "2026-10": 105.4,
-          "2026-11": 105.4
+          "2026-11": 105.2,
+          "2026-12": 105.2
         }
       },
       "consumo": {
@@ -2806,7 +2748,8 @@
           "2026-08": 94.4,
           "2026-09": 94.0,
           "2026-10": 93.9,
-          "2026-11": 94.2
+          "2026-11": 94.2,
+          "2026-12": 94.2
         }
       },
       "precios": {
@@ -2848,7 +2791,8 @@
           "2026-08": 107.3,
           "2026-09": 104.5,
           "2026-10": 106.8,
-          "2026-11": 102.0
+          "2026-11": 102.0,
+          "2026-12": 102.0
         }
       },
       "vulnerabilidad": {
@@ -2889,8 +2833,9 @@
           "2026-07": 83.8,
           "2026-08": 84.0,
           "2026-09": 85.6,
-          "2026-10": 85.6,
-          "2026-11": 85.6
+          "2026-10": 87.1,
+          "2026-11": 87.1,
+          "2026-12": 87.1
         }
       },
       "empleo": {
@@ -2928,11 +2873,12 @@
           "2026-04": 100.0,
           "2026-05": 100.0,
           "2026-06": 100.0,
-          "2026-07": 100.0,
-          "2026-08": 100.0,
-          "2026-09": 100.0,
-          "2026-10": 100.0,
-          "2026-11": 100.0
+          "2026-07": 101.6,
+          "2026-08": 101.6,
+          "2026-09": 101.6,
+          "2026-10": 101.6,
+          "2026-11": 101.6,
+          "2026-12": 101.6
         }
       },
       "percepcion": {
@@ -2974,7 +2920,8 @@
           "2026-08": 112.4,
           "2026-09": 105.8,
           "2026-10": 106.7,
-          "2026-11": 111.1
+          "2026-11": 111.1,
+          "2026-12": 111.1
         }
       },
       "seguridad": {
@@ -3016,7 +2963,8 @@
           "2026-08": 130.8,
           "2026-09": 120.1,
           "2026-10": 136.8,
-          "2026-11": 136.8
+          "2026-11": 136.8,
+          "2026-12": 136.8
         }
       }
     },
@@ -3141,7 +3089,7 @@
           "2026-07": 58.9,
           "2026-08": 59.3,
           "2026-09": 56.7,
-          "2026-10": 82.3
+          "2026-10": 82.4
         }
       },
       "financiamiento": {
@@ -3179,7 +3127,7 @@
           "2026-04": 72.5,
           "2026-05": 71.0,
           "2026-06": 68.4,
-          "2026-07": 67.8,
+          "2026-07": 67.7,
           "2026-08": 63.6,
           "2026-09": 64.3,
           "2026-10": 66.6
@@ -3546,9 +3494,9 @@
           "2026-05": 85.6,
           "2026-06": 86.0,
           "2026-07": 87.6,
-          "2026-08": 88.0,
-          "2026-09": 94.4,
-          "2026-10": 89.2,
+          "2026-08": 86.6,
+          "2026-09": 91.4,
+          "2026-10": 85.5,
           "2026-11": 90.8
         }
       },
@@ -3875,23 +3823,23 @@
   },
   "correlaciones_itcp": {
     "niveles (ITCP vs EPU Argentina)": {
-      "r": -0.169,
+      "r": -0.174,
       "n": 22
     },
     "primeras diferencias (ITCP vs EPU)": {
-      "r": -0.097,
+      "r": -0.095,
       "n": 21
     },
     "ITCP adelantado 1 mes vs EPU": {
-      "r": -0.111,
+      "r": -0.119,
       "n": 21
     },
     "EPU adelantado 1 mes vs ITCP": {
-      "r": -0.289,
+      "r": -0.293,
       "n": 22
     },
     "niveles, sin la dimensión de sector privado": {
-      "r": 0.817,
+      "r": 0.821,
       "n": 12
     }
   },
@@ -4640,9 +4588,9 @@
         "n": 19
       },
       "2026-07": {
-        "itvc": 102.9,
+        "itvc": 103.3,
         "rango": 92.6,
-        "desvio": 22.0,
+        "desvio": 21.9,
         "min": {
           "componente": "alquiler_real",
           "valor": 50.3
@@ -4654,9 +4602,9 @@
         "n": 19
       },
       "2026-08": {
-        "itvc": 103.5,
+        "itvc": 103.9,
         "rango": 94.5,
-        "desvio": 22.9,
+        "desvio": 22.8,
         "min": {
           "componente": "alquiler_real",
           "valor": 50.0
@@ -4668,9 +4616,9 @@
         "n": 19
       },
       "2026-09": {
-        "itvc": 101.8,
+        "itvc": 102.2,
         "rango": 96.7,
-        "desvio": 22.3,
+        "desvio": 22.2,
         "min": {
           "componente": "alquiler_real",
           "valor": 50.0
@@ -4682,9 +4630,9 @@
         "n": 19
       },
       "2026-10": {
-        "itvc": 103.1,
+        "itvc": 103.6,
         "rango": 98.8,
-        "desvio": 24.1,
+        "desvio": 23.9,
         "min": {
           "componente": "alquiler_real",
           "valor": 49.8
@@ -4696,9 +4644,23 @@
         "n": 19
       },
       "2026-11": {
-        "itvc": 102.3,
+        "itvc": 102.8,
         "rango": 101.3,
-        "desvio": 24.4,
+        "desvio": 24.2,
+        "min": {
+          "componente": "alquiler_real",
+          "valor": 49.7
+        },
+        "max": {
+          "componente": "motorizacion_total",
+          "valor": 151.0
+        },
+        "n": 19
+      },
+      "2026-12": {
+        "itvc": 102.8,
+        "rango": 101.3,
+        "desvio": 24.2,
         "min": {
           "componente": "alquiler_real",
           "valor": 49.7
@@ -4726,10 +4688,10 @@
       "n": 17
     },
     "ultimo": {
-      "mes": "2026-11",
-      "itvc": 102.3,
+      "mes": "2026-12",
+      "itvc": 102.8,
       "rango": 101.3,
-      "desvio": 24.4,
+      "desvio": 24.2,
       "min": {
         "componente": "alquiler_real",
         "valor": 49.7
@@ -4740,7 +4702,7 @@
       },
       "n": 19
     },
-    "movimiento_neto": 1.8
+    "movimiento_neto": 1.3
   },
   "estacionalidad_panel": {
     "electricidad_residencial": {
@@ -4855,8 +4817,8 @@
           "etiqueta": "Ventas en autoservicios mayoristas",
           "fuente": "INDEC",
           "propia": true,
-          "r_niveles": 0.129,
-          "r_diferencias": -0.193,
+          "r_niveles": 0.117,
+          "r_diferencias": -0.19,
           "n": 33
         },
         {
@@ -4864,7 +4826,7 @@
           "etiqueta": "Ventas en centros de compras",
           "fuente": "INDEC",
           "propia": true,
-          "r_niveles": 0.385,
+          "r_niveles": 0.394,
           "r_diferencias": -0.005,
           "n": 33
         },
@@ -4873,8 +4835,8 @@
           "etiqueta": "Demanda eléctrica residencial",
           "fuente": "CAMMESA",
           "propia": true,
-          "r_niveles": -0.099,
-          "r_diferencias": 0.109,
+          "r_niveles": -0.097,
+          "r_diferencias": 0.107,
           "n": 34
         },
         {
@@ -4882,8 +4844,8 @@
           "etiqueta": "Incertidumbre de política (EPU)",
           "fuente": "Banco de España / SECMCA",
           "propia": false,
-          "r_niveles": -0.382,
-          "r_diferencias": 0.184,
+          "r_niveles": -0.364,
+          "r_diferencias": 0.18,
           "n": 36
         },
         {
@@ -4891,8 +4853,8 @@
           "etiqueta": "Financiamiento externo a empresas",
           "fuente": "BCRA",
           "propia": false,
-          "r_niveles": 0.177,
-          "r_diferencias": 0.022,
+          "r_niveles": 0.18,
+          "r_diferencias": 0.02,
           "n": 33
         },
         {
@@ -4900,7 +4862,7 @@
           "etiqueta": "Consumo residencial de gas",
           "fuente": "Sec. de Energía",
           "propia": true,
-          "r_niveles": -0.096,
+          "r_niveles": -0.091,
           "r_diferencias": 0.065,
           "n": 33
         },
@@ -4909,8 +4871,8 @@
           "etiqueta": "Confianza del Consumidor (ICC de la UTDT)",
           "fuente": "UTDT",
           "propia": true,
-          "r_niveles": 0.445,
-          "r_diferencias": 0.57,
+          "r_niveles": 0.455,
+          "r_diferencias": 0.564,
           "n": 35
         },
         {
@@ -4919,7 +4881,7 @@
           "fuente": "UTDT",
           "propia": false,
           "r_niveles": 0.204,
-          "r_diferencias": 0.163,
+          "r_diferencias": 0.159,
           "n": 35
         },
         {
@@ -4927,8 +4889,8 @@
           "etiqueta": "Inversión directa de no residentes",
           "fuente": "BCRA",
           "propia": false,
-          "r_niveles": 0.019,
-          "r_diferencias": -0.054,
+          "r_niveles": 0.008,
+          "r_diferencias": -0.053,
           "n": 33
         },
         {
@@ -4936,8 +4898,8 @@
           "etiqueta": "Inversión de cartera de no residentes",
           "fuente": "BCRA",
           "propia": false,
-          "r_niveles": -0.297,
-          "r_diferencias": -0.186,
+          "r_niveles": -0.271,
+          "r_diferencias": -0.157,
           "n": 33
         },
         {
@@ -4945,8 +4907,8 @@
           "etiqueta": "Pasajeros en transporte público",
           "fuente": "INDEC",
           "propia": true,
-          "r_niveles": 0.198,
-          "r_diferencias": 0.223,
+          "r_niveles": 0.184,
+          "r_diferencias": 0.21,
           "n": 33
         },
         {
@@ -4954,22 +4916,22 @@
           "etiqueta": "Ventas de naftas",
           "fuente": "Sec. de Energía",
           "propia": true,
-          "r_niveles": 0.111,
-          "r_diferencias": 0.2,
+          "r_niveles": 0.104,
+          "r_diferencias": 0.186,
           "n": 34
         }
       ],
       "n_propias": 7,
       "n_ajenas": 5,
       "niveles": {
-        "convergente": 0.209,
-        "discriminante": 0.216,
-        "brecha": -0.007
+        "convergente": 0.206,
+        "discriminante": 0.205,
+        "brecha": 0.001
       },
       "diferencias": {
-        "convergente": 0.195,
-        "discriminante": 0.122,
-        "brecha": 0.073
+        "convergente": 0.19,
+        "discriminante": 0.114,
+        "brecha": 0.076
       },
       "factor": {
         "cargas": {
@@ -5151,19 +5113,19 @@
           ],
           [
             "2026-07",
-            102.9,
+            103.3,
             1.205
           ],
           [
             "2026-08",
-            103.5,
+            103.9,
             1.706
           ]
         ],
         "r_niveles": -0.071,
-        "r_diferencias": 0.298,
-        "mejor_sola_niveles": 0.198,
-        "mejor_sola_diferencias": 0.223,
+        "r_diferencias": 0.283,
+        "mejor_sola_niveles": 0.184,
+        "mejor_sola_diferencias": 0.21,
         "aporte_sobre_tendencia": {
           "n": 33,
           "suficiente": true,
@@ -5172,7 +5134,7 @@
           "r2_con_indice": 0.036,
           "aporte": 0.0,
           "signo": "negativo",
-          "coef": -0.0052
+          "coef": -0.0068
         },
         "plano": "diferencias",
         "pares_grafico": [
@@ -5328,7 +5290,7 @@
           ],
           [
             "2026-07",
-            -1.2,
+            -0.8,
             -1.48
           ],
           [
@@ -5338,7 +5300,7 @@
           ]
         ]
       },
-      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con las 7 estadísticas de su propio terreno es 0,209 y con las 5 ajenas es 0,216. En los cambios mes a mes, la asociación media es mayor con lo propio: 0,195 con lo propio contra 0,122 con lo ajeno. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
+      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con las 7 estadísticas de su propio terreno es 0,206 y con las 5 ajenas es 0,205. En los cambios mes a mes, la asociación media es mayor con lo propio: 0,19 con lo propio contra 0,114 con lo ajeno. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
     },
     "itcp": {
       "indice": "itcp",
@@ -5348,8 +5310,8 @@
           "etiqueta": "Ventas en autoservicios mayoristas",
           "fuente": "INDEC",
           "propia": false,
-          "r_niveles": 0.404,
-          "r_diferencias": -0.181,
+          "r_niveles": 0.405,
+          "r_diferencias": -0.18,
           "n": 19
         },
         {
@@ -5358,7 +5320,7 @@
           "fuente": "INDEC",
           "propia": false,
           "r_niveles": 0.213,
-          "r_diferencias": -0.129,
+          "r_diferencias": -0.13,
           "n": 19
         },
         {
@@ -5375,8 +5337,8 @@
           "etiqueta": "Incertidumbre de política (EPU)",
           "fuente": "Banco de España / SECMCA",
           "propia": true,
-          "r_niveles": -0.169,
-          "r_diferencias": -0.097,
+          "r_niveles": -0.174,
+          "r_diferencias": -0.095,
           "n": 22
         },
         {
@@ -5385,7 +5347,7 @@
           "fuente": "BCRA",
           "propia": false,
           "r_niveles": -0.23,
-          "r_diferencias": 0.092,
+          "r_diferencias": 0.091,
           "n": 19
         },
         {
@@ -5393,8 +5355,8 @@
           "etiqueta": "Consumo residencial de gas",
           "fuente": "Sec. de Energía",
           "propia": false,
-          "r_niveles": 0.003,
-          "r_diferencias": -0.059,
+          "r_niveles": 0.002,
+          "r_diferencias": -0.06,
           "n": 19
         },
         {
@@ -5402,8 +5364,8 @@
           "etiqueta": "Confianza del Consumidor (ICC de la UTDT)",
           "fuente": "UTDT",
           "propia": false,
-          "r_niveles": 0.337,
-          "r_diferencias": 0.633,
+          "r_niveles": 0.342,
+          "r_diferencias": 0.635,
           "n": 22
         },
         {
@@ -5411,8 +5373,8 @@
           "etiqueta": "Índice Líder de actividad",
           "fuente": "UTDT",
           "propia": false,
-          "r_niveles": 0.458,
-          "r_diferencias": 0.348,
+          "r_niveles": 0.466,
+          "r_diferencias": 0.349,
           "n": 21
         },
         {
@@ -5420,8 +5382,8 @@
           "etiqueta": "Inversión directa de no residentes",
           "fuente": "BCRA",
           "propia": false,
-          "r_niveles": -0.171,
-          "r_diferencias": -0.064,
+          "r_niveles": -0.17,
+          "r_diferencias": -0.063,
           "n": 19
         },
         {
@@ -5430,7 +5392,7 @@
           "fuente": "BCRA",
           "propia": false,
           "r_niveles": -0.281,
-          "r_diferencias": -0.218,
+          "r_diferencias": -0.216,
           "n": 19
         },
         {
@@ -5447,24 +5409,24 @@
           "etiqueta": "Ventas de naftas",
           "fuente": "Sec. de Energía",
           "propia": false,
-          "r_niveles": 0.123,
-          "r_diferencias": 0.186,
+          "r_niveles": 0.124,
+          "r_diferencias": 0.182,
           "n": 20
         }
       ],
       "n_propias": 1,
       "n_ajenas": 11,
       "niveles": {
-        "convergente": 0.169,
-        "discriminante": 0.255,
-        "brecha": -0.086
+        "convergente": 0.174,
+        "discriminante": 0.256,
+        "brecha": -0.082
       },
       "diferencias": {
-        "convergente": 0.097,
+        "convergente": 0.095,
         "discriminante": 0.208,
-        "brecha": -0.111
+        "brecha": -0.113
       },
-      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con la única estadística de su propio terreno es 0,169 y con las 11 ajenas es 0,255. En los cambios mes a mes la separación no se sostiene: 0,097 con lo propio contra 0,208 con lo ajeno. En este plano, la asociación en magnitud es tanto o más alta con estadísticas de otros terrenos que con las del suyo. Se publica porque el estándar pide explicar las diferencias, no informar sólo las que confirman: con unos treinta meses de historia y un panel corto, es un resultado a vigilar antes que un veredicto. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
+      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con la única estadística de su propio terreno es 0,174 y con las 11 ajenas es 0,256. En los cambios mes a mes la separación no se sostiene: 0,095 con lo propio contra 0,208 con lo ajeno. En este plano, la asociación en magnitud es tanto o más alta con estadísticas de otros terrenos que con las del suyo. Se publica porque el estándar pide explicar las diferencias, no informar sólo las que confirman: con unos treinta meses de historia y un panel corto, es un resultado a vigilar antes que un veredicto. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
     }
   }
 }
