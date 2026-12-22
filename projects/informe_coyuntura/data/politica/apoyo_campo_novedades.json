@@ -8,10 +8,22 @@
    "SRA": "https://www.sra.ar/comunicacion/"
   },
   "inventario_verificado": "2026-12-18",
-  "nuevos_en_la_corrida": 0,
+  "nuevos_en_la_corrida": 1,
   "ultima_corrida": "2026-12-22"
  },
- "pendientes": {},
+ "pendientes": {
+  "CONINAGRO|72450": {
+   "camara": "CONINAGRO",
+   "destinatario": null,
+   "fecha": "2026-12-22",
+   "id": "72450",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "postura": null,
+   "texto": "El presidente de la entidad, Lucas Magnano, participó de los festejos por los 100 años de la histórica cooperativa correntina y destacó el rol del sistema asociativo en las economías regionales y en el desarrollo del país. \n En el marco de una emotiva jornada que celebró un siglo de historia, trabajo y arraigo, l a Confederación Intercooperativa Agropecuaria (CONINAGRO) acompañó a la Cooperativa Agrícola de la Colonia Liebig en la conmemoración de su 100° aniversario. \n La celebración reunió a productores asociados, familias pioneras, autoridades cooperativas y referentes del sector agroindustrial, quienes repasaron el legado de los inmigrantes fundadores y pusieron en valor el presente productivo de la entidad, referente emblemático de la cadena yerbatera y símbolo de desarrollo regional en el nordeste argentino.\n Durante la visita, el presidente de CONINAGRO, Lucas Magnano , recorrió las instalaciones y la muestra histórica dispuesta para la ocasión, y subrayó el desafío de representar y acompañar a un entramado productivo diverso a lo largo y ancho del país « “Es una tarea compleja porque tenemos fuerte presencia en los cultivos tradicionales de la Pampa Húmeda, pero al mismo tiempo estamos en todas las economías regionales —como la yerba mate, el vino y la horticultura—. Hacemos todos los esfuerzos para atender a cada una de ellas y estar en el día a día de la agenda y de las problemáticas, entendiendo que muchas veces hay factores de mercado o de clima que nos exceden” .\n Futuro del Cooperativismo\n Al ser consultado sobre la proyección del movimiento cooperativo en la Argentina actual, Magnano tomó el ejemplo del centenario de Colonia Liebig para reafirmar la vigencia del modelo asociativo frente a los desafíos económicos y sociales «Más allá de que muchas cooperativas ya superen el centenario y cuenten varios abriles, no me cabe ninguna duda de que la situación de la Argentina y del mundo reivindica y afianza aún más el sistema cooperativo . La conjunción de muchas personas para llevar adelante un bien común —en lo productivo y en las necesidades de cada población— hace que las cooperativas estén más vigentes que nunca» expresó.\n Un centenario de historia y comunidad\n El aniversario número 100 de la Cooperativa Colonia Liebig se vivió con una agenda de actividades culturales e institucionales orientadas a rendir homenaje a su trayectoria desde 1926 y proyectar su futuro. Entre los ejes de la conmemoración se destacaron la puesta en valor de su archivo histórico y fotográfico —que retrata los orígenes de la colonia, la primera iglesia, la escuela y el almacén cooperativo—, el reconocimiento a las generaciones de asociados y el encuentro de toda la comunidad en torno a los valores de la solidaridad y el trabajo conjunto que forjaron la identidad de la institución.",
+   "titulo": "Acompañamos el centenario de la Cooperativa Colonia Liebig: “Las cooperativas están más vigentes que nunca”",
+   "url": "https://www.coninagro.org.ar/acompanamos-el-centenario-de-la-cooperativa-colonia-liebig-las-cooperativas-estan-mas-vigentes-que-nunca/"
+  }
+ },
  "revisadas": {
   "CONINAGRO|68761": {
    "origen": "codificacion ADR-0384"
@@ -843,6 +855,10 @@
    "fecha": "2026-12-21",
    "origen": "no se codifica (ADR-0384): informe estadístico periódico",
    "titulo": "Semáforo de Economías Regionales: con el repunte de una nueva producción, ya son seis las actividades en verde"
+  },
+  "CONINAGRO|72450": {
+   "fecha": "2026-12-22",
+   "titulo": "Acompañamos el centenario de la Cooperativa Colonia Liebig: “Las cooperativas están más vigentes que nunca”"
   },
   "CRA|28552": {
    "origen": "codificacion ADR-0384"
