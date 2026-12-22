@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2.0",
-  "generated_at": "2026-12-20T03:57:31.640423+00:00",
+  "generated_at": "2026-12-22T04:00:06.488821+00:00",
   "period": "2026-12",
   "score_global": 3.1,
   "ponderacion": {
@@ -15,7 +15,7 @@
   },
   "cinturones": {
     "macro": {
-      "score": 4.5,
+      "score": 4.6,
       "estado": "en_tension",
       "barbarismo_riesgo": "tecnocrático",
       "indicadores": {
@@ -25,7 +25,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — índice de precios al consumidor nacional (vía datos.gob.ar, completado con la planilla del INDEC cuando la API se atrasa)",
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:01:29",
+          "obtenido_en": "2026-12-22T03:01:27",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 62.0,
@@ -81,7 +81,7 @@
           "estimacion_cigob": 11478.0,
           "metodo": "sdds_estricto",
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:01:35",
+          "obtenido_en": "2026-12-22T03:01:34",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 47.6,
@@ -123,26 +123,26 @@
           }
         },
         "reservas_brutas": {
-          "valor": 50251.0,
+          "valor": 51577.0,
           "unidad": "Millones de dólares",
           "fuente": "Banco Central de la República Argentina (BCRA) — reservas internacionales (API de estadísticas monetarias)",
-          "fecha_dato": "2026-12-16",
+          "fecha_dato": "2026-12-17",
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:01:35",
+          "obtenido_en": "2026-12-22T03:01:34",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
-          "puntaje_itcm": 63.6,
-          "puntaje_banda": 63.6,
+          "puntaje_itcm": 65.9,
+          "puntaje_banda": 65.9,
           "peso_efectivo": 0.0163,
           "metodo_obtencion": "automatico",
-          "aporte_score": 3.6,
-          "aporte_formula": "Anclas del índice macroeconómico: >68.123 → 100 · 56.748–68.123 → 85 · 45.373–56.748 → 65 · 33.998–45.373 → 45 · 22.623–33.998 → 25 · ≤22.623 → 10 (puntaje interpolado entre anclas: 63.6; pesa 1,6% del índice macroeconómico)",
+          "aporte_score": 3.4,
+          "aporte_formula": "Anclas del índice macroeconómico: >68.123 → 100 · 56.748–68.123 → 85 · 45.373–56.748 → 65 · 33.998–45.373 → 45 · 22.623–33.998 → 25 · ≤22.623 → 10 (puntaje interpolado entre anclas: 65.9; pesa 1,6% del índice macroeconómico)",
           "aporte_nota": null,
           "aporte_lectura": "Leído solo en la escala del índice macroeconómico, este indicador está en amarillo (tensión moderada).",
           "aporte_input_txt": null,
           "semaforo": {
             "color": "amarillo",
-            "tension": 3.6,
+            "tension": 3.4,
             "umbrales": [
               {
                 "color": "rojo",
@@ -166,7 +166,7 @@
               }
             ],
             "unidad": "Millones de dólares",
-            "por_que": "50.251 Millones de dólares está en Amarillo, a 6.497 del límite con Verde (56.748)."
+            "por_que": "51.577 Millones de dólares está en Amarillo, a 5.171 del límite con Verde (56.748)."
           }
         },
         "meta_reservas_fmi": {
@@ -187,7 +187,7 @@
           "netas_mes": 6427.0,
           "netas_base": -2712.0,
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:01:37",
+          "obtenido_en": "2026-12-22T03:01:35",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 93.5,
@@ -247,7 +247,7 @@
           "badlar_real_mensual": 0.32,
           "banda_idc": "amarillo",
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:01:39",
+          "obtenido_en": "2026-12-22T03:01:36",
           "en_indice": true,
           "dimension": "financiamiento",
           "puntaje_itcm": 48.3,
@@ -289,26 +289,26 @@
           }
         },
         "emae_ia": {
-          "valor": -1.2,
+          "valor": -1.84,
           "unidad": "% interanual",
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — estimador mensual de actividad económica (EMAE) (Catálogo API-INDEC)",
-          "fecha_dato": "2026-09-01",
+          "fecha_dato": "2026-10-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:01:40",
+          "obtenido_en": "2026-12-22T03:01:39",
           "en_indice": true,
           "dimension": "actividad",
-          "puntaje_itcm": 38.4,
-          "puntaje_banda": 38.4,
+          "puntaje_itcm": 33.3,
+          "puntaje_banda": 33.3,
           "peso_efectivo": 0.0966,
           "metodo_obtencion": "automatico",
-          "aporte_score": 6.2,
-          "aporte_formula": "Anclas del índice macroeconómico: >5 → 100 · 3–5 → 80 · 0–3 → 60 · -2 a 0 → 40 · -5 a -2 → 20 · ≤-5 → 5 (puntaje interpolado entre anclas: 38.4; pesa 9,7% del índice macroeconómico)",
+          "aporte_score": 6.7,
+          "aporte_formula": "Anclas del índice macroeconómico: >5 → 100 · 3–5 → 80 · 0–3 → 60 · -2 a 0 → 40 · -5 a -2 → 20 · ≤-5 → 5 (puntaje interpolado entre anclas: 33.3; pesa 9,7% del índice macroeconómico)",
           "aporte_nota": null,
           "aporte_lectura": "Leído solo en la escala del índice macroeconómico, este indicador está en naranja (tensión alta).",
           "aporte_input_txt": null,
           "semaforo": {
             "color": "naranja",
-            "tension": 6.2,
+            "tension": 6.7,
             "umbrales": [
               {
                 "color": "rojo",
@@ -332,95 +332,95 @@
               }
             ],
             "unidad": "% interanual",
-            "por_que": "−1,2 % interanual está en Naranja, a 1,45 del límite con Amarillo (0,25)."
+            "por_que": "−1,84 % interanual está en Naranja, a 1,03 del límite con Rojo (−2,88)."
           }
         },
         "emae_difusion": {
-          "valor": 33.33,
+          "valor": 26.67,
           "unidad": "% de sectores en crecimiento interanual",
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — estimador mensual de actividad económica (EMAE), apertura sectorial (Catálogo API-INDEC)",
-          "fecha_dato": "2026-09-01",
+          "fecha_dato": "2026-10-01",
           "desactualizado": false,
           "sectores_totales": 15,
-          "sectores_crecen": 5,
+          "sectores_crecen": 4,
           "sectores_por_variacion": [
             {
               "sector": "Explotación de minas y canteras",
-              "var_ia": 11.11
-            },
-            {
-              "sector": "Electricidad, gas y agua",
-              "var_ia": 4.01
-            },
-            {
-              "sector": "Construcción",
-              "var_ia": 3.46
+              "var_ia": 11.53
             },
             {
               "sector": "Hoteles y restaurantes",
-              "var_ia": 3.35
+              "var_ia": 8.44
+            },
+            {
+              "sector": "Electricidad, gas y agua",
+              "var_ia": 2.59
             },
             {
               "sector": "Servicios sociales (salud)",
-              "var_ia": 0.65
-            },
-            {
-              "sector": "Inmobiliarias, empresariales y alquiler",
-              "var_ia": -0.28
-            },
-            {
-              "sector": "Enseñanza",
-              "var_ia": -0.46
-            },
-            {
-              "sector": "Transporte, almacenamiento y comunicaciones",
-              "var_ia": -0.71
-            },
-            {
-              "sector": "Administración pública, defensa y seguridad social",
-              "var_ia": -1.66
-            },
-            {
-              "sector": "Industria manufacturera",
-              "var_ia": -1.79
-            },
-            {
-              "sector": "Agricultura, ganadería, caza y silvicultura",
-              "var_ia": -2.03
-            },
-            {
-              "sector": "Comercio mayorista, minorista y reparaciones",
-              "var_ia": -2.15
+              "var_ia": 0.57
             },
             {
               "sector": "Servicios comunitarios",
-              "var_ia": -2.21
+              "var_ia": -0.0
+            },
+            {
+              "sector": "Enseñanza",
+              "var_ia": -0.09
+            },
+            {
+              "sector": "Construcción",
+              "var_ia": -0.11
+            },
+            {
+              "sector": "Inmobiliarias, empresariales y alquiler",
+              "var_ia": -0.41
+            },
+            {
+              "sector": "Agricultura, ganadería, caza y silvicultura",
+              "var_ia": -0.94
+            },
+            {
+              "sector": "Administración pública, defensa y seguridad social",
+              "var_ia": -1.56
+            },
+            {
+              "sector": "Industria manufacturera",
+              "var_ia": -2.61
             },
             {
               "sector": "Intermediación financiera",
-              "var_ia": -11.49
+              "var_ia": -2.68
+            },
+            {
+              "sector": "Transporte, almacenamiento y comunicaciones",
+              "var_ia": -3.2
+            },
+            {
+              "sector": "Comercio mayorista, minorista y reparaciones",
+              "var_ia": -5.63
             },
             {
               "sector": "Pesca",
-              "var_ia": -48.63
+              "var_ia": -51.1
             }
           ],
-          "detalle_txt": "5 de 15 sectores crecen · lidera Explotación de minas y canteras (11,11%) · el que más cae es Pesca (-48,63%)",
-          "obtenido_en": "2026-12-20T03:02:03",
+          "detalle_txt": "4 de 15 sectores crecen · lidera Explotación de minas y canteras (11,53%) · el que más cae es Pesca (-51,1%)",
+          "obtenido_en": "2026-12-22T03:01:59",
           "en_indice": true,
           "dimension": "actividad",
-          "puntaje_itcm": 18.3,
-          "puntaje_banda": 18.3,
+          "puntaje_itcm": 10.0,
+          "puntaje_banda": 10.0,
           "peso_efectivo": 0.0322,
           "metodo_obtencion": "automatico",
-          "aporte_score": 8.2,
-          "aporte_formula": "Anclas del índice macroeconómico: >90 → 100 · 70–90 → 80 · 50–70 → 60 · 30–50 → 35 · ≤30 → 10 (puntaje interpolado entre anclas: 18.3; pesa 3,2% del índice macroeconómico)",
+          "aporte_score": 9.0,
+          "aporte_formula": "Anclas del índice macroeconómico: >90 → 100 · 70–90 → 80 · 50–70 → 60 · 30–50 → 35 · ≤30 → 10 (puntaje interpolado entre anclas: 10.0; pesa 3,2% del índice macroeconómico)",
           "aporte_nota": null,
-          "aporte_lectura": "Leído solo en la escala del índice macroeconómico, este indicador está en rojo (tensión crítica).",
+          "aporte_lectura": "Leído solo en la escala del índice macroeconómico, este indicador está en rojo (tensión crítica): puntaje mínimo — este frente concentra la tensión del cinturón.",
           "aporte_input_txt": null,
           "semaforo": {
             "color": "rojo",
-            "tension": 8.2,
+            "tension": 9.0,
             "umbrales": [
               {
                 "color": "rojo",
@@ -444,7 +444,7 @@
               }
             ],
             "unidad": "% de sectores en crecimiento interanual",
-            "por_que": "33,33 % de sectores en crecimiento interanual está en Rojo, a 2,67 del límite con Naranja (36,0)."
+            "por_que": "26,67 % de sectores en crecimiento interanual está en Rojo, a 9,33 del límite con Naranja (36,0)."
           }
         },
         "ipi_manufacturero": {
@@ -453,7 +453,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — índice de producción industrial (IPI) manufacturero, nivel general (planilla original vigente)",
           "fecha_dato": "2026-10-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:02:06",
+          "obtenido_en": "2026-12-22T03:02:03",
           "en_indice": true,
           "dimension": "actividad",
           "puntaje_itcm": 28.3,
@@ -503,7 +503,7 @@
           "iva_var_ia_real": -2.0,
           "cheque_var_ia_real": -8.7,
           "detalle_txt": "Compuesto 0,6×IVA-DGI + 0,4×cheque, ambos en variación interanual real: IVA-DGI -2,0%, cheque -8,7%, compuesto -4,7%. El cheque capta además bancarización, no sólo actividad; el IVA responde también a evasión y cambios de alícuota.",
-          "obtenido_en": "2026-12-20T03:02:08",
+          "obtenido_en": "2026-12-22T03:02:04",
           "en_indice": true,
           "dimension": "cuentas_fiscales",
           "puntaje_itcm": 46.3,
@@ -553,7 +553,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — Intercambio Comercial Argentino, cuadro original vigente + historia datos.gob.ar",
           "fuente_url": "https://www.indec.gob.ar/ftp/cuadros/economia/ica_cuadros_18_12_26.xls",
           "advertencia_fuente": null,
-          "obtenido_en": "2026-12-20T03:02:13",
+          "obtenido_en": "2026-12-22T03:02:09",
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
           "expo_12m": 104069.0,
@@ -620,7 +620,7 @@
             "diverge": true,
             "meses_atraso": 0
           },
-          "obtenido_en": "2026-12-20T03:02:18",
+          "obtenido_en": "2026-12-22T03:02:14",
           "en_indice": true,
           "dimension": "cuentas_fiscales",
           "puntaje_itcm": 60.2,
@@ -667,7 +667,7 @@
           "fuente": "Banco Central de la República Argentina (BCRA) — Índice de Tipo de Cambio Real Multilateral",
           "fecha_dato": "2026-09-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:02:22",
+          "obtenido_en": "2026-12-22T03:02:19",
           "en_indice": true,
           "dimension": "sector_externo",
           "puntaje_itcm": 49.7,
@@ -716,7 +716,7 @@
           "desactualizado": false,
           "trimestre": "3T-2026",
           "posicion": 0.763,
-          "obtenido_en": "2026-12-20T03:02:30",
+          "obtenido_en": "2026-12-22T03:02:28",
           "en_indice": true,
           "dimension": "sector_externo",
           "puntaje_itcm": 78.6,
@@ -763,7 +763,7 @@
           "fuente": "Banco Central de la República Argentina (BCRA) — Relevamiento de Expectativas de Mercado (REM), expectativas de inflación (API monetarias)",
           "fecha_dato": "2026-11-30",
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:02:39",
+          "obtenido_en": "2026-12-22T03:02:39",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 55.6,
@@ -818,7 +818,7 @@
           "posicion_a": 0.1083,
           "posicion_b": 0.6381,
           "celda": "liquidez_y_presion",
-          "obtenido_en": "2026-12-20T03:02:51",
+          "obtenido_en": "2026-12-22T03:02:53",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_banda": 25.8,
@@ -870,7 +870,7 @@
           },
           "pesos_nota": "ISAC 65% · BK importados 35% (patentamientos comerciales: acumulando histórico DNRPA)",
           "detalle_txt": "-1.0 % interanual = construcción -3.2% · bienes de capital importados +2.9% (mes común: 2026-10) — BK 2026-11 (provisorio, no puntúa): +14.6%",
-          "obtenido_en": "2026-12-20T03:02:58",
+          "obtenido_en": "2026-12-22T03:03:00",
           "en_indice": true,
           "dimension": "actividad",
           "puntaje_itcm": 58.9,
@@ -923,8 +923,8 @@
           "usd_saldo_mm": 26831,
           "me_en_pesos_ia_real": 22.2,
           "total_ia_real": 4.2,
-          "detalle_txt": "nominal 30,7% interanual deflactado por el índice de precios al consumidor, sólo crédito EN PESOS — crédito realizado, no capacidad prestable (mes común: 2026-11) · aparte, la cartera en moneda extranjera 22,2% real medida en pesos y 45,4% en dólares; los dos universos juntos, 4,2% real — al 2026-12-15 (provisorio, no puntúa): 0,0% real con deflactor de 2026-11",
-          "obtenido_en": "2026-12-20T03:03:09",
+          "detalle_txt": "nominal 30,7% interanual deflactado por el índice de precios al consumidor, sólo crédito EN PESOS — crédito realizado, no capacidad prestable (mes común: 2026-11) · aparte, la cartera en moneda extranjera 22,2% real medida en pesos y 45,4% en dólares; los dos universos juntos, 4,2% real — al 2026-12-16 (provisorio, no puntúa): -0,4% real con deflactor de 2026-11",
+          "obtenido_en": "2026-12-22T03:03:09",
           "en_indice": true,
           "dimension": "financiamiento",
           "puntaje_itcm": 53.8,
@@ -1013,7 +1013,7 @@
           ],
           "detalle_txt": "2026-11: TIREA de corte 30.8% en 4 colocación/es a tasa fija en pesos contra inflación esperada 23.5% → +5.9% real",
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:03:10",
+          "obtenido_en": "2026-12-22T03:03:10",
           "en_indice": true,
           "dimension": "financiamiento",
           "puntaje_itcm": 87.8,
@@ -1076,7 +1076,7 @@
           "fecha_dato": "2026-10-01",
           "detalle_txt": "2026-10: superávit primario de 6.5% de la recaudación acumulada de doce meses",
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:03:11",
+          "obtenido_en": "2026-12-22T03:03:11",
           "en_indice": true,
           "dimension": "cuentas_fiscales",
           "puntaje_itcm": 66.5,
@@ -1120,14 +1120,14 @@
       },
       "alerta": null,
       "itcm": {
-        "valor": 54.8,
+        "valor": 54.1,
         "banda": "moderadamente_apretado",
         "banda_legible": "Moderadamente apretado",
         "dimensiones": {
           "estabilidad_monetaria": {
             "nombre": "Estabilidad monetaria-inflacionaria",
             "peso": 0.3144,
-            "puntaje": 56.5,
+            "puntaje": 56.6,
             "indicadores": {
               "ipc_total": {
                 "peso": 0.4961832061068702,
@@ -1152,9 +1152,9 @@
               },
               "reservas_brutas": {
                 "peso": 0.05190839694656488,
-                "puntaje_banda": 63.6,
-                "puntaje_aplicado": 63.6,
-                "valor": 50251.0,
+                "puntaje_banda": 65.9,
+                "puntaje_aplicado": 65.9,
+                "valor": 51577.0,
                 "peso_efectivo": 0.0163
               },
               "reservas_bcra": {
@@ -1320,7 +1320,7 @@
               "color": "amarillo",
               "umbrales": null,
               "unidad": null,
-              "por_que": "El puntaje de la dimensión, 56,5/100, está en amarillo (tensión moderada) en la escala del informe.",
+              "por_que": "El puntaje de la dimensión, 56,6/100, está en amarillo (tensión moderada) en la escala del informe.",
               "tension": 4.3
             }
           },
@@ -1864,20 +1864,20 @@
           "actividad": {
             "nombre": "Actividad e inversión",
             "peso": 0.23,
-            "puntaje": 40.3,
+            "puntaje": 37.0,
             "indicadores": {
               "emae_ia": {
                 "peso": 0.42,
-                "puntaje_banda": 38.4,
-                "puntaje_aplicado": 38.4,
-                "valor": -1.2,
+                "puntaje_banda": 33.3,
+                "puntaje_aplicado": 33.3,
+                "valor": -1.84,
                 "peso_efectivo": 0.0966
               },
               "emae_difusion": {
                 "peso": 0.14,
-                "puntaje_banda": 18.3,
-                "puntaje_aplicado": 18.3,
-                "valor": 33.33,
+                "puntaje_banda": 10.0,
+                "puntaje_aplicado": 10.0,
+                "valor": 26.67,
                 "peso_efectivo": 0.0322
               },
               "ipi_manufacturero": {
@@ -2000,7 +2000,7 @@
               ],
               [
                 "2026-01",
-                53.3
+                53.1
               ],
               [
                 "2026-02",
@@ -2012,95 +2012,95 @@
               ],
               [
                 "2026-04",
-                57.0
+                54.5
               ],
               [
                 "2026-05",
-                55.4
+                54.3
               ],
               [
                 "2026-06",
-                66.1
+                64.1
               ],
               [
                 "2026-07",
-                41.0
+                41.8
               ],
               [
                 "2026-08",
-                39.2
+                39.6
               ],
               [
                 "2026-09",
-                39.7
+                40.0
               ],
               [
                 "2026-10",
-                49.2
+                37.0
               ]
             ],
             "semaforo": {
               "color": "naranja",
               "umbrales": null,
               "unidad": null,
-              "por_que": "El puntaje de la dimensión, 40,3/100, está en naranja (tensión alta) en la escala del informe.",
-              "tension": 6.0
+              "por_que": "El puntaje de la dimensión, 37,0/100, está en naranja (tensión alta) en la escala del informe.",
+              "tension": 6.3
             }
           }
         },
         "ajustes_aplicados": [],
         "robustez": {
-          "p05": 53.2,
-          "p95": 56.3,
+          "p05": 52.4,
+          "p95": 55.7,
           "tension_rango": [
             4.4,
-            4.7
+            4.8
           ],
           "dominante": {
             "indicador": "tcrm",
-            "indice_sin": 58.7
+            "indice_sin": 58.0
           },
           "n_draws": 1000,
           "hist": [
-            2,
             1,
-            3,
+            1,
+            4,
+            6,
             5,
-            5,
+            4,
+            21,
+            28,
+            19,
+            40,
+            33,
+            47,
+            55,
+            51,
+            83,
+            60,
+            74,
+            63,
+            75,
+            55,
+            57,
+            44,
+            47,
+            33,
+            27,
             13,
             16,
-            25,
-            36,
-            34,
-            39,
-            41,
-            49,
-            65,
-            73,
-            76,
-            59,
-            75,
-            65,
-            61,
-            56,
-            52,
-            30,
-            32,
-            23,
-            18,
             10,
             9,
-            13,
-            3,
-            3,
-            3,
-            1,
+            7,
+            4,
+            2,
             2,
             1,
+            2,
             1
           ],
-          "hist_min": 52.03,
-          "hist_max": 57.98,
+          "hist_min": 51.18,
+          "hist_max": 57.32,
           "metodo": "pesos ±20% + insumos ±5% del rango entre anclas, re-puntuados por interpolación (Monte Carlo). El error del índice de precios se sortea una sola vez por corrida y se propaga a los indicadores que lo usan como deflactor, en lugar de suponer que cada uno se equivoca por su cuenta."
         },
         "serie_mensual": [
@@ -2218,31 +2218,31 @@
           ],
           [
             "2026-04",
-            51.9
+            51.4
           ],
           [
             "2026-05",
-            54.3
-          ],
-          [
-            "2026-06",
-            60.1
-          ],
-          [
-            "2026-07",
-            55.1
-          ],
-          [
-            "2026-08",
             54.1
           ],
           [
+            "2026-06",
+            59.6
+          ],
+          [
+            "2026-07",
+            55.3
+          ],
+          [
+            "2026-08",
+            54.2
+          ],
+          [
             "2026-09",
-            53.5
+            53.6
           ],
           [
             "2026-10",
-            58.3
+            55.5
           ]
         ],
         "dimensiones_serie": {
@@ -2257,8 +2257,8 @@
           "nota": "El índice es el promedio ponderado de estas dimensiones, y su valor agregado puede quedarse quieto porque nada se mueve o porque dos cosas grandes se mueven en direcciones opuestas. Estas series separan los dos casos: cada una es la misma dimensión que se lee arriba, mes a mes, en la misma escala (puntaje 0-100 de las bandas del índice). Se calculan con el motor del índice y no con una cuenta aparte: el promedio ponderado de los componentes de la dimensión, renormalizando por el peso que efectivamente tiene dato ese mes, es el mismo paso que el índice ya da para llegar a su propio número. Vienen de la reconstrucción histórica —las series de cada componente pasadas por el motor, sin ajustes del analista—, así que llegan hasta el último mes con cobertura suficiente y ese mes puede ser anterior al de la card. Un mes en el que ninguna componente de la dimensión tiene dato no deja punto: el hueco se muestra como hueco, no se arrastra ni se interpola."
         },
         "validacion": {
-          "r_niveles": 0.705,
-          "r_diferencias": 0.368,
+          "r_niveles": 0.71,
+          "r_diferencias": 0.375,
           "n": 35,
           "pares": [
             [
@@ -2403,37 +2403,37 @@
             ],
             [
               "2026-04",
-              51.9,
+              51.4,
               124.5
             ],
             [
               "2026-05",
-              54.3,
+              54.1,
               125.3
             ],
             [
               "2026-06",
-              60.1,
+              59.6,
               125.1
             ],
             [
               "2026-07",
-              55.1,
+              55.3,
               123.1
             ],
             [
               "2026-08",
-              54.1,
+              54.2,
               123.2
             ],
             [
               "2026-09",
-              53.5,
+              53.6,
               123.4
             ],
             [
               "2026-10",
-              58.3,
+              55.5,
               123.1
             ]
           ],
@@ -2443,23 +2443,23 @@
           "serie_label": "Índice macroeconómico (reconstrucción mensual)",
           "externa_label": "Índice Líder (Di Tella)",
           "trans_label": "series normalizadas al rango del período",
-          "conclusion": "Correlación 0,705 en niveles y 0,368 en los cambios mes a mes: cuando la tensión macroeconómica afloja, la actividad acompaña — y lo hace también en el corto plazo, no sólo en la tendencia del período. Que el co-movimiento aguante mes a mes es lo que se le pide a un ancla externa: es la parte que no se explica por la tendencia común del período, que en estos años arrastró a casi todas las series argentinas en la misma dirección. Además del co-movimiento, se mira si los dos ciclos giran juntos, que es la prueba que usan los sistemas de indicadores líderes: el índice y la actividad están en la misma fase —las dos subiendo o las dos bajando— en el 36% de los 22 meses comparados, contra el 50% que daría el azar. Los cambios de dirección confirmados llegan 2,0 meses después que los de la actividad. Queda una pregunta más, que es la que justifica construir un índice en vez de mirar los indicadores sueltos: ¿se equivoca menos el conjunto que cada una de sus partes? Contando los cambios de dirección que cada serie marca sin que la actividad los acompañe, y los que la actividad marca sin que la serie los registre, el índice acumula 2; de sus 17 componentes medidos, 5 se equivocan más, 7 empatan y 5 lo superan.",
-          "resumen": "Correlación 0,705 en niveles y 0,368 en los cambios mes a mes: cuando la tensión macroeconómica afloja, la actividad acompaña — y lo hace también en el corto plazo, no sólo en la tendencia del período.",
-          "detalle_texto": "Que el co-movimiento aguante mes a mes es lo que se le pide a un ancla externa: es la parte que no se explica por la tendencia común del período, que en estos años arrastró a casi todas las series argentinas en la misma dirección. Además del co-movimiento, se mira si los dos ciclos giran juntos, que es la prueba que usan los sistemas de indicadores líderes: el índice y la actividad están en la misma fase —las dos subiendo o las dos bajando— en el 36% de los 22 meses comparados, contra el 50% que daría el azar. Los cambios de dirección confirmados llegan 2,0 meses después que los de la actividad. Queda una pregunta más, que es la que justifica construir un índice en vez de mirar los indicadores sueltos: ¿se equivoca menos el conjunto que cada una de sus partes? Contando los cambios de dirección que cada serie marca sin que la actividad los acompañe, y los que la actividad marca sin que la serie los registre, el índice acumula 2; de sus 17 componentes medidos, 5 se equivocan más, 7 empatan y 5 lo superan.",
+          "conclusion": "Correlación 0,71 en niveles y 0,375 en los cambios mes a mes: cuando la tensión macroeconómica afloja, la actividad acompaña — y lo hace también en el corto plazo, no sólo en la tendencia del período. Que el co-movimiento aguante mes a mes es lo que se le pide a un ancla externa: es la parte que no se explica por la tendencia común del período, que en estos años arrastró a casi todas las series argentinas en la misma dirección. Además del co-movimiento, se mira si los dos ciclos giran juntos, que es la prueba que usan los sistemas de indicadores líderes: el índice y la actividad están en la misma fase —las dos subiendo o las dos bajando— en el 36% de los 22 meses comparados, contra el 50% que daría el azar. Los cambios de dirección confirmados llegan 2,0 meses después que los de la actividad. Queda una pregunta más, que es la que justifica construir un índice en vez de mirar los indicadores sueltos: ¿se equivoca menos el conjunto que cada una de sus partes? Contando los cambios de dirección que cada serie marca sin que la actividad los acompañe, y los que la actividad marca sin que la serie los registre, el índice acumula 2; de sus 17 componentes medidos, 7 se equivocan más, 5 empatan y 5 lo superan.",
+          "resumen": "Correlación 0,71 en niveles y 0,375 en los cambios mes a mes: cuando la tensión macroeconómica afloja, la actividad acompaña — y lo hace también en el corto plazo, no sólo en la tendencia del período.",
+          "detalle_texto": "Que el co-movimiento aguante mes a mes es lo que se le pide a un ancla externa: es la parte que no se explica por la tendencia común del período, que en estos años arrastró a casi todas las series argentinas en la misma dirección. Además del co-movimiento, se mira si los dos ciclos giran juntos, que es la prueba que usan los sistemas de indicadores líderes: el índice y la actividad están en la misma fase —las dos subiendo o las dos bajando— en el 36% de los 22 meses comparados, contra el 50% que daría el azar. Los cambios de dirección confirmados llegan 2,0 meses después que los de la actividad. Queda una pregunta más, que es la que justifica construir un índice en vez de mirar los indicadores sueltos: ¿se equivoca menos el conjunto que cada una de sus partes? Contando los cambios de dirección que cada serie marca sin que la actividad los acompañe, y los que la actividad marca sin que la serie los registre, el índice acumula 2; de sus 17 componentes medidos, 7 se equivocan más, 5 empatan y 5 lo superan.",
           "sub_resumen": "El contraste del cinturón macro es el Índice Líder de la Universidad Torcuato Di Tella, que resume la marcha de la actividad económica y no integra el índice.",
           "sub_detalle": "El índice macroeconómico se reconstruye mes a mes desde las series de 19 de sus 19 componentes (sin serie histórica: ninguno; tampoco ingresan los ajustes del analista; la cobertura varía entre meses: el nivel puede diferir del publicado — lo que valida es su evolución). La correlación esperada es positiva: menos tensión macroeconómica, más actividad."
         },
         "redundancia": {
           "n_indicadores": 19,
           "n_pares": 171,
-          "r_abs_medio": 0.428,
-          "share_altos": 0.205,
+          "r_abs_medio": 0.426,
+          "share_altos": 0.199,
           "share_bajos": 0.363,
           "umbral": 0.7,
           "pares_cruzados": 22,
           "diferencias": {
             "n_pares": 171,
-            "r_abs_medio": 0.192,
+            "r_abs_medio": 0.191,
             "share_altos": 0.012
           },
           "top": [
@@ -2508,14 +2508,14 @@
           ],
           "titulo": "¿Cuánta información distinta aporta cada componente?",
           "sub": "Un índice que promedia sus componentes supone que cada uno aporta algo que los demás no. Para comprobarlo se cruzan los puntajes mensuales de los 19 componentes que tienen serie histórica, 171 pares en total, y se mide cuánto se mueven juntos.",
-          "conclusion": "La correlación media entre pares es 0,428: ni componentes independientes ni una sola señal repetida. Un 20% de los pares se mueve muy junto (por encima de 0,7) y un 36% es prácticamente independiente. El dato decisivo es qué queda de ese acoplamiento al mirar los cambios mes a mes en vez de los niveles, que es lo que separa una tendencia compartida de información repetida: la correlación media cae a 0,192 y sólo un 1% de los pares lo supera. Es decir que los componentes suben y bajan con el ciclo, pero sus movimientos de cada mes son en buena medida propios: lo que parecía redundancia es sobre todo una época en común. De los 35 pares que superan el umbral en niveles, 22 acoplan indicadores de dimensiones distintas sin una razón de diseño que lo explique, y son los que conviene seguir. Los demás, o comparten dimensión —donde su peso conjunto está acotado— o están acoplados a propósito. La consecuencia práctica para el lector se mantiene: cuando varias dimensiones coinciden en el diagnóstico, eso no debe leerse como varias confirmaciones independientes del mismo resultado.",
-          "resumen": "La correlación media entre pares es 0,428: ni componentes independientes ni una sola señal repetida. Un 20% de los pares se mueve muy junto (por encima de 0,7) y un 36% es prácticamente independiente.",
-          "detalle_texto": "El dato decisivo es qué queda de ese acoplamiento al mirar los cambios mes a mes en vez de los niveles, que es lo que separa una tendencia compartida de información repetida: la correlación media cae a 0,192 y sólo un 1% de los pares lo supera. Es decir que los componentes suben y bajan con el ciclo, pero sus movimientos de cada mes son en buena medida propios: lo que parecía redundancia es sobre todo una época en común. De los 35 pares que superan el umbral en niveles, 22 acoplan indicadores de dimensiones distintas sin una razón de diseño que lo explique, y son los que conviene seguir. Los demás, o comparten dimensión —donde su peso conjunto está acotado— o están acoplados a propósito. La consecuencia práctica para el lector se mantiene: cuando varias dimensiones coinciden en el diagnóstico, eso no debe leerse como varias confirmaciones independientes del mismo resultado."
+          "conclusion": "La correlación media entre pares es 0,426: ni componentes independientes ni una sola señal repetida. Un 20% de los pares se mueve muy junto (por encima de 0,7) y un 36% es prácticamente independiente. El dato decisivo es qué queda de ese acoplamiento al mirar los cambios mes a mes en vez de los niveles, que es lo que separa una tendencia compartida de información repetida: la correlación media cae a 0,191 y sólo un 1% de los pares lo supera. Es decir que los componentes suben y bajan con el ciclo, pero sus movimientos de cada mes son en buena medida propios: lo que parecía redundancia es sobre todo una época en común. De los 34 pares que superan el umbral en niveles, 22 acoplan indicadores de dimensiones distintas sin una razón de diseño que lo explique, y son los que conviene seguir. Los demás, o comparten dimensión —donde su peso conjunto está acotado— o están acoplados a propósito. La consecuencia práctica para el lector se mantiene: cuando varias dimensiones coinciden en el diagnóstico, eso no debe leerse como varias confirmaciones independientes del mismo resultado.",
+          "resumen": "La correlación media entre pares es 0,426: ni componentes independientes ni una sola señal repetida. Un 20% de los pares se mueve muy junto (por encima de 0,7) y un 36% es prácticamente independiente.",
+          "detalle_texto": "El dato decisivo es qué queda de ese acoplamiento al mirar los cambios mes a mes en vez de los niveles, que es lo que separa una tendencia compartida de información repetida: la correlación media cae a 0,191 y sólo un 1% de los pares lo supera. Es decir que los componentes suben y bajan con el ciclo, pero sus movimientos de cada mes son en buena medida propios: lo que parecía redundancia es sobre todo una época en común. De los 34 pares que superan el umbral en niveles, 22 acoplan indicadores de dimensiones distintas sin una razón de diseño que lo explique, y son los que conviene seguir. Los demás, o comparten dimensión —donde su peso conjunto está acotado— o están acoplados a propósito. La consecuencia práctica para el lector se mantiene: cuando varias dimensiones coinciden en el diagnóstico, eso no debe leerse como varias confirmaciones independientes del mismo resultado."
         },
         "linea_base": {
           "periodo": "2023-12",
           "valor": 26.5,
-          "brecha": 28.3,
+          "brecha": 27.6,
           "cobertura": 0.91,
           "sin_dato": [
             "desequilibrio_monetario",
@@ -2524,18 +2524,18 @@
           ],
           "titulo": "¿Cuánto se avanzó desde el punto de partida?",
           "sub": "El índice mide la situación de cada mes contra una tabla fija, de modo que un mes del traspaso y uno de hoy se evalúan con la misma vara. Eso responde qué tan tensa está la macroeconomía hoy, pero no cuánto se movió desde lo que se recibió. Reconstruido con el mismo método, el índice del mes del traspaso funciona como referencia permanente.",
-          "conclusion": "En diciembre de 2023 el índice marcaba 26,5. Hoy marca 54,8: 28,3 puntos arriba del punto de partida. La base se calcula sobre el 91% del peso del índice —el resto de los componentes todavía no tenía serie en esa fecha—, de modo que es una referencia de orden de magnitud y no una medición exacta.",
-          "resumen": "En diciembre de 2023 el índice marcaba 26,5. Hoy marca 54,8: 28,3 puntos arriba del punto de partida.",
+          "conclusion": "En diciembre de 2023 el índice marcaba 26,5. Hoy marca 54,1: 27,6 puntos arriba del punto de partida. La base se calcula sobre el 91% del peso del índice —el resto de los componentes todavía no tenía serie en esa fecha—, de modo que es una referencia de orden de magnitud y no una medición exacta.",
+          "resumen": "En diciembre de 2023 el índice marcaba 26,5. Hoy marca 54,1: 27,6 puntos arriba del punto de partida.",
           "detalle_texto": "La base se calcula sobre el 91% del peso del índice —el resto de los componentes todavía no tenía serie en esa fecha—, de modo que es una referencia de orden de magnitud y no una medición exacta.",
           "sub_resumen": "El índice mide la situación de cada mes contra una tabla fija, de modo que un mes del traspaso y uno de hoy se evalúan con la misma vara.",
           "sub_detalle": "Eso responde qué tan tensa está la macroeconomía hoy, pero no cuánto se movió desde lo que se recibió. Reconstruido con el mismo método, el índice del mes del traspaso funciona como referencia permanente."
         },
         "vintages": {
-          "dias_promedio": 75,
-          "meses_promedio": 2.5,
+          "dias_promedio": 74,
+          "meses_promedio": 2.4,
           "fecha_mas_vieja": "1 de julio de 2026",
-          "fecha_mas_nueva": "16 de diciembre de 2026",
-          "span_dias": 168,
+          "fecha_mas_nueva": "17 de diciembre de 2026",
+          "span_dias": 169,
           "rezagados": [
             {
               "indicador": "terminos_intercambio",
@@ -2543,25 +2543,15 @@
               "meses": 5.7
             },
             {
-              "indicador": "emae_ia",
-              "fecha": "1 de septiembre de 2026",
-              "meses": 3.6
-            },
-            {
-              "indicador": "emae_difusion",
-              "fecha": "1 de septiembre de 2026",
-              "meses": 3.6
-            },
-            {
               "indicador": "tcrm",
               "fecha": "1 de septiembre de 2026",
-              "meses": 3.6
+              "meses": 3.7
             }
           ],
           "titulo": "¿De qué fecha es cada dato del índice?",
           "sub": "Los componentes no se publican al mismo ritmo: algunos son diarios y otros llegan con meses de demora. El índice los combina igual en un puntaje mensual, así que el «mes» del índice es en rigor un mosaico de datos de distintas fechas. Acá se muestra ese rango.",
-          "conclusion": "El dato más reciente es del 16 de diciembre de 2026 y el más antiguo del 1 de julio de 2026: un rango de 168 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,5 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
-          "resumen": "El dato más reciente es del 16 de diciembre de 2026 y el más antiguo del 1 de julio de 2026: un rango de 168 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,5 meses.",
+          "conclusion": "El dato más reciente es del 17 de diciembre de 2026 y el más antiguo del 1 de julio de 2026: un rango de 169 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,4 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
+          "resumen": "El dato más reciente es del 17 de diciembre de 2026 y el más antiguo del 1 de julio de 2026: un rango de 169 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,4 meses.",
           "detalle_texto": "Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento."
         },
         "semaforo": {
@@ -4618,8 +4608,8 @@
           "sub_detalle": "El promedio de las tres no responde ninguna por separado, así que acá se muestran abiertas. Es una separación de lectura: el índice se calcula igual y los pesos no cambian. Cada familia muestra qué porción del índice carga, porque ese reparto se mueve cuando entran o salen indicadores y explica parte de lo que cambia entre lecturas."
         },
         "vintages": {
-          "dias_promedio": 27,
-          "meses_promedio": 0.9,
+          "dias_promedio": 29,
+          "meses_promedio": 1.0,
           "fecha_mas_vieja": "1 de julio de 2026",
           "fecha_mas_nueva": "12 de diciembre de 2026",
           "span_dias": 164,
@@ -4632,8 +4622,8 @@
           ],
           "titulo": "¿De qué fecha es cada dato del índice?",
           "sub": "Los componentes no se publican al mismo ritmo: algunos son diarios y otros llegan con meses de demora. El índice los combina igual en un puntaje mensual, así que el «mes» del índice es en rigor un mosaico de datos de distintas fechas. Acá se muestra ese rango.",
-          "conclusion": "El dato más reciente es del 12 de diciembre de 2026 y el más antiguo del 1 de julio de 2026: un rango de 164 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 0,9 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
-          "resumen": "El dato más reciente es del 12 de diciembre de 2026 y el más antiguo del 1 de julio de 2026: un rango de 164 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 0,9 meses.",
+          "conclusion": "El dato más reciente es del 12 de diciembre de 2026 y el más antiguo del 1 de julio de 2026: un rango de 164 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 1,0 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
+          "resumen": "El dato más reciente es del 12 de diciembre de 2026 y el más antiguo del 1 de julio de 2026: un rango de 164 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 1,0 meses.",
           "detalle_texto": "Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento."
         },
         "semaforo": {
@@ -4658,7 +4648,7 @@
           "fecha_dato": "2026-10-01",
           "desactualizado": false,
           "detalle_txt": "RIPTE / CBT del mismo mes (2026-10): canastas cubiertas por el salario imponible promedio — CBT de 2026-11 ya publicada ($549,233): esa brecha queda provisoria hasta que salga el RIPTE",
-          "obtenido_en": "2026-12-20T03:25:23.793275",
+          "obtenido_en": "2026-12-22T03:26:29.914736",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "ingresos",
@@ -4684,7 +4674,7 @@
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
           "detalle_txt": "Inflación de alimentos del mes: 0,1 %",
-          "obtenido_en": "2026-12-20T03:25:23.793275",
+          "obtenido_en": "2026-12-22T03:26:29.914736",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "precios",
@@ -4713,7 +4703,7 @@
           "cobertura_costos_pct": 54.0,
           "transporte_pct_canasta": 54.0,
           "fuente_url": "https://economicas.uba.ar/iiep/reporte-de-tarifas-y-subsidios-diciembre-2026/",
-          "obtenido_en": "2026-12-20T03:25:23.793275",
+          "obtenido_en": "2026-12-22T03:26:29.914736",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "precios",
@@ -4739,7 +4729,7 @@
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
           "fuente_url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_ipc_aperturas.xls",
-          "obtenido_en": "2026-12-20T03:25:23.793275",
+          "obtenido_en": "2026-12-22T03:26:29.914736",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "precios",
@@ -4765,7 +4755,7 @@
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
           "fuente_url": "https://drive.google.com/file/d/1BszaFByXvTWTUz8jtsd_ECwh4KXNzfev/view",
-          "obtenido_en": "2026-12-20T03:25:23.793275",
+          "obtenido_en": "2026-12-22T03:26:29.914736",
           "metodo_obtencion": "manual",
           "en_indice": true,
           "dimension": "precios",
@@ -4837,7 +4827,7 @@
             "2026-09": 45.83,
             "2026-10": 45.26
           },
-          "obtenido_en": "2026-12-20T03:25:23.793275",
+          "obtenido_en": "2026-12-22T03:26:29.914736",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "consumo",
@@ -4909,7 +4899,7 @@
             "2026-09": 113.62,
             "2026-10": 113.02
           },
-          "obtenido_en": "2026-12-20T03:25:23.793275",
+          "obtenido_en": "2026-12-22T03:26:29.914736",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "consumo",
@@ -4934,7 +4924,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — Encuesta Permanente de Hogares (EPH)",
           "fecha_dato": "2026-07-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:25:23.793275",
+          "obtenido_en": "2026-12-22T03:26:29.914736",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "empleo",
@@ -4960,7 +4950,7 @@
           "fecha_dato": "2026-04-01",
           "desactualizado": false,
           "detalle_txt": "Tasa de empleo 45,0% de la población total, contra 44,6% en el mismo trimestre de 2023",
-          "obtenido_en": "2026-12-20T03:25:23.793275",
+          "obtenido_en": "2026-12-22T03:26:29.914736",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "empleo",
@@ -4985,7 +4975,7 @@
           "fuente": "Universidad Torcuato Di Tella (UTDT) — Índice de Victimización del Laboratorio de Investigaciones sobre Crimen, Instituciones y Políticas (LICIP)",
           "fecha_dato": "2026-10",
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:25:23.793275",
+          "obtenido_en": "2026-12-22T03:26:29.914736",
           "detalle_txt": "Encuesta mensual de victimización en 40 centros urbanos: incluye los delitos NO denunciados (la cifra negra) — contraste del Sistema Nacional de Información Criminal (denuncias registradas, año 2025): 2.418.600 hechos. Por tipo: Robos (excluye los agravados por el resultado de lesiones y/o muertes): 360.946; Hurtos: 308.523; Amenazas: 217.883; Lesiones dolosas: 179.710; Robos agravados por el resultado de lesiones y/o muertes: 8.293; Abusos sexuales con acceso carnal (violaciones): 6.344; Homicidios dolosos: 1.613",
           "metodo_obtencion": "automatico",
           "en_indice": true,
@@ -5013,7 +5003,7 @@
           "fuente": "Sistema Nacional de Información Criminal (SNIC) — Ministerio de Seguridad (tasa oficial, calidad grado A según la Oficina de las Naciones Unidas contra la Droga y el Delito)",
           "fecha_dato": "2025-12-31",
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:25:23.793275",
+          "obtenido_en": "2026-12-22T03:26:29.914736",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "seguridad",
@@ -5041,7 +5031,7 @@
           "fecha_dato": "2025-12-31",
           "desactualizado": false,
           "detalle_txt": "La tasa cae de 1.002,8 (2024) a 778,1 (2025), −22,4% en un año sin evento conocido que lo explique; Hurtos cae en proporción similar (−17,4%) mientras Robos agravados por el resultado de lesiones/muertes SUBE 45,5% el mismo año. El patrón es compatible con reporte incompleto de alguna jurisdicción al cierre de 2025 y no se pudo confirmar ni descartar contra un informe metodológico público del Sistema Nacional de Información Criminal. Se publica el dato oficial vigente con esta limitación declarada.",
-          "obtenido_en": "2026-12-20T03:25:23.793275",
+          "obtenido_en": "2026-12-22T03:26:29.914736",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "seguridad",
@@ -5066,7 +5056,7 @@
           "fuente": "Universidad Torcuato Di Tella (UTDT) — estimación mensual de pobreza (González-Rozada)",
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:25:23.793275",
+          "obtenido_en": "2026-12-22T03:26:29.914736",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "ingresos",
@@ -5124,7 +5114,7 @@
             "motos_var": 43.6192385869574,
             "total_var": 16.976636398650015
           },
-          "obtenido_en": "2026-12-20T03:25:23.793275",
+          "obtenido_en": "2026-12-22T03:26:29.914736",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "consumo",
@@ -5151,7 +5141,7 @@
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
           "detalle_txt": "Más motos por auto se lee como DETERIORO: la motorización total cuenta todo patentamiento como señal positiva sin distinguir de qué vehículo viene, y este ratio existe para detectar que ese crecimiento sea un corrimiento hacia la moto y no una mejora pareja.",
-          "obtenido_en": "2026-12-20T03:25:23.793275",
+          "obtenido_en": "2026-12-22T03:26:29.914736",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "consumo",
@@ -5176,7 +5166,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — Encuesta de supermercados (ventas a precios constantes)",
           "fecha_dato": "2026-09-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:25:23.793275",
+          "obtenido_en": "2026-12-22T03:26:29.914736",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "consumo",
@@ -8110,7 +8100,7 @@
           "movimiento_neto": 1.3
         },
         "vintages": {
-          "dias_promedio": 111,
+          "dias_promedio": 113,
           "meses_promedio": 3.7,
           "fecha_mas_vieja": "31 de diciembre de 2025",
           "fecha_mas_nueva": "1 de diciembre de 2026",
@@ -8119,22 +8109,22 @@
             {
               "indicador": "tasa_homicidios",
               "fecha": "31 de diciembre de 2025",
-              "meses": 11.6
+              "meses": 11.7
             },
             {
               "indicador": "tasa_robos",
               "fecha": "31 de diciembre de 2025",
-              "meses": 11.6
+              "meses": 11.7
             },
             {
               "indicador": "ocupacion_eph",
               "fecha": "1 de abril de 2026",
-              "meses": 8.6
+              "meses": 8.7
             },
             {
               "indicador": "carga_servicio_deuda_hogares",
               "fecha": "abril de 2026",
-              "meses": 8.6
+              "meses": 8.7
             },
             {
               "indicador": "informalidad",
@@ -8144,7 +8134,7 @@
             {
               "indicador": "consumo_supermercados",
               "fecha": "1 de septiembre de 2026",
-              "meses": 3.6
+              "meses": 3.7
             }
           ],
           "titulo": "¿De qué fecha es cada dato del índice?",
@@ -8161,7 +8151,7 @@
           "tension": null
         }
       },
-      "fuente_enriquecida": "vida_cotidiana_20261220_0329.json",
+      "fuente_enriquecida": "vida_cotidiana_20261222_0331.json",
       "score_explicacion": "Índice de impacto social (de seguimiento: los componentes usan 100 = promedio del 4º trimestre de 2023, salvo servicios públicos, que usa umbrales internacionales por rubro; mayor = mejores condiciones de vida) ponderado por 7 dimensiones: ingresos 20%, consumo 8%, presión de precios 25%, vulnerabilidad financiera 10%, empleo 24%, confianza y percepción 8%, seguridad 5%. La tensión del cinturón es 5 − (índice − 100) × 0,2."
     },
     "gestion": {
@@ -8170,37 +8160,37 @@
       "barbarismo_riesgo": "gerencial",
       "indicadores": {
         "cepo_mulc": {
-          "valor": 7.58,
+          "valor": 8.26,
           "unidad": "% de brecha entre el contado con liquidación y el mayorista",
           "fuente": "dolarapi.com (agregador privado) — contado con liquidación y mayorista (el mayorista replica la referencia oficial del Banco Central)",
-          "fecha_dato": "2026-12-18",
+          "fecha_dato": "2026-12-21",
           "cotizaciones": {
             "ccl": {
-              "venta": 1748.2,
-              "actualizado_en": "2026-12-19T18:05:00-03:00"
+              "venta": 1762.4,
+              "actualizado_en": "2026-12-21T23:35:00-03:00"
             },
             "mayorista": {
-              "venta": 1625.0,
-              "actualizado_en": "2026-12-18T12:31:00-03:00"
+              "venta": 1628.0,
+              "actualizado_en": "2026-12-21T12:15:00-03:00"
             }
           },
-          "detalle_txt": "Contado con liquidación venta 1748.20 (2026-12-19T18:05:00-03:00) / mayorista venta 1625.00 (2026-12-18T12:31:00-03:00). Corte: fecha de la cotización más antigua; no equivale a una medición de restricciones legales.",
+          "detalle_txt": "Contado con liquidación venta 1762.40 (2026-12-21T23:35:00-03:00) / mayorista venta 1628.00 (2026-12-21T12:15:00-03:00). Corte: fecha de la cotización más antigua; no equivale a una medición de restricciones legales.",
           "desactualizado": false,
-          "obtenido_en": "2026-12-20T03:23:15",
+          "obtenido_en": "2026-12-22T03:23:15",
           "en_indice": true,
           "dimension": "reformas_economicas",
-          "puntaje_itcg": 84.7,
-          "puntaje_banda": 84.7,
+          "puntaje_itcg": 82.0,
+          "puntaje_banda": 82.0,
           "peso_efectivo": 0.14,
           "metodo_obtencion": "automatico",
-          "aporte_score": 1.5,
-          "aporte_formula": "Anclas del índice de gestión: ≤5 → 100 · 5–10 → 85 · 10–15 → 65 · 15–25 → 40 · >25 → 10 (puntaje interpolado entre anclas: 84.7; pesa 14,0% del índice de gestión)",
+          "aporte_score": 1.8,
+          "aporte_formula": "Anclas del índice de gestión: ≤5 → 100 · 5–10 → 85 · 10–15 → 65 · 15–25 → 40 · >25 → 10 (puntaje interpolado entre anclas: 82.0; pesa 14,0% del índice de gestión)",
           "aporte_nota": null,
           "aporte_lectura": "Leído solo en la escala del índice de gestión, este indicador está en verde (sin tensión relevante).",
-          "aporte_input_txt": "Contado con liquidación venta 1748.20 (2026-12-19T18:05:00-03:00) / mayorista venta 1625.00 (2026-12-18T12:31:00-03:00). Corte: fecha de la cotización más antigua; no equivale a una medición de restricciones legales.",
+          "aporte_input_txt": "Contado con liquidación venta 1762.40 (2026-12-21T23:35:00-03:00) / mayorista venta 1628.00 (2026-12-21T12:15:00-03:00). Corte: fecha de la cotización más antigua; no equivale a una medición de restricciones legales.",
           "semaforo": {
             "color": "verde",
-            "tension": 1.5,
+            "tension": 1.8,
             "umbrales": [
               {
                 "color": "verde",
@@ -8224,7 +8214,7 @@
               }
             ],
             "unidad": "% de brecha entre el contado con liquidación y el mayorista",
-            "por_que": "7,58 % de brecha entre el contado con liquidación y el mayorista está en Verde, a 2,42 del límite con Amarillo (10,0)."
+            "por_que": "8,26 % de brecha entre el contado con liquidación y el mayorista está en Verde, a 1,74 del límite con Amarillo (10,0)."
           }
         },
         "apertura_comercial": {
@@ -8235,7 +8225,7 @@
           "desactualizado": false,
           "fuente_url": "https://www.indec.gob.ar/ftp/cuadros/economia/ica_cuadros_18_12_26.xls",
           "advertencia_fuente": null,
-          "obtenido_en": "2026-12-20T03:23:21",
+          "obtenido_en": "2026-12-22T03:23:21",
           "detalle_txt": "US$ 1.045 M recaudados por derechos de impo+expo y tasa de estadística sobre US$ 16.793 M de intercambio (2026-10) · canal aduanero sin fuente pública",
           "en_indice": true,
           "dimension": "reformas_economicas",
@@ -8300,7 +8290,7 @@
             "Sector Inmobiliario": 18
           },
           "detalle_txt": "19.775 artículos modificados o eliminados desde el 10 de diciembre de 2023 (+1774 en el mes) · los produjeron 881 normas de desregulación, que modificaron o eliminaron 4418 normas anteriores",
-          "obtenido_en": "2026-12-20T03:23:27",
+          "obtenido_en": "2026-12-22T03:23:26",
           "en_indice": true,
           "dimension": "reformas_economicas",
           "puntaje_itcg": 79.1,
@@ -8355,7 +8345,7 @@
           "var_planta_civil": -19.0,
           "fecha_desglose_fuerzas": "2026-02",
           "detalle_txt": "178.285 agentes (2026-10) frente a 231.305 en diciembre de 2023 · universo: Administración Pública Nacional, INCLUYE fuerzas armadas y de seguridad (~10% de la dotación), NO incluye empresas del Estado · fuerzas armadas y de seguridad se redujeron menos (-15,24%): sin ellas, la planta civil varía -19,0% (a 2026-02) · empresas del Estado varían -23,32% aparte; el universo completo varía -23,05%",
-          "obtenido_en": "2026-12-20T03:23:29",
+          "obtenido_en": "2026-12-22T03:23:27",
           "en_indice": true,
           "dimension": "reforma_estado",
           "puntaje_itcg": 90.3,
@@ -8403,7 +8393,7 @@
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
           "detalle_txt": "Promedio mensual de diciembre de 2025 a noviembre de 2026 contra el de enero a diciembre de 2023, descontada la inflación",
-          "obtenido_en": "2026-12-20T03:23:34",
+          "obtenido_en": "2026-12-22T03:23:30",
           "en_indice": true,
           "dimension": "reforma_estado",
           "puntaje_itcg": 100.0,
@@ -8448,10 +8438,10 @@
           "valor": 90.0,
           "unidad": "Índice 0–100 (FAL: cinco hitos de construcción y adopción)",
           "fuente": "InfoLeg y Boletín Oficial — Ley 27.802, Decreto 408/2026, RG CNV 1167/2026 y RG ARCA 5907/2026 · oferta de los bancos · estado judicial de la Ley 27.802 · CNV (registro de FCI)",
-          "fecha_dato": "2026-12-20",
+          "fecha_dato": "2026-12-22",
           "referencia_temporal": "evaluación con registros de distintas fechas",
-          "evaluado_en": "2026-12-20",
-          "consulta_cnv_en": "2026-12-20",
+          "evaluado_en": "2026-12-22",
+          "consulta_cnv_en": "2026-12-22",
           "revision_normativa_en": "2026-10-26",
           "revision_judicial_en": "2026-10-20",
           "desactualizado": false,
@@ -8520,8 +8510,8 @@
           "causa_de_fondo": "CGTRA c/ Estado Nacional s/ Acción Declarativa",
           "fci_cese_registrados": 0,
           "menciones_bo": 11,
-          "detalle_txt": "Evaluación al 2026-12-20; consulta CNV de esa fecha. Revisión normativa del 2026-10-26 y judicial del 2026-10-20; la descarga CNV no actualiza esas revisiones. Según el registro curado: 2 de 2 actos fundamentales vigentes (Ley 27.802 2026-03-06 · Decreto 408/2026 2026-06-01) · 5 de 5 hitos de construcción · Resolución General 1167/2026 2026-09-17 · Resolución General 5907/2026 2026-10-01 · Oferta bancaria 2026-10-24 · régimen VIGENTE · 0 fondos de asistencia laboral registrados en CNV · la inconstitucionalidad de la ley todavía se discute en «CGTRA c/ Estado Nacional s/ Acción Declarativa» · contexto: 0 fondos de cese en CNV · 11 menciones del Fondo de Asistencia Laboral en el Boletín Oficial desde marzo de 2026",
-          "obtenido_en": "2026-12-20T03:23:56",
+          "detalle_txt": "Evaluación al 2026-12-22; consulta CNV de esa fecha. Revisión normativa del 2026-10-26 y judicial del 2026-10-20; la descarga CNV no actualiza esas revisiones. Según el registro curado: 2 de 2 actos fundamentales vigentes (Ley 27.802 2026-03-06 · Decreto 408/2026 2026-06-01) · 5 de 5 hitos de construcción · Resolución General 1167/2026 2026-09-17 · Resolución General 5907/2026 2026-10-01 · Oferta bancaria 2026-10-24 · régimen VIGENTE · 0 fondos de asistencia laboral registrados en CNV · la inconstitucionalidad de la ley todavía se discute en «CGTRA c/ Estado Nacional s/ Acción Declarativa» · contexto: 0 fondos de cese en CNV · 11 menciones del Fondo de Asistencia Laboral en el Boletín Oficial desde marzo de 2026",
+          "obtenido_en": "2026-12-22T03:23:53",
           "en_indice": true,
           "dimension": "reforma_laboral",
           "puntaje_itcg": 100.0,
@@ -8532,7 +8522,7 @@
           "aporte_formula": "Anclas del índice de gestión: >90 → 100 · 62,5–90 → 80 · 37,5–62,5 → 55 · 10–37,5 → 30 · ≤10 → 10 (puntaje interpolado entre anclas: 100.0; pesa 7,5% del índice de gestión)",
           "aporte_nota": null,
           "aporte_lectura": "Leído solo en la escala del índice de gestión, este indicador está en verde (sin tensión relevante): puntaje pleno o casi pleno — en la escala del índice este frente hoy no agrega tensión. Da 100 porque el valor (90,0) llega al punto desde el que la escala da el máximo (90,0 o más); más allá de ese punto la escala ya no distingue.",
-          "aporte_input_txt": "Evaluación al 2026-12-20; consulta CNV de esa fecha. Revisión normativa del 2026-10-26 y judicial del 2026-10-20; la descarga CNV no actualiza esas revisiones. Según el registro curado: 2 de 2 actos fundamentales vigentes (Ley 27.802 2026-03-06 · Decreto 408/2026 2026-06-01) · 5 de 5 hitos de construcción · Resolución General 1167/2026 2026-09-17 · Resolución General 5907/2026 2026-10-01 · Oferta bancaria 2026-10-24 · régimen VIGENTE · 0 fondos de asistencia laboral registrados en CNV · la inconstitucionalidad de la ley todavía se discute en «CGTRA c/ Estado Nacional s/ Acción Declarativa» · contexto: 0 fondos de cese en CNV · 11 menciones del Fondo de Asistencia Laboral en el Boletín Oficial desde marzo de 2026",
+          "aporte_input_txt": "Evaluación al 2026-12-22; consulta CNV de esa fecha. Revisión normativa del 2026-10-26 y judicial del 2026-10-20; la descarga CNV no actualiza esas revisiones. Según el registro curado: 2 de 2 actos fundamentales vigentes (Ley 27.802 2026-03-06 · Decreto 408/2026 2026-06-01) · 5 de 5 hitos de construcción · Resolución General 1167/2026 2026-09-17 · Resolución General 5907/2026 2026-10-01 · Oferta bancaria 2026-10-24 · régimen VIGENTE · 0 fondos de asistencia laboral registrados en CNV · la inconstitucionalidad de la ley todavía se discute en «CGTRA c/ Estado Nacional s/ Acción Declarativa» · contexto: 0 fondos de cese en CNV · 11 menciones del Fondo de Asistencia Laboral en el Boletín Oficial desde marzo de 2026",
           "semaforo": {
             "color": "verde",
             "tension": 0.0,
@@ -8570,7 +8560,7 @@
           "desactualizado": false,
           "indice_por_mil": 14.92,
           "detalle_txt": "Enero a junio de 2026: 149.066 casos de AT y EP con baja (14,92 por mil cubiertos) contra 159.671 (15,7 por mil) en el mismo período del año anterior",
-          "obtenido_en": "2026-12-20T03:24:03",
+          "obtenido_en": "2026-12-22T03:23:58",
           "en_indice": true,
           "dimension": "reforma_laboral",
           "puntaje_itcg": 75.0,
@@ -8619,7 +8609,7 @@
           "desactualizado": false,
           "juicios_12m": 61853,
           "detalle_txt": "61.853 juicios entrados en 1ª instancia en los 12 meses hasta el 1º semestre de 2026 frente a 55.040 en los 12 previos (sólo Capital)",
-          "obtenido_en": "2026-12-20T03:24:17",
+          "obtenido_en": "2026-12-22T03:24:11",
           "en_indice": true,
           "dimension": "reforma_laboral",
           "puntaje_itcg": 40.2,
@@ -8795,7 +8785,7 @@
             "relectura_pendiente": []
           },
           "detalle_txt": "8 empresas · etapa promedio 2,12/4 · cerradas: Transener · 4 norma(s) nueva(s) del Boletín Oficial sin revisar",
-          "obtenido_en": "2026-12-20T03:24:28",
+          "obtenido_en": "2026-12-22T03:24:23",
           "en_indice": true,
           "dimension": "privatizaciones_inversion",
           "puntaje_itcg": 73.1,
@@ -8840,14 +8830,14 @@
           "valor": 130.4,
           "unidad": "% de la promesa de US$ 100.000 M aprobado",
           "fuente": "Ministerio de Economía — Plataforma oficial del Régimen de Incentivo para Grandes Inversiones (RIGI)",
-          "fecha_dato": "2026-12-20",
+          "fecha_dato": "2026-12-22",
           "desactualizado": false,
           "proyectos_aprobados": 31,
           "inversion_aprobada_musd": 130399,
           "proyectos_evaluacion": 23,
           "inversion_evaluacion_musd": 104993,
           "detalle_txt": "31 proyectos aprobados por US$ 130.399M → 130,4% de la promesa de US$ 100.000M",
-          "obtenido_en": "2026-12-20T03:24:29",
+          "obtenido_en": "2026-12-22T03:24:24",
           "en_indice": true,
           "dimension": "privatizaciones_inversion",
           "puntaje_itcg": 100.0,
@@ -8892,7 +8882,7 @@
           "valor": 100.0,
           "unidad": "% de km adjudicados / km del plan (Red Federal de Concesiones)",
           "fuente": "Boletín Oficial (resoluciones de adjudicación) + página oficial RFC; CONTRAT.AR (UOC 504) como detector",
-          "fecha_dato": "2026-12-20",
+          "fecha_dato": "2026-12-22",
           "desactualizado": false,
           "km_adjudicados": 9091,
           "km_totales": 9091,
@@ -8947,7 +8937,7 @@
             "etapa_ii_b": 100.0
           },
           "detalle_txt": "9.091 de 9.091 km adjudicados · I: adjudicada por Resolución 80 / 2025 (2025-11-19) · II-B: adjudicada por Resolución 1149 / 2026 (2026-07-28) · II: adjudicada por Resolución 706 / 2026 (2026-05-15) · III: adjudicada por Resolución 1379 / 2026 (2026-08-24)",
-          "obtenido_en": "2026-12-20T03:24:36",
+          "obtenido_en": "2026-12-22T03:24:30",
           "en_indice": true,
           "dimension": "privatizaciones_inversion",
           "puntaje_itcg": 100.0,
@@ -8992,7 +8982,7 @@
           "valor": 100.0,
           "unidad": "hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja)",
           "fuente": "Boletín Oficial — Resolución 84/2024 del Ministerio de Capital Humano; contexto: API Presupuesto Abierto",
-          "fecha_dato": "2026-12-20",
+          "fecha_dato": "2026-12-22",
           "desactualizado": false,
           "hito": {
             "fecha": "2024-04-10",
@@ -9001,7 +8991,7 @@
             "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/305588/20240410"
           },
           "detalle_txt": "Unidades de gestión y de certificación sin actividad desde el 2024-04-10 (Resolución 84/2024 del Ministerio de Capital Humano, art. 6: «cese de las actividades de las Unidades de Gestión y de las Unidades de Certificación del Potenciar Trabajo») · Contexto: el devengado 2026 de Volver al Trabajo y Acompañamiento Social está 100,0% clasificado como ayudas a personas (Potenciar Trabajo 2023: 98,3%); ese porcentaje no mide la intermediación y no puntúa. · Mide el acto que eliminó a los intermediarios del circuito; no acredita cómo se paga cada prestación ni que no haya intermediación informal.",
-          "obtenido_en": "2026-12-20T03:25:03",
+          "obtenido_en": "2026-12-22T03:25:03",
           "en_indice": true,
           "dimension": "social_orden",
           "puntaje_itcg": 100.0,
@@ -9054,7 +9044,7 @@
           },
           "advertencia_fuente": "",
           "detalle_txt": "240 cortes en la Ciudad de Buenos Aires en 2025 frente a 931 en 2023 (Diagnóstico Político, consultora privada; base 2023 estimada desde una participación redondeada)",
-          "obtenido_en": "2026-12-20T03:25:04",
+          "obtenido_en": "2026-12-22T03:25:04",
           "en_indice": true,
           "dimension": "social_orden",
           "puntaje_itcg": 99.0,
@@ -9160,7 +9150,7 @@
             }
           },
           "detalle_txt": "5 de 5 hitos cumplidos. Contexto: 32.2 % de los usuarios de prepagas con aportes derivados directo — 2.796.899 beneficiarios derivados directo a 72 prepagas inscriptas (09/2026) / 8.693.041 usuarios de prepagas (RNEMP 08/2026); canal inexistente pre-DNU 70/23. El portal referencia RNEMP con un enlace inactivo; el archivo público responde.",
-          "obtenido_en": "2026-12-20T03:25:04",
+          "obtenido_en": "2026-12-22T03:25:07",
           "en_indice": true,
           "dimension": "social_orden",
           "puntaje_itcg": 100.0,
@@ -9204,20 +9194,20 @@
       },
       "alerta": null,
       "itcg": {
-        "valor": 84.3,
+        "valor": 83.9,
         "banda": "moderadamente_aflojado",
         "banda_legible": "Moderadamente aflojado",
         "dimensiones": {
           "reformas_economicas": {
             "nombre": "Reformas económicas fundamentales",
             "peso": 0.35,
-            "puntaje": 73.1,
+            "puntaje": 72.0,
             "indicadores": {
               "cepo_mulc": {
                 "peso": 0.4,
-                "puntaje_banda": 84.7,
-                "puntaje_aplicado": 84.7,
-                "valor": 7.58,
+                "puntaje_banda": 82.0,
+                "puntaje_aplicado": 82.0,
+                "valor": 8.26,
                 "peso_efectivo": 0.14
               },
               "apertura_comercial": {
@@ -9387,8 +9377,8 @@
               "color": "amarillo",
               "umbrales": null,
               "unidad": null,
-              "por_que": "El puntaje de la dimensión, 73,1/100, está en amarillo (tensión moderada) en la escala del informe.",
-              "tension": 2.7
+              "por_que": "El puntaje de la dimensión, 72,0/100, está en amarillo (tensión moderada) en la escala del informe.",
+              "tension": 2.8
             }
           },
           "reforma_estado": {
@@ -10119,15 +10109,15 @@
         },
         "ajustes_aplicados": [],
         "robustez": {
-          "p05": 82.5,
-          "p95": 85.9,
+          "p05": 82.1,
+          "p95": 85.4,
           "tension_rango": [
-            1.4,
+            1.5,
             1.8
           ],
           "dominante": {
             "indicador": "apertura_comercial",
-            "indice_sin": 87.7
+            "indice_sin": 87.1
           },
           "n_draws": 1000,
           "hist": [
@@ -10135,41 +10125,41 @@
             1,
             0,
             2,
-            3,
-            5,
-            12,
-            16,
-            15,
-            21,
-            34,
-            28,
-            29,
-            50,
-            50,
-            69,
-            52,
-            68,
-            62,
-            64,
-            72,
-            60,
-            51,
-            50,
-            36,
-            40,
-            34,
-            17,
-            26,
-            10,
-            10,
-            3,
             0,
-            2,
-            3,
+            6,
+            9,
+            15,
+            17,
+            18,
+            32,
+            22,
+            38,
+            42,
+            48,
+            52,
+            71,
+            55,
+            63,
+            76,
+            66,
+            63,
+            53,
+            57,
+            40,
+            33,
+            33,
+            20,
+            30,
+            17,
+            6,
+            5,
+            0,
+            1,
+            4,
             2
           ],
-          "hist_min": 81.01,
-          "hist_max": 87.25,
+          "hist_min": 80.56,
+          "hist_max": 86.72,
           "metodo": "pesos ±20% + insumos ±5% del rango entre anclas, re-puntuados por interpolación (Monte Carlo). El error del índice de precios se sortea una sola vez por corrida y se propaga a los indicadores que lo usan como deflactor, en lugar de suponer que cada uno se equivoca por su cuenta."
         },
         "serie_mensual": [
@@ -10403,37 +10393,37 @@
           "detalle_texto": "El dato decisivo es qué queda de ese acoplamiento al mirar los cambios mes a mes en vez de los niveles, que es lo que separa una tendencia compartida de información repetida: la correlación media cae a 0,128 y ningún par supera el umbral. Es decir que los componentes suben y bajan con el ciclo, pero sus movimientos de cada mes son en buena medida propios: lo que parecía redundancia es sobre todo una época en común. De los 29 pares que superan el umbral en niveles, 26 acoplan indicadores de dimensiones distintas sin una razón de diseño que lo explique, y son los que conviene seguir. Los demás, o comparten dimensión —donde su peso conjunto está acotado— o están acoplados a propósito. La consecuencia práctica para el lector se mantiene: cuando varias dimensiones coinciden en el diagnóstico, eso no debe leerse como varias confirmaciones independientes del mismo resultado."
         },
         "vintages": {
-          "dias_promedio": 66,
+          "dias_promedio": 67,
           "meses_promedio": 2.2,
           "fecha_mas_vieja": "31 de diciembre de 2025",
-          "fecha_mas_nueva": "20 de diciembre de 2026",
-          "span_dias": 354,
+          "fecha_mas_nueva": "22 de diciembre de 2026",
+          "span_dias": 356,
           "rezagados": [
             {
               "indicador": "protocolo_antipiquetes",
               "fecha": "31 de diciembre de 2025",
-              "meses": 11.6
+              "meses": 11.7
             },
             {
               "indicador": "siniestralidad_laboral",
               "fecha": "1 de junio de 2026",
-              "meses": 6.6
+              "meses": 6.7
             },
             {
               "indicador": "juicios_trabajo_capital",
               "fecha": "1 de junio de 2026",
-              "meses": 6.6
+              "meses": 6.7
             },
             {
               "indicador": "libertad_opcion_salud",
               "fecha": "1 de septiembre de 2026",
-              "meses": 3.6
+              "meses": 3.7
             }
           ],
           "titulo": "¿De qué fecha es cada dato del índice?",
           "sub": "Los componentes no se publican al mismo ritmo: algunos son diarios y otros llegan con meses de demora. El índice los combina igual en un puntaje mensual, así que el «mes» del índice es en rigor un mosaico de datos de distintas fechas. Acá se muestra ese rango.",
-          "conclusion": "El dato más reciente es del 20 de diciembre de 2026 y el más antiguo del 31 de diciembre de 2025: un rango de 354 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,2 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
-          "resumen": "El dato más reciente es del 20 de diciembre de 2026 y el más antiguo del 31 de diciembre de 2025: un rango de 354 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,2 meses.",
+          "conclusion": "El dato más reciente es del 22 de diciembre de 2026 y el más antiguo del 31 de diciembre de 2025: un rango de 356 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,2 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
+          "resumen": "El dato más reciente es del 22 de diciembre de 2026 y el más antiguo del 31 de diciembre de 2025: un rango de 356 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,2 meses.",
           "detalle_texto": "Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento."
         },
         "semaforo": {
@@ -10485,12 +10475,12 @@
         "volumen_hogar": {
           "r": 0.17,
           "n": 33,
-          "rd": 0.41
+          "rd": 0.42
         },
         "epu": {
-          "r": 0.04,
+          "r": 0.01,
           "n": 21,
-          "rd": 0.2
+          "rd": 0.18
         }
       },
       {

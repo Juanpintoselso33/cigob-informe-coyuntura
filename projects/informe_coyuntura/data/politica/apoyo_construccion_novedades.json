@@ -1,13 +1,13 @@
 {
  "_meta": {
-  "comunicados_vistos": 947,
+  "comunicados_vistos": 961,
   "descripcion": "Comunicados nuevos de las cámaras del perímetro (CAMARCO) pendientes de codificar (ADR-0391). Detección automática; la postura y el destinatario los asigna una persona con las reglas de apoyo_empresario_reglas.json. Los pendientes cortan la serie de apoyo_construccion en el mes anterior al más viejo, e `inventario_verificado` es la última corrida en la que respondieron todas las cámaras del perímetro. Sacar de 'pendientes' lo ya codificado.",
   "fuentes": {
    "CAMARCO": "https://www.camarco.org.ar/wp-json/wp/v2/posts"
   },
-  "inventario_verificado": "2026-12-20",
-  "nuevos_en_la_corrida": 0,
-  "ultima_corrida": "2026-12-20"
+  "inventario_verificado": "2026-12-22",
+  "nuevos_en_la_corrida": 1,
+  "ultima_corrida": "2026-12-22"
  },
  "pendientes": {
   "CAMARCO|50080": {
@@ -20,6 +20,17 @@
    "texto": "CAMARCO, a través de su Delegación Corrientes, y el Consejo Profesional de Ingeniería, Arquitectura y Agrimensura de la provincia firmaron un Convenio Marco de Colaboración para impulsar iniciativas conjuntas, promover la capacitación continua y fortalecer la cooperación institucional. El miércoles 2 de diciembre, la Delegación Corrientes de la Cámara Argentina de la Construcción (CAMARCO) y el Consejo Profesional de Ingeniería, Arquitectura y Agrimensura de la Provincia de Corrientes (CPIAyA) formalizaron un acuerdo de colaboración orientado a generar nuevas oportunidades de desarrollo para los profesionales vinculados con el sector.\n La firma del convenio contó con la participación del Presidente de la Delegación, Arq. Gustavo A. Rosselló; el Presidente del CPIAyA, Ing. Walter Esteban Vasquez; y el Secretario de dicha institución, Agrim. Julio Adriano Zalazar.\n El acuerdo establece un marco de trabajo conjunto que permitirá impulsar proyectos de interés común, promover actividades de capacitación y favorecer el intercambio de conocimientos y experiencias entre ambas entidades. La formación profesional como eje de cooperación \n Los cambios tecnológicos, las nuevas metodologías de trabajo y las crecientes exigencias técnicas y ambientales de la industria plantean la necesidad de generar oportunidades de actualización a lo largo de toda la trayectoria profesional.\n En este sentido, la articulación entre cámaras empresariales y consejos profesionales permite acercar las necesidades de las empresas a las de quienes se desempeñan en las distintas disciplinas vinculadas con la construcción.\n El convenio busca favorecer este intercambio y generar espacios de aprendizaje que contribuyan al desarrollo de capacidades técnicas y de gestión, contemplando las particularidades y los desafíos de la actividad en la provincia.\n La colaboración entre la Delegación Corrientes de CAMARCO y el CPIAyA representa una oportunidad para identificar necesidades comunes, promover iniciativas de innovación y desarrollar propuestas que acompañen la evolución de la construcción, la ingeniería, la arquitectura y la agrimensura en Corrientes.\n Con la firma de este convenio, ambas instituciones reafirman su compromiso con el desarrollo profesional, la cooperación institucional y el crecimiento sostenible del sector, reconociendo el valor del trabajo conjunto para contribuir a una infraestructura que responda a las necesidades de la comunidad.",
    "titulo": "Nuevas oportunidades de desarrollo profesional para el sector de la construcción en Corrientes",
    "url": "https://www.camarco.org.ar/2026/12/03/nuevas-oportunidades-de-desarrollo-profesional-para-el-sector-de-la-construccion-en-corrientes/"
+  },
+  "CAMARCO|50086": {
+   "camara": "CAMARCO",
+   "destinatario": null,
+   "fecha": "2026-12-21",
+   "id": "50086",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "postura": null,
+   "texto": "En un webinar conjunto de CICA y FIIC, especialistas de Portugal y la Argentina mostraron cómo los modelos económicos permiten calcular los efectos de una obra sobre toda la economía, durante su construcción y también una vez en funcionamiento. La Confederación Internacional de Asociaciones de Constructores (CICA) y la Federación Interamericana de la Industria de la Construcción (FIIC) realizaron un nuevo webinar sobre la importancia de la inversión en infraestructura para el desarrollo. Fernando Lago, líder del Grupo de Trabajo de Financiamiento a Largo Plazo de Infraestructuras de CICA, Coordinador de la Comisión de Infraestructura de FIIC y Director del Área de Pensamiento Estratégico de CAMARCO fue el moderador del encuentro y planteó en la apertura el punto de partida: en todo el mundo, el impacto de una obra suele evaluarse de forma incompleta, porque no se consideran sus efectos sobre el resto de la economía. Hoy existen herramientas para medirlos, como las Matrices de Contabilidad Social y las Matrices de Insumo-Producto.\n Susana Santos, investigadora de la Universidad de Lisboa, presentó una metodología basada en la Matriz de Contabilidad Social. Con un ejemplo ilustrativo, el de una empresa que construye un complejo de viviendas y debe sumar instalaciones barriales de agua, gas, electricidad, comunicaciones y espacios verdes, mostró cómo estimar el efecto de la obra sobre el PBI, el ingreso y el ahorro de cada sector de la economía. La herramienta puede aplicarse en cualquier país que tenga un sistema de Cuentas Nacionales, y también a escala regional.\n Luego, el equipo de MESSI (Modelos Económicos de Simulación), del Instituto Interdisciplinario de Economía Política de la UBA y el CONICET, representado por Laura Ojeda y Gabriel Michelena, presentó “El valor de lo construido”, un estudio realizado para a la Cámara Argentina de la Construcción sobre su Plan de Infraestructura a 2034, publicado en “Costruir 2034”, que abarca 16 sectores. El trabajo no midió la etapa de obra, sino lo que la infraestructura genera una vez en servicio: su mantenimiento, la nueva demanda que permite atender y otros beneficios indirectos o externalidades.\n Los resultados son contundentes:\n +11,6% de producción: unos US$ 128.940 millones adicionales por año, en forma permanente.\n +2,1 millones de puestos de trabajo: un 9,7% más de empleo.\n Efecto multiplicador de 1,8: por cada millón de dólares de impulso inicial se generan otros 0,8 millones en el resto de la economía.\n Estos efectos se suman a los de la etapa de construcción, y son una estimación conservadora, porque no incluyen el gasto adicional -inducido-de los hogares. Como contrapartida, las emisiones de gases de efecto invernadero crecerían un 12,7%, aunque ese impacto podría reducirse mucho con una matriz energética más limpia.\n En el debate, Lago se refirió al peso de la economía informal, un tema clave para la Argentina y otros países de la región. Gabriel Michelena explicó que el INDEC estima cada año la economía informal en las cuentas nacionales, por lo que las Matrices reflejan la actividad formal e informal. Pero la informalidad laboral y fiscal genera “fugas” que reducen parte de los efectos de una obra y de la recaudación esperada. Lago destacó que estas modernas herramientas presentadas en el webinar permiten justamente comparar la recaudación teórica con la efectiva y medir así el costo fiscal de la informalidad. Al cierre, subrayó que, aunque se trate de temas áridos, son argumentos importantes a la hora de abogar por la importancia de los proyectos de infraestructura.\n Las conclusiones del encuentro fueron: \n El impacto de la infraestructura está subestimado. Medir solo la obra deja afuera sus efectos permanentes sobre la producción, el empleo y los ingresos.\n Las herramientas para medirlo mejor existen y son adaptables a cualquier país, región o ciudad que tenga cuentas nacionales.\n La informalidad debe considerarse: reduce parte de los efectos y de la recaudación esperada, pero estos modelos permiten estimarla, e incluso comparar la recaudación teórica con la efectiva.\n Son argumentos clave para el sector. Contar con estas mediciones fortalece la posición del sector de la construcción ante las autoridades y la opinión pública a la hora de impulsar proyectos de infraestructura.\n Para ver el Webinar, ingresar AQUÍ .",
+   "titulo": "Se realizó el Webinar Impacto de la inversión en infraestructura",
+   "url": "https://www.camarco.org.ar/2026/12/21/se-realizo-el-webinar-impacto-de-la-inversion-en-infraestructura/"
   },
   "CAMARCO|50094": {
    "camara": "CAMARCO",
@@ -3049,6 +3060,10 @@
    "fecha": "2026-12-03",
    "titulo": "Nuevas oportunidades de desarrollo profesional para el sector de la construcción en Corrientes"
   },
+  "CAMARCO|50086": {
+   "fecha": "2026-12-21",
+   "titulo": "Se realizó el Webinar Impacto de la inversión en infraestructura"
+  },
   "CAMARCO|50094": {
    "fecha": "2026-12-04",
    "titulo": "Reunión de CAMARCO JOVEN en la Delegación Santa Fe"
@@ -3101,6 +3116,71 @@
    "fecha": "2026-12-18",
    "origen": "no se codifica (ADR-0391): serie periódica por título",
    "titulo": "Indicador CAMARCO NOVIEMBRE 2026"
+  },
+  "CAMARCO|50310": {
+   "fecha": "2026-12-21",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "Jefe de Obra"
+  },
+  "CAMARCO|50315": {
+   "fecha": "2026-12-21",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "Sobrestante"
+  },
+  "CAMARCO|50319": {
+   "fecha": "2026-12-21",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "Capataz General"
+  },
+  "CAMARCO|50322": {
+   "fecha": "2026-12-21",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "Capataz de Frente/Puntero"
+  },
+  "CAMARCO|50325": {
+   "fecha": "2026-12-21",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "Jefe de Producción"
+  },
+  "CAMARCO|50330": {
+   "fecha": "2026-12-21",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "Oficina Técnica en Obra"
+  },
+  "CAMARCO|50338": {
+   "fecha": "2026-12-21",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "Administrativo de Obra"
+  },
+  "CAMARCO|50342": {
+   "fecha": "2026-12-21",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "Auxiliar Administrativo de Obra"
+  },
+  "CAMARCO|50345": {
+   "fecha": "2026-12-21",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "Topógrafo"
+  },
+  "CAMARCO|50349": {
+   "fecha": "2026-12-21",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "Laboratorista"
+  },
+  "CAMARCO|50352": {
+   "fecha": "2026-12-21",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "Mecánico Vial"
+  },
+  "CAMARCO|50355": {
+   "fecha": "2026-12-21",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "Analista de Costos"
+  },
+  "CAMARCO|50358": {
+   "fecha": "2026-12-21",
+   "origen": "no se codifica (ADR-0391): publicación de formación o divulgación (categoría del sitio)",
+   "titulo": "Seguridad e Higiene"
   }
  }
 }

@@ -21,10 +21,10 @@
       "reservas_brutas": {
         "cinturon": "macro",
         "color": "amarillo",
-        "tension": 3.6,
-        "valor": 50251.0,
+        "tension": 3.4,
+        "valor": 51577.0,
         "unidad": "Millones de dólares",
-        "fecha_dato": "2026-12-16"
+        "fecha_dato": "2026-12-17"
       },
       "meta_reservas_fmi": {
         "cinturon": "macro",
@@ -45,18 +45,18 @@
       "emae_ia": {
         "cinturon": "macro",
         "color": "naranja",
-        "tension": 6.2,
-        "valor": -1.2,
+        "tension": 6.7,
+        "valor": -1.84,
         "unidad": "% interanual",
-        "fecha_dato": "2026-09-01"
+        "fecha_dato": "2026-10-01"
       },
       "emae_difusion": {
         "cinturon": "macro",
         "color": "rojo",
-        "tension": 8.2,
-        "valor": 33.33,
+        "tension": 9.0,
+        "valor": 26.67,
         "unidad": "% de sectores en crecimiento interanual",
-        "fecha_dato": "2026-09-01"
+        "fecha_dato": "2026-10-01"
       },
       "ipi_manufacturero": {
         "cinturon": "macro",
@@ -421,10 +421,10 @@
       "cepo_mulc": {
         "cinturon": "gestion",
         "color": "verde",
-        "tension": 1.5,
-        "valor": 7.58,
+        "tension": 1.8,
+        "valor": 8.26,
         "unidad": "% de brecha entre el contado con liquidación y el mayorista",
-        "fecha_dato": "2026-12-18"
+        "fecha_dato": "2026-12-21"
       },
       "apertura_comercial": {
         "cinturon": "gestion",
@@ -464,7 +464,7 @@
         "tension": 0.0,
         "valor": 90.0,
         "unidad": "Índice 0–100 (FAL: cinco hitos de construcción y adopción)",
-        "fecha_dato": "2026-12-20"
+        "fecha_dato": "2026-12-22"
       },
       "siniestralidad_laboral": {
         "cinturon": "gestion",
@@ -496,7 +496,7 @@
         "tension": 0.0,
         "valor": 130.4,
         "unidad": "% de la promesa de US$ 100.000 M aprobado",
-        "fecha_dato": "2026-12-20"
+        "fecha_dato": "2026-12-22"
       },
       "concesiones_infraestructura": {
         "cinturon": "gestion",
@@ -504,7 +504,7 @@
         "tension": 0.0,
         "valor": 100.0,
         "unidad": "% de km adjudicados / km del plan (Red Federal de Concesiones)",
-        "fecha_dato": "2026-12-20"
+        "fecha_dato": "2026-12-22"
       },
       "asistencia_directa": {
         "cinturon": "gestion",
@@ -512,7 +512,7 @@
         "tension": 0.0,
         "valor": 100.0,
         "unidad": "hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja)",
-        "fecha_dato": "2026-12-20"
+        "fecha_dato": "2026-12-22"
       },
       "protocolo_antipiquetes": {
         "cinturon": "gestion",
@@ -560,7 +560,7 @@
         "cinturon": "macro",
         "nombre": "Actividad e inversión",
         "color": "naranja",
-        "tension": 6.0
+        "tension": 6.3
       },
       "politica.poder_legislativo": {
         "cinturon": "politica",
@@ -638,7 +638,7 @@
         "cinturon": "gestion",
         "nombre": "Reformas económicas fundamentales",
         "color": "amarillo",
-        "tension": 2.7
+        "tension": 2.8
       },
       "gestion.reforma_estado": {
         "cinturon": "gestion",
@@ -671,7 +671,7 @@
     "multicinturon": false,
     "cinturones": {
       "macro": {
-        "score": 4.5,
+        "score": 4.6,
         "estado": "en_tension"
       },
       "politica": {

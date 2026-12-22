@@ -9,7 +9,7 @@
   },
   "inventario_verificado": "2026-12-18",
   "nuevos_en_la_corrida": 0,
-  "ultima_corrida": "2026-12-20"
+  "ultima_corrida": "2026-12-22"
  },
  "pendientes": {},
  "revisadas": {
@@ -838,6 +838,11 @@
    "fecha": "2026-12-03",
    "origen": "no se codifica (ADR-0384): informe estadístico periódico",
    "titulo": "Relación Insumo-Producto: Pagar un flete cuesta más soja, maíz y trigo que el promedio de cinco años"
+  },
+  "CONINAGRO|72438": {
+   "fecha": "2026-12-21",
+   "origen": "no se codifica (ADR-0384): informe estadístico periódico",
+   "titulo": "Semáforo de Economías Regionales: con el repunte de una nueva producción, ya son seis las actividades en verde"
   },
   "CRA|28552": {
    "origen": "codificacion ADR-0384"

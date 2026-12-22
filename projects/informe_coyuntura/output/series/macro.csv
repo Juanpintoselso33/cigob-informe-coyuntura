@@ -177,6 +177,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
 2024-01-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
 2023-12-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
+2026-12-21,tc_mayorista,1627.8935,ARS/USD,BCRA
 2026-12-18,tc_mayorista,1622.943,ARS/USD,BCRA
 2026-12-17,tc_mayorista,1617.6793,ARS/USD,BCRA
 2026-12-16,tc_mayorista,1620.6107,ARS/USD,BCRA
@@ -1201,7 +1202,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,resultado_primario,-2.78,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
 2024-01-01,resultado_primario,-6.09,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
 2023-12-01,resultado_primario,-12.02,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
-2026-12-01,reservas_brutas,50251.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
+2026-12-01,reservas_brutas,51577.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-11-01,reservas_brutas,47434.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-10-01,reservas_brutas,48565.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-09-01,reservas_brutas,46092.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
@@ -1361,13 +1362,14 @@ fecha,indicador,valor,unidad,fuente
 2022-03-01,recaudacion,100.3,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2022-02-01,recaudacion,101.1,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2022-01-01,recaudacion,100.2,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
-2026-12-16,prestamos_privados,158411352.0,M ARS,BCRA
-2026-12-15,prestamos_privados,158467061.0,M ARS,BCRA
-2026-12-14,prestamos_privados,157555466.0,M ARS,BCRA
-2026-12-11,prestamos_privados,157545587.0,M ARS,BCRA
-2026-12-10,prestamos_privados,158181806.0,M ARS,BCRA
+2026-12-17,prestamos_privados,158798398.0,M ARS,BCRA
+2026-12-16,prestamos_privados,158424096.0,M ARS,BCRA
+2026-12-15,prestamos_privados,158451325.0,M ARS,BCRA
+2026-12-14,prestamos_privados,157560058.0,M ARS,BCRA
+2026-12-11,prestamos_privados,157693459.0,M ARS,BCRA
+2026-12-10,prestamos_privados,158189326.0,M ARS,BCRA
 2026-12-09,prestamos_privados,157342846.0,M ARS,BCRA
-2026-12-04,prestamos_privados,157433656.0,M ARS,BCRA
+2026-12-04,prestamos_privados,157460673.0,M ARS,BCRA
 2026-12-03,prestamos_privados,157308396.0,M ARS,BCRA
 2026-12-02,prestamos_privados,158096920.0,M ARS,BCRA
 2026-12-01,prestamos_privados,158458989.0,M ARS,BCRA
@@ -1388,7 +1390,7 @@ fecha,indicador,valor,unidad,fuente
 2026-11-04,prestamos_privados,151806004.0,M ARS,BCRA
 2026-11-03,prestamos_privados,152398967.0,M ARS,BCRA
 2026-11-02,prestamos_privados,152050190.0,M ARS,BCRA
-2026-10-30,prestamos_privados,152670723.0,M ARS,BCRA
+2026-10-30,prestamos_privados,152671275.0,M ARS,BCRA
 2026-10-29,prestamos_privados,151767664.0,M ARS,BCRA
 2026-10-28,prestamos_privados,151540503.0,M ARS,BCRA
 2026-10-27,prestamos_privados,151271586.0,M ARS,BCRA
@@ -2382,15 +2384,16 @@ fecha,indicador,valor,unidad,fuente
 2023-12-01,iai,-19.92,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
 2023-11-01,iai,-8.1,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
 2023-10-01,iai,0.75,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
-2026-09-01,emae_ia,-1.2,% i.a.,INDEC (Catálogo API-INDEC)
-2026-08-01,emae_ia,-1.63,% i.a.,INDEC (Catálogo API-INDEC)
-2026-07-01,emae_ia,-1.52,% i.a.,INDEC (Catálogo API-INDEC)
-2026-06-01,emae_ia,3.14,% i.a.,INDEC (Catálogo API-INDEC)
-2026-05-01,emae_ia,0.71,% i.a.,INDEC (Catálogo API-INDEC)
-2026-04-01,emae_ia,2.13,% i.a.,INDEC (Catálogo API-INDEC)
-2026-03-01,emae_ia,6.42,% i.a.,INDEC (Catálogo API-INDEC)
+2026-10-01,emae_ia,-1.84,% i.a.,INDEC (Catálogo API-INDEC)
+2026-09-01,emae_ia,-1.1,% i.a.,INDEC (Catálogo API-INDEC)
+2026-08-01,emae_ia,-1.5,% i.a.,INDEC (Catálogo API-INDEC)
+2026-07-01,emae_ia,-1.3,% i.a.,INDEC (Catálogo API-INDEC)
+2026-06-01,emae_ia,3.09,% i.a.,INDEC (Catálogo API-INDEC)
+2026-05-01,emae_ia,0.66,% i.a.,INDEC (Catálogo API-INDEC)
+2026-04-01,emae_ia,2.09,% i.a.,INDEC (Catálogo API-INDEC)
+2026-03-01,emae_ia,6.45,% i.a.,INDEC (Catálogo API-INDEC)
 2026-02-01,emae_ia,-1.45,% i.a.,INDEC (Catálogo API-INDEC)
-2026-01-01,emae_ia,2.01,% i.a.,INDEC (Catálogo API-INDEC)
+2026-01-01,emae_ia,1.97,% i.a.,INDEC (Catálogo API-INDEC)
 2025-12-01,emae_ia,3.48,% i.a.,INDEC (Catálogo API-INDEC)
 2025-11-01,emae_ia,-0.14,% i.a.,INDEC (Catálogo API-INDEC)
 2025-10-01,emae_ia,3.19,% i.a.,INDEC (Catálogo API-INDEC)
@@ -2441,13 +2444,13 @@ fecha,indicador,valor,unidad,fuente
 2022-01-01,emae_ia,6.17,% i.a.,INDEC (Catálogo API-INDEC)
 2021-12-01,emae_ia,9.99,% i.a.,INDEC (Catálogo API-INDEC)
 2021-11-01,emae_ia,8.85,% i.a.,INDEC (Catálogo API-INDEC)
-2021-10-01,emae_ia,6.22,% i.a.,INDEC (Catálogo API-INDEC)
+2026-10-01,emae_difusion,26.67,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
 2026-09-01,emae_difusion,33.33,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
 2026-08-01,emae_difusion,33.33,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
 2026-07-01,emae_difusion,46.67,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
-2026-06-01,emae_difusion,86.67,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
-2026-05-01,emae_difusion,66.67,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
-2026-04-01,emae_difusion,60.0,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
+2026-06-01,emae_difusion,80.0,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
+2026-05-01,emae_difusion,60.0,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
+2026-04-01,emae_difusion,46.67,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
 2026-03-01,emae_difusion,93.33,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
 2026-02-01,emae_difusion,53.33,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
 2026-01-01,emae_difusion,60.0,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
@@ -2575,6 +2578,7 @@ fecha,indicador,valor,unidad,fuente
 2024-04-01,costo_financiamiento_tesoro,-10.39,% real anual,Sec. de Finanzas (colocaciones) + BCRA (REM)
 2024-03-01,costo_financiamiento_tesoro,-13.58,% real anual,Sec. de Finanzas (colocaciones) + BCRA (REM)
 2023-12-01,costo_financiamiento_tesoro,-12.24,% real anual,Sec. de Finanzas (colocaciones) + BCRA (REM)
+2026-12-17,base_monetaria,51129277.0,M ARS,BCRA
 2026-12-16,base_monetaria,51575276.0,M ARS,BCRA
 2026-12-15,base_monetaria,52506360.0,M ARS,BCRA
 2026-12-14,base_monetaria,52219994.0,M ARS,BCRA
@@ -3308,6 +3312,7 @@ fecha,indicador,valor,unidad,fuente
 2023-12-05,base_monetaria,8913664.0,M ARS,BCRA
 2023-12-04,base_monetaria,8457920.0,M ARS,BCRA
 2023-12-01,base_monetaria,8510332.0,M ARS,BCRA
+2026-12-18,badlar,22.8125,% anual,BCRA
 2026-12-17,badlar,23.9375,% anual,BCRA
 2026-12-16,badlar,23.9375,% anual,BCRA
 2026-12-15,badlar,23.6875,% anual,BCRA

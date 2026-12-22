@@ -1,16 +1,16 @@
 {
   "cinturon": "macro",
-  "generated_at": "2026-12-20T03:03:12.614201",
-  "score": 4.5,
+  "generated_at": "2026-12-22T03:03:12.572056",
+  "score": 4.6,
   "itcm": {
-    "valor": 54.8,
+    "valor": 54.1,
     "banda": "moderadamente_apretado",
     "banda_legible": "Moderadamente apretado",
     "dimensiones": {
       "estabilidad_monetaria": {
         "nombre": "Estabilidad monetaria-inflacionaria",
         "peso": 0.3144,
-        "puntaje": 56.5,
+        "puntaje": 56.6,
         "indicadores": {
           "ipc_total": {
             "peso": 0.4961832061068702,
@@ -35,9 +35,9 @@
           },
           "reservas_brutas": {
             "peso": 0.05190839694656488,
-            "puntaje_banda": 63.6,
-            "puntaje_aplicado": 63.6,
-            "valor": 50251.0,
+            "puntaje_banda": 65.9,
+            "puntaje_aplicado": 65.9,
+            "valor": 51577.0,
             "peso_efectivo": 0.0163
           },
           "reservas_bcra": {
@@ -147,20 +147,20 @@
       "actividad": {
         "nombre": "Actividad e inversión",
         "peso": 0.23,
-        "puntaje": 40.3,
+        "puntaje": 37.0,
         "indicadores": {
           "emae_ia": {
             "peso": 0.42,
-            "puntaje_banda": 38.4,
-            "puntaje_aplicado": 38.4,
-            "valor": -1.2,
+            "puntaje_banda": 33.3,
+            "puntaje_aplicado": 33.3,
+            "valor": -1.84,
             "peso_efectivo": 0.0966
           },
           "emae_difusion": {
             "peso": 0.14,
-            "puntaje_banda": 18.3,
-            "puntaje_aplicado": 18.3,
-            "valor": 33.33,
+            "puntaje_banda": 10.0,
+            "puntaje_aplicado": 10.0,
+            "valor": 26.67,
             "peso_efectivo": 0.0322
           },
           "ipi_manufacturero": {
@@ -190,7 +190,7 @@
       "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — índice de precios al consumidor nacional (vía datos.gob.ar, completado con la planilla del INDEC cuando la API se atrasa)",
       "fecha_dato": "2026-11-01",
       "desactualizado": false,
-      "obtenido_en": "2026-12-20T03:01:29",
+      "obtenido_en": "2026-12-22T03:01:27",
       "en_indice": true,
       "dimension": "estabilidad_monetaria",
       "puntaje_itcm": 62.0,
@@ -212,7 +212,7 @@
       "estimacion_cigob": 11478.0,
       "metodo": "sdds_estricto",
       "desactualizado": false,
-      "obtenido_en": "2026-12-20T03:01:35",
+      "obtenido_en": "2026-12-22T03:01:34",
       "en_indice": true,
       "dimension": "estabilidad_monetaria",
       "puntaje_itcm": 47.6,
@@ -220,16 +220,16 @@
       "peso_efectivo": 0.0163
     },
     "reservas_brutas": {
-      "valor": 50251.0,
+      "valor": 51577.0,
       "unidad": "Millones de dólares",
       "fuente": "Banco Central de la República Argentina (BCRA) — reservas internacionales (API de estadísticas monetarias)",
-      "fecha_dato": "2026-12-16",
+      "fecha_dato": "2026-12-17",
       "desactualizado": false,
-      "obtenido_en": "2026-12-20T03:01:35",
+      "obtenido_en": "2026-12-22T03:01:34",
       "en_indice": true,
       "dimension": "estabilidad_monetaria",
-      "puntaje_itcm": 63.6,
-      "puntaje_banda": 63.6,
+      "puntaje_itcm": 65.9,
+      "puntaje_banda": 65.9,
       "peso_efectivo": 0.0163
     },
     "meta_reservas_fmi": {
@@ -250,7 +250,7 @@
       "netas_mes": 6427.0,
       "netas_base": -2712.0,
       "desactualizado": false,
-      "obtenido_en": "2026-12-20T03:01:37",
+      "obtenido_en": "2026-12-22T03:01:35",
       "en_indice": true,
       "dimension": "estabilidad_monetaria",
       "puntaje_itcm": 93.5,
@@ -276,7 +276,7 @@
       "badlar_real_mensual": 0.32,
       "banda_idc": "amarillo",
       "desactualizado": false,
-      "obtenido_en": "2026-12-20T03:01:39",
+      "obtenido_en": "2026-12-22T03:01:36",
       "en_indice": true,
       "dimension": "financiamiento",
       "puntaje_itcm": 48.3,
@@ -284,103 +284,103 @@
       "peso_efectivo": 0.0336
     },
     "badlar": {
-      "valor": 23.94,
+      "valor": 22.81,
       "unidad": "% anual",
       "fuente": "Banco Central de la República Argentina (BCRA) — tasa BADLAR de bancos privados (API monetarias)",
-      "fecha_dato": "2026-12-17",
+      "fecha_dato": "2026-12-18",
       "desactualizado": false,
-      "obtenido_en": "2026-12-20T03:01:39",
+      "obtenido_en": "2026-12-22T03:01:37",
       "en_indice": false
     },
     "emae_ia": {
-      "valor": -1.2,
+      "valor": -1.84,
       "unidad": "% interanual",
       "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — estimador mensual de actividad económica (EMAE) (Catálogo API-INDEC)",
-      "fecha_dato": "2026-09-01",
+      "fecha_dato": "2026-10-01",
       "desactualizado": false,
-      "obtenido_en": "2026-12-20T03:01:40",
+      "obtenido_en": "2026-12-22T03:01:39",
       "en_indice": true,
       "dimension": "actividad",
-      "puntaje_itcm": 38.4,
-      "puntaje_banda": 38.4,
+      "puntaje_itcm": 33.3,
+      "puntaje_banda": 33.3,
       "peso_efectivo": 0.0966
     },
     "emae_difusion": {
-      "valor": 33.33,
+      "valor": 26.67,
       "unidad": "% de sectores en crecimiento interanual",
       "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — estimador mensual de actividad económica (EMAE), apertura sectorial (Catálogo API-INDEC)",
-      "fecha_dato": "2026-09-01",
+      "fecha_dato": "2026-10-01",
       "desactualizado": false,
       "sectores_totales": 15,
-      "sectores_crecen": 5,
+      "sectores_crecen": 4,
       "sectores_por_variacion": [
         {
           "sector": "Explotación de minas y canteras",
-          "var_ia": 11.11
-        },
-        {
-          "sector": "Electricidad, gas y agua",
-          "var_ia": 4.01
-        },
-        {
-          "sector": "Construcción",
-          "var_ia": 3.46
+          "var_ia": 11.53
         },
         {
           "sector": "Hoteles y restaurantes",
-          "var_ia": 3.35
+          "var_ia": 8.44
+        },
+        {
+          "sector": "Electricidad, gas y agua",
+          "var_ia": 2.59
         },
         {
           "sector": "Servicios sociales (salud)",
-          "var_ia": 0.65
-        },
-        {
-          "sector": "Inmobiliarias, empresariales y alquiler",
-          "var_ia": -0.28
-        },
-        {
-          "sector": "Enseñanza",
-          "var_ia": -0.46
-        },
-        {
-          "sector": "Transporte, almacenamiento y comunicaciones",
-          "var_ia": -0.71
-        },
-        {
-          "sector": "Administración pública, defensa y seguridad social",
-          "var_ia": -1.66
-        },
-        {
-          "sector": "Industria manufacturera",
-          "var_ia": -1.79
-        },
-        {
-          "sector": "Agricultura, ganadería, caza y silvicultura",
-          "var_ia": -2.03
-        },
-        {
-          "sector": "Comercio mayorista, minorista y reparaciones",
-          "var_ia": -2.15
+          "var_ia": 0.57
         },
         {
           "sector": "Servicios comunitarios",
-          "var_ia": -2.21
+          "var_ia": -0.0
+        },
+        {
+          "sector": "Enseñanza",
+          "var_ia": -0.09
+        },
+        {
+          "sector": "Construcción",
+          "var_ia": -0.11
+        },
+        {
+          "sector": "Inmobiliarias, empresariales y alquiler",
+          "var_ia": -0.41
+        },
+        {
+          "sector": "Agricultura, ganadería, caza y silvicultura",
+          "var_ia": -0.94
+        },
+        {
+          "sector": "Administración pública, defensa y seguridad social",
+          "var_ia": -1.56
+        },
+        {
+          "sector": "Industria manufacturera",
+          "var_ia": -2.61
         },
         {
           "sector": "Intermediación financiera",
-          "var_ia": -11.49
+          "var_ia": -2.68
+        },
+        {
+          "sector": "Transporte, almacenamiento y comunicaciones",
+          "var_ia": -3.2
+        },
+        {
+          "sector": "Comercio mayorista, minorista y reparaciones",
+          "var_ia": -5.63
         },
         {
           "sector": "Pesca",
-          "var_ia": -48.63
+          "var_ia": -51.1
         }
       ],
-      "detalle_txt": "5 de 15 sectores crecen · lidera Explotación de minas y canteras (11,11%) · el que más cae es Pesca (-48,63%)",
-      "obtenido_en": "2026-12-20T03:02:03",
+      "detalle_txt": "4 de 15 sectores crecen · lidera Explotación de minas y canteras (11,53%) · el que más cae es Pesca (-51,1%)",
+      "obtenido_en": "2026-12-22T03:01:59",
       "en_indice": true,
       "dimension": "actividad",
-      "puntaje_itcm": 18.3,
-      "puntaje_banda": 18.3,
+      "puntaje_itcm": 10.0,
+      "puntaje_banda": 10.0,
       "peso_efectivo": 0.0322
     },
     "ipi_manufacturero": {
@@ -389,7 +389,7 @@
       "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — índice de producción industrial (IPI) manufacturero, nivel general (planilla original vigente)",
       "fecha_dato": "2026-10-01",
       "desactualizado": false,
-      "obtenido_en": "2026-12-20T03:02:06",
+      "obtenido_en": "2026-12-22T03:02:03",
       "en_indice": true,
       "dimension": "actividad",
       "puntaje_itcm": 28.3,
@@ -405,7 +405,7 @@
       "iva_var_ia_real": -2.0,
       "cheque_var_ia_real": -8.7,
       "detalle_txt": "Compuesto 0,6×IVA-DGI + 0,4×cheque, ambos en variación interanual real: IVA-DGI -2,0%, cheque -8,7%, compuesto -4,7%. El cheque capta además bancarización, no sólo actividad; el IVA responde también a evasión y cambios de alícuota.",
-      "obtenido_en": "2026-12-20T03:02:08",
+      "obtenido_en": "2026-12-22T03:02:04",
       "en_indice": true,
       "dimension": "cuentas_fiscales",
       "puntaje_itcm": 46.3,
@@ -421,7 +421,7 @@
       "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — Intercambio Comercial Argentino, cuadro original vigente + historia datos.gob.ar",
       "fuente_url": "https://www.indec.gob.ar/ftp/cuadros/economia/ica_cuadros_18_12_26.xls",
       "advertencia_fuente": null,
-      "obtenido_en": "2026-12-20T03:02:13",
+      "obtenido_en": "2026-12-22T03:02:09",
       "fecha_dato": "2026-11-01",
       "desactualizado": false,
       "expo_12m": 104069.0,
@@ -454,7 +454,7 @@
         "diverge": true,
         "meses_atraso": 0
       },
-      "obtenido_en": "2026-12-20T03:02:18",
+      "obtenido_en": "2026-12-22T03:02:14",
       "en_indice": true,
       "dimension": "cuentas_fiscales",
       "puntaje_itcm": 60.2,
@@ -467,7 +467,7 @@
       "fuente": "Banco Central de la República Argentina (BCRA) — Índice de Tipo de Cambio Real Multilateral",
       "fecha_dato": "2026-09-01",
       "desactualizado": false,
-      "obtenido_en": "2026-12-20T03:02:22",
+      "obtenido_en": "2026-12-22T03:02:19",
       "en_indice": true,
       "dimension": "sector_externo",
       "puntaje_itcm": 49.7,
@@ -482,7 +482,7 @@
       "desactualizado": false,
       "trimestre": "3T-2026",
       "posicion": 0.763,
-      "obtenido_en": "2026-12-20T03:02:30",
+      "obtenido_en": "2026-12-22T03:02:28",
       "en_indice": true,
       "dimension": "sector_externo",
       "puntaje_itcm": 78.6,
@@ -510,7 +510,7 @@
       "fuente": "Banco Central de la República Argentina (BCRA) — Relevamiento de Expectativas de Mercado (REM), expectativas de inflación (API monetarias)",
       "fecha_dato": "2026-11-30",
       "desactualizado": false,
-      "obtenido_en": "2026-12-20T03:02:39",
+      "obtenido_en": "2026-12-22T03:02:39",
       "en_indice": true,
       "dimension": "estabilidad_monetaria",
       "puntaje_itcm": 55.6,
@@ -527,7 +527,7 @@
       "desactualizado": false,
       "m3_real_ia": -3.31,
       "m2_real_ia": -2.42,
-      "obtenido_en": "2026-12-20T03:02:40",
+      "obtenido_en": "2026-12-22T03:02:40",
       "en_indice": false
     },
     "desequilibrio_monetario": {
@@ -542,7 +542,7 @@
       "posicion_a": 0.1083,
       "posicion_b": 0.6381,
       "celda": "liquidez_y_presion",
-      "obtenido_en": "2026-12-20T03:02:51",
+      "obtenido_en": "2026-12-22T03:02:53",
       "en_indice": true,
       "dimension": "estabilidad_monetaria",
       "puntaje_banda": 25.8,
@@ -560,7 +560,7 @@
       },
       "pesos_nota": "ISAC 65% · BK importados 35% (patentamientos comerciales: acumulando histórico DNRPA)",
       "detalle_txt": "-1.0 % interanual = construcción -3.2% · bienes de capital importados +2.9% (mes común: 2026-10) — BK 2026-11 (provisorio, no puntúa): +14.6%",
-      "obtenido_en": "2026-12-20T03:02:58",
+      "obtenido_en": "2026-12-22T03:03:00",
       "en_indice": true,
       "dimension": "actividad",
       "puntaje_itcm": 58.9,
@@ -579,7 +579,7 @@
       },
       "pesos_nota": "Servicios tech 57% · productividad (IPI/empleo) 43%",
       "detalle_txt": "+14.8 % interanual = servicios tecnológicos +27.6% · productividad -2.2% (mes común: 2026-08)",
-      "obtenido_en": "2026-12-20T03:03:08",
+      "obtenido_en": "2026-12-22T03:03:08",
       "en_indice": false
     },
     "credito_privado": {
@@ -594,8 +594,8 @@
       "usd_saldo_mm": 26831,
       "me_en_pesos_ia_real": 22.2,
       "total_ia_real": 4.2,
-      "detalle_txt": "nominal 30,7% interanual deflactado por el índice de precios al consumidor, sólo crédito EN PESOS — crédito realizado, no capacidad prestable (mes común: 2026-11) · aparte, la cartera en moneda extranjera 22,2% real medida en pesos y 45,4% en dólares; los dos universos juntos, 4,2% real — al 2026-12-15 (provisorio, no puntúa): 0,0% real con deflactor de 2026-11",
-      "obtenido_en": "2026-12-20T03:03:09",
+      "detalle_txt": "nominal 30,7% interanual deflactado por el índice de precios al consumidor, sólo crédito EN PESOS — crédito realizado, no capacidad prestable (mes común: 2026-11) · aparte, la cartera en moneda extranjera 22,2% real medida en pesos y 45,4% en dólares; los dos universos juntos, 4,2% real — al 2026-12-16 (provisorio, no puntúa): -0,4% real con deflactor de 2026-11",
+      "obtenido_en": "2026-12-22T03:03:09",
       "en_indice": true,
       "dimension": "financiamiento",
       "puntaje_itcm": 53.8,
@@ -650,7 +650,7 @@
       ],
       "detalle_txt": "2026-11: TIREA de corte 30.8% en 4 colocación/es a tasa fija en pesos contra inflación esperada 23.5% → +5.9% real",
       "desactualizado": false,
-      "obtenido_en": "2026-12-20T03:03:10",
+      "obtenido_en": "2026-12-22T03:03:10",
       "en_indice": true,
       "dimension": "financiamiento",
       "puntaje_itcm": 87.8,
@@ -664,7 +664,7 @@
       "fecha_dato": "2026-10-01",
       "detalle_txt": "2026-10: superávit primario de 6.5% de la recaudación acumulada de doce meses",
       "desactualizado": false,
-      "obtenido_en": "2026-12-20T03:03:11",
+      "obtenido_en": "2026-12-22T03:03:11",
       "en_indice": true,
       "dimension": "cuentas_fiscales",
       "puntaje_itcm": 66.5,
@@ -672,30 +672,30 @@
       "peso_efectivo": 0.096
     },
     "prestamos_privados": {
-      "valor": 3.72,
+      "valor": 3.71,
       "unidad": "% mensual nominal",
       "fuente": "Banco Central de la República Argentina (BCRA) — préstamos al sector privado (API monetarias)",
-      "fecha_dato": "2026-12-15",
+      "fecha_dato": "2026-12-16",
       "desactualizado": false,
-      "obtenido_en": "2026-12-20T03:03:12",
+      "obtenido_en": "2026-12-22T03:03:12",
       "en_indice": false
     },
     "base_monetaria": {
-      "valor": 8.9,
+      "valor": 8.41,
       "unidad": "% mensual nominal",
       "fuente": "Banco Central de la República Argentina (BCRA) — base monetaria (API monetarias)",
-      "fecha_dato": "2026-12-16",
+      "fecha_dato": "2026-12-17",
       "desactualizado": false,
-      "obtenido_en": "2026-12-20T03:03:12",
+      "obtenido_en": "2026-12-22T03:03:12",
       "en_indice": false
     },
     "tc_mayorista": {
-      "valor": 2.98,
+      "valor": 3.3,
       "unidad": "% mensual",
       "fuente": "Banco Central de la República Argentina (BCRA) — tipo de cambio mayorista, Comunicación A 3500 (API monetarias)",
-      "fecha_dato": "2026-12-18",
+      "fecha_dato": "2026-12-21",
       "desactualizado": false,
-      "obtenido_en": "2026-12-20T03:03:12",
+      "obtenido_en": "2026-12-22T03:03:12",
       "en_indice": false
     }
   }
