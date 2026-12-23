@@ -1,7 +1,7 @@
 {
   "_meta": {
     "adr": "0019 Decisión 6",
-    "generated_at": "2026-12-23T04:01:36.077849+00:00",
+    "generated_at": "2026-12-23T18:50:48.227035+00:00",
     "nota": "Ancla externa: ICC UTDT (ADR-0314). También panel y factor común"
   },
   "serie_itvc": {
@@ -36,20 +36,20 @@
     "2026-04": 103.8,
     "2026-05": 102.6,
     "2026-06": 104.1,
-    "2026-07": 103.3,
-    "2026-08": 103.9,
-    "2026-09": 102.2,
-    "2026-10": 103.6,
-    "2026-11": 102.8,
-    "2026-12": 102.8
+    "2026-07": 101.5,
+    "2026-08": 102.0,
+    "2026-09": 100.3,
+    "2026-10": 101.7,
+    "2026-11": 100.9,
+    "2026-12": 100.9
   },
   "correlaciones": {
     "ITCIS vs ICC UTDT (niveles)": {
-      "r": 0.455,
+      "r": 0.409,
       "n": 35
     },
     "ITCIS vs ICC UTDT (diferencias)": {
-      "r": 0.564,
+      "r": 0.574,
       "n": 33
     }
   },
@@ -396,15 +396,15 @@
   "redundancia_itcm": {
     "diferencias": {
       "n_pares": 171,
-      "r_abs_medio": 0.191,
+      "r_abs_medio": 0.188,
       "share_altos": 0.012
     },
     "umbral": 0.7,
     "n_indicadores": 19,
     "n_pares": 171,
-    "r_abs_medio": 0.426,
+    "r_abs_medio": 0.427,
     "share_altos": 0.199,
-    "share_bajos": 0.363,
+    "share_bajos": 0.351,
     "matriz": {
       "actividad_tributaria": {
         "costo_financiamiento_tesoro": 0.232,
@@ -436,10 +436,10 @@
         "idc": 0.098,
         "ipc_total": 0.205,
         "ipi_manufacturero": 0.033,
-        "meta_reservas_fmi": 0.439,
+        "meta_reservas_fmi": 0.447,
         "recaudacion": 0.02,
         "rem_ipc_12m": 0.313,
-        "reservas_bcra": 0.05,
+        "reservas_bcra": 0.088,
         "reservas_brutas": 0.341,
         "resultado_primario": 0.379,
         "saldo_comercial_12m": 0.646,
@@ -456,10 +456,10 @@
         "idc": 0.92,
         "ipc_total": 0.564,
         "ipi_manufacturero": 0.657,
-        "meta_reservas_fmi": -0.816,
+        "meta_reservas_fmi": -0.821,
         "recaudacion": -0.353,
         "rem_ipc_12m": 0.839,
-        "reservas_bcra": -0.274,
+        "reservas_bcra": -0.309,
         "reservas_brutas": 0.335,
         "resultado_primario": 0.779,
         "saldo_comercial_12m": 0.285,
@@ -556,10 +556,10 @@
         "iai": 0.821,
         "ipc_total": 0.692,
         "ipi_manufacturero": 0.739,
-        "meta_reservas_fmi": -0.027,
+        "meta_reservas_fmi": -0.043,
         "recaudacion": -0.253,
         "rem_ipc_12m": 0.835,
-        "reservas_bcra": -0.04,
+        "reservas_bcra": -0.066,
         "reservas_brutas": 0.427,
         "resultado_primario": 0.827,
         "saldo_comercial_12m": 0.393,
@@ -576,10 +576,10 @@
         "iai": 0.596,
         "idc": 0.692,
         "ipi_manufacturero": 0.52,
-        "meta_reservas_fmi": 0.804,
+        "meta_reservas_fmi": 0.789,
         "recaudacion": -0.371,
         "rem_ipc_12m": 0.797,
-        "reservas_bcra": 0.549,
+        "reservas_bcra": 0.583,
         "reservas_brutas": 0.704,
         "resultado_primario": 0.546,
         "saldo_comercial_12m": 0.599,
@@ -608,23 +608,23 @@
       },
       "meta_reservas_fmi": {
         "actividad_tributaria": -0.156,
-        "costo_financiamiento_tesoro": 0.439,
-        "credito_privado": -0.816,
+        "costo_financiamiento_tesoro": 0.447,
+        "credito_privado": -0.821,
         "desequilibrio_monetario": -0.097,
         "emae_difusion": -0.507,
         "emae_ia": -0.463,
         "iai": -0.04,
-        "idc": -0.027,
-        "ipc_total": 0.804,
+        "idc": -0.043,
+        "ipc_total": 0.789,
         "ipi_manufacturero": 0.323,
         "recaudacion": -0.23,
-        "rem_ipc_12m": 0.58,
-        "reservas_bcra": 0.846,
-        "reservas_brutas": 0.529,
+        "rem_ipc_12m": 0.483,
+        "reservas_bcra": 0.85,
+        "reservas_brutas": 0.546,
         "resultado_primario": -0.759,
-        "saldo_comercial_12m": 0.855,
+        "saldo_comercial_12m": 0.807,
         "tcrm": -0.434,
-        "terminos_intercambio": 0.92
+        "terminos_intercambio": 0.921
       },
       "recaudacion": {
         "actividad_tributaria": -0.347,
@@ -657,9 +657,9 @@
         "idc": 0.835,
         "ipc_total": 0.797,
         "ipi_manufacturero": 0.534,
-        "meta_reservas_fmi": 0.58,
+        "meta_reservas_fmi": 0.483,
         "recaudacion": -0.328,
-        "reservas_bcra": 0.372,
+        "reservas_bcra": 0.373,
         "reservas_brutas": 0.74,
         "resultado_primario": 0.743,
         "saldo_comercial_12m": 0.569,
@@ -668,23 +668,23 @@
       },
       "reservas_bcra": {
         "actividad_tributaria": -0.226,
-        "costo_financiamiento_tesoro": 0.05,
-        "credito_privado": -0.274,
+        "costo_financiamiento_tesoro": 0.088,
+        "credito_privado": -0.309,
         "desequilibrio_monetario": -0.54,
         "emae_difusion": -0.272,
         "emae_ia": -0.351,
         "iai": -0.083,
-        "idc": -0.04,
-        "ipc_total": 0.549,
+        "idc": -0.066,
+        "ipc_total": 0.583,
         "ipi_manufacturero": -0.2,
-        "meta_reservas_fmi": 0.846,
+        "meta_reservas_fmi": 0.85,
         "recaudacion": -0.17,
-        "rem_ipc_12m": 0.372,
-        "reservas_brutas": 0.784,
+        "rem_ipc_12m": 0.373,
+        "reservas_brutas": 0.796,
         "resultado_primario": -0.388,
-        "saldo_comercial_12m": 0.275,
+        "saldo_comercial_12m": 0.363,
         "tcrm": 0.473,
-        "terminos_intercambio": 0.701
+        "terminos_intercambio": 0.71
       },
       "reservas_brutas": {
         "actividad_tributaria": 0.228,
@@ -697,10 +697,10 @@
         "idc": 0.427,
         "ipc_total": 0.704,
         "ipi_manufacturero": 0.072,
-        "meta_reservas_fmi": 0.529,
+        "meta_reservas_fmi": 0.546,
         "recaudacion": -0.167,
         "rem_ipc_12m": 0.74,
-        "reservas_bcra": 0.784,
+        "reservas_bcra": 0.796,
         "resultado_primario": 0.476,
         "saldo_comercial_12m": 0.546,
         "tcrm": -0.227,
@@ -737,10 +737,10 @@
         "idc": 0.393,
         "ipc_total": 0.599,
         "ipi_manufacturero": 0.213,
-        "meta_reservas_fmi": 0.855,
+        "meta_reservas_fmi": 0.807,
         "recaudacion": 0.037,
         "rem_ipc_12m": 0.569,
-        "reservas_bcra": 0.275,
+        "reservas_bcra": 0.363,
         "reservas_brutas": 0.546,
         "resultado_primario": 0.659,
         "tcrm": -0.832,
@@ -777,10 +777,10 @@
         "idc": 0.259,
         "ipc_total": 0.52,
         "ipi_manufacturero": 0.326,
-        "meta_reservas_fmi": 0.92,
+        "meta_reservas_fmi": 0.921,
         "recaudacion": -0.183,
         "rem_ipc_12m": 0.352,
-        "reservas_bcra": 0.701,
+        "reservas_bcra": 0.71,
         "reservas_brutas": 0.576,
         "resultado_primario": 0.122,
         "saldo_comercial_12m": 0.275,
@@ -788,6 +788,16 @@
       }
     },
     "pares_altos": [
+      {
+        "a": "meta_reservas_fmi",
+        "b": "terminos_intercambio",
+        "r": 0.921,
+        "n": 11,
+        "dimension_a": "estabilidad_monetaria",
+        "dimension_b": "sector_externo",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
       {
         "a": "credito_privado",
         "b": "idc",
@@ -800,29 +810,9 @@
       },
       {
         "a": "meta_reservas_fmi",
-        "b": "terminos_intercambio",
-        "r": 0.92,
-        "n": 10,
-        "dimension_a": "estabilidad_monetaria",
-        "dimension_b": "sector_externo",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "meta_reservas_fmi",
-        "b": "saldo_comercial_12m",
-        "r": 0.855,
-        "n": 10,
-        "dimension_a": "estabilidad_monetaria",
-        "dimension_b": "sector_externo",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "meta_reservas_fmi",
         "b": "reservas_bcra",
-        "r": 0.846,
-        "n": 10,
+        "r": 0.85,
+        "n": 11,
         "dimension_a": "estabilidad_monetaria",
         "dimension_b": "estabilidad_monetaria",
         "misma_dimension": true,
@@ -879,6 +869,16 @@
         "por_diseno": null
       },
       {
+        "a": "credito_privado",
+        "b": "meta_reservas_fmi",
+        "r": -0.821,
+        "n": 11,
+        "dimension_a": "financiamiento",
+        "dimension_b": "estabilidad_monetaria",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
         "a": "iai",
         "b": "idc",
         "r": 0.821,
@@ -899,16 +899,6 @@
         "por_diseno": null
       },
       {
-        "a": "credito_privado",
-        "b": "meta_reservas_fmi",
-        "r": -0.816,
-        "n": 10,
-        "dimension_a": "financiamiento",
-        "dimension_b": "estabilidad_monetaria",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
         "a": "emae_ia",
         "b": "iai",
         "r": 0.814,
@@ -919,13 +909,13 @@
         "por_diseno": null
       },
       {
-        "a": "ipc_total",
-        "b": "meta_reservas_fmi",
-        "r": 0.804,
-        "n": 10,
+        "a": "meta_reservas_fmi",
+        "b": "saldo_comercial_12m",
+        "r": 0.807,
+        "n": 11,
         "dimension_a": "estabilidad_monetaria",
-        "dimension_b": "estabilidad_monetaria",
-        "misma_dimension": true,
+        "dimension_b": "sector_externo",
+        "misma_dimension": false,
         "por_diseno": null
       },
       {
@@ -949,6 +939,16 @@
         "por_diseno": "las expectativas relevadas por el Banco Central son la inflación esperada: un pronóstico de la inflación minorista, en la misma dimensión y a propósito, para leer la misma magnitud en dos momentos"
       },
       {
+        "a": "reservas_bcra",
+        "b": "reservas_brutas",
+        "r": 0.796,
+        "n": 30,
+        "dimension_a": "estabilidad_monetaria",
+        "dimension_b": "estabilidad_monetaria",
+        "misma_dimension": true,
+        "por_diseno": null
+      },
+      {
         "a": "resultado_primario",
         "b": "tcrm",
         "r": -0.794,
@@ -959,6 +959,16 @@
         "por_diseno": null
       },
       {
+        "a": "ipc_total",
+        "b": "meta_reservas_fmi",
+        "r": 0.789,
+        "n": 11,
+        "dimension_a": "estabilidad_monetaria",
+        "dimension_b": "estabilidad_monetaria",
+        "misma_dimension": true,
+        "por_diseno": null
+      },
+      {
         "a": "credito_privado",
         "b": "emae_ia",
         "r": 0.785,
@@ -966,16 +976,6 @@
         "dimension_a": "financiamiento",
         "dimension_b": "actividad",
         "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "reservas_bcra",
-        "b": "reservas_brutas",
-        "r": 0.784,
-        "n": 29,
-        "dimension_a": "estabilidad_monetaria",
-        "dimension_b": "estabilidad_monetaria",
-        "misma_dimension": true,
         "por_diseno": null
       },
       {
@@ -1109,6 +1109,16 @@
         "por_diseno": null
       },
       {
+        "a": "reservas_bcra",
+        "b": "terminos_intercambio",
+        "r": 0.71,
+        "n": 30,
+        "dimension_a": "estabilidad_monetaria",
+        "dimension_b": "sector_externo",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
         "a": "ipc_total",
         "b": "reservas_brutas",
         "r": 0.704,
@@ -1116,16 +1126,6 @@
         "dimension_a": "estabilidad_monetaria",
         "dimension_b": "estabilidad_monetaria",
         "misma_dimension": true,
-        "por_diseno": null
-      },
-      {
-        "a": "reservas_bcra",
-        "b": "terminos_intercambio",
-        "r": 0.701,
-        "n": 29,
-        "dimension_a": "estabilidad_monetaria",
-        "dimension_b": "sector_externo",
-        "misma_dimension": false,
         "por_diseno": null
       }
     ],
@@ -1620,21 +1620,21 @@
   "redundancia_itcp": {
     "diferencias": {
       "n_pares": 78,
-      "r_abs_medio": 0.197,
+      "r_abs_medio": 0.199,
       "share_altos": 0.0
     },
     "umbral": 0.7,
     "n_indicadores": 14,
     "n_pares": 78,
-    "r_abs_medio": 0.398,
+    "r_abs_medio": 0.406,
     "share_altos": 0.115,
-    "share_bajos": 0.397,
+    "share_bajos": 0.385,
     "matriz": {
       "adhesion_reformas_provincial": {
         "alineamiento_senadores_prov": -0.038,
         "apoyo_campo": 0.948,
         "apoyo_construccion": -0.191,
-        "apoyo_empresario": -0.331,
+        "apoyo_empresario": -0.332,
         "cobertura_judicial": -0.32,
         "cohesion_bloque": 0.565,
         "conflictividad_nacional": -0.267,
@@ -1648,7 +1648,7 @@
         "adhesion_reformas_provincial": -0.038,
         "apoyo_campo": 0.849,
         "apoyo_construccion": 0.086,
-        "apoyo_empresario": -0.079,
+        "apoyo_empresario": -0.077,
         "cobertura_judicial": 0.363,
         "cohesion_bloque": 0.302,
         "conflictividad_nacional": -0.399,
@@ -1662,7 +1662,7 @@
         "adhesion_reformas_provincial": 0.948,
         "alineamiento_senadores_prov": 0.849,
         "apoyo_construccion": 0.264,
-        "apoyo_empresario": 0.536,
+        "apoyo_empresario": 0.444,
         "cobertura_judicial": 0.725,
         "cohesion_bloque": -0.466,
         "conflictividad_nacional": -0.812,
@@ -1676,7 +1676,7 @@
         "adhesion_reformas_provincial": -0.191,
         "alineamiento_senadores_prov": 0.086,
         "apoyo_campo": 0.264,
-        "apoyo_empresario": 0.799,
+        "apoyo_empresario": 0.852,
         "cobertura_judicial": 0.47,
         "cohesion_bloque": -0.362,
         "conflictividad_nacional": 0.282,
@@ -1687,25 +1687,25 @@
         "votos_sobre_bancas": 0.066
       },
       "apoyo_empresario": {
-        "adhesion_reformas_provincial": -0.331,
-        "alineamiento_senadores_prov": -0.079,
-        "apoyo_campo": 0.536,
-        "apoyo_construccion": 0.799,
-        "cobertura_judicial": 0.574,
-        "cohesion_bloque": -0.609,
-        "conflictividad_nacional": 0.216,
-        "eficacia_legislativa": -0.166,
-        "insistencias_vetos": 0.896,
-        "jornadas_individuales_no_trabajadas_12m": -0.539,
-        "rechazos_decretos": 0.502,
-        "votos_sobre_bancas": 0.432
+        "adhesion_reformas_provincial": -0.332,
+        "alineamiento_senadores_prov": -0.077,
+        "apoyo_campo": 0.444,
+        "apoyo_construccion": 0.852,
+        "cobertura_judicial": 0.648,
+        "cohesion_bloque": -0.606,
+        "conflictividad_nacional": 0.211,
+        "eficacia_legislativa": -0.436,
+        "insistencias_vetos": 0.935,
+        "jornadas_individuales_no_trabajadas_12m": -0.55,
+        "rechazos_decretos": 0.579,
+        "votos_sobre_bancas": 0.654
       },
       "cobertura_judicial": {
         "adhesion_reformas_provincial": -0.32,
         "alineamiento_senadores_prov": 0.363,
         "apoyo_campo": 0.725,
         "apoyo_construccion": 0.47,
-        "apoyo_empresario": 0.574,
+        "apoyo_empresario": 0.648,
         "cohesion_bloque": -0.192,
         "conflictividad_nacional": -0.441,
         "eficacia_legislativa": -0.113,
@@ -1719,7 +1719,7 @@
         "alineamiento_senadores_prov": 0.302,
         "apoyo_campo": -0.466,
         "apoyo_construccion": -0.362,
-        "apoyo_empresario": -0.609,
+        "apoyo_empresario": -0.606,
         "cobertura_judicial": -0.192,
         "conflictividad_nacional": -0.337,
         "eficacia_legislativa": 0.114,
@@ -1733,7 +1733,7 @@
         "alineamiento_senadores_prov": -0.399,
         "apoyo_campo": -0.812,
         "apoyo_construccion": 0.282,
-        "apoyo_empresario": 0.216,
+        "apoyo_empresario": 0.211,
         "cobertura_judicial": -0.441,
         "cohesion_bloque": -0.337,
         "eficacia_legislativa": 0.689,
@@ -1747,7 +1747,7 @@
         "alineamiento_senadores_prov": -0.657,
         "apoyo_campo": -0.502,
         "apoyo_construccion": 0.238,
-        "apoyo_empresario": -0.166,
+        "apoyo_empresario": -0.436,
         "cobertura_judicial": -0.113,
         "cohesion_bloque": 0.114,
         "conflictividad_nacional": 0.689,
@@ -1761,7 +1761,7 @@
         "alineamiento_senadores_prov": 0.255,
         "apoyo_campo": 0.406,
         "apoyo_construccion": 0.727,
-        "apoyo_empresario": 0.896,
+        "apoyo_empresario": 0.935,
         "cobertura_judicial": 0.723,
         "cohesion_bloque": -0.372,
         "conflictividad_nacional": -0.248,
@@ -1775,7 +1775,7 @@
         "alineamiento_senadores_prov": -0.24,
         "apoyo_campo": -0.588,
         "apoyo_construccion": -0.403,
-        "apoyo_empresario": -0.539,
+        "apoyo_empresario": -0.55,
         "cobertura_judicial": -0.52,
         "cohesion_bloque": 0.246,
         "conflictividad_nacional": 0.189,
@@ -1789,7 +1789,7 @@
         "alineamiento_senadores_prov": 0.507,
         "apoyo_campo": 0.558,
         "apoyo_construccion": 0.43,
-        "apoyo_empresario": 0.502,
+        "apoyo_empresario": 0.579,
         "cobertura_judicial": 0.848,
         "cohesion_bloque": -0.058,
         "conflictividad_nacional": -0.487,
@@ -1803,7 +1803,7 @@
         "alineamiento_senadores_prov": -0.111,
         "apoyo_campo": -0.13,
         "apoyo_construccion": 0.066,
-        "apoyo_empresario": 0.432,
+        "apoyo_empresario": 0.654,
         "cobertura_judicial": -0.255,
         "cohesion_bloque": -0.388,
         "conflictividad_nacional": 0.228,
@@ -1827,11 +1827,21 @@
       {
         "a": "apoyo_empresario",
         "b": "insistencias_vetos",
-        "r": 0.896,
-        "n": 25,
+        "r": 0.935,
+        "n": 23,
         "dimension_a": "sector_privado",
         "dimension_b": "poder_legislativo",
         "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
+        "a": "apoyo_construccion",
+        "b": "apoyo_empresario",
+        "r": 0.852,
+        "n": 22,
+        "dimension_a": "sector_privado",
+        "dimension_b": "sector_privado",
+        "misma_dimension": true,
         "por_diseno": null
       },
       {
@@ -1862,16 +1872,6 @@
         "dimension_a": "sector_privado",
         "dimension_b": "conflicto_social",
         "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "apoyo_construccion",
-        "b": "apoyo_empresario",
-        "r": 0.799,
-        "n": 24,
-        "dimension_a": "sector_privado",
-        "dimension_b": "sector_privado",
-        "misma_dimension": true,
         "por_diseno": null
       },
       {
@@ -1911,15 +1911,15 @@
   "redundancia_itvc": {
     "diferencias": {
       "n_pares": 166,
-      "r_abs_medio": 0.172,
+      "r_abs_medio": 0.171,
       "share_altos": 0.006
     },
     "umbral": 0.7,
     "n_indicadores": 19,
     "n_pares": 166,
-    "r_abs_medio": 0.444,
-    "share_altos": 0.175,
-    "share_bajos": 0.349,
+    "r_abs_medio": 0.422,
+    "share_altos": 0.169,
+    "share_bajos": 0.392,
     "matriz": {
       "alquiler_real": {
         "alquiler_udesa_real": -0.422,
@@ -1934,7 +1934,7 @@
         "ipc_alimentos": -0.907,
         "mora_familias": 0.71,
         "motorizacion_total": -0.797,
-        "ocupacion_eph": -0.26,
+        "ocupacion_eph": 0.134,
         "peso_tarifas": 0.724,
         "pobreza_nowcast": -0.69,
         "ratio_motos_autos": 0.317,
@@ -1954,7 +1954,7 @@
         "ipc_alimentos": 0.608,
         "mora_familias": -0.249,
         "motorizacion_total": 0.223,
-        "ocupacion_eph": 0.096,
+        "ocupacion_eph": -0.028,
         "ratio_motos_autos": -0.145,
         "tasa_homicidios": 0.351,
         "tasa_robos": 0.163
@@ -1972,7 +1972,7 @@
         "ipc_alimentos": 0.912,
         "mora_familias": -0.579,
         "motorizacion_total": 0.686,
-        "ocupacion_eph": 0.214,
+        "ocupacion_eph": -0.004,
         "peso_tarifas": 0.166,
         "pobreza_nowcast": 0.226,
         "ratio_motos_autos": -0.124,
@@ -1992,7 +1992,7 @@
         "ipc_alimentos": -0.751,
         "mora_familias": 0.883,
         "motorizacion_total": -0.947,
-        "ocupacion_eph": -0.338,
+        "ocupacion_eph": 0.139,
         "peso_tarifas": 0.593,
         "pobreza_nowcast": -0.794,
         "ratio_motos_autos": 0.323,
@@ -2012,7 +2012,7 @@
         "ipc_alimentos": -0.461,
         "mora_familias": 0.537,
         "motorizacion_total": -0.465,
-        "ocupacion_eph": -0.615,
+        "ocupacion_eph": 0.217,
         "peso_tarifas": 0.879,
         "pobreza_nowcast": -0.034,
         "ratio_motos_autos": 0.871,
@@ -2032,7 +2032,7 @@
         "ipc_alimentos": 0.06,
         "mora_familias": -0.303,
         "motorizacion_total": 0.415,
-        "ocupacion_eph": -0.242,
+        "ocupacion_eph": -0.049,
         "peso_tarifas": 0.862,
         "pobreza_nowcast": 0.344,
         "ratio_motos_autos": 0.406,
@@ -2052,7 +2052,7 @@
         "ipc_alimentos": 0.221,
         "mora_familias": 0.388,
         "motorizacion_total": -0.273,
-        "ocupacion_eph": -0.437,
+        "ocupacion_eph": 0.271,
         "peso_tarifas": 0.645,
         "pobreza_nowcast": -0.359,
         "ratio_motos_autos": 0.547,
@@ -2072,7 +2072,7 @@
         "ipc_alimentos": -0.477,
         "mora_familias": 0.774,
         "motorizacion_total": -0.772,
-        "ocupacion_eph": -0.612,
+        "ocupacion_eph": 0.117,
         "peso_tarifas": 0.768,
         "pobreza_nowcast": -0.361,
         "ratio_motos_autos": 0.59,
@@ -2092,7 +2092,7 @@
         "ipc_alimentos": -0.272,
         "mora_familias": 0.586,
         "motorizacion_total": -0.559,
-        "ocupacion_eph": -0.411,
+        "ocupacion_eph": -0.474,
         "peso_tarifas": -0.382,
         "pobreza_nowcast": -0.553,
         "ratio_motos_autos": 0.006,
@@ -2112,7 +2112,7 @@
         "ipc_alimentos": 0.144,
         "mora_familias": -0.208,
         "motorizacion_total": 0.225,
-        "ocupacion_eph": 0.096,
+        "ocupacion_eph": -0.172,
         "peso_tarifas": -0.369,
         "pobreza_nowcast": 0.16,
         "ratio_motos_autos": -0.066,
@@ -2132,7 +2132,7 @@
         "inseguridad": 0.144,
         "mora_familias": -0.508,
         "motorizacion_total": 0.599,
-        "ocupacion_eph": 0.211,
+        "ocupacion_eph": -0.12,
         "peso_tarifas": -0.664,
         "pobreza_nowcast": -0.082,
         "ratio_motos_autos": -0.274,
@@ -2152,7 +2152,7 @@
         "inseguridad": -0.208,
         "ipc_alimentos": -0.508,
         "motorizacion_total": -0.958,
-        "ocupacion_eph": -0.51,
+        "ocupacion_eph": 0.151,
         "peso_tarifas": 0.477,
         "pobreza_nowcast": -0.689,
         "ratio_motos_autos": 0.528,
@@ -2172,7 +2172,7 @@
         "inseguridad": 0.225,
         "ipc_alimentos": 0.599,
         "mora_familias": -0.958,
-        "ocupacion_eph": 0.479,
+        "ocupacion_eph": -0.22,
         "peso_tarifas": -0.918,
         "pobreza_nowcast": 0.553,
         "ratio_motos_autos": -0.53,
@@ -2180,24 +2180,24 @@
         "tasa_robos": 0.791
       },
       "ocupacion_eph": {
-        "alquiler_real": -0.26,
-        "alquiler_udesa_real": 0.096,
-        "brecha_salario_cbt": 0.214,
-        "carga_servicio_deuda_hogares": -0.338,
-        "consumo_carne_vacuna": -0.615,
-        "consumo_carnes_total": -0.242,
-        "consumo_supermercados": -0.437,
-        "icg_utdt": -0.612,
-        "informalidad": -0.411,
-        "inseguridad": 0.096,
-        "ipc_alimentos": 0.211,
-        "mora_familias": -0.51,
-        "motorizacion_total": 0.479,
-        "peso_tarifas": -0.749,
-        "pobreza_nowcast": 0.19,
-        "ratio_motos_autos": -0.674,
-        "tasa_homicidios": 0.217,
-        "tasa_robos": 0.551
+        "alquiler_real": 0.134,
+        "alquiler_udesa_real": -0.028,
+        "brecha_salario_cbt": -0.004,
+        "carga_servicio_deuda_hogares": 0.139,
+        "consumo_carne_vacuna": 0.217,
+        "consumo_carnes_total": -0.049,
+        "consumo_supermercados": 0.271,
+        "icg_utdt": 0.117,
+        "informalidad": -0.474,
+        "inseguridad": -0.172,
+        "ipc_alimentos": -0.12,
+        "mora_familias": 0.151,
+        "motorizacion_total": -0.22,
+        "peso_tarifas": 0.272,
+        "pobreza_nowcast": 0.315,
+        "ratio_motos_autos": 0.34,
+        "tasa_homicidios": -0.137,
+        "tasa_robos": -0.141
       },
       "peso_tarifas": {
         "alquiler_real": 0.724,
@@ -2212,7 +2212,7 @@
         "ipc_alimentos": -0.664,
         "mora_familias": 0.477,
         "motorizacion_total": -0.918,
-        "ocupacion_eph": -0.749,
+        "ocupacion_eph": 0.272,
         "pobreza_nowcast": 0.604,
         "ratio_motos_autos": 0.875
       },
@@ -2229,7 +2229,7 @@
         "ipc_alimentos": -0.082,
         "mora_familias": -0.689,
         "motorizacion_total": 0.553,
-        "ocupacion_eph": 0.19,
+        "ocupacion_eph": 0.315,
         "peso_tarifas": 0.604,
         "ratio_motos_autos": 0.138,
         "tasa_robos": 0.456
@@ -2248,7 +2248,7 @@
         "ipc_alimentos": -0.274,
         "mora_familias": 0.528,
         "motorizacion_total": -0.53,
-        "ocupacion_eph": -0.674,
+        "ocupacion_eph": 0.34,
         "peso_tarifas": 0.875,
         "pobreza_nowcast": 0.138,
         "tasa_homicidios": -0.247,
@@ -2268,7 +2268,7 @@
         "ipc_alimentos": 0.774,
         "mora_familias": -0.696,
         "motorizacion_total": 0.813,
-        "ocupacion_eph": 0.217,
+        "ocupacion_eph": -0.137,
         "ratio_motos_autos": -0.247,
         "tasa_robos": 0.464
       },
@@ -2286,7 +2286,7 @@
         "ipc_alimentos": 0.293,
         "mora_familias": -0.883,
         "motorizacion_total": 0.791,
-        "ocupacion_eph": 0.551,
+        "ocupacion_eph": -0.141,
         "pobreza_nowcast": 0.456,
         "ratio_motos_autos": -0.663,
         "tasa_homicidios": 0.464
@@ -2554,16 +2554,6 @@
         "por_diseno": null
       },
       {
-        "a": "ocupacion_eph",
-        "b": "peso_tarifas",
-        "r": -0.749,
-        "n": 13,
-        "dimension_a": "empleo",
-        "dimension_b": "precios",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
         "a": "alquiler_real",
         "b": "peso_tarifas",
         "r": 0.724,
@@ -2584,8 +2574,8 @@
         "por_diseno": null
       }
     ],
-    "pares_cruzados": 25,
-    "pares_no_explicados": 25
+    "pares_cruzados": 24,
+    "pares_no_explicados": 24
   },
   "serie_itcg": {
     "2023-12": 15.3,
@@ -2651,8 +2641,8 @@
     "2026-07": 66.6,
     "2026-08": 71.2,
     "2026-09": 75.8,
-    "2026-10": 79.0,
-    "2026-11": 78.4
+    "2026-10": 80.8,
+    "2026-11": 79.8
   },
   "series_dimensiones": {
     "itvc": {
@@ -2863,12 +2853,12 @@
           "2026-04": 100.0,
           "2026-05": 100.0,
           "2026-06": 100.0,
-          "2026-07": 101.6,
-          "2026-08": 101.6,
-          "2026-09": 101.6,
-          "2026-10": 101.6,
-          "2026-11": 101.6,
-          "2026-12": 101.6
+          "2026-07": 93.8,
+          "2026-08": 93.8,
+          "2026-09": 93.8,
+          "2026-10": 93.8,
+          "2026-11": 93.8,
+          "2026-12": 93.8
         }
       },
       "percepcion": {
@@ -3514,8 +3504,8 @@
           "2026-07": 55.0,
           "2026-08": 62.0,
           "2026-09": 65.8,
-          "2026-10": 70.2,
-          "2026-11": 63.8
+          "2026-10": 82.8,
+          "2026-11": 73.7
         }
       }
     }
@@ -3813,19 +3803,19 @@
   },
   "correlaciones_itcp": {
     "niveles (ITCP vs EPU Argentina)": {
-      "r": -0.174,
+      "r": -0.142,
       "n": 22
     },
     "primeras diferencias (ITCP vs EPU)": {
-      "r": -0.095,
+      "r": -0.087,
       "n": 21
     },
     "ITCP adelantado 1 mes vs EPU": {
-      "r": -0.119,
+      "r": -0.096,
       "n": 21
     },
     "EPU adelantado 1 mes vs ITCP": {
-      "r": -0.293,
+      "r": -0.269,
       "n": 22
     },
     "niveles, sin la dimensión de sector privado": {
@@ -4578,9 +4568,9 @@
         "n": 19
       },
       "2026-07": {
-        "itvc": 103.3,
+        "itvc": 101.5,
         "rango": 92.6,
-        "desvio": 21.9,
+        "desvio": 22.1,
         "min": {
           "componente": "alquiler_real",
           "valor": 50.3
@@ -4592,9 +4582,9 @@
         "n": 19
       },
       "2026-08": {
-        "itvc": 103.9,
+        "itvc": 102.0,
         "rango": 94.5,
-        "desvio": 22.8,
+        "desvio": 23.1,
         "min": {
           "componente": "alquiler_real",
           "valor": 50.0
@@ -4606,9 +4596,9 @@
         "n": 19
       },
       "2026-09": {
-        "itvc": 102.2,
+        "itvc": 100.3,
         "rango": 96.7,
-        "desvio": 22.2,
+        "desvio": 22.4,
         "min": {
           "componente": "alquiler_real",
           "valor": 50.0
@@ -4620,9 +4610,9 @@
         "n": 19
       },
       "2026-10": {
-        "itvc": 103.6,
+        "itvc": 101.7,
         "rango": 98.8,
-        "desvio": 23.9,
+        "desvio": 24.1,
         "min": {
           "componente": "alquiler_real",
           "valor": 49.8
@@ -4634,9 +4624,9 @@
         "n": 19
       },
       "2026-11": {
-        "itvc": 102.8,
+        "itvc": 100.9,
         "rango": 101.3,
-        "desvio": 24.2,
+        "desvio": 24.4,
         "min": {
           "componente": "alquiler_real",
           "valor": 49.7
@@ -4648,9 +4638,9 @@
         "n": 19
       },
       "2026-12": {
-        "itvc": 102.8,
+        "itvc": 100.9,
         "rango": 101.3,
-        "desvio": 24.2,
+        "desvio": 24.4,
         "min": {
           "componente": "alquiler_real",
           "valor": 49.7
@@ -4679,9 +4669,9 @@
     },
     "ultimo": {
       "mes": "2026-12",
-      "itvc": 102.8,
+      "itvc": 100.9,
       "rango": 101.3,
-      "desvio": 24.2,
+      "desvio": 24.4,
       "min": {
         "componente": "alquiler_real",
         "valor": 49.7
@@ -4692,7 +4682,7 @@
       },
       "n": 19
     },
-    "movimiento_neto": 1.3
+    "movimiento_neto": 3.2
   },
   "estacionalidad_panel": {
     "electricidad_residencial": {
@@ -4807,8 +4797,8 @@
           "etiqueta": "Ventas en autoservicios mayoristas",
           "fuente": "INDEC",
           "propia": true,
-          "r_niveles": 0.117,
-          "r_diferencias": -0.19,
+          "r_niveles": 0.166,
+          "r_diferencias": -0.198,
           "n": 33
         },
         {
@@ -4816,8 +4806,8 @@
           "etiqueta": "Ventas en centros de compras",
           "fuente": "INDEC",
           "propia": true,
-          "r_niveles": 0.394,
-          "r_diferencias": -0.005,
+          "r_niveles": 0.344,
+          "r_diferencias": -0.007,
           "n": 33
         },
         {
@@ -4825,8 +4815,8 @@
           "etiqueta": "Demanda eléctrica residencial",
           "fuente": "CAMMESA",
           "propia": true,
-          "r_niveles": -0.097,
-          "r_diferencias": 0.107,
+          "r_niveles": -0.101,
+          "r_diferencias": 0.113,
           "n": 34
         },
         {
@@ -4834,8 +4824,8 @@
           "etiqueta": "Incertidumbre de política (EPU)",
           "fuente": "Banco de España / SECMCA",
           "propia": false,
-          "r_niveles": -0.364,
-          "r_diferencias": 0.18,
+          "r_niveles": -0.414,
+          "r_diferencias": 0.195,
           "n": 36
         },
         {
@@ -4843,8 +4833,8 @@
           "etiqueta": "Financiamiento externo a empresas",
           "fuente": "BCRA",
           "propia": false,
-          "r_niveles": 0.18,
-          "r_diferencias": 0.02,
+          "r_niveles": 0.165,
+          "r_diferencias": 0.028,
           "n": 33
         },
         {
@@ -4852,8 +4842,8 @@
           "etiqueta": "Consumo residencial de gas",
           "fuente": "Sec. de Energía",
           "propia": true,
-          "r_niveles": -0.091,
-          "r_diferencias": 0.065,
+          "r_niveles": -0.111,
+          "r_diferencias": 0.063,
           "n": 33
         },
         {
@@ -4861,8 +4851,8 @@
           "etiqueta": "Confianza del Consumidor (ICC de la UTDT)",
           "fuente": "UTDT",
           "propia": true,
-          "r_niveles": 0.455,
-          "r_diferencias": 0.564,
+          "r_niveles": 0.409,
+          "r_diferencias": 0.574,
           "n": 35
         },
         {
@@ -4870,8 +4860,8 @@
           "etiqueta": "Índice Líder de actividad",
           "fuente": "UTDT",
           "propia": false,
-          "r_niveles": 0.204,
-          "r_diferencias": 0.159,
+          "r_niveles": 0.198,
+          "r_diferencias": 0.174,
           "n": 35
         },
         {
@@ -4879,8 +4869,8 @@
           "etiqueta": "Inversión directa de no residentes",
           "fuente": "BCRA",
           "propia": false,
-          "r_niveles": 0.008,
-          "r_diferencias": -0.053,
+          "r_niveles": 0.057,
+          "r_diferencias": -0.056,
           "n": 33
         },
         {
@@ -4888,8 +4878,8 @@
           "etiqueta": "Inversión de cartera de no residentes",
           "fuente": "BCRA",
           "propia": false,
-          "r_niveles": -0.271,
-          "r_diferencias": -0.157,
+          "r_niveles": -0.369,
+          "r_diferencias": -0.271,
           "n": 33
         },
         {
@@ -4897,8 +4887,8 @@
           "etiqueta": "Pasajeros en transporte público",
           "fuente": "INDEC",
           "propia": true,
-          "r_niveles": 0.184,
-          "r_diferencias": 0.21,
+          "r_niveles": 0.238,
+          "r_diferencias": 0.26,
           "n": 33
         },
         {
@@ -4906,22 +4896,22 @@
           "etiqueta": "Ventas de naftas",
           "fuente": "Sec. de Energía",
           "propia": true,
-          "r_niveles": 0.104,
-          "r_diferencias": 0.186,
+          "r_niveles": 0.13,
+          "r_diferencias": 0.242,
           "n": 34
         }
       ],
       "n_propias": 7,
       "n_ajenas": 5,
       "niveles": {
-        "convergente": 0.206,
-        "discriminante": 0.205,
-        "brecha": 0.001
+        "convergente": 0.214,
+        "discriminante": 0.241,
+        "brecha": -0.027
       },
       "diferencias": {
-        "convergente": 0.19,
-        "discriminante": 0.114,
-        "brecha": 0.076
+        "convergente": 0.208,
+        "discriminante": 0.145,
+        "brecha": 0.063
       },
       "factor": {
         "cargas": {
@@ -5103,19 +5093,19 @@
           ],
           [
             "2026-07",
-            103.3,
+            101.5,
             1.205
           ],
           [
             "2026-08",
-            103.9,
+            102.0,
             1.706
           ]
         ],
-        "r_niveles": -0.071,
-        "r_diferencias": 0.283,
-        "mejor_sola_niveles": 0.184,
-        "mejor_sola_diferencias": 0.21,
+        "r_niveles": -0.07,
+        "r_diferencias": 0.34,
+        "mejor_sola_niveles": 0.238,
+        "mejor_sola_diferencias": 0.26,
         "aporte_sobre_tendencia": {
           "n": 33,
           "suficiente": true,
@@ -5124,7 +5114,7 @@
           "r2_con_indice": 0.036,
           "aporte": 0.0,
           "signo": "negativo",
-          "coef": -0.0068
+          "coef": -0.0003
         },
         "plano": "diferencias",
         "pares_grafico": [
@@ -5280,17 +5270,17 @@
           ],
           [
             "2026-07",
-            -0.8,
+            -2.6,
             -1.48
           ],
           [
             "2026-08",
-            0.6,
+            0.5,
             0.343
           ]
         ]
       },
-      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con las 7 estadísticas de su propio terreno es 0,206 y con las 5 ajenas es 0,205. En los cambios mes a mes, la asociación media es mayor con lo propio: 0,19 con lo propio contra 0,114 con lo ajeno. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
+      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con las 7 estadísticas de su propio terreno es 0,214 y con las 5 ajenas es 0,241. En los cambios mes a mes, la asociación media es mayor con lo propio: 0,208 con lo propio contra 0,145 con lo ajeno. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
     },
     "itcp": {
       "indice": "itcp",
@@ -5327,8 +5317,8 @@
           "etiqueta": "Incertidumbre de política (EPU)",
           "fuente": "Banco de España / SECMCA",
           "propia": true,
-          "r_niveles": -0.174,
-          "r_diferencias": -0.095,
+          "r_niveles": -0.142,
+          "r_diferencias": -0.087,
           "n": 22
         },
         {
@@ -5354,8 +5344,8 @@
           "etiqueta": "Confianza del Consumidor (ICC de la UTDT)",
           "fuente": "UTDT",
           "propia": false,
-          "r_niveles": 0.342,
-          "r_diferencias": 0.635,
+          "r_niveles": 0.319,
+          "r_diferencias": 0.628,
           "n": 22
         },
         {
@@ -5363,8 +5353,8 @@
           "etiqueta": "Índice Líder de actividad",
           "fuente": "UTDT",
           "propia": false,
-          "r_niveles": 0.466,
-          "r_diferencias": 0.349,
+          "r_niveles": 0.445,
+          "r_diferencias": 0.343,
           "n": 21
         },
         {
@@ -5407,16 +5397,16 @@
       "n_propias": 1,
       "n_ajenas": 11,
       "niveles": {
-        "convergente": 0.174,
-        "discriminante": 0.256,
-        "brecha": -0.082
+        "convergente": 0.142,
+        "discriminante": 0.252,
+        "brecha": -0.11
       },
       "diferencias": {
-        "convergente": 0.095,
-        "discriminante": 0.208,
-        "brecha": -0.113
+        "convergente": 0.087,
+        "discriminante": 0.207,
+        "brecha": -0.12
       },
-      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con la única estadística de su propio terreno es 0,174 y con las 11 ajenas es 0,256. En los cambios mes a mes la separación no se sostiene: 0,095 con lo propio contra 0,208 con lo ajeno. En este plano, la asociación en magnitud es tanto o más alta con estadísticas de otros terrenos que con las del suyo. Se publica porque el estándar pide explicar las diferencias, no informar sólo las que confirman: con unos treinta meses de historia y un panel corto, es un resultado a vigilar antes que un veredicto. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
+      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con la única estadística de su propio terreno es 0,142 y con las 11 ajenas es 0,252. En los cambios mes a mes la separación no se sostiene: 0,087 con lo propio contra 0,207 con lo ajeno. En este plano, la asociación en magnitud es tanto o más alta con estadísticas de otros terrenos que con las del suyo. Se publica porque el estándar pide explicar las diferencias, no informar sólo las que confirman: con unos treinta meses de historia y un panel corto, es un resultado a vigilar antes que un veredicto. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
     }
   }
 }

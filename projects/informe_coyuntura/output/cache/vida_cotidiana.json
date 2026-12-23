@@ -1,7 +1,7 @@
 {
   "cinturon": "vida_cotidiana",
-  "generated_at": "2026-12-23T03:30:56.801602",
-  "score": 2.6,
+  "generated_at": "2026-12-23T18:20:42.937541",
+  "score": 4.0,
   "indicadores": {
     "ipc_total": {
       "valor": 1.52,
@@ -11,10 +11,10 @@
       "desactualizado": false
     },
     "desocupacion": {
-      "valor": 0.1,
+      "valor": 8.3,
       "unidad": "%",
       "fuente": "https://apis.datos.gob.ar/series/api/series/",
-      "fecha_dato": "2026-04-01",
+      "fecha_dato": "2026-07-01",
       "desactualizado": false
     },
     "icc_utdt": {

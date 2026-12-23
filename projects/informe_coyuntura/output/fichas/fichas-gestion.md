@@ -35,14 +35,14 @@ El puntaje del ITCG y el de cada dimensión van de 0 a 100, donde 100 es la mejo
 
 | | | | |
 |---|---|---|---|
-| **ITCG: 84,1** | **VERDE** | Moderadamente aflojado | 14 indicadores: 11 en verde · 2 en amarillo · 1 en naranja |
+| **ITCG: 84,4** | **VERDE** | Moderadamente aflojado | 14 indicadores: 11 en verde · 2 en amarillo · 1 en naranja |
 Componentes que puntúan en este corte: 14 de 14 publicados.
 
 ## Dimensiones
 
 | Dimensión | Qué mide | Puntaje | Color | Peso |
 |---|---|---|---|---|
-| Reformas económicas fundamentales | El corazón de la promesa económica. | 72,5 | AMARILLO | 35,0 % |
+| Reformas económicas fundamentales | El corazón de la promesa económica. | 73,2 | AMARILLO | 35,0 % |
 | Reforma del Estado | El achicamiento del Estado en dos medidas que se controlan entre sí. | 94,3 | VERDE | 25,0 % |
 | Reforma laboral | Combina las etapas del Fondo de Asistencia Laboral (la mitad de la dimensión) con la siniestralidad laboral registrada en el sistema de riesgos del trabajo (un… | 78,8 | VERDE | 15,0 % |
 | Privatizaciones e inversión | Los activos del Estado y la inversión privada grande. | 89,2 | VERDE | 15,0 % |
@@ -61,7 +61,7 @@ Agrupados por dimensión. La columna de peso dice cuánto mueve cada indicador e
 | Indicador | Qué mide | Hoy | Color | Peso en el ITCG |
 |---|---|---|---|---|
 | **DIMENSIÓN: Reformas económicas fundamentales** | | | | |
-| Brecha cambiaria | Cuánto se separa el dólar financiero (contado con liquidación) del dólar mayorista de referencia: la brecha cambiaria. | 7,96 % de brecha entre el contado con liquidación y el mayorista | VERDE | 14,0 % |
+| Brecha cambiaria | Cuánto se separa el dólar financiero (contado con liquidación) del dólar mayorista de referencia: la brecha cambiaria. | 7,5 % de brecha entre el contado con liquidación y el mayorista | VERDE | 14,0 % |
 | Impuestos sobre el comercio exterior | La recaudación de derechos de importación, exportación y tasa de estadística que cobra la Agencia de Recaudación y… | 6,22 % del intercambio (alícuota efectiva) | AMARILLO | 14,0 % |
 | Desregulación normativa | Cuántos artículos de normas quedaron modificados o eliminados por el programa desregulador desde el 10 de diciembre de… | 19.775 artículos de normas modificados o eliminados, acumulados desde dic-2023 | VERDE | 7,0 % |
 | **DIMENSIÓN: Reforma del Estado** | | | | |
@@ -73,7 +73,7 @@ Agrupados por dimensión. La columna de peso dice cuánto mueve cada indicador e
 | Juicios en la Justicia del Trabajo (Capital) | Cuánto varían los juicios laborales que se inician en la Justicia Nacional del Trabajo, que atiende la Capital. | 12,4 % variación juicios entrados (12 meses frente a los 12 meses previos) | NARANJA | 3,8 % |
 | **DIMENSIÓN: Privatizaciones e inversión** | | | | |
 | Privatizaciones (etapas) | Cuánto avanza la privatización de la cartera de empresas públicas habilitada por la Ley Bases, medida por etapas… | 53,1 % de avance (etapas 0-4, cartera Ley Bases) | AMARILLO | 6,0 % |
-| Grandes inversiones aprobadas | Cuánto de la promesa de US$ 100.000 millones de inversión ya está aprobada en el Régimen de Incentivo a Grandes… | 130,4 % de la promesa de US$ 100.000 M aprobado | VERDE | 6,0 % |
+| Grandes inversiones aprobadas | Cuánto de la promesa de US$ 100.000 millones de inversión ya está aprobada en el Régimen de Incentivo a Grandes… | 131,5 % de la promesa de US$ 100.000 M aprobado | VERDE | 6,0 % |
 | Concesiones viales | Qué porcentaje de los kilómetros del plan de la Red Federal de Concesiones ya está adjudicado. | 100 % de km adjudicados / km del plan (Red Federal de Concesiones) | VERDE | 3,0 % |
 | **DIMENSIÓN: Reforma social y orden** | | | | |
 | Planes sin intermediarios | Si los planes sociales siguen pasando por intermediarios. | 100 hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja) | VERDE | 4,0 % |
@@ -96,7 +96,7 @@ Cuánto se separa el dólar financiero (contado con liquidación) del dólar may
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 7,96 % de brecha entre el contado con liquidación y el mayorista** (2026-12) | **VERDE** | Peso efectivo 14 % del ITCG | Cinturón Gestión |
+| **Hoy: 7,5 % de brecha entre el contado con liquidación y el mayorista** (2026-12) | **VERDE** | Peso efectivo 14 % del ITCG | Cinturón Gestión |
 
 ## Identificación
 
@@ -140,13 +140,13 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- Contado con liquidación venta 1757.60 (2026-12-22T21:21:00-03:00) / mayorista venta 1628.00 (2026-12-22T12:26:00-03:00). Corte: fecha de la cotización más antigua; no equivale a una medición de restricciones legales.
+- Contado con liquidación venta 1752.30 (2026-12-23T15:05:00-03:00) / mayorista venta 1630.00 (2026-12-23T11:06:00-03:00). Corte: fecha de la cotización más antigua; no equivale a una medición de restricciones legales.
 
 ## Color vigente y por qué
 
-Dato vigente: 7,96 % de brecha entre el contado con liquidación y el mayorista (2026-12).
+Dato vigente: 7,5 % de brecha entre el contado con liquidación y el mayorista (2026-12).
 
-7,96 % de brecha entre el contado con liquidación y el mayorista está en Verde, a 2,04 del límite con Amarillo (10,0).
+7,5 % de brecha entre el contado con liquidación y el mayorista está en Verde, a 2,5 del límite con Amarillo (10,0).
 
 **Color vigente: VERDE**
 
@@ -996,7 +996,7 @@ Cuánto de la promesa de US$ 100.000 millones de inversión ya está aprobada en
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 130,4 % de la promesa de US$ 100.000 M aprobado** (2026-12) | **VERDE** | Peso efectivo 6 % del ITCG | Cinturón Gestión |
+| **Hoy: 131,5 % de la promesa de US$ 100.000 M aprobado** (2026-12) | **VERDE** | Peso efectivo 6 % del ITCG | Cinturón Gestión |
 
 ## Identificación
 
@@ -1039,13 +1039,13 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- 31 proyectos aprobados por US$ 130.399M → 130,4% de la promesa de US$ 100.000M
+- 32 proyectos aprobados por US$ 131.467M → 131,5% de la promesa de US$ 100.000M
 
 ## Color vigente y por qué
 
-Dato vigente: 130,4 % de la promesa de US$ 100.000 M aprobado (2026-12).
+Dato vigente: 131,5 % de la promesa de US$ 100.000 M aprobado (2026-12).
 
-130,4 % de la promesa de US$ 100.000 M aprobado está en Verde, a 75,4 del límite con Amarillo (55,0).
+131,5 % de la promesa de US$ 100.000 M aprobado está en Verde, a 76,5 del límite con Amarillo (55,0).
 
 **Color vigente: VERDE**
 

@@ -35,7 +35,7 @@ El puntaje del ITCP y el de cada dimensión van de 0 a 100, donde 100 es la mejo
 
 | | | | |
 |---|---|---|---|
-| **ITCP: 79,9** | **VERDE** | Moderadamente aflojado | 14 indicadores: 10 en verde · 3 en amarillo · 1 en naranja |
+| **ITCP: 78,8** | **VERDE** | Moderadamente aflojado | 14 indicadores: 10 en verde · 3 en amarillo · 1 en naranja |
 Componentes que puntúan en este corte: 14 de 14 publicados.
 
 ## Dimensiones
@@ -43,10 +43,10 @@ Componentes que puntúan en este corte: 14 de 14 publicados.
 | Dimensión | Qué mide | Puntaje | Color | Peso |
 |---|---|---|---|---|
 | Poder legislativo | La capacidad de gobernar por ley en el Congreso, en cuatro señales. | 73,3 | AMARILLO | 38,7 % |
-| Alianzas territoriales | El sostén federal del gobierno, visto desde dos señales. | 87,8 | VERDE | 20,4 % |
-| Cohesión interna del oficialismo | Qué tan unido está el oficialismo puertas adentro y cuánto necesita de los demás. | 83,6 | VERDE | 16,1 % |
-| Sector empresarial | Lo que dicen en público, por escrito y con firma institucional, las cámaras empresarias sobre las medidas del Gobierno nacional, en cuatro sectores que pesan lo… | 75,2 | VERDE | 14,0 % |
-| Conflicto social | La conflictividad social que el gobierno tiene que administrar, medida en la calle y en el trabajo. | 89,5 | VERDE | 10,8 % |
+| Alianzas territoriales | El sostén federal del gobierno, visto desde dos señales. | 86,0 | VERDE | 20,4 % |
+| Cohesión interna del oficialismo | Qué tan unido está el oficialismo puertas adentro y cuánto necesita de los demás. | 85,4 | VERDE | 16,1 % |
+| Sector empresarial | Lo que dicen en público, por escrito y con firma institucional, las cámaras empresarias sobre las medidas del Gobierno nacional, en cuatro sectores que pesan lo… | 70,0 | AMARILLO | 14,0 % |
+| Conflicto social | La conflictividad social que el gobierno tiene que administrar, medida en la calle y en el trabajo. | 86,5 | VERDE | 10,8 % |
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -67,18 +67,18 @@ Agrupados por dimensión. La columna de peso dice cuánto mueve cada indicador e
 | Cobertura de cargos judiciales | Qué porcentaje estimado de los cargos de juez de la justicia federal y nacional tiene juez designado. | 74,76 % estimado de cargos con juez designado | AMARILLO | 7,7 % |
 | **DIMENSIÓN: Alianzas territoriales** | | | | |
 | Provincias adheridas al régimen de grandes inversiones | Cuántas de las 24 jurisdicciones del país (23 provincias y la Ciudad de Buenos Aires) figuran adheridas al Régimen de… | 75 % de jurisdicciones (sobre 24) adheridas al RIGI | VERDE | 10,2 % |
-| Alineamiento de senadores por provincia | Qué porcentaje de los votos de senadores no alineados con el oficialismo (La Libertad Avanza) coincide con la posición… | 63,9 % votos de senadores no-LLA alineados con LLA, por provincia | VERDE | 10,2 % |
+| Alineamiento de senadores por provincia | Qué porcentaje de los votos de senadores no alineados con el oficialismo (La Libertad Avanza) coincide con la posición… | 61,3 % votos de senadores no-LLA alineados con LLA, por provincia | VERDE | 10,2 % |
 | **DIMENSIÓN: Cohesión interna del oficialismo** | | | | |
-| Diputados a favor de las leyes del Ejecutivo | Cuántos diputados votaron a favor de las leyes que mandó el Gobierno. | 138,3 diputados a favor | VERDE | 8,1 % |
-| Cohesión del bloque oficialista (ambas cámaras) | Qué tan parejo vota puertas adentro el bloque propio de La Libertad Avanza en las votaciones divididas (la minoría tuvo… | 98,8 % cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días) | VERDE | 8,1 % |
+| Diputados a favor de las leyes del Ejecutivo | Cuántos diputados votaron a favor de las leyes que mandó el Gobierno. | 138,5 diputados a favor | VERDE | 8,1 % |
+| Cohesión del bloque oficialista (ambas cámaras) | Qué tan parejo vota puertas adentro el bloque propio de La Libertad Avanza en las votaciones divididas (la minoría tuvo… | 99,1 % cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días) | VERDE | 8,1 % |
 | **DIMENSIÓN: Sector empresarial** | | | | |
-| Postura pública de la industria | Qué dicen en público, por escrito y con firma institucional, las cámaras de la industria sobre las medidas del Gobierno… | −0,33 saldo de postura (−1 a +1, 12m móviles) | NARANJA | 3,5 % |
+| Postura pública de la industria | Qué dicen en público, por escrito y con firma institucional, las cámaras de la industria sobre las medidas del Gobierno… | −0,45 saldo de postura (−1 a +1, 12m móviles) | NARANJA | 3,5 % |
 | Postura pública del comercio | Qué dice en público, por escrito y con firma institucional, la Cámara Argentina de Comercio y Servicios (CAC) sobre las… | 1 saldo de postura (−1 a +1, 12m móviles) | VERDE | 3,5 % |
-| Postura pública del campo | Qué dicen en público, por escrito y con firma institucional, Coninagro, la Sociedad Rural Argentina (SRA) y las… | −0,01 saldo de postura (−1 a +1, 12m móviles) | AMARILLO | 3,5 % |
+| Postura pública del campo | Qué dicen en público, por escrito y con firma institucional, Coninagro, la Sociedad Rural Argentina (SRA) y las… | −0,16 saldo de postura (−1 a +1, 12m móviles) | AMARILLO | 3,5 % |
 | Postura pública de la construcción | Qué dice en público, por escrito y con firma institucional, la Cámara Argentina de la Construcción (CAMARCO) sobre las… | 0,5 saldo de postura (−1 a +1, 12m móviles) | VERDE | 3,5 % |
 | **DIMENSIÓN: Conflicto social** | | | | |
-| Conflictividad social (país) | Cuántos eventos de protesta y disturbios hubo en todo el país en los últimos 12 meses completos, comparados contra el… | −25,6 % frente a 2023 | VERDE | 6,5 % |
-| Intensidad de los paros | Cuántas jornadas individuales de trabajo se perdieron por paros en todo el país durante los últimos doce meses. | 4.820.775 jornadas individuales no trabajadas (12m) | VERDE | 4,3 % |
+| Conflictividad social (país) | Cuántos eventos de protesta y disturbios hubo en todo el país en los últimos 12 meses completos, comparados contra el… | −25,4 % frente a 2023 | VERDE | 6,5 % |
+| Intensidad de los paros | Cuántas jornadas individuales de trabajo se perdieron por paros en todo el país durante los últimos doce meses. | 5.403.382 jornadas individuales no trabajadas (12m) | VERDE | 4,3 % |
 
 *Datos al 2026-12-23.*
 
@@ -96,7 +96,7 @@ Qué dicen en público, por escrito y con firma institucional, las cámaras de l
 
 | | | | |
 |---|---|---|---|
-| **Hoy: −0,33 saldo de postura (−1 a +1, 12m móviles)** (2026-11) | **NARANJA** | Peso efectivo 3,5 % del ITCP | Cinturón Política |
+| **Hoy: −0,45 saldo de postura (−1 a +1, 12m móviles)** (2026-09) | **NARANJA** | Peso efectivo 3,5 % del ITCP | Cinturón Política |
 
 ## Identificación
 
@@ -106,7 +106,7 @@ Qué dicen en público, por escrito y con firma institucional, las cámaras de l
 | **DIMENSIÓN EN EL ITCP** | Sector empresarial | **UNIDAD DE MEDIDA** | saldo de postura (−1 a +1, 12m móviles) |
 | **SERIE DISPONIBLE** | 2024-08 → 2026-09 (23 puntos) | **REZAGO DE PUBLICACIÓN** | Ninguno en la fuente: los comunicados se publican el día en que la cámara los emite. El retraso es el de la clasificación, que hace una persona. |
 | **PRODUCTOR DEL DATO** | Unión Industrial Argentina (UIA) y Asociación de Fábricas Argentinas de Componentes (AFAC) | **OPERACIÓN ESTADÍSTICA** | Comunicados institucionales fechados de las secciones de prensa de las dos cámaras |
-| **MODO DE ACCESO** | Semiautomático: un proceso diario detecta los comunicados nuevos y los deja pendientes; la clasificación de cada uno la hace una persona. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2026-12-23 |
+| **MODO DE ACCESO** | Semiautomático: un proceso diario detecta los comunicados nuevos y los deja pendientes; la clasificación de cada uno la hace una persona. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-09 · informe generado el 2026-12-23 |
 
 ## Definición — qué mide y por qué importa
 
@@ -142,13 +142,13 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- En los últimos doce meses las cámaras de la industria se pronunciaron 15 veces sobre medidas del Gobierno nacional: 5 de apoyo y 10 de crítica. El saldo es el promedio simple de los saldos de cada cámara (AFAC −0,333 (1 de apoyo, 2 de crítica); la UIA −0,333 (4 de apoyo, 8 de crítica)): −0,333 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 2 comunicados detectados sin codificar.
+- En los últimos doce meses las cámaras de la industria se pronunciaron 14 veces sobre medidas del Gobierno nacional: 4 de apoyo y 10 de crítica. El saldo es el promedio simple de los saldos de cada cámara (AFAC −0,5 (1 de apoyo, 3 de crítica); la UIA −0,4 (3 de apoyo, 7 de crítica)): −0,45 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 6 comunicados detectados sin codificar.
 
 ## Color vigente y por qué
 
-Dato vigente: −0,33 saldo de postura (−1 a +1, 12m móviles) (2026-11).
+Dato vigente: −0,45 saldo de postura (−1 a +1, 12m móviles) (2026-09).
 
-−0,333 saldo de postura (−1 a +1, 12m móviles) está en Naranja, a 0,09 del límite con Amarillo (−0,24).
+−0,45 saldo de postura (−1 a +1, 12m móviles) está en Naranja, a 0,05 del límite con Rojo (−0,5).
 
 **Color vigente: NARANJA**
 
@@ -254,7 +254,7 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- En los últimos doce meses la Cámara Argentina de Comercio y Servicios se pronunció 4 veces sobre medidas del Gobierno nacional: 4 de apoyo y 0 de crítica. Saldo 1,0 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 2 comunicados detectados sin codificar.
+- En los últimos doce meses la Cámara Argentina de Comercio y Servicios se pronunció 4 veces sobre medidas del Gobierno nacional: 4 de apoyo y 0 de crítica. Saldo 1,0 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 3 comunicados detectados sin codificar.
 
 ## Color vigente y por qué
 
@@ -303,7 +303,7 @@ Qué dicen en público, por escrito y con firma institucional, Coninagro, la Soc
 
 | | | | |
 |---|---|---|---|
-| **Hoy: −0,01 saldo de postura (−1 a +1, 12m móviles)** (2026-12) | **AMARILLO** | Peso efectivo 3,5 % del ITCP | Cinturón Política |
+| **Hoy: −0,16 saldo de postura (−1 a +1, 12m móviles)** (2026-11) | **AMARILLO** | Peso efectivo 3,5 % del ITCP | Cinturón Política |
 
 ## Identificación
 
@@ -313,7 +313,7 @@ Qué dicen en público, por escrito y con firma institucional, Coninagro, la Soc
 | **DIMENSIÓN EN EL ITCP** | Sector empresarial | **UNIDAD DE MEDIDA** | saldo de postura (−1 a +1, 12m móviles) |
 | **SERIE DISPONIBLE** | 2026-01 → 2026-11 (11 puntos) | **REZAGO DE PUBLICACIÓN** | Ninguno en la fuente: las notas se publican el día en que la cámara las emite. El retraso es el de la clasificación, que hace una persona. |
 | **PRODUCTOR DEL DATO** | Coninagro, Sociedad Rural Argentina (SRA) y Confederaciones Rurales Argentinas (CRA) | **OPERACIÓN ESTADÍSTICA** | Notas fechadas de las secciones de prensa de sus sitios |
-| **MODO DE ACCESO** | Semiautomático: un proceso diario detecta las notas nuevas y las deja pendientes; la clasificación de cada una la hace una persona. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-12 · informe generado el 2026-12-23 |
+| **MODO DE ACCESO** | Semiautomático: un proceso diario detecta las notas nuevas y las deja pendientes; la clasificación de cada una la hace una persona. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2026-12-23 |
 
 ## Definición — qué mide y por qué importa
 
@@ -348,13 +348,13 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- En los últimos doce meses las cámaras del campo se pronunciaron 45 veces sobre medidas del Gobierno nacional: 9 de apoyo y 36 de crítica. El saldo es el promedio simple de los saldos de cada cámara (Coninagro −0,2 (2 de apoyo, 3 de crítica); CRA −0,833 (3 de apoyo, 33 de crítica); la SRA 1,0 (4 de apoyo, 0 de crítica)): −0,011 en una escala de −1 (todo crítica) a +1 (todo apoyo).
+- En los últimos doce meses las cámaras del campo se pronunciaron 51 veces sobre medidas del Gobierno nacional: 12 de apoyo y 39 de crítica. El saldo es el promedio simple de los saldos de cada cámara (Coninagro −0,2 (2 de apoyo, 3 de crítica); CRA −0,789 (4 de apoyo, 34 de crítica); la SRA 0,5 (6 de apoyo, 2 de crítica)): −0,163 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 1 comunicado detectado sin codificar.
 
 ## Color vigente y por qué
 
-Dato vigente: −0,01 saldo de postura (−1 a +1, 12m móviles) (2026-12).
+Dato vigente: −0,16 saldo de postura (−1 a +1, 12m móviles) (2026-11).
 
-−0,011 saldo de postura (−1 a +1, 12m móviles) está en Amarillo, a 0,21 del límite con Verde (0,2).
+−0,163 saldo de postura (−1 a +1, 12m móviles) está en Amarillo, a 0,08 del límite con Naranja (−0,24).
 
 **Color vigente: AMARILLO**
 
@@ -442,7 +442,7 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- En los últimos doce meses la Cámara Argentina de la Construcción se pronunció 4 veces sobre medidas del Gobierno nacional: 3 de apoyo y 1 de crítica. Saldo 0,5 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 6 comunicados detectados sin codificar.
+- En los últimos doce meses la Cámara Argentina de la Construcción se pronunció 4 veces sobre medidas del Gobierno nacional: 3 de apoyo y 1 de crítica. Saldo 0,5 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 10 comunicados detectados sin codificar.
 
 ## Color vigente y por qué
 
@@ -487,7 +487,7 @@ Cuántos eventos de protesta y disturbios hubo en todo el país en los últimos 
 
 | | | | |
 |---|---|---|---|
-| **Hoy: −25,6 % frente a 2023** (2026-11) | **VERDE** | Peso efectivo 6,5 % del ITCP | Cinturón Política |
+| **Hoy: −25,4 % frente a 2023** (2026-11) | **VERDE** | Peso efectivo 6,5 % del ITCP | Cinturón Política |
 
 ## Identificación
 
@@ -530,13 +530,13 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- 1938 eventos de protesta y disturbios en el país en 12 meses (grupos hasta 2026-11) frente a 2605 en la base 2023 (-25,6%) — cuenta marchas, concentraciones y disturbios de ACLED en las 24 jurisdicciones. Agrupa semanas sábado–viernes por su mes de inicio; las semanas que cruzan de mes no se dividen.
+- 1944 eventos de protesta y disturbios en el país en 12 meses (grupos hasta 2026-11) frente a 2605 en la base 2023 (-25,4%) — cuenta marchas, concentraciones y disturbios de ACLED en las 24 jurisdicciones. Agrupa semanas sábado–viernes por su mes de inicio; las semanas que cruzan de mes no se dividen.
 
 ## Color vigente y por qué
 
-Dato vigente: −25,6 % frente a 2023 (2026-11).
+Dato vigente: −25,4 % frente a 2023 (2026-11).
 
-−25,6 % frente a 2023 está en Verde, a 14,35 del límite con Amarillo (−11,2).
+−25,4 % frente a 2023 está en Verde, a 14,15 del límite con Amarillo (−11,2).
 
 **Color vigente: VERDE**
 
@@ -586,7 +586,7 @@ Cuántas jornadas individuales de trabajo se perdieron por paros en todo el paí
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 4.820.775 jornadas individuales no trabajadas (12m)** (2026-07) | **VERDE** | Peso efectivo 4,3 % del ITCP | Cinturón Política |
+| **Hoy: 5.403.382 jornadas individuales no trabajadas (12m)** (2026-10) | **VERDE** | Peso efectivo 4,3 % del ITCP | Cinturón Política |
 
 ## Identificación
 
@@ -596,7 +596,7 @@ Cuántas jornadas individuales de trabajo se perdieron por paros en todo el paí
 | **DIMENSIÓN EN EL ITCP** | Conflicto social | **UNIDAD DE MEDIDA** | jornadas individuales no trabajadas (12m) |
 | **SERIE DISPONIBLE** | 2006-12 → 2026-10 (239 puntos) | **REZAGO DE PUBLICACIÓN** | La Secretaría de Trabajo actualiza la planilla mensual con alrededor de dos a tres meses de rezago. |
 | **PRODUCTOR DEL DATO** | Secretaría de Trabajo, Empleo y Seguridad Social | **OPERACIÓN ESTADÍSTICA** | Estadísticas de conflictos laborales — evolución mensual de conflictos con paro, huelguistas y jornadas de paro |
-| **MODO DE ACCESO** | Automático: descubre y lee la planilla XLSX vigente publicada en la página oficial. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-07 · informe generado el 2026-12-23 |
+| **MODO DE ACCESO** | Automático: descubre y lee la planilla XLSX vigente publicada en la página oficial. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-23 |
 
 ## Definición — qué mide y por qué importa
 
@@ -630,13 +630,13 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- 4.820.775 jornadas en los últimos 12 meses. La fuente las calcula como huelguistas × duración del paro y permite sumar los meses; mide intensidad laboral, no cantidad de protestas.
+- 5.403.382 jornadas en los últimos 12 meses. La fuente las calcula como huelguistas × duración del paro y permite sumar los meses; mide intensidad laboral, no cantidad de protestas.
 
 ## Color vigente y por qué
 
-Dato vigente: 4.820.775 jornadas individuales no trabajadas (12m) (2026-07).
+Dato vigente: 5.403.382 jornadas individuales no trabajadas (12m) (2026-10).
 
-4.820.775 jornadas individuales no trabajadas (12m) está en Verde, a 1.029.225 del límite con Amarillo (5.850.000).
+5.403.382 jornadas individuales no trabajadas (12m) está en Verde, a 446.618 del límite con Amarillo (5.850.000).
 
 **Color vigente: VERDE**
 
@@ -885,7 +885,7 @@ Cuántos diputados votaron a favor de las leyes que mandó el Gobierno. En cada 
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 138,3 diputados a favor** (2026-12) | **VERDE** | Peso efectivo 8,1 % del ITCP | Cinturón Política |
+| **Hoy: 138,5 diputados a favor** (2026-12) | **VERDE** | Peso efectivo 8,1 % del ITCP | Cinturón Política |
 
 ## Identificación
 
@@ -933,13 +933,13 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- Promedio de diputados a favor en 3 votaciones de ley de noviembre de 2026. Mayoría absoluta: 129 de 257. Desde entonces no hubo votaciones de ley del Poder Ejecutivo en Diputados: se conserva el valor de la última. Hay 1 votaciones de ley de los últimos 12 meses en Diputados (la más reciente del 27/08/2026) cuyo origen todavía no se pudo confirmar; no entran al promedio hasta que se confirme, y entonces el valor puede cambiar.
+- Promedio de diputados a favor en 2 votaciones de ley de diciembre de 2026. Mayoría absoluta: 129 de 257. Hay 14 votaciones de ley de los últimos 12 meses en Diputados (la más reciente del 22/12/2026) cuyo origen todavía no se pudo confirmar; no entran al promedio hasta que se confirme, y entonces el valor puede cambiar.
 
 ## Color vigente y por qué
 
-Dato vigente: 138,3 diputados a favor (2026-12).
+Dato vigente: 138,5 diputados a favor (2026-12).
 
-138,3 diputados a favor está en Verde, a 9,2 del límite con Amarillo (129,1).
+138,5 diputados a favor está en Verde, a 9,4 del límite con Amarillo (129,1).
 
 **Color vigente: VERDE**
 
@@ -993,7 +993,7 @@ Qué tan parejo vota puertas adentro el bloque propio de La Libertad Avanza en l
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 98,8 % cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días)** (2026-11) | **VERDE** | Peso efectivo 8,1 % del ITCP | Cinturón Política |
+| **Hoy: 99,1 % cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días)** (2026-12) | **VERDE** | Peso efectivo 8,1 % del ITCP | Cinturón Política |
 
 ## Identificación
 
@@ -1003,7 +1003,7 @@ Qué tan parejo vota puertas adentro el bloque propio de La Libertad Avanza en l
 | **DIMENSIÓN EN EL ITCP** | Cohesión interna del oficialismo | **UNIDAD DE MEDIDA** | % cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días) |
 | **SERIE DISPONIBLE** | 2023-12 → 2026-12 (37 puntos) | **REZAGO DE PUBLICACIÓN** | Los portales de votaciones nominales de las dos cámaras registran cada sesión a los pocos días de ocurrida; el informe recalcula el promedio de los últimos 90 días en cada actualización. |
 | **PRODUCTOR DEL DATO** | Cámara de Diputados y Senado de la Nación | **OPERACIÓN ESTADÍSTICA** | Votaciones nominales de ambas cámaras — bloque propio de La Libertad Avanza, votaciones divididas (la minoría tuvo al menos 10 % de los votos) de los últimos 90 días en que votó el bloque |
-| **MODO DE ACCESO** | Automático: lectura directa de los portales públicos de votaciones nominales de Diputados y del Senado; sin carga manual del analista. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2026-12-23 |
+| **MODO DE ACCESO** | Automático: lectura directa de los portales públicos de votaciones nominales de Diputados y del Senado; sin carga manual del analista. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-12 · informe generado el 2026-12-23 |
 
 ## Definición — qué mide y por qué importa
 
@@ -1037,13 +1037,13 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- 98,8% = Diputados 99,5% (peso 65%, 37 actas) · última acta 2026-11-27 · Senado 97,6% (peso 35%, 69 actas) · última acta 2026-11-26
+- 99,1% = Diputados 99,7% (peso 65%, 73 actas) · última acta 2026-12-22 · Senado 98,0% (peso 35%, 77 actas) · última acta 2026-12-17
 
 ## Color vigente y por qué
 
-Dato vigente: 98,8 % cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días) (2026-11).
+Dato vigente: 99,1 % cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días) (2026-12).
 
-98,8 % cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días) está en Verde, a 0,97 del límite con Amarillo (97,8).
+99,1 % cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días) está en Verde, a 1,27 del límite con Amarillo (97,8).
 
 **Color vigente: VERDE**
 
@@ -1385,7 +1385,7 @@ Qué porcentaje de los votos de senadores no alineados con el oficialismo (La Li
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 63,9 % votos de senadores no-LLA alineados con LLA, por provincia** (2026-11) | **VERDE** | Peso efectivo 10,2 % del ITCP | Cinturón Política |
+| **Hoy: 61,3 % votos de senadores no-LLA alineados con LLA, por provincia** (2026-12) | **VERDE** | Peso efectivo 10,2 % del ITCP | Cinturón Política |
 
 ## Identificación
 
@@ -1395,7 +1395,7 @@ Qué porcentaje de los votos de senadores no alineados con el oficialismo (La Li
 | **DIMENSIÓN EN EL ITCP** | Alianzas territoriales | **UNIDAD DE MEDIDA** | % votos de senadores no-LLA alineados con LLA, por provincia |
 | **SERIE DISPONIBLE** | 2024-02 → 2026-12 (35 puntos) | **REZAGO DE PUBLICACIÓN** | El portal de votaciones nominales del Senado registra cada sesión a los pocos días de ocurrida; el informe recalcula el promedio de los últimos 90 días en cada actualización. |
 | **PRODUCTOR DEL DATO** | Senado de la Nación | **OPERACIÓN ESTADÍSTICA** | Votaciones nominales del Senado — coincidencia de senadores no alineados con la posición del bloque de La Libertad Avanza, por provincia, actas de los últimos 90 días |
-| **MODO DE ACCESO** | Automático: lectura directa del portal público de votaciones nominales del Senado; sin carga manual. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2026-12-23 |
+| **MODO DE ACCESO** | Automático: lectura directa del portal público de votaciones nominales del Senado; sin carga manual. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-12 · informe generado el 2026-12-23 |
 
 ## Definición — qué mide y por qué importa
 
@@ -1429,13 +1429,13 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- El informe publica el valor (63,9 % votos de senadores no-LLA alineados con LLA, por provincia) pero no los números que lo componen. Para auditar el dato hay que ir a la fuente citada más arriba.
+- El informe publica el valor (61,3 % votos de senadores no-LLA alineados con LLA, por provincia) pero no los números que lo componen. Para auditar el dato hay que ir a la fuente citada más arriba.
 
 ## Color vigente y por qué
 
-Dato vigente: 63,9 % votos de senadores no-LLA alineados con LLA, por provincia (2026-11).
+Dato vigente: 61,3 % votos de senadores no-LLA alineados con LLA, por provincia (2026-12).
 
-63,9 % votos de senadores no-LLA alineados con LLA, por provincia está en Verde, a 6,19 del límite con Amarillo (57,7).
+61,3 % votos de senadores no-LLA alineados con LLA, por provincia está en Verde, a 3,59 del límite con Amarillo (57,7).
 
 **Color vigente: VERDE**
 

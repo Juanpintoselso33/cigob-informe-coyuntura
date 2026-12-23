@@ -35,14 +35,14 @@ El puntaje del ITCM y el de cada dimensión van de 0 a 100, donde 100 es la mejo
 
 | | | | |
 |---|---|---|---|
-| **ITCM: 54,1** | **AMARILLO** | Moderadamente apretado | 19 indicadores: 4 en verde · 7 en amarillo · 7 en naranja · 1 en rojo |
+| **ITCM: 53,8** | **AMARILLO** | Moderadamente apretado | 19 indicadores: 4 en verde · 7 en amarillo · 7 en naranja · 1 en rojo |
 Componentes que puntúan en este corte: 19 de 19 publicados.
 
 ## Dimensiones
 
 | Dimensión | Qué mide | Puntaje | Color | Peso |
 |---|---|---|---|---|
-| Estabilidad monetaria-inflacionaria | La estabilidad de la moneda desde seis señales complementarias. | 56,6 | AMARILLO | 31,4 % |
+| Estabilidad monetaria-inflacionaria | La estabilidad de la moneda desde seis señales complementarias. | 55,7 | AMARILLO | 31,4 % |
 | Actividad e inversión | Si la economía crece y si alguien apuesta al futuro. | 37,0 | NARANJA | 23,0 % |
 | Cuentas fiscales | Si las cuentas del Estado cierran: el resultado primario sobre lo recaudado y la recaudación real. | 60,6 | AMARILLO | 19,2 % |
 | Sector externo | Qué tan holgada está la economía frente al resto del mundo. | 58,8 | AMARILLO | 15,8 % |
@@ -62,9 +62,9 @@ Agrupados por dimensión. La columna de peso dice cuánto mueve cada indicador e
 |---|---|---|---|---|
 | **DIMENSIÓN: Estabilidad monetaria-inflacionaria** | | | | |
 | Inflación del mes | Cuánto suben en el mes los precios al consumidor en general. | 1,52 % mensual | AMARILLO | 15,6 % |
-| Reservas netas | Los dólares propios del Banco Central. | 6.427 Millones de dólares | NARANJA | 1,6 % |
+| Reservas netas | Los dólares propios del Banco Central. | 5.532 Millones de dólares | NARANJA | 1,6 % |
 | Reservas brutas | Todos los activos de reserva del Banco Central —divisas, oro, la posición con el Fondo Monetario Internacional—… | 51.833 Millones de dólares | AMARILLO | 1,6 % |
-| Meta de reservas con el Fondo Monetario Internacional (avance) | Cuánto subieron las reservas netas desde la base del programa con el Fondo Monetario Internacional, comparado con lo… | 137,1 % de la meta prorrateada | VERDE | 2,2 % |
+| Meta de reservas con el Fondo Monetario Internacional (avance) | Cuánto subieron las reservas netas desde la base del programa con el Fondo Monetario Internacional, comparado con lo… | 112,4 % de la meta prorrateada | VERDE | 2,2 % |
 | Inflación esperada a 12 meses | La inflación que el mercado espera para los próximos 12 meses, en tasa anual, según el relevamiento de expectativas del… | 23,5 % anual esperado | AMARILLO | 5,2 % |
 | Liquidez en pesos y presión compradora de divisas | Mira dos cosas a la vez. | 74,23 puntos de tensión (0-100) | NARANJA | 5,2 % |
 | **DIMENSIÓN: Actividad e inversión** | | | | |
@@ -196,7 +196,7 @@ Los dólares propios del Banco Central: las reservas brutas menos lo que debe en
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 6.427 Millones de dólares** (2026-10) | **NARANJA** | Peso efectivo 1,6 % del ITCM | Cinturón Macroeconomía |
+| **Hoy: 5.532 Millones de dólares** (2026-11) | **NARANJA** | Peso efectivo 1,6 % del ITCM | Cinturón Macroeconomía |
 
 ## Identificación
 
@@ -204,9 +204,9 @@ Los dólares propios del Banco Central: las reservas brutas menos lo que debe en
 |---|---|---|---|
 | **IDENTIFICADOR TÉCNICO** | reservas_bcra | **CINTURÓN** | Macroeconomía |
 | **DIMENSIÓN EN EL ITCM** | Estabilidad monetaria-inflacionaria | **UNIDAD DE MEDIDA** | Millones de dólares |
-| **SERIE DISPONIBLE** | 2024-06 → 2026-10 (29 puntos) | **REZAGO DE PUBLICACIÓN** | La planilla de reservas y liquidez del Banco Central de la República Argentina (BCRA) se publica entre 20 y 23 días después del cierre de cada mes (medido sobre las planillas de enero a septiembre de 2026); el informe la incorpora automáticamente. |
+| **SERIE DISPONIBLE** | 2024-06 → 2026-11 (30 puntos) | **REZAGO DE PUBLICACIÓN** | La planilla de reservas y liquidez del Banco Central de la República Argentina (BCRA) se publica entre 20 y 23 días después del cierre de cada mes (medido sobre las planillas de enero a septiembre de 2026); el informe la incorpora automáticamente. |
 | **PRODUCTOR DEL DATO** | Banco Central de la República Argentina (BCRA) | **OPERACIÓN ESTADÍSTICA** | Planilla del Estándar Especial de Divulgación de Datos (SDDS) «Reservas internacionales y liquidez en moneda extranjera» |
-| **MODO DE ACCESO** | Automático: se lee la planilla oficial del mes; las reservas brutas que trae se validan contra las de la API de estadísticas. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-23 |
+| **MODO DE ACCESO** | Automático: se lee la planilla oficial del mes; las reservas brutas que trae se validan contra las de la API de estadísticas. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2026-12-23 |
 
 ## Definición — qué mide y por qué importa
 
@@ -239,13 +239,13 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- netas 6427 = activos de reserva 48565 − préstamos y depósitos en dólares 20081 − swaps y futuros 19536 − pases con bancos 2522 (millones de dólares)
+- netas 5532 = activos de reserva 47434 − préstamos y depósitos en dólares 19850 − swaps y futuros 19542 − pases con bancos 2510 (millones de dólares)
 
 ## Color vigente y por qué
 
-Dato vigente: 6.427 Millones de dólares (2026-10).
+Dato vigente: 5.532 Millones de dólares (2026-11).
 
-6.427 Millones de dólares está en Naranja, a 1.108,75 del límite con Amarillo (7.536).
+5.532 Millones de dólares está en Naranja, a 2.003,75 del límite con Amarillo (7.536).
 
 **Color vigente: NARANJA**
 
@@ -390,7 +390,7 @@ Cuánto subieron las reservas netas desde la base del programa con el Fondo Mone
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 137,1 % de la meta prorrateada** (2026-10) | **VERDE** | Peso efectivo 2,2 % del ITCM | Cinturón Macroeconomía |
+| **Hoy: 112,4 % de la meta prorrateada** (2026-11) | **VERDE** | Peso efectivo 2,2 % del ITCM | Cinturón Macroeconomía |
 
 ## Identificación
 
@@ -398,9 +398,9 @@ Cuánto subieron las reservas netas desde la base del programa con el Fondo Mone
 |---|---|---|---|
 | **IDENTIFICADOR TÉCNICO** | meta_reservas_fmi | **CINTURÓN** | Macroeconomía |
 | **DIMENSIÓN EN EL ITCM** | Estabilidad monetaria-inflacionaria | **UNIDAD DE MEDIDA** | % de la meta prorrateada |
-| **SERIE DISPONIBLE** | 2026-01 → 2026-10 (10 puntos) | **REZAGO DE PUBLICACIÓN** | El mismo de las reservas netas: la planilla del Banco Central sale entre 20 y 23 días después del cierre de cada mes. El resultado oficial del Fondo Monetario Internacional para cada fecha de prueba sale recién con la revisión siguiente del programa. |
+| **SERIE DISPONIBLE** | 2026-01 → 2026-11 (11 puntos) | **REZAGO DE PUBLICACIÓN** | El mismo de las reservas netas: la planilla del Banco Central sale entre 20 y 23 días después del cierre de cada mes. El resultado oficial del Fondo Monetario Internacional para cada fecha de prueba sale recién con la revisión siguiente del programa. |
 | **PRODUCTOR DEL DATO** | Banco Central de la República Argentina (BCRA) para el dato; Fondo Monetario Internacional (FMI) para la meta | **OPERACIÓN ESTADÍSTICA** | Reservas netas estrictas de la planilla del Estándar Especial de Divulgación de Datos (SDDS) «Reservas internacionales y liquidez en moneda extranjera», contra las metas de reservas internacionales netas del programa de Servicio Ampliado (informe del staff de la segunda revisión, mayo de 2026) |
-| **MODO DE ACCESO** | Automático para el dato; las metas y los resultados oficiales se cargan a mano en la tabla, con su fuente. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2026-12-23 |
+| **MODO DE ACCESO** | Automático para el dato; las metas y los resultados oficiales se cargan a mano en la tabla, con su fuente. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2026-12-23 |
 
 ## Definición — qué mide y por qué importa
 
@@ -434,13 +434,13 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- avance 137,1 % = acumulado 9139 desde 2025-12-31 / meta prorrateada 6667 (8000 × 10/12 meses; millones de dólares; estimación con las reservas netas)
+- avance 112,4 % = acumulado 8243 desde 2025-12-31 / meta prorrateada 7333 (8000 × 11/12 meses; millones de dólares; estimación con las reservas netas)
 
 ## Color vigente y por qué
 
-Dato vigente: 137,1 % de la meta prorrateada (2026-10).
+Dato vigente: 112,4 % de la meta prorrateada (2026-11).
 
-137,1 % de la meta prorrateada está en Verde, a 37,1 del límite con Amarillo (100,0).
+112,4 % de la meta prorrateada está en Verde, a 12,4 del límite con Amarillo (100,0).
 
 **Color vigente: VERDE**
 

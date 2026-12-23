@@ -1,15 +1,28 @@
 {
  "_meta": {
-  "comunicados_vistos": 42,
+  "comunicados_vistos": 43,
   "descripcion": "Comunicados nuevos de las cámaras del perímetro (AFAC) pendientes de codificar (ADR-0391). Detección automática; la postura y el destinatario los asigna una persona con las reglas de apoyo_empresario_reglas.json. Los pendientes cortan la serie de apoyo_empresario en el mes anterior al más viejo, e `inventario_verificado` es la última corrida en la que respondieron todas las cámaras del perímetro. Sacar de 'pendientes' lo ya codificado.",
   "fuentes": {
    "AFAC": "https://afac.org.ar/Api/api/Noticias/GetByFilter"
   },
   "inventario_verificado": "2026-12-23",
-  "nuevos_en_la_corrida": 0,
+  "nuevos_en_la_corrida": 1,
   "ultima_corrida": "2026-12-23"
  },
- "pendientes": {},
+ "pendientes": {
+  "AFAC|6270": {
+   "camara": "AFAC",
+   "destinatario": null,
+   "fecha": "2026-12-22",
+   "id": "6270",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "pdf_url": "https://afac.org.ar/Api/imagenes/noticias/20261223_100310_Comunicado%20ADEFA%20AFAC%20Ley%20de%20Presupuesto%20Dic%202026.pdf",
+   "postura": null,
+   "texto": "",
+   "titulo": "Sanción del Presupuesto Nacional: un paso clave para brindar previsibilidad a las inversiones en la cadena automotriz y autopartista",
+   "url": "https://www.afac.org.ar/comunicaciones/comunicadosdeprensa/noticia?id=6270"
+  }
+ },
  "revisadas": {
   "AFAC|5486": {
    "origen": "no se codifica (ADR-0391): informe estadístico periódico"
@@ -138,6 +151,10 @@
    "fecha": "2026-12-14",
    "origen": "no se codifica (ADR-0391): informe estadístico periódico",
    "titulo": "Informe de Actividad del Sector Autopartista (octubre 2026)"
+  },
+  "AFAC|6270": {
+   "fecha": "2026-12-22",
+   "titulo": "Sanción del Presupuesto Nacional: un paso clave para brindar previsibilidad a las inversiones en la cadena automotriz y autopartista"
   }
  }
 }

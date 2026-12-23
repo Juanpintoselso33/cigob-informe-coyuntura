@@ -2,9 +2,9 @@
  "_meta": {
   "descripcion": "Fallos de la CSJN que declaran inconstitucionalidad o tienen al Estado como parte. Detección automática; la lectura y la clasificación las hace el analista (ADR-0140). NO es un contador: el endpoint abierto topea en 10 registros por consulta y no pagina. Sacar de 'pendientes' lo ya revisado.",
   "fuente": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/buscar.html",
-  "nuevas_en_la_corrida": 0,
+  "nuevas_en_la_corrida": 5,
   "registros_vistos_en_la_corrida": 40,
-  "ultima_corrida": "2026-12-12"
+  "ultima_corrida": "2026-12-23"
  },
  "pendientes": {
   "825492": {
@@ -34,6 +34,20 @@
    "sentencia_arbitraria": true,
    "titulo": "Doctrina de la arbitrariedad: omisión de tratar cuestiones sustanciales planteadas",
    "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/fallos/getSintesisAnalisis.html?idAnalisis=832443"
+  },
+  "833605": {
+   "caratula": "EMIRATES c/ EN-M INTERIOR OP Y V-DNM s/RECURSO DIRECTO DNM",
+   "expediente": "CAF 057953/2019/CS001",
+   "fecha": "22/12/2026",
+   "fuero": "CAF",
+   "inconstitucional": false,
+   "materia": "ADMINISTRATIVO",
+   "motivos": [
+    "el Estado es parte"
+   ],
+   "sentencia_arbitraria": true,
+   "titulo": "Obligación de transportar a migrante expulsado - Omisión de aspectos conducentes",
+   "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/fallos/getSintesisAnalisis.html?idAnalisis=833605"
   },
   "833926": {
    "caratula": "ASOCIACION CIVIL ARBOL DE PIE Y OTROS c/ PODER EJECUTIVO NACIONAL s/AMPARO COLECTIVO",
@@ -174,6 +188,62 @@
    "sentencia_arbitraria": false,
    "titulo": "Compensación por traslado del personal de la Prefectura Naval Argentina: incorporación de adicionales y suplementos",
    "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/fallos/getSintesisAnalisis.html?idAnalisis=837308"
+  },
+  "837724": {
+   "caratula": "Recurso Queja Nº 1 - SINDICATO UNICO DEL PERSONAL ADUANERO DE LA REPUBLICA ARGENTINA c/ ADMINISTRACION FEDERAL DE INGRESOS PUBLICOS (AFIP) s/MEDIDA CAUTELAR",
+   "expediente": "CNT 023900/2024/1/RH001",
+   "fecha": "17/12/2026",
+   "fuero": "CNT",
+   "inconstitucional": false,
+   "materia": "PROCESAL",
+   "motivos": [
+    "el Estado es parte"
+   ],
+   "sentencia_arbitraria": true,
+   "titulo": "Medidas cautelares contra el Estado - Juicios sumarísimos",
+   "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/fallos/getSintesisAnalisis.html?idAnalisis=837724"
+  },
+  "838371": {
+   "caratula": "COLEGIO MEDICO DE LA PAMPA Y OTROS c/ ESTADO PROVINCIAL s/amparo",
+   "expediente": "CSJ 000283/2023/RH001",
+   "fecha": "22/12/2026",
+   "fuero": "CSJ",
+   "inconstitucional": true,
+   "materia": "SALUD",
+   "motivos": [
+    "declara inconstitucionalidad"
+   ],
+   "sentencia_arbitraria": false,
+   "titulo": "Topes arancelarios y poderes de las provincias",
+   "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/fallos/getSintesisAnalisis.html?idAnalisis=838371"
+  },
+  "838635": {
+   "caratula": "CONFEDERACION FRENTE AMPLIO FORMOSEÑO c/ FORMOSA, PROVINCIA DE s/ACCION DECLARATIVA DE INCONSTITUCIONALIDAD",
+   "expediente": "CSJ 2218/2025",
+   "fecha": "22/12/2026",
+   "fuero": "CSJ",
+   "inconstitucional": true,
+   "materia": "CONSTITUCIONAL - ELECTORAL",
+   "motivos": [
+    "declara inconstitucionalidad"
+   ],
+   "sentencia_arbitraria": false,
+   "titulo": "Principio republicano de gobierno y alternancia en los cargos",
+   "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/fallos/getSintesisAnalisis.html?idAnalisis=838635"
+  },
+  "838645": {
+   "caratula": "PARTIDO JUSTICIALISTA ORDEN NACIONAL Y OTROS c/ PODER EJECUTIVO NACIONAL -ESTADO NACIONAL s/AMPARO - SOLICITA ACCIÓN DE INCONSTITUCIONALIDAD",
+   "expediente": "CNE 003059/2019/CS001",
+   "fecha": "22/12/2026",
+   "fuero": "CNE",
+   "inconstitucional": false,
+   "materia": "ADMINISTRATIVO",
+   "motivos": [
+    "el Estado es parte"
+   ],
+   "sentencia_arbitraria": false,
+   "titulo": "Funcionamiento del Parlamento del Mercosur - Protocolo Constitutivo",
+   "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/fallos/getSintesisAnalisis.html?idAnalisis=838645"
   }
  },
  "revisadas": {
@@ -707,6 +777,11 @@
    "marcado": false,
    "termino": "inconstitucionalidad"
   },
+  "833605": {
+   "fecha": "22/12/2026",
+   "marcado": true,
+   "termino": "inconstitucionalidad"
+  },
   "833812": {
    "fecha": "05/11/2026",
    "marcado": false,
@@ -816,6 +891,26 @@
    "fecha": "10/12/2026",
    "marcado": true,
    "termino": "estado nacional"
+  },
+  "837724": {
+   "fecha": "17/12/2026",
+   "marcado": true,
+   "termino": "medida cautelar"
+  },
+  "838371": {
+   "fecha": "22/12/2026",
+   "marcado": true,
+   "termino": "inconstitucionalidad"
+  },
+  "838635": {
+   "fecha": "22/12/2026",
+   "marcado": true,
+   "termino": "inconstitucionalidad"
+  },
+  "838645": {
+   "fecha": "22/12/2026",
+   "marcado": true,
+   "termino": "inconstitucionalidad"
   }
  }
 }

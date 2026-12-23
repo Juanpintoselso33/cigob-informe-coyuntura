@@ -1240,6 +1240,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,reservas_brutas,26690.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2024-01-01,reservas_brutas,27642.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2023-12-01,reservas_brutas,23073.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
+2026-11-01,reservas_bcra,5532.0,millones de dólares netos,BCRA Planilla SDDS (netas estrictas)
 2026-10-01,reservas_bcra,6427.0,millones de dólares netos,BCRA Planilla SDDS (netas estrictas)
 2026-09-01,reservas_bcra,7465.0,millones de dólares netos,BCRA Planilla SDDS (netas estrictas)
 2026-08-01,reservas_bcra,7745.0,millones de dólares netos,BCRA Planilla SDDS (netas estrictas)
@@ -2098,6 +2099,7 @@ fecha,indicador,valor,unidad,fuente
 2023-12-05,prestamos_privados,17028704.0,M ARS,BCRA
 2023-12-04,prestamos_privados,17123779.0,M ARS,BCRA
 2023-12-01,prestamos_privados,17180712.0,M ARS,BCRA
+2026-11-01,meta_reservas_fmi,112.4,% de la meta prorrateada,BCRA Planilla SDDS (netas estrictas) + metas del programa con el FMI
 2026-10-01,meta_reservas_fmi,137.1,% de la meta prorrateada,BCRA Planilla SDDS (netas estrictas) + metas del programa con el FMI
 2026-09-01,meta_reservas_fmi,169.6,% de la meta prorrateada,BCRA Planilla SDDS (netas estrictas) + metas del programa con el FMI
 2026-08-01,meta_reservas_fmi,196.1,% de la meta prorrateada,BCRA Planilla SDDS (netas estrictas) + metas del programa con el FMI

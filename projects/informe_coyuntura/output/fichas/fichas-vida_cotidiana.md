@@ -35,7 +35,7 @@ El ITVC no es un puntaje de 0 a 100: usa una escala continua donde 100 equivale 
 
 | | | | |
 |---|---|---|---|
-| **ITCIS: 102,8** | **AMARILLO** | Igual o algo mejor que al inicio del mandato | 19 indicadores: 5 en verde · 4 en amarillo · 5 en naranja · 5 en rojo |
+| **ITCIS: 100,9** | **AMARILLO** | Igual o algo mejor que al inicio del mandato | 19 indicadores: 5 en verde · 3 en amarillo · 6 en naranja · 5 en rojo |
 Componentes que puntúan en este corte: 19 de 19 publicados.
 
 ## Dimensiones
@@ -43,7 +43,7 @@ Componentes que puntúan en este corte: 19 de 19 publicados.
 | Dimensión | Qué mide | Índice | Color | Peso |
 |---|---|---|---|---|
 | Presión de precios | Tres gastos sensibles. | 102,0 | AMARILLO | 25,0 % |
-| Empleo | Cuánta gente trabaja y en qué condiciones. | 101,6 | AMARILLO | 24,2 % |
+| Empleo | Cuánta gente trabaja y en qué condiciones. | 93,8 | NARANJA | 24,2 % |
 | Ingresos | Si el ingreso alcanza. | 105,2 | AMARILLO | 20,2 % |
 | Vulnerabilidad financiera | Cuán expuestas están las familias por su deuda de consumo. | 87,1 | ROJO | 10,0 % |
 | Confianza y percepción | La confianza de la población en el Gobierno nacional, medida preguntando. | 111,1 | AMARILLO | 8,3 % |
@@ -69,7 +69,7 @@ Agrupados por dimensión. La columna de peso dice cuánto mueve cada indicador e
 | Alquiler real, avisos (Universidad de San Andrés – Mercado Libre) | Cuánto se pide a quien busca alquilar. | 56,51 índice (fines de 2023 = 100) | VERDE | 2,5 % |
 | **DIMENSIÓN: Empleo** | | | | |
 | Informalidad laboral (asalariados sin ningún aporte) | Qué porcentaje de los asalariados trabaja sin descuento jubilatorio y sin pagarse los aportes por su cuenta (empleo en… | 30,6 % | NARANJA | 9,7 % |
-| Ocupación (Encuesta Permanente de Hogares) | Cuánto más alto o más bajo está el porcentaje de la población que tiene empleo (tasa de empleo) que en el mismo… | 0,4 puntos porcentuales frente a 2023 | AMARILLO | 14,5 % |
+| Ocupación (Encuesta Permanente de Hogares) | Cuánto más alto o más bajo está el porcentaje de la población que tiene empleo (tasa de empleo) que en el mismo… | −0,9 puntos porcentuales frente a 2023 | NARANJA | 14,5 % |
 | **DIMENSIÓN: Ingresos** | | | | |
 | Salario real frente a la canasta básica | Cuántas canastas básicas totales alcanza a cubrir el salario formal promedio. | 3,79 canastas básicas totales | AMARILLO | 13,0 % |
 | Pobreza (estimación mensual) | El porcentaje de personas que viven en hogares urbanos pobres, estimado para el semestre móvil que termina en el mes… | 33,1 % de personas | NARANJA | 7,1 % |
@@ -877,7 +877,7 @@ Cuánto más alto o más bajo está el porcentaje de la población que tiene emp
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 0,4 puntos porcentuales frente a 2023** (2026-04) | **AMARILLO** | Peso efectivo 14,5 % del ITCIS | Cinturón Impacto social |
+| **Hoy: −0,9 puntos porcentuales frente a 2023** (2026-07) | **NARANJA** | Peso efectivo 14,5 % del ITCIS | Cinturón Impacto social |
 
 ## Identificación
 
@@ -885,9 +885,9 @@ Cuánto más alto o más bajo está el porcentaje de la población que tiene emp
 |---|---|---|---|
 | **IDENTIFICADOR TÉCNICO** | ocupacion_eph | **CINTURÓN** | Impacto social |
 | **DIMENSIÓN EN EL ITCIS** | Empleo | **UNIDAD DE MEDIDA** | puntos porcentuales frente a 2023 |
-| **SERIE DISPONIBLE** | 2023-10 → 2026-04 (11 puntos) | **REZAGO DE PUBLICACIÓN** | Trimestral. El Instituto Nacional de Estadística y Censos (INDEC) publica el trimestre unos 80 días después de su cierre (el 2º trimestre de 2026 estaba en la interfaz de programación pública antes del 20 de septiembre de 2026); la fecha del dato es el inicio del trimestre, así que el tope de 280 días de la card cubre un ciclo completo de publicación. |
+| **SERIE DISPONIBLE** | 2023-10 → 2026-07 (12 puntos) | **REZAGO DE PUBLICACIÓN** | Trimestral. El Instituto Nacional de Estadística y Censos (INDEC) publica el trimestre unos 80 días después de su cierre (el 2º trimestre de 2026 estaba en la interfaz de programación pública antes del 20 de septiembre de 2026); la fecha del dato es el inicio del trimestre, así que el tope de 280 días de la card cubre un ciclo completo de publicación. |
 | **PRODUCTOR DEL DATO** | Instituto Nacional de Estadística y Censos (INDEC) — Encuesta Permanente de Hogares (EPH) continua | **OPERACIÓN ESTADÍSTICA** | EPH — tasa de empleo, total de 31 aglomerados urbanos, trimestral |
-| **MODO DE ACCESO** | Automático: API pública de series de tiempo. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-04 · informe generado el 2026-12-23 |
+| **MODO DE ACCESO** | Automático: API pública de series de tiempo. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-07 · informe generado el 2026-12-23 |
 
 ## Definición — qué mide y por qué importa
 
@@ -915,21 +915,21 @@ Este cinturón no usa tablas de bandas por indicador: el componente entra como u
 | de 87,5 a 100 | NARANJA |
 | menos de 87,5 | ROJO |
 
-Este componente está hoy en **104**.
+Este componente está hoy en **91**.
 
 ## Datos concretos detrás del valor
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- Tasa de empleo 45,0% de la población total, contra 44,6% en el mismo trimestre de 2023
+- Tasa de empleo 44,6% de la población total, contra 45,5% en el mismo trimestre de 2023
 
 ## Color vigente y por qué
 
-Dato vigente: 0,4 puntos porcentuales frente a 2023 (2026-04).
+Dato vigente: −0,9 puntos porcentuales frente a 2023 (2026-07).
 
-104,0 en la escala del cinturón (100 = referencia) está en Amarillo, a 4,0 del límite con Naranja (100,0).
+91,0 en la escala del cinturón (100 = referencia) está en Naranja, a 3,5 del límite con Rojo (87,5).
 
-**Color vigente: AMARILLO**
+**Color vigente: NARANJA**
 
 Ponderación vigente en el ITCIS: 14,5 % efectivo. El color es una lectura adicional — no reemplaza ni cambia esta ponderación.
 

@@ -142,6 +142,7 @@ fecha,indicador,valor,unidad,fuente
 2002-12-01,tasa_homicidios,9.2134,homicidios dolosos cada 100.000 hab. (anual),"SNIC — Ministerio de Seguridad (tasa oficial, serie 2000-2025)"
 2001-12-01,tasa_homicidios,8.2167,homicidios dolosos cada 100.000 hab. (anual),"SNIC — Ministerio de Seguridad (tasa oficial, serie 2000-2025)"
 2000-12-01,tasa_homicidios,7.227,homicidios dolosos cada 100.000 hab. (anual),"SNIC — Ministerio de Seguridad (tasa oficial, serie 2000-2025)"
+2026-07-01,subocupacion_demandante,8.0,% de la PEA,"INDEC — EPH, tasa de subocupación demandante (47.2, trimestral)"
 2026-04-01,subocupacion_demandante,8.0,% de la PEA,"INDEC — EPH, tasa de subocupación demandante (47.2, trimestral)"
 2026-01-01,subocupacion_demandante,7.5,% de la PEA,"INDEC — EPH, tasa de subocupación demandante (47.2, trimestral)"
 2025-10-01,subocupacion_demandante,7.8,% de la PEA,"INDEC — EPH, tasa de subocupación demandante (47.2, trimestral)"
@@ -181,7 +182,6 @@ fecha,indicador,valor,unidad,fuente
 2017-04-01,subocupacion_demandante,7.4,% de la PEA,"INDEC — EPH, tasa de subocupación demandante (47.2, trimestral)"
 2017-01-01,subocupacion_demandante,6.6,% de la PEA,"INDEC — EPH, tasa de subocupación demandante (47.2, trimestral)"
 2016-10-01,subocupacion_demandante,7.2,% de la PEA,"INDEC — EPH, tasa de subocupación demandante (47.2, trimestral)"
-2016-07-01,subocupacion_demandante,7.0,% de la PEA,"INDEC — EPH, tasa de subocupación demandante (47.2, trimestral)"
 2026-11-01,sentimiento_digital,60.3,índice (100 = 4T-2023),"Google Trends (6 términos, ventana fija 2021→, ADR-0222)"
 2026-10-01,sentimiento_digital,57.1,índice (100 = 4T-2023),"Google Trends (6 términos, ventana fija 2021→, ADR-0222)"
 2026-09-01,sentimiento_digital,69.0,índice (100 = 4T-2023),"Google Trends (6 términos, ventana fija 2021→, ADR-0222)"
@@ -644,6 +644,7 @@ fecha,indicador,valor,unidad,fuente
 2023-01-01,patentamiento_autos,50071,unidades/mes,"DNRPA — inscripciones iniciales de automotores (CSV mensual por jurisdicción), sin Tierra del Fuego"
 2022-12-01,patentamiento_autos,19606,unidades/mes,"DNRPA — inscripciones iniciales de automotores (CSV mensual por jurisdicción), sin Tierra del Fuego"
 2022-11-01,patentamiento_autos,33462,unidades/mes,"DNRPA — inscripciones iniciales de automotores (CSV mensual por jurisdicción), sin Tierra del Fuego"
+2026-07-01,ocupacion_eph,-0.9,pp vs. mismo trimestre de 2023,"INDEC — EPH, tasa de empleo, total aglomerados (42.3, trimestral)"
 2026-04-01,ocupacion_eph,0.4,pp vs. mismo trimestre de 2023,"INDEC — EPH, tasa de empleo, total aglomerados (42.3, trimestral)"
 2026-01-01,ocupacion_eph,-0.2,pp vs. mismo trimestre de 2023,"INDEC — EPH, tasa de empleo, total aglomerados (42.3, trimestral)"
 2025-10-01,ocupacion_eph,-0.8,pp vs. mismo trimestre de 2023,"INDEC — EPH, tasa de empleo, total aglomerados (42.3, trimestral)"
@@ -1934,6 +1935,7 @@ fecha,indicador,valor,unidad,fuente
 2022-01-01,despacho_cemento,190.17,índice ISAC (desest.),"INDEC ISAC (33.2, s.e.)"
 2021-12-01,despacho_cemento,199.33,índice ISAC (desest.),"INDEC ISAC (33.2, s.e.)"
 2021-11-01,despacho_cemento,190.25,índice ISAC (desest.),"INDEC ISAC (33.2, s.e.)"
+2026-07-01,desocupacion,0.083,%,INDEC/datos.gob.ar
 2026-04-01,desocupacion,0.079,%,INDEC/datos.gob.ar
 2026-01-01,desocupacion,0.078,%,INDEC/datos.gob.ar
 2025-10-01,desocupacion,0.075,%,INDEC/datos.gob.ar
