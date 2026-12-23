@@ -1,10 +1,10 @@
 {
   "_meta": {
     "descripcion": "Eventos de protesta (Protests+Riots) agrupados por mes de inicio de semana, del agregado semanal de ACLED (acleddata.com): 'mensual' = CABA (card de contexto de gestión), 'mensual_nacional' = Argentina entera (insumo de conflictividad_nacional del ITCP, ADR-0052). Atribución: datos de ACLED.",
-    "actualizado": "2026-12-22",
-    "hasta_semana": "2026-12-05",
-    "fuente_xlsx": "https://acleddata.com/system/files/2026-12/Latin-America-the-Caribbean_aggregated_data_up_to_week_of-2026-12-05.xlsx",
-    "cobertura_hasta": "2026-12-11",
+    "actualizado": "2026-12-23",
+    "hasta_semana": "2026-12-12",
+    "fuente_xlsx": "https://acleddata.com/system/files/2026-12/Latin-America-the-Caribbean_aggregated_data_up_to_week_of-2026-12-12.xlsx",
+    "cobertura_hasta": "2026-12-18",
     "convencion_mes": "mes del sábado inicial; semanas sábado–viernes sin dividir"
   },
   "mensual": {
@@ -116,7 +116,7 @@
     "2026-09": 21,
     "2026-10": 31,
     "2026-11": 26,
-    "2026-12": 4
+    "2026-12": 7
   },
   "mensual_nacional": {
     "2017-12": 21,
@@ -227,6 +227,6 @@
     "2026-09": 109,
     "2026-10": 173,
     "2026-11": 111,
-    "2026-12": 25
+    "2026-12": 45
   }
 }

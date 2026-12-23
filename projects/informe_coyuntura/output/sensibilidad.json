@@ -4,7 +4,7 @@
     "semilla": 20260703,
     "ruido_peso": 0.2,
     "ruido_insumo": 0.05,
-    "snapshot": "2026-12-22T04:00:06.488821+00:00",
+    "snapshot": "2026-12-23T04:01:49.840648+00:00",
     "adr": "0019"
   },
   "itcm": {
@@ -27,7 +27,7 @@
       "insumos": {
         "media": 54.0,
         "p05": 52.8,
-        "p95": 55.2,
+        "p95": 55.3,
         "desvio": 0.76
       }
     },
@@ -61,49 +61,49 @@
     }
   },
   "itcg": {
-    "valor_publicado": 83.9,
-    "valor_recomputado": 83.9,
+    "valor_publicado": 84.1,
+    "valor_recomputado": 84.1,
     "n_draws": 2000,
     "experimentos": {
       "pesos": {
-        "media": 84.0,
-        "p05": 82.8,
-        "p95": 85.1,
+        "media": 84.1,
+        "p05": 83.0,
+        "p95": 85.3,
         "desvio": 0.73
       },
       "combinado": {
-        "media": 83.8,
-        "p05": 82.1,
-        "p95": 85.4,
+        "media": 84.0,
+        "p05": 82.3,
+        "p95": 85.6,
         "desvio": 1.0
       },
       "insumos": {
-        "media": 83.8,
-        "p05": 82.7,
-        "p95": 84.8,
-        "desvio": 0.64
+        "media": 84.0,
+        "p05": 82.9,
+        "p95": 85.0,
+        "desvio": 0.65
       }
     },
     "leave_one_out": {
-      "apertura_comercial": 87.1,
-      "fal_modernizacion_laboral": 80.8,
+      "apertura_comercial": 87.4,
+      "fal_modernizacion_laboral": 80.9,
       "cepo_mulc": 81.6,
-      "juicios_trabajo_capital": 85.9,
-      "privatizaciones": 85.6,
-      "reduccion_estado": 85.4,
-      "gasto_funcionamiento": 82.9,
-      "rigi_inversiones": 82.9,
-      "desregulacion_normativa": 83.3,
-      "concesiones_infraestructura": 83.5,
-      "siniestralidad_laboral": 84.1,
-      "protocolo_antipiquetes": 84.0,
-      "asistencia_directa": 83.9,
-      "libertad_opcion_salud": 83.9
+      "juicios_trabajo_capital": 86.0,
+      "privatizaciones": 85.7,
+      "reduccion_estado": 85.5,
+      "rigi_inversiones": 83.0,
+      "gasto_funcionamiento": 83.1,
+      "desregulacion_normativa": 83.5,
+      "concesiones_infraestructura": 83.7,
+      "siniestralidad_laboral": 84.3,
+      "protocolo_antipiquetes": 84.2,
+      "asistencia_directa": 84.1,
+      "libertad_opcion_salud": 84.1
     },
     "tension": {
       "base": 1.6,
       "rango_combinado": [
-        1.5,
+        1.4,
         1.8
       ]
     }

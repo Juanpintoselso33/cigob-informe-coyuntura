@@ -1,6 +1,6 @@
 {
   "cinturon": "vida_cotidiana",
-  "generated_at": "2026-12-22T03:31:44.089330",
+  "generated_at": "2026-12-23T03:30:56.801602",
   "score": 2.6,
   "indicadores": {
     "ipc_total": {
@@ -22,7 +22,7 @@
       "unidad": "índice",
       "fuente": "https://www.utdt.edu/listado_contenidos.php?id_item_menu=16458",
       "fecha_dato": "2026-11-01",
-      "desactualizado": false
+      "desactualizado": true
     }
   }
 }
