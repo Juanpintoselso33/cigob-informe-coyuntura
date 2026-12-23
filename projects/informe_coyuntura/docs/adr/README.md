@@ -527,6 +527,7 @@ Los ADR son inmutables en su decisión: si se revierte, se crea un ADR nuevo que
 | [0443](0443-el-fiscal-sale-de-la-planilla-de-economia.md) | El último mes fiscal sale de la planilla de Economía | `resultado_primario`, `gasto_funcionamiento`, `ipc_alimentos` | vigente |
 | [0444](0444-el-mes-publicado-queda-con-los-datos-del-dia-que-salio.md) | El mes publicado queda con los datos del día en que salió |  | vigente |
 | [0446](0446-el-vigia-avisa-cuando-una-card-cambia-de-color.md) | El vigía: avisar cuando una card o una dimensión cambia de color |  | vigente |
+| [0451](0451-la-eph-se-completa-desde-la-api-del-indec.md) | La EPH se completa desde la API del INDEC |  | vigente |
 
 ### Sin cinturón declarado
 

@@ -29,9 +29,13 @@ Si la API no contesta por otra causa, `datos_gob.get` vuelve a la copia de
 datos.gob.ar y lo anota en el log; `via()` dice de cuál salió cada serie, para que
 la fuente de la card no mienta.
 """
+import logging
 import os
+import time
 
 import requests
+
+logger = logging.getLogger(__name__)
 
 BASE = "https://api.indec.gob.ar/v1/"
 PAGINA = 1000
@@ -81,6 +85,18 @@ SERIES = {
     "150.1_CSTA_BARIA_0_D_26":    ("valorizacion_canastas_cba_cbt", {"region": "GBA", "codigo": "CBA", "tipo_de_indicador": "CBA"}, 1),
     "150.1_CSTA_BATAL_0_D_20":    ("valorizacion_canastas_cba_cbt", {"region": "GBA", "codigo": "CBT", "tipo_de_indicador": "CBT"}, 1),
 }
+
+# Tasas trimestrales de la EPH (ADR-0451): id de datos.gob.ar → columna del servicio
+# `mercado_trabajo_eph`, total de 31 aglomerados, en %. No están en `SERIES` porque la
+# API arranca en 2016 y la copia en 2003: `datos_gob.get` lee la copia y le agrega los
+# trimestres que sólo tiene la API, sin perder la historia.
+_EPH = "mercado_trabajo_eph"
+SERIES_EPH = {
+    "42.3_EPH_PUNTUATAL_0_M_24": "tasa_de_empleo",
+    "42.3_EPH_PUNTUATAL_0_M_30": "tasa_de_desocupacion",
+    "47.2_ECTSDT_0_T_47": "tasa_de_subocupacion_demandante",
+}
+ESPERA_REINTENTO = 5
 
 # Parámetros de datos.gob.ar que esta lectura sabe responder. Con cualquier otro
 # (una variación, un colapso, una página) el pedido sigue yendo a la copia.
@@ -140,6 +156,55 @@ def _numero(valor):
     return float(str(valor).replace(",", ".")) if isinstance(valor, str) else float(valor)
 
 
+def _pedir(servicio: str, consulta: dict, token: str, timeout=None) -> list:
+    """Una página del servicio. Una demora o un 5xx se reintenta una sola vez: el
+    17-dic-2026 un único timeout mandó el resto de la corrida a la copia, que estaba dos
+    meses atrás, y la serie del EMAE quedó distinta de su card."""
+    for intento in (1, 2):
+        try:
+            r = requests.get(BASE + servicio, timeout=timeout or TIMEOUT,
+                             headers={"Authorization": f"Bearer {token}"}, params=consulta)
+            if r.status_code in (401, 403):
+                raise TokenRechazado(
+                    f"el Catálogo API-INDEC rechazó INDEC_API_TOKEN (HTTP {r.status_code}): "
+                    "vencido o inválido. Regenerarlo en https://api.indec.gob.ar "
+                    "(Gestionar la cuenta) y actualizar el secreto del repo")
+            if r.status_code < 500 or intento == 2:
+                r.raise_for_status()
+                return r.json()
+            motivo = f"HTTP {r.status_code}"
+        except (requests.Timeout, requests.ConnectionError) as e:
+            if intento == 2:
+                raise
+            motivo = type(e).__name__
+        logger.warning("Catálogo API-INDEC: %s en %s; se reintenta una vez", motivo, servicio)
+        time.sleep(ESPERA_REINTENTO)
+
+
+def eph(series_id: str, timeout=None) -> list:
+    """[[YYYY-MM-01, tasa en proporción]] ascendente. El trimestre "20263T" se fecha en
+    su primer mes, como en datos.gob.ar."""
+    if series_id in _cache:
+        return _cache[series_id]
+    token = _token()
+    if not token:
+        raise RuntimeError("no hay INDEC_API_TOKEN en el entorno")
+    columna, filas = SERIES_EPH[series_id], []
+    for f in _pedir(_EPH, {"area_geografica_nom": "eq.T_31_A", "order": "periodo",
+                           "limit": PAGINA, "offset": 0}, token, timeout):
+        valor, periodo = _numero(f.get(columna)), str(f["periodo"])
+        if valor is None:
+            continue
+        if len(periodo) != 6 or periodo[5] != "T" or periodo[4] not in "1234":
+            raise ValueError(f"período de la EPH irreconocible: {periodo}")
+        filas.append([f"{periodo[:4]}-{int(periodo[4]) * 3 - 2:02d}-01", round(valor / 100, 6)])
+    if not filas:
+        raise ValueError(f"el Catálogo API-INDEC no trajo filas para {series_id}")
+    filas.sort(key=lambda f: f[0])
+    _cache[series_id] = filas
+    return filas
+
+
 def _filas(series_id: str, timeout=None) -> list:
     """[[YYYY-MM-01, valor]] ascendente, con la escala de datos.gob.ar."""
     if series_id in _cache:
@@ -151,16 +216,8 @@ def _filas(series_id: str, timeout=None) -> list:
     consulta = {k: f"eq.{v}" for k, v in filtros.items()}
     filas, offset = [], 0
     while True:
-        r = requests.get(BASE + servicio, timeout=timeout or TIMEOUT,
-                         headers={"Authorization": f"Bearer {token}"},
-                         params={**consulta, "order": "periodo", "limit": PAGINA, "offset": offset})
-        if r.status_code in (401, 403):
-            raise TokenRechazado(
-                f"el Catálogo API-INDEC rechazó INDEC_API_TOKEN (HTTP {r.status_code}): "
-                "vencido o inválido. Regenerarlo en https://api.indec.gob.ar "
-                "(Gestionar la cuenta) y actualizar el secreto del repo")
-        r.raise_for_status()
-        pagina = r.json()
+        pagina = _pedir(servicio, {**consulta, "order": "periodo", "limit": PAGINA,
+                                   "offset": offset}, token, timeout)
         for f in pagina:
             valor = _numero(f.get("valor"))
             periodo = str(f["periodo"])

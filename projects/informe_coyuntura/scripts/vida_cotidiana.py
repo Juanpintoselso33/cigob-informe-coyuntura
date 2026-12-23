@@ -74,7 +74,7 @@ def fetch_indicadores() -> dict:
     desoc = indec_data.get("desocupacion", {})
     if desoc and desoc.get("valor") is not None:
         frescos["desocupacion"] = {
-            "valor": round(float(desoc["valor"]), 1),
+            "valor": round(float(desoc["valor"]) * 100, 1),   # la API la da en proporción
             "unidad": "%",
             "fuente": DATOS_GOB_BASE,
             "fecha_dato": desoc.get("fecha"),

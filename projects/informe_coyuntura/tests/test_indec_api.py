@@ -48,6 +48,7 @@ def _api(monkeypatch, filas_por_servicio, status=200):
         return _R(filas[o:o + n])
 
     monkeypatch.setenv("INDEC_API_TOKEN", "x.y.z")
+    monkeypatch.setattr(indec_api, "ESPERA_REINTENTO", 0)
     monkeypatch.setattr(indec_api.requests, "get", get)
     return pedidos
 
@@ -150,7 +151,7 @@ def test_si_la_api_cae_no_se_le_vuelve_a_pedir_en_la_corrida(monkeypatch):
 
     monkeypatch.setattr(datos_gob, "_get", copia)
     datos_gob.get("u", params={"ids": ids, "limit": 30, "sort": "desc"})
-    assert len(pedidos) == 1
+    assert len(pedidos) == 2, "un pedido y su único reintento; después, nada más"
 
 
 def test_ipc_y_canastas_apuntan_a_la_apertura_correcta():
@@ -164,3 +165,73 @@ def test_ipc_y_canastas_apuntan_a_la_apertura_correcta():
         servicio, filtros, escala = indec_api.SERIES[sid]
         assert filtros["codigo"] == codigo and escala == 1, sid
         assert filtros["region"] == ("GBA" if sid.startswith("150.1") else "Nacional"), sid
+
+
+# ── Reintento y EPH (ADR-0451) ───────────────────────────────────────────────
+
+EMPLEO = "42.3_EPH_PUNTUATAL_0_M_24"
+_EPH_API = [{"area_geografica_nom": "T_31_A", "periodo": p, "tasa_de_empleo": v}
+            for p, v in (("20261T", 44.8), ("20262T", 45), ("20263T", 44.6))]
+
+
+def test_una_demora_aislada_se_reintenta_y_no_manda_la_corrida_a_la_copia(monkeypatch):
+    """17-dic-2026: un timeout en el IPC mandó el EMAE a la copia, dos meses atrás."""
+    _api(monkeypatch, {indec_api._EMAE: _emae([("202610", -1.84)])})
+    sano, veces = indec_api.requests.get, []
+
+    def get(url, **kw):
+        veces.append(url)
+        if len(veces) == 1:
+            raise indec_api.requests.exceptions.ReadTimeout("Read timed out.")
+        return sano(url, **kw)
+
+    monkeypatch.setattr(indec_api.requests, "get", get)
+    monkeypatch.setattr(datos_gob, "_get", lambda *a, **k: pytest.fail("fue a la copia"))
+    r = datos_gob.get("u", params={"ids": EMAE_IA, "limit": 1, "sort": "desc"})
+    assert r.json()["data"][0][0] == "2026-10-01"
+    assert len(veces) == 2 and indec_api.via(EMAE_IA) == "Catálogo API-INDEC"
+
+
+def _copia_eph(monkeypatch, filas):
+    cuerpo = {"data": filas, "count": len(filas), "meta": []}
+    monkeypatch.setattr(datos_gob, "_get", lambda url, params, **kw: _R(cuerpo))
+
+
+def test_la_eph_suma_el_trimestre_que_la_copia_no_tiene_sin_perder_historia(monkeypatch):
+    _api(monkeypatch, {indec_api._EPH: _EPH_API})
+    _copia_eph(monkeypatch, [["2026-04-01", 0.4503], ["2026-01-01", 0.4478], ["2003-07-01", 0.38]])
+    data = datos_gob.get("u", params={"ids": EMPLEO, "limit": 60, "sort": "desc"}).json()["data"]
+    assert data[0] == ["2026-07-01", pytest.approx(0.446)]
+    assert data[1] == ["2026-04-01", 0.4503], "lo que ya tenía la copia no se pisa"
+    assert data[-1] == ["2003-07-01", 0.38] and len(data) == 4
+
+
+def test_la_eph_respeta_el_limite(monkeypatch):
+    _api(monkeypatch, {indec_api._EPH: _EPH_API})
+    _copia_eph(monkeypatch, [["2026-04-01", 0.45]])
+    data = datos_gob.get("u", params={"ids": EMPLEO, "limit": 1, "sort": "desc"}).json()["data"]
+    assert data == [["2026-07-01", pytest.approx(0.446)]]
+
+
+def test_la_eph_no_se_cose_si_no_coincide(monkeypatch):
+    _api(monkeypatch, {indec_api._EPH: _EPH_API})
+    _copia_eph(monkeypatch, [["2026-04-01", 0.47], ["2026-01-01", 0.448]])
+    data = datos_gob.get("u", params={"ids": EMPLEO, "limit": 9, "sort": "desc"}).json()["data"]
+    assert [f[0] for f in data] == ["2026-04-01", "2026-01-01"]
+
+
+def test_la_eph_vuelve_a_la_copia_si_la_api_cae_pero_no_con_token_rechazado(monkeypatch):
+    _copia_eph(monkeypatch, [["2026-04-01", 0.45]])
+    _api(monkeypatch, {}, status=503)
+    r = datos_gob.get("u", params={"ids": EMPLEO, "limit": 1, "sort": "desc"})
+    assert r.json()["data"] == [["2026-04-01", 0.45]]
+    _api(monkeypatch, {}, status=401)
+    with pytest.raises(indec_api.TokenRechazado):
+        datos_gob.get("u", params={"ids": EMPLEO, "limit": 1, "sort": "desc"})
+
+
+def test_las_tres_tasas_de_la_eph_apuntan_a_su_columna():
+    assert indec_api.SERIES_EPH == {
+        "42.3_EPH_PUNTUATAL_0_M_24": "tasa_de_empleo",
+        "42.3_EPH_PUNTUATAL_0_M_30": "tasa_de_desocupacion",
+        "47.2_ECTSDT_0_T_47": "tasa_de_subocupacion_demandante"}

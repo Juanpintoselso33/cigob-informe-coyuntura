@@ -6,7 +6,7 @@ fecha: 2026-12-01
 cinturon: 'macro'
 indicadores: [terminos_intercambio]
 archivos: ['scripts/terminos_intercambio.py', 'tests/test_terminos_intercambio.py', 'web/src/lib/fichas.ts']
-relacionado: ['0360', '0443']
+relacionado: ['0360', '0443', '0451']
 ambito: 'Fuentes · el último trimestre de los términos del intercambio sale de la planilla del INDEC'
 origen: 'Revisión del rezago de la edición de noviembre (Luis, 1-dic-2026). Pedido de Juan: «arreglá los conectores».'
 ---

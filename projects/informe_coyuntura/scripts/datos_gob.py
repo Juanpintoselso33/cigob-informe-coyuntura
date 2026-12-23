@@ -267,6 +267,46 @@ def _completar_ipc(r, params: dict):
         return r
 
 
+def _completar_eph(r, params: dict, timeout=None):
+    """La copia de la EPH más los trimestres que sólo tiene la API del INDEC (ADR-0451).
+    Si en alguno de los últimos ocho trimestres comunes difieren en más de una décima de
+    redondeo, no se cose nada. Un token rechazado sí falla, como en el resto."""
+    if (_NO_COMPLETAR & set(params) or str(params.get("format", "json")) != "json"
+            or indec_api._caida or "INDEC_API_TOKEN" not in indec_api.os.environ):
+        return r
+    sid = str(params["ids"])
+    try:
+        cuerpo = r.json()
+        filas = [f for f in cuerpo.get("data") or [] if f[1] is not None]
+        desc = params.get("sort") == "desc"
+        # Ascendente y recortada por `limit`: lo que vino no llega al final.
+        if not filas or (not desc and cuerpo.get("count", len(filas)) > len(filas)):
+            return r
+        api = dict(map(tuple, indec_api.eph(sid, timeout)))
+        copia = {str(f)[:10]: v for f, v in filas}
+        ultimo = max(copia)
+        comunes = sorted(set(api) & set(copia))[-8:]
+        # La API publica con un decimal y la copia con más: 0,05 pp es redondeo.
+        if ultimo not in api or any(abs(api[f] - copia[f]) > 0.00051 for f in comunes):
+            logger.warning("EPH: %s no coincide entre la API del INDEC y la copia; "
+                           "no se completa", sid)
+            return r
+        desde = str(params.get("start_date") or "")[:10]
+        nuevas = [[f, v] for f, v in api.items() if f > ultimo and f >= desde]
+        if not nuevas:
+            return r
+        logger.warning("datos.gob.ar: %s llega a %s; se completa hasta %s desde el Catálogo "
+                       "API-INDEC", sid, ultimo[:7], max(nuevas)[0][:7])
+        todas = sorted(filas + nuevas, key=lambda f: f[0], reverse=desc)
+        return _DesdeCSV({**cuerpo, "data": todas[:int(params.get("limit", LIMITE_API))],
+                          "count": cuerpo.get("count", len(filas)) + len(nuevas)})
+    except indec_api.TokenRechazado:
+        raise
+    except Exception as e:                                    # noqa: BLE001
+        logger.warning("EPH: no se pudo completar %s desde la API del INDEC (%s)", sid, e)
+        return r
+
+
 def get(url: str, params: dict | None = None, **kwargs):
     """Como `requests.get`, pero devuelve una lectura completa de la serie."""
     params = dict(params or {})
@@ -285,6 +325,8 @@ def get(url: str, params: dict | None = None, **kwargs):
     import ipc_indec
     if str(params.get("ids", "")) in ipc_indec.SERIES:
         return _completar_ipc(_get(url, params, **kwargs), params)
+    if str(params.get("ids", "")) in indec_api.SERIES_EPH:
+        return _completar_eph(_get(url, params, **kwargs), params, kwargs.get("timeout"))
     return _get(url, params, **kwargs)
 
 
