@@ -352,6 +352,81 @@ def analizar(log: str) -> list[str]:
     return motivos
 
 
+# ── Fuentes que no se dejan leer (ADR-0454) ──────────────────────────────────
+#
+# Un error de red no avisaba nunca: se daba por pasajero. Pero la Rural rechazó al
+# colector desde el 22-dic-2026 y Di Tella desde el 23, todas las noches y sin un
+# solo aviso: se perdió un comunicado y cuatro indicadores quedaron en noviembre.
+# Cuenta por SITIO y no por indicador (Di Tella son cuatro), y sale en la tercera
+# corrida seguida. Las que tienen un reemplazo que trae el dato fresco («se usa el
+# buscador de proyectos») no escriben ninguna de estas formas y no cuentan.
+_FUENTE_CAIDA = (
+    (re.compile(r"^\s*\[ERR\]\s+([\w.]+):\s*(.+)$", re.M), True),
+    (re.compile(r"^\s*\[WARN\]\s+\w+\.(\w+):\s*(.+?)\.? Usando cache\.", re.M), True),
+    (re.compile(r"^\s*\[WARN\]\s+([^:\n]+):\s*(.+(?:serie del|se usan los km del|se usa el) store.*)$", re.M), True),
+    (re.compile(r"^\d\d:\d\d:\d\d ERROR\s+collectors\.\w+ — (?:consumo )?([^:\n]+?)(?: FAIL)?:\s*(.+)$", re.M), True),
+    # Una cámara cuenta por cualquier error: si cambió el HTML, tampoco se ven sus comunicados.
+    (re.compile(r"^\s*\[WARN\]\s+(apoyo/\w+):\s*(.+)$", re.M), False),
+)
+_SITIO = re.compile(r"https?://(?:www\.)?([\w.-]+)|host='(?:www\.)?([\w.-]+)'")
+_VACIA = re.compile(r"respuesta vac[ií]a", re.I)
+# Cómo nombra cada colector en el log a un indicador que en la web tiene otra clave.
+_ALIAS = {"ICC UTDT": "icc_utdt", "Índice Líder UTDT": "indice_lider", "itvc_lider": "indice_lider",
+          "Nowcast pobreza": "pobreza_nowcast", "IVI": "inseguridad", "concesiones": "concesiones_infraestructura"}
+
+
+def fuentes_caidas(log: str) -> dict[str, dict]:
+    """{sitio: {"sujetos": [...], "error": str}} de lo que no se pudo leer y quedó con el dato guardado."""
+    vistos: list[tuple[str, str, str]] = []
+    for patron, solo_red in _FUENTE_CAIDA:
+        for m in patron.finditer(log):
+            sujeto, msg = m.group(1).strip(), m.group(2).split(" -- se conservan")[0].strip()
+            sujeto = sujeto.removesuffix(" serie")
+            sujeto = _ALIAS.get(sujeto, sujeto)
+            if sujeto in DEGRADACION_ESPERADA:
+                continue
+            if solo_red and not (RUIDO_DE_RED.search(msg) or _VACIA.search(msg)):
+                continue
+            s = _SITIO.search(msg)
+            vistos.append(((s.group(1) or s.group(2)).lower() if s else "", sujeto, msg))
+    con_sitio = {sujeto for sitio, sujeto, _ in vistos if sitio}
+    salida: dict[str, dict] = {}
+    for sitio, sujeto, msg in vistos:
+        if not sitio and sujeto in con_sitio:
+            continue                                # la misma falla, escrita sin la URL
+        reg = salida.setdefault(sitio or sujeto, {"sujetos": [], "error": msg})
+        if sujeto not in reg["sujetos"]:
+            reg["sujetos"].append(sujeto)
+    return salida
+
+
+def problemas_fuentes(log: str) -> list[dict]:
+    out = []
+    for sitio, reg in sorted(fuentes_caidas(log).items()):
+        camaras = [s.split("/", 1)[1] for s in reg["sujetos"] if s.startswith("apoyo/")]
+        nombres = list(dict.fromkeys(f"«{rotulo(s)}»" for s in reg["sujetos"] if not s.startswith("apoyo/")))
+        ve = []
+        if nombres:
+            ve.append(", ".join(nombres[:TOPE_ROTULOS]) + " con el último dato que se pudo leer")
+        if camaras:
+            ve.append("la postura de " + ", ".join(camaras) + " sin sus comunicados nuevos: no se detectan")
+        error = _sin_rutas(reg["error"])[:150]
+        out.append(_problema(
+            f"fuente:{sitio}", "🟡", f"no se puede leer `{sitio}`", f"`{sitio}` se vuelve a leer", [
+                f"*Qué ve la gente:* {'; '.join(ve)}.",
+                f"*Por qué:* `{error}`.",
+                "*Qué hacer:* abrir el sitio en un navegador. Si abre, está rechazando al colector y hay que "
+                "leerlo por otra vía; si no abre, esperar. Ya no es un corte de una noche.",
+            ], huella=sitio, umbral=UMBRAL_CORRIDAS_FUENTE))
+    return out
+
+
+def midio_las_fuentes(log: str) -> bool:
+    """¿Llegó la corrida al final de los colectores? Si se cortó antes, que una fuente no aparezca
+    en el log no quiere decir que haya vuelto."""
+    return bool(re.search(rf"^{_cmd('notice')}series exit=\d+", log, re.M))
+
+
 # ── El espejo en BigQuery ────────────────────────────────────────────────────
 #
 # El paso de BigQuery corre con `continue-on-error`: publicar es el camino
@@ -660,6 +735,8 @@ def problemas_degradado(log: str, log_bq: str = "", estado_bq: str = "",
             f"«{rotulo(ind)}» tiene {n} registro{'s' if n > 1 else ''} para cotejar a mano",
             f"«{rotulo(ind)}» ya no tiene registros para cotejar", cuerpo, huella="\n".join(sorted(d["registro"] for d in items))))
 
+    out += problemas_fuentes(log)
+
     archivo = analizar_bigquery(log_bq, estado_bq)
     if archivo:
         out.append(_problema(
@@ -895,7 +972,11 @@ def main() -> int:
                   else "la corrida nocturna falla y no publica")
         corrida = _problema("corrida", "🔴", titulo, "la corrida nocturna vuelve a publicar", cuerpo,
                             huella="\n".join(pasos + motivos) or titulo)
-        return sincronizar(a.archivo_estado, [corrida], lambda c: c == "corrida", a.url)
+        # Una corrida caída también cuenta las fuentes (ADR-0454): del 24 al 28-dic-2026 cinco noches
+        # sin publicar habrían dejado el conteo quieto. Las demás degradaciones siguen sin medirse.
+        midio = midio_las_fuentes(texto_cols)
+        return sincronizar(a.archivo_estado, [corrida, *problemas_fuentes(texto_cols)],
+                           lambda c: c == "corrida" or (midio and c.startswith("fuente:")), a.url)
 
     if a.modo == "recuperado":
         return sincronizar(a.archivo_estado, [], lambda c: c == "corrida", a.url)

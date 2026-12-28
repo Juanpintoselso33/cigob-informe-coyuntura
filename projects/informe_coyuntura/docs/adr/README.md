@@ -536,3 +536,4 @@ Los ADR son inmutables en su decisión: si se revierte, se crea un ADR nuevo que
 | # | Decisión | Indicadores | Estado |
 |---|---|---|---|
 | [0437](0437-pestana-equipo.md) | Pestaña «Equipo» |  | vigente |
+| [0454](0454-una-fuente-que-no-se-deja-leer-avisa.md) | Una fuente que no se deja leer avisa en la tercera corrida |  | vigente |

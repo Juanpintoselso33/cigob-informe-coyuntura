@@ -7,7 +7,7 @@ cinturon: 'politica'
 indice: 'ITCP'
 indicadores: [apoyo_campo]
 archivos: ['scripts/politica.py', 'tests/test_politica_apoyo_campo.py']
-relacionado: ['0310', '0384']
+relacionado: ['0310', '0384', '0454']
 ambito: 'ITCP · card `apoyo_campo` · lectura del sitio de la Sociedad Rural Argentina'
 origen: 'El sitio de la SRA empezó a rechazar al colector y quedó sin ver un comunicado del 23-dic. Juan, 28-dic-2026: «1» (codificar la nota y sumar el lector al colector).'
 ---
