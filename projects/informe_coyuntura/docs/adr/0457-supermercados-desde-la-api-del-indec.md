@@ -6,7 +6,7 @@ fecha: 2026-12-28
 cinturon: 'vida'
 indice: 'ITCIS'
 archivos: ['scripts/vida_cotidiana/collectors/indec_supermercados.py', 'scripts/indec_api.py', 'scripts/aviso_slack.py', 'tests/test_consumo_supermercados.py']
-relacionado: ['0243', '0256', '0417', '0451']
+relacionado: ['0243', '0256', '0417', '0451', '0458']
 ambito: 'ITCIS · `consumo_supermercados` · de dónde se lee la serie'
 origen: 'Juan, 28-dic-2026: «pasá supermercados a la api y revisá las otras series».'
 ---

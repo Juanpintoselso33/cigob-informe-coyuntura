@@ -1,4 +1,7 @@
-"""IPI e ISAC desde las planillas originales, compartidos por todos los motores."""
+"""IPI e ISAC del INDEC, compartidos por todos los motores.
+
+El IPI sale de la API del INDEC, con la planilla original de respaldo y control (ADR-0458). El ISAC
+no está en la API: sale de su planilla."""
 from datetime import date, datetime
 from functools import lru_cache
 import math
@@ -9,6 +12,8 @@ from urllib.parse import urljoin, urlparse
 from bs4 import BeautifulSoup
 import requests
 import xlrd
+
+import indec_api
 
 SERIES = {
     "453.1_SERIE_ORIGNAL_0_0_14_46": ("ipi", "original"),
@@ -94,9 +99,12 @@ def parsear(contenido, tipo, hoy=None):
     return salida
 
 
-@lru_cache(maxsize=2)
-def niveles(tipo):
-    """Una descarga por operación y proceso; no vuelve a una API atrasada."""
+_IPI = {"codigo_CLaNAE_2004": "D", "tipo_de_indicador": "Índice"}
+IPI_API = {"original": ("ipi_manufacturero", {**_IPI, "serie": "Serie original"}),
+           "desestacionalizada": ("ipi_manufacturero", {**_IPI, "serie": "Serie desestacionalizada"})}
+
+
+def _planilla(tipo):
     pagina = requests.get(PAGINAS[tipo], timeout=40)
     pagina.raise_for_status()
     url = descubrir(pagina.text, tipo)
@@ -104,6 +112,20 @@ def niveles(tipo):
     r.raise_for_status()
     return {**parsear(r.content, tipo), "fuente_url": url,
             "obtenido_en": datetime.now().astimezone().isoformat(timespec="seconds")}
+
+
+@lru_cache(maxsize=2)
+def niveles(tipo):
+    """Una lectura por operación y proceso."""
+    if tipo != "ipi":
+        return _planilla(tipo)
+    pie = {"fuente_url": PAGINAS[tipo], "obtenido_en": datetime.now().astimezone().isoformat(timespec="seconds")}
+
+    def respaldo():
+        planilla = _planilla(tipo)
+        pie.update({k: planilla[k] for k in pie})
+        return planilla
+    return {**indec_api.con_respaldo("ipi_manufacturero", IPI_API, respaldo), **pie}
 
 
 def filas(series_id, limit=48):

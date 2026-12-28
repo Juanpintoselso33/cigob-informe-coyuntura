@@ -1049,7 +1049,7 @@ MACRO_DERIVADAS = [
     ("emae_ia", "% i.a.", "INDEC (Catálogo API-INDEC)", fetch_emae_ia_serie),
     ("emae_difusion", "% de sectores en crecimiento i.a.",
      "INDEC — EMAE apertura sectorial (Catálogo API-INDEC)", fetch_emae_difusion_serie),
-    ("ipi_manufacturero", "% i.a. (promedio 3 meses)", "INDEC — IPI manufacturero (planilla original vigente)", fetch_ipi_serie),
+    ("ipi_manufacturero", "% i.a. (promedio 3 meses)", "INDEC — IPI manufacturero (Catálogo API-INDEC; respaldo: planilla original)", fetch_ipi_serie),
     ("actividad_tributaria", "% i.a. real (compuesto IVA-DGI/cheque)",
      "Sec. Hacienda — IVA-DGI y créditos/débitos bancarios (vía datos.gob.ar) + INDEC (IPC, deflactor)",
      fetch_actividad_tributaria_serie),
@@ -3249,7 +3249,7 @@ VIDA_DERIVADAS += [
     # estas funciones. Unidad y fuente COPIADAS de la card (publicar.py): si
     # divergen, la ficha pública dice una cosa y el CSV de la serie otra.
     ("alquiler_real", "índice (fines de 2023 = 100)",
-     "INDEC — IPC-GBA alquiler de la vivienda y nivel general (planilla original)", fetch_alquiler_real_serie),
+     "INDEC — IPC-GBA alquiler de la vivienda y nivel general (Catálogo API-INDEC; respaldo: planilla original)", fetch_alquiler_real_serie),
     # ADR-0386 y ADR-0411: alquiler real de UdeSA - Mercado Libre. Carga manual mensual.
     ("itvc_alquiler_udesa", "índice (100 = 4T-2023)",
      "UdeSA - Mercado Libre Inmuebles + INDEC IPC GBA (elab. CIGOB)", fetch_itvc_alquiler_udesa),

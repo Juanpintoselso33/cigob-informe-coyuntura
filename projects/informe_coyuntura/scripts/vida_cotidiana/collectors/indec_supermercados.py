@@ -18,8 +18,7 @@ mes a mes** no los puede reproducir el ITCIS con sus seis dimensiones juntas.
 ## Primero la API del INDEC, después su planilla (ADR-0457)
 
 Desde el 28-dic-2026 la serie sale de `encuesta_supermercados`, en el Catálogo API-INDEC, con la
-planilla de abajo como respaldo y como control: si las dos traen el mismo último mes y algún valor
-no coincide, se publica la API y sale un aviso. Si la planilla tiene un mes más, manda la planilla.
+planilla de abajo como respaldo y como control: si algún valor no coincide, se publica la API y sale un aviso. Si la planilla tiene un mes más, manda la planilla.
 Un token vencido no frena esta serie, a diferencia de las que no tienen respaldo al día.
 
 ## La planilla sale del INDEC, no de su espejo (ADR-0256)
@@ -249,22 +248,6 @@ def _serie_de_la_api() -> tuple[dict, int] | None:
         return None
 
 
-def _elegir(api: dict, planilla: dict) -> bool:
-    """¿Se publica la API? Avisa si las dos llegan al mismo mes y no dicen lo mismo."""
-    if max(planilla) > max(api):
-        logger.warning("consumo_supermercados: la planilla llega a %s y la API a %s; se usa la planilla",
-                       max(planilla), max(api))
-        return False
-    if max(planilla) == max(api):
-        distintos = [m for m in sorted(set(api) & set(planilla)) if abs(api[m] - planilla[m]) > COINCIDEN_MAX]
-        if distintos:
-            m = distintos[-1]
-            # `aviso_slack.problemas_cotejo_fuentes` busca esta frase.
-            logger.warning("consumo_supermercados: la API y la planilla del INDEC no coinciden en %d meses "
-                           "(%s: %.2f y %.2f); se publica la API", len(distintos), m, api[m], planilla[m])
-    return True
-
-
 def _serie_del_espejo() -> dict | None:
     """La misma serie en la API de datos.gob.ar, o `None` si no contesta.
 
@@ -329,7 +312,7 @@ def fetch_consumo_supermercados() -> dict:
         logger.warning("consumo_supermercados: la planilla de respaldo no se pudo leer (%s)", e)
         serie, ult_declarado = {}, None
     planilla = None
-    if api and (not serie or _elegir(api[0], serie)):
+    if api and (not serie or indec_api.elegir("consumo_supermercados", api[0], serie, COINCIDEN_MAX)):
         planilla = serie or None
         serie, anio_base = api
         ult_declarado = max(serie)

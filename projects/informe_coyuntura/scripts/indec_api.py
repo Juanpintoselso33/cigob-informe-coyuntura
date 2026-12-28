@@ -30,8 +30,10 @@ datos.gob.ar y lo anota en el log; `via()` dice de cuál salió cada serie, para
 la fuente de la card no mienta.
 """
 import logging
+import math
 import os
 import time
+from datetime import date
 
 import requests
 
@@ -211,6 +213,9 @@ def leer(servicio: str, filtros: dict, timeout=None) -> dict:
     token = _token()
     if not token:
         raise RuntimeError("no hay INDEC_API_TOKEN en el entorno")
+    clave = (servicio, *sorted(filtros.items()))
+    if clave in _cache:
+        return dict(_cache[clave])
     consulta, serie, offset = {k: f"eq.{v}" for k, v in filtros.items()}, {}, 0
     while True:
         pagina = _pedir(servicio, {**consulta, "order": "periodo", "limit": PAGINA, "offset": offset},
@@ -228,7 +233,68 @@ def leer(servicio: str, filtros: dict, timeout=None) -> dict:
         offset += PAGINA
     if not serie:
         raise ValueError(f"el Catálogo API-INDEC no trajo filas para {servicio}")
-    return serie
+    _cache[clave] = serie
+    return dict(serie)
+
+
+def elegir(nombre: str, api: dict, respaldo: dict, tolerancia: float | None) -> bool:
+    """¿Se usa la API? No, si el respaldo llega a un mes más nuevo. Avisa si no dicen lo mismo.
+
+    `tolerancia` None es para las series desestacionalizadas que se comparan con una copia
+    atrasada: el INDEC las revisa enteras cada mes y siempre difieren."""
+    if max(respaldo) > max(api):
+        logger.warning("%s: el respaldo llega a %s y la API a %s; se usa el respaldo",
+                       nombre, max(respaldo), max(api))
+        return False
+    if tolerancia is not None:
+        distintos = [m for m in sorted(set(api) & set(respaldo)) if abs(api[m] - respaldo[m]) > tolerancia]
+        if distintos:
+            m = distintos[-1]
+            # `aviso_slack.problemas_cotejo_fuentes` busca esta frase.
+            logger.warning("%s: la API y el respaldo no coinciden en %d meses (%s: %.2f y %.2f); se usa la API",
+                           nombre, len(distintos), m, api[m], respaldo[m])
+    return True
+
+
+def _exigir_serie_sana(serie: dict) -> None:
+    """Lo mismo que se le exige a las planillas: meses seguidos, ya cerrados, y niveles positivos."""
+    orden = [int(m[:4]) * 12 + int(m[5:7]) for m in sorted(serie)]
+    if any(b != a + 1 for a, b in zip(orden, orden[1:])):
+        raise ValueError("faltan meses en la serie de la API")
+    hoy = date.today()
+    if orden[-1] >= hoy.year * 12 + hoy.month:
+        raise ValueError("la API trae un mes que todavía no cerró")
+    if any(not math.isfinite(v) or v <= 0 for v in serie.values()):
+        raise ValueError("la API trae un nivel inválido")
+
+
+def con_respaldo(nombre: str, pedidos: dict, respaldo, tolerancia: float | None = 0.01) -> dict:
+    """{clave: {'YYYY-MM': valor}} desde la API, con `respaldo()` de reemplazo y de control (ADR-0458).
+
+    `pedidos` es {clave: (servicio, filtros)} y `respaldo()` devuelve las mismas claves. Las claves
+    salen todas de la misma fuente. Un token vencido no frena estas series: las que no tienen
+    respaldo al día sí fallan, y ésas ya avisan (ADR-0417)."""
+    global _caida
+    api = None
+    if "INDEC_API_TOKEN" in os.environ and not _caida:
+        try:
+            api = {k: leer(servicio, filtros) for k, (servicio, filtros) in pedidos.items()}
+            for serie in api.values():
+                _exigir_serie_sana(serie)
+        except Exception as e:                                # noqa: BLE001
+            _caida = _caida or isinstance(e, requests.RequestException)
+            logger.warning("%s: la API del INDEC no sirvió (%s); se usa el respaldo", nombre, e)
+            api = None
+    try:
+        otra = respaldo()
+    except Exception as e:                                    # noqa: BLE001
+        if api is None:
+            raise
+        logger.warning("%s: el respaldo no se pudo leer (%s)", nombre, e)
+        return api
+    if api and all([elegir(nombre, api[k], otra[k], tolerancia) for k in pedidos]):
+        return api
+    return {k: otra[k] for k in pedidos}
 
 
 def _filas(series_id: str, timeout=None) -> list:

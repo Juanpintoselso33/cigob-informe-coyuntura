@@ -421,7 +421,7 @@ def problemas_fuentes(log: str) -> list[dict]:
     return out
 
 
-_NO_COINCIDEN = re.compile(r"WARNING\s+collectors\.\w+ — (\w+): (.*no coinciden en .*)$", re.M)
+_NO_COINCIDEN = re.compile(r"^.*?(\w+): (la API y el respaldo no coinciden en .*)$", re.M)
 
 
 def problemas_cotejo_fuentes(log: str) -> list[dict]:

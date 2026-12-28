@@ -23,6 +23,7 @@ from pathlib import Path
 import requests
 
 import datos_gob
+import indec_api
 
 sys.path.insert(0, str(Path(__file__).parent))
 sys.stdout.reconfigure(encoding="utf-8")
@@ -52,6 +53,11 @@ import publicar
 # Los otros dos canales de consumo, para el panel del ITVC (ADR-0159).
 CONSUMO_MAYORISTAS_ID = "456.1_VENTAS_PREADA_0_M_44_40"
 CONSUMO_SHOPPINGS_ID = "458.1_VENTAS_TOTADA_0_M_52_56"
+# En la API del INDEC, dos meses más al día que esa copia (ADR-0458, medido el 28-dic-2026).
+_DESEST = {"cuadro_web": "1", "area_geografica_nom": "Total del país", "tipo_de_indicador": "Índice",
+           "tipo_de_precios": "Precios Constantes", "serie": "Desestacionalizada"}
+CONSUMO_EN_LA_API = {"consumo_mayoristas": ("encuesta_autoservicios", _DESEST),
+                     "consumo_shoppings": ("centros_compras", _DESEST)}
 
 # Volúmenes FÍSICOS consumidos por los hogares (ADR-0163). Entran al panel del
 # ITVC como contraste externo y son los que arman su factor común: al medirse en
@@ -1605,7 +1611,9 @@ def main():
         for clave, sid in (("consumo_mayoristas", CONSUMO_MAYORISTAS_ID),
                            ("consumo_shoppings", CONSUMO_SHOPPINGS_ID)):
             try:
-                panel[clave] = _rebase_4t23(_serie_datos_gob(sid))
+                panel[clave] = _rebase_4t23(indec_api.con_respaldo(
+                    clave, {clave: CONSUMO_EN_LA_API[clave]},
+                    lambda: {clave: _serie_datos_gob(sid)}, tolerancia=None)[clave])
             except Exception as e:
                 print(f"[WARN] panel: {clave} no disponible: {e}")
         # Volúmenes físicos del hogar: se desestacionalizan ANTES de entrar. Sin

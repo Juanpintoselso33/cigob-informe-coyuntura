@@ -496,7 +496,7 @@ def test_si_no_coinciden_se_publica_la_api_y_sale_el_aviso(monkeypatch, caplog):
     assert _col.fetch_consumo_supermercados()["consumo_supermercados"]["valor"] == 80.3
     import aviso_slack
     linea = next(r.getMessage() for r in caplog.records if "no coinciden" in r.getMessage())
-    log = f"16:09:12 WARNING collectors.indec_supermercados — {linea}"
+    log = f"16:09:12 WARNING indec_api — {linea}"
     [p] = aviso_slack.problemas_cotejo_fuentes(log)
     assert p["clave"] == "cotejo-fuentes:consumo_supermercados"
     assert p["clave"] in {x["clave"] for x in aviso_slack.problemas_degradado(log)}

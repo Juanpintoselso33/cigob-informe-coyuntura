@@ -21,6 +21,7 @@ _SCRIPTS = str(Path(__file__).resolve().parents[2])
 if _SCRIPTS not in sys.path:
     sys.path.append(_SCRIPTS)  # scripts/: datos_gob
 import datos_gob  # noqa: E402
+import indec_api  # noqa: E402
 
 from . import consumo_registro as registro  # noqa: E402
 
@@ -61,15 +62,16 @@ SERIES_API = {
         "unidad": "millones de m³", "frecuencia": "mensual", "hogares": False,
         "nota": "Lo consumen sobre todo vehículos particulares, taxis y remises: no separa hogares."}),
     "autoservicios_mayoristas": ("456.1_VENTAS_PRETES_0_M_25_67", {
-        "nombre": "Autoservicios mayoristas: ventas a precios constantes", "fuente": "INDEC, vía datos.gob.ar",
+        "nombre": "Autoservicios mayoristas: ventas a precios constantes",
+        "fuente": "INDEC, API de datos (respaldo: datos.gob.ar)",
         "url": "https://infra.datos.gob.ar/catalog/sspm/dataset/456/distribution/456.1/download/ventas-totales-autoservicios-mayoristas.csv",
         "unidad": "millones de pesos constantes", "frecuencia": "mensual", "hogares": False,
         "nota": "Venden también a comercios y revendedores, no sólo a hogares."}),
     "centros_de_compras": ("458.1_VENTAS_TOTTES_ABRI_M_33_40", {
         "nombre": "Centros de compras (shoppings): ventas totales a precios constantes",
-        "fuente": "INDEC, vía datos.gob.ar",
+        "fuente": "INDEC, API de datos (respaldo: datos.gob.ar)",
         "url": "https://infra.datos.gob.ar/catalog/sspm/dataset/458/distribution/458.1/download/ventas-totales-nacionales-centros-compras-valores-mensuales.csv",
-        "unidad": "miles de pesos constantes", "frecuencia": "mensual", "hogares": True,
+        "unidad": "millones de pesos constantes", "frecuencia": "mensual", "hogares": True,
         "nota": "Ventas de los locales de los shoppings, compradas en su mayoría por personas."}),
     "consumo_privado": ("4.2_MGCP_2004_T_25", {
         "nombre": "Consumo privado a precios constantes de 2004", "fuente": "INDEC, vía datos.gob.ar",
@@ -77,6 +79,15 @@ SERIES_API = {
         "unidad": "millones de pesos de 2004", "frecuencia": "trimestral", "hogares": True,
         "nota": ("Cuentas nacionales, serie original (sin desestacionalizar), columna demanda_global_consumo_priv. "
                  "Incluye el consumo de instituciones sin fines de lucro. Se revisa con cada publicación.")}),
+}
+
+# Las dos que están en la API del INDEC (ADR-0458). datos.gob.ar rotula la de shoppings «miles de
+# pesos»; el INDEC, para los mismos números, «millones».
+_VENTAS = {"area_geografica_nom": "Total del país", "tipo_de_precios": "Precios Constantes",
+           "tipo_de_indicador": "Ventas"}
+EN_LA_API = {
+    "autoservicios_mayoristas": ("encuesta_autoservicios", {**_VENTAS, "cuadro_web": "3"}),
+    "centros_de_compras": ("centros_compras", {**_VENTAS, "cuadro_web": "7"}),
 }
 
 # clave -> (archivo ENACOM, columna, meta)
@@ -149,6 +160,13 @@ def serie_api(serie_id: str, frecuencia: str) -> dict:
     return {periodo(f[0], frecuencia): float(f[1]) for f in filas if len(f) > 1 and f[1] is not None}
 
 
+def _serie_de(clave: str, serie_id: str, frecuencia: str) -> dict:
+    if clave not in EN_LA_API:
+        return serie_api(serie_id, frecuencia)
+    return indec_api.con_respaldo(clave, {clave: EN_LA_API[clave]},
+                                  lambda: {clave: serie_api(serie_id, frecuencia)}, tolerancia=0.5)[clave]
+
+
 def serie_enacom(texto: str, columna: str) -> dict:
     """CSV `anio,trimestre,…` -> {'AAAA-Tn': valor}; salta las filas con la celda vacía."""
     out = {}
@@ -163,7 +181,7 @@ def fetch_consumo_api(directorio=registro.DIR) -> dict:
     """Actualiza todas las series; devuelve {clave: resumen}. Una caída no frena a las otras."""
     resultado = {}
     tareas = [(clave, {"clave": clave, **meta},
-               (lambda i=sid, f=meta["frecuencia"]: serie_api(i, f)))
+               (lambda k=clave, i=sid, f=meta["frecuencia"]: _serie_de(k, i, f)))
               for clave, (sid, meta) in SERIES_API.items()]
     tareas += [(clave, {"clave": clave, **meta},
                 (lambda a=archivo, c=col: serie_enacom(_pedir_texto(f"{ENACOM}/{a}"), c)))

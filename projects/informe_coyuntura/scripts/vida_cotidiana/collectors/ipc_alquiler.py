@@ -1,10 +1,17 @@
-"""Alquiler y nivel general GBA desde el libro original INDEC."""
+"""Alquiler y nivel general GBA: API del INDEC, con su libro original de respaldo y control (ADR-0458)."""
 from datetime import date
 import math
+from pathlib import Path
+import sys
 import unicodedata
 
 import requests
 import xlrd
+
+_SCRIPTS = str(Path(__file__).resolve().parents[2])
+if _SCRIPTS not in sys.path:
+    sys.path.append(_SCRIPTS)  # scripts/: indec_api
+import indec_api  # noqa: E402
 
 URL = 'https://www.indec.gob.ar/ftp/cuadros/economia/sh_ipc_aperturas.xls'
 
@@ -62,10 +69,19 @@ def parsear(contenido, hoy=None):
     return salida
 
 
-def niveles():
+_GBA = {'region': 'GBA', 'tipo_de_indicador': 'Indice'}
+PEDIDOS = {'alquiler': ('ipc_nacional', {**_GBA, 'codigo': '04.1.1'}),
+           'general': ('ipc_nacional', {**_GBA, 'codigo': '0'})}
+
+
+def _planilla():
     r = requests.get(URL, timeout=40)
     r.raise_for_status()
     return parsear(r.content)
+
+
+def niveles():
+    return indec_api.con_respaldo('alquiler_real', PEDIDOS, _planilla)
 
 
 BASE_MESES = ('2023-10', '2023-11', '2023-12')   # 4º trimestre de 2023
