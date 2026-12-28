@@ -1,13 +1,13 @@
 {
  "_meta": {
-  "comunicados_vistos": 100,
+  "comunicados_vistos": 128,
   "descripcion": "Comunicados nuevos de las cámaras del perímetro del campo pendientes de codificar (ADR-0384). Detección automática; la postura y el destinatario los asigna una persona con las reglas de apoyo_empresario_reglas.json. Los pendientes cortan la serie de apoyo_campo en el mes anterior al más viejo, e `inventario_verificado` es la última corrida en la que respondieron todas las cámaras del perímetro. Sacar de 'pendientes' lo ya codificado.",
   "fuentes": {
    "CONINAGRO": "https://www.coninagro.org.ar/wp-json/wp/v2/posts",
    "CRA": "https://www.cra.org.ar/prensa/",
    "SRA": "https://www.sra.ar/comunicacion/"
   },
-  "inventario_verificado": "2026-12-18",
+  "inventario_verificado": "2026-12-28",
   "nuevos_en_la_corrida": 0,
   "ultima_corrida": "2026-12-28"
  },
@@ -2511,6 +2511,9 @@
    "fecha": "2026-12-18",
    "origen": "codificacion ADR-0384",
    "titulo": "Resumen semanal de actividades de la Sociedad Rural Argentina"
+  },
+  "SRA|262": {
+   "origen": "codificacion ADR-0384"
   },
   "SRA|29": {
    "origen": "codificacion ADR-0384"

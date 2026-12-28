@@ -265,6 +265,7 @@ Los ADR son inmutables en su decisión: si se revierte, se crea un ADR nuevo que
 | [0435](0435-produccion-legislativa-desde-la-base-abierta-de-infoleg.md) | Si el catálogo de Diputados no responde, la producción legislativa sale de la base abierta de InfoLeg | `produccion_legislativa` | vigente |
 | [0436](0436-comisiones-caidas-desde-el-buscador-con-cache-incremental.md) | Comisiones caídas sale del buscador de Diputados, con una caché incremental | `comisiones_caidas` | vigente |
 | [0452](0452-las-fechas-de-la-cac-son-las-de-cada-nota.md) | Las fechas de los comunicados de la CAC son las de cada nota | `apoyo_comercio` | vigente |
+| [0453](0453-la-sra-se-lee-con-un-lector-externo-si-el-sitio-rechaza.md) | La SRA se lee con un lector externo si su sitio rechaza al colector | `apoyo_campo` | vigente |
 
 ### Gestión (ITCG)
 

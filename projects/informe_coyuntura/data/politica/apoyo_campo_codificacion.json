@@ -15671,6 +15671,26 @@
    "concordancia": "acuerdo"
   },
   {
+   "camara": "SRA",
+   "id": "262",
+   "fecha": "2026-12-23",
+   "titulo": "Novedades sobre la venta del predio de La Rural",
+   "texto": "23 de Diciembre, 2026\n\nLa Sociedad Rural Argentina destaca la decisión de la Corte Suprema de Justicia de la Nación, que por unanimidad rechazó los recursos presentados por la Fiscalía y la Agencia de Administración de Bienes del Estado (AABE) en la causa vinculada con la venta del predio de La Rural, realizada en 1991. Se trata de una decisión que pone fin definitivo a la causa penal y constituye un importante reconocimiento a la posición jurídica de nuestra institución.\n\nEste fallo reafirma la importancia del respeto irrestricto a las garantías constitucionales, la seguridad jurídica y el debido proceso como pilares fundamentales del Estado de Derecho. Las instituciones y los ciudadanos deben contar con reglas claras y con la certeza de que sus derechos serán respetados. La resolución de la Corte representa un paso significativo en ese sentido, al poner límite a una controversia judicial que se extendió durante décadas.\n\nSin perjuicio de esta decisión, aún resta que la Justicia Civil y Comercial Federal se expida sobre la validez del decreto dictado en 2012, mediante el cual se dispuso la anulación de la venta del predio y su restitución al Estado Nacional. La Sociedad Rural Argentina continuará defendiendo sus derechos por las vías institucionales y judiciales correspondientes, con la convicción de que la seguridad jurídica, el respeto a la propiedad privada y el cumplimiento de la Constitución Nacional son condiciones indispensables para el desarrollo del país.",
+   "url": "https://www.sra.ar/262-novedades-sobre-la-venta-del-predio-de-la-rural",
+   "pasada_1": {
+    "postura": "apoyo",
+    "destinatario": "judicial"
+   },
+   "pasada_2": {
+    "postura": "apoyo",
+    "destinatario": "judicial"
+   },
+   "postura": "apoyo",
+   "destinatario": "judicial",
+   "motivo": "Celebra el fallo de la Corte Suprema sobre la venta de su predio; interpela a la Justicia, también en lo que queda pendiente (la validez del decreto de 2012). No cuenta para el saldo.",
+   "concordancia": "acuerdo"
+  },
+  {
    "camara": "CONINAGRO",
    "id": "72450",
    "fecha": "2026-12-22",

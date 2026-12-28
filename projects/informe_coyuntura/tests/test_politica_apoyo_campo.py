@@ -586,3 +586,68 @@ def test_la_ficha_el_adr_y_la_formula_declaran_el_promedio_por_camara():
     f = formulas[formulas.index("  apoyo_campo: {"):formulas.index("  apoyo_comercio: {")]
     assert "promedio simple de los saldos" in f and "\\sum" in f
     assert "promedio simple de los saldos de cada cámara" in adr and "estado: 'aceptado'" in adr
+
+
+# ── ADR-0453: el lector externo cuando el sitio de la SRA responde 403 ───────
+
+def _externo(monkeypatch, paginas, **extra):
+    """Keenable de mentira: devuelve `paginas` {url: markdown}; `extra` pisa los campos de estado."""
+    class R:
+        def __init__(self, urls):
+            self.urls = urls
+
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return {"results": [{"url": u, "content": paginas[u], "stale": False, "truncated": False, **extra}
+                                for u in self.urls if u in paginas]}
+    monkeypatch.setattr(politica.requests, "post", lambda url, json=None, **k: R(json["urls"]))
+
+
+class _Rechaza:
+    def get(self, *a, **k):
+        class R:
+            status_code, text = 403, "Just a moment..."
+
+            def raise_for_status(self):
+                raise politica.requests.HTTPError("403")
+        return R()
+
+
+LISTADO_MD = ("# Notas\n\n[![Novedades](https://source.sra.ar/a.jpg)\\\n\\\n**Novedades sobre la venta**]"
+              "(https://www.sra.ar/262-novedades)\n\n[**Recomposición salarial**](https://www.sra.ar/260-recomposicion)"
+              "[**Novedades sobre la venta**](https://www.sra.ar/262-novedades)")
+P1 = "https://www.sra.ar/comunicacion/?page=1"
+
+
+def test_si_la_sra_responde_403_se_lee_con_el_lector_externo(monkeypatch):
+    nota = "https://www.sra.ar/262-novedades"
+    _externo(monkeypatch, {P1: LISTADO_MD, nota: "# Novedades sobre la venta\n\n23 de Diciembre, 2026\n\nLa SRA destaca."})
+    out = politica._sra_listado(_Rechaza(), paginas=1)
+    assert [(c["id"], c["titulo"]) for c in out] == [("262", "Novedades sobre la venta"), ("260", "Recomposición salarial")]
+    leida = politica._sra_comunicado(out[0], _Rechaza())
+    assert leida["fecha"] == "2026-12-23" and "La SRA destaca." in leida["texto"] and "externo" not in leida
+
+
+@pytest.mark.parametrize("extra", [{"stale": True}, {"truncated": True}, {"error": {"status": 429}}])
+def test_una_lectura_externa_vieja_cortada_o_con_error_no_comprueba_el_inventario(monkeypatch, extra):
+    _externo(monkeypatch, {P1: LISTADO_MD}, **extra)
+    with pytest.raises(ValueError, match="en vivo y completa"):
+        politica._sra_listado(_Rechaza(), paginas=1)
+
+
+def test_el_lector_externo_sin_tarjetas_o_sin_la_pagina_es_un_error(monkeypatch):
+    _externo(monkeypatch, {P1: "# Notas\n\nJust a moment..."})
+    with pytest.raises(ValueError, match="sin tarjetas legibles"):
+        politica._sra_listado(_Rechaza(), paginas=1)
+    _externo(monkeypatch, {})
+    with pytest.raises(ValueError, match="faltan"):
+        politica._sra_listado(_Rechaza(), paginas=1)
+
+
+def test_la_nota_externa_sin_fecha_o_con_otro_titulo_no_se_carga(monkeypatch):
+    c = {"id": "262", "titulo": "Novedades", "url": "https://www.sra.ar/262-novedades", "externo": True}
+    for texto in ("# Novedades\n\nSin fecha.", "# Otra nota\n\n23 de Diciembre, 2026\n\nTexto."):
+        _externo(monkeypatch, {c["url"]: texto})
+        assert politica._sra_comunicado(c, _Rechaza()) is None

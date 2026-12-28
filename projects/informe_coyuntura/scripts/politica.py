@@ -3406,6 +3406,7 @@ APOYO_CAMPO_CAMARAS = ("CONINAGRO", "SRA", "CRA")
 CONINAGRO_POSTS_URL = "https://www.coninagro.org.ar/wp-json/wp/v2/posts"
 SRA_COMUNICACION_URL = "https://www.sra.ar/comunicacion/"
 CRA_PRENSA_URL = "https://www.cra.org.ar/prensa/"
+LECTOR_EXTERNO_URL = "https://api.keenable.ai/v1/fetch/public"
 APOYO_CAMPO_DESDE = "2023-12-10"      # asunción de Milei: primer día del período
 # Desde cuándo conserva archivo el sitio de cada cámara, si es después del
 # período: el sitio de la SRA empieza el 21-ene-2025 (el anterior,
@@ -3460,6 +3461,47 @@ def _coninagro_listado(session: requests.Session, paginas: int = 1) -> list[dict
     return salida
 
 
+def _lector_externo(urls: list[str]) -> dict[str, str]:
+    """{url: markdown} de páginas que el sitio no le entrega al colector, leídas EN VIVO con Keenable (ADR-0453).
+
+    Sin clave: `/v1/fetch/public`, hasta 10 páginas por llamada y con un límite por IP. Una página con error,
+    cortada o servida de una copia vieja levanta un error: el inventario se da por comprobado sólo si se leyó
+    lo que el sitio muestra hoy."""
+    salida = {}
+    for i in range(0, len(urls), 10):
+        tanda = urls[i:i + 10]
+        r = requests.post(LECTOR_EXTERNO_URL, timeout=90, headers={"X-Keenable-Title": "lector-comunicados"},
+                          json={"urls": tanda, "retrieval": {"max_age_hours": 0}, "content": {"max_chars": 60000}})
+        r.raise_for_status()
+        for x in r.json()["results"]:
+            if x.get("error") or x.get("stale") is not False or x.get("truncated") is not False or not x.get("content"):
+                raise ValueError(f"lector externo: {x.get('url')} no se leyó en vivo y completa")
+            salida[x["url"]] = x["content"]
+        faltan = [u for u in tanda if u not in salida]
+        if faltan:
+            raise ValueError(f"lector externo: faltan {faltan}")
+    return salida
+
+
+def _sra_listado_externo(paginas: int) -> list[dict]:
+    """Las tarjetas del listado de la SRA leídas del markdown: `**título** … ](https://www.sra.ar/262-…)`."""
+    urls = [f"{SRA_COMUNICACION_URL}?page={p}" for p in range(1, paginas + 1)]
+    textos = _lector_externo(urls)
+    salida: dict[str, dict] = {}
+    for u in urls:
+        desde = leidas = 0
+        for m in re.finditer(r"\]\((https://www\.sra\.ar/(\d+)-[^)\s]+)\)", textos[u]):
+            titulos = re.findall(r"\*\*(.+?)\*\*", textos[u][desde:m.start()], re.S)
+            desde = m.end()
+            if titulos:
+                leidas += 1
+                salida.setdefault(m[2], {"id": m[2], "titulo": _texto_limpio_html(titulos[0]), "url": m[1],
+                                         "externo": True})
+        if not leidas:
+            raise ValueError("listado de la SRA sin tarjetas legibles en el lector externo")
+    return list(salida.values())
+
+
 def _sra_listado(session: requests.Session, paginas: int = 2) -> list[dict]:
     """Tarjetas (id, título, fecha) del listado de comunicación de la SRA. El
     sitio escapa saltos de línea dentro del `href` (`&#10;&#9;/245-…`): se
@@ -3467,6 +3509,10 @@ def _sra_listado(session: requests.Session, paginas: int = 2) -> list[dict]:
     salida = []
     for p in range(1, paginas + 1):
         r = session.get(SRA_COMUNICACION_URL, params={"page": p}, timeout=HTTP_TIMEOUT)
+        if getattr(r, "status_code", 200) == 403:
+            # Desde el 28-dic-2026 el sitio pide una verificación de navegador; su robots.txt permite leerlo.
+            print("  [INFO] apoyo/SRA: el sitio responde 403; se lee con el lector externo (ADR-0453)")
+            return _sra_listado_externo(paginas)
         r.raise_for_status()
         r.encoding = "utf-8"          # el sitio nuevo no declara charset: requests leía latin-1
         tarjetas = re.findall(r"<article .*?</article>", r.text, re.S)
@@ -3495,7 +3541,23 @@ def _sra_listado(session: requests.Session, paginas: int = 2) -> list[dict]:
     return list({c["id"]: c for c in salida}.values())
 
 
+def _sra_comunicado_externo(c: dict) -> dict | None:
+    """La nota leída del markdown: título en `# …` y fecha en una línea propia («23 de Diciembre, 2026»)."""
+    t = _lector_externo([c["url"]])[c["url"]]
+    h1 = re.search(r"^# (.+)$", t, re.M)
+    if not h1 or re.sub(r"\W+", "", h1[1].lower()) != re.sub(r"\W+", "", c["titulo"].lower()):
+        return None
+    f = re.search(r"^\s*(\d{1,2}) de ([A-Za-z]+), (\d{4})\s*$", t, re.M)
+    if not f or f[2].lower() not in _MESES_ES:
+        return None
+    fecha = date(int(f[3]), _MESES_ES.index(f[2].lower()) + 1, int(f[1])).isoformat()
+    return {"camara": "SRA", "id": c["id"], "fecha": fecha, "titulo": h1[1].strip(),
+            "texto": t[h1.end():].strip(), "url": c["url"]}
+
+
 def _sra_comunicado(c: dict, session: requests.Session) -> dict | None:
+    if c.get("externo"):
+        return _sra_comunicado_externo(c)
     r = session.get(c["url"], timeout=HTTP_TIMEOUT)
     if r.status_code != 200:
         return None
