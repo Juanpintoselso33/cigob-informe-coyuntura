@@ -70,11 +70,11 @@
    }
   },
   "concordancia": {
-   "n": 21,
-   "kappa_postura": 0.864,
-   "acuerdo_postura": 0.905,
-   "kappa_destinatario": 0.829,
-   "acuerdo_destinatario": 0.905,
+   "n": 22,
+   "kappa_postura": 0.871,
+   "acuerdo_postura": 0.909,
+   "kappa_destinatario": 0.846,
+   "acuerdo_destinatario": 0.909,
    "desacuerdos": 3,
    "adjudicados": 3,
    "pendientes": 0,
@@ -649,6 +649,32 @@
    "postura": "neutro",
    "destinatario": "externo_o_propio",
    "motivo": "Cambio de autoridades propias",
+   "concordancia": "acuerdo",
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "AFAC",
+   "id": "6270",
+   "fecha": "2026-12-22",
+   "titulo": "Sanción del Presupuesto Nacional: un paso clave para brindar previsibilidad a las inversiones en la cadena automotriz y autopartista",
+   "url": "https://www.afac.org.ar/comunicaciones/comunicadosdeprensa/noticia?id=6270",
+   "firmantes": [
+    "AFAC",
+    "ADEFA"
+   ],
+   "pasada_1": {
+    "postura": "apoyo",
+    "destinatario": "congreso",
+    "nota": "Celebra el consenso del Congreso para sancionar el Presupuesto con la prórroga de los regímenes autopartista y de inversiones, una ley sancionada."
+   },
+   "pasada_2": {
+    "postura": "apoyo",
+    "destinatario": "congreso",
+    "nota": "«Celebramos el consenso alcanzado entre las distintas fuerzas políticas del Congreso de la Nación para la sanción de la Ley de Presupuesto»: apoyo a una ley sancionada."
+   },
+   "postura": "apoyo",
+   "destinatario": "congreso",
+   "motivo": "Celebra el consenso del Congreso para sancionar el Presupuesto con la prórroga de los regímenes autopartista y de inversiones, una ley sancionada.",
    "concordancia": "acuerdo",
    "afecta_el_puntaje": false
   }

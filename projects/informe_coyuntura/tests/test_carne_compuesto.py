@@ -242,3 +242,17 @@ def test_bovinos_con_la_tabla_por_columnas_de_nov_2026(monkeypatch):
     monkeypatch.setattr(consumo_carnes, "_texto_pdf", lambda b: sin_febrero)
     with pytest.raises(ValueError):
         consumo_carnes.parsear_bovinos(b"")
+
+
+def test_con_las_tres_fuentes_caidas_la_card_sale_de_lo_acumulado(monkeypatch, tmp_path):
+    """Del 24 al 28-dic-2026 SAGYP dio 404 en las tres: la card cayó a CICCRA
+    (agosto) mientras la serie seguía en octubre."""
+    def caida(*a, **k):
+        raise consumo_carnes.requests.HTTPError("404")
+    esperado = consumo_carnes.registro_del_mes(consumo_carnes.series_por_carne())
+    monkeypatch.setattr(consumo_carnes, "_bajar", caida)
+    assert consumo_carnes.fetch_consumo_carnes() == esperado
+    # Sin nada acumulado no hay de dónde sacarlo: tiene que fallar.
+    monkeypatch.setattr(consumo_carnes, "STORE", tmp_path / "no_existe.json")
+    with pytest.raises(RuntimeError):
+        consumo_carnes.fetch_consumo_carnes()

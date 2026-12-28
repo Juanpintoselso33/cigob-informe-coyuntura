@@ -381,9 +381,10 @@ def test_el_listado_de_came_empareja_enlace_titulo_y_fecha_dentro_de_la_misma_ta
 
 
 def test_el_listado_de_cac_lee_el_enlace_de_pagina_siguiente_en_vez_de_fijarlo(monkeypatch):
-    pagina1 = ('<a href="/noticias/uno">x</a> <div>7 de octubre de 2026</div>'
+    pagina1 = ('<div class="prensa_text-block-fecha">Miércoles 7 de octubre de 2026</div><a href="/noticias/uno">x</a>'
                '<a href="?abc123_page=2">siguiente</a>')
-    pagina2 = '<a href="/noticias/dos">x</a> <div>29 de septiembre de 2026</div>'
+    pagina2 = ('<div class="prensa_text-block-fecha">Martes 29 de septiembre de 2026</div><a href="/noticias/dos">x</a>'
+               '<div class="prensa_text-block-fecha">Lunes 7 de septiembre de 2026</div><a href="/noticias/tres">x</a>')
     pedidas = []
 
     class R:
@@ -400,9 +401,10 @@ def test_el_listado_de_cac_lee_el_enlace_de_pagina_siguiente_en_vez_de_fijarlo(m
             return R(pagina2 if "abc123_page=2" in url else pagina1)
 
     out = politica._cac_listado(S(), paginas=2)
-    assert [c["slug"] for c in out] == ["uno", "dos"]
+    assert [c["slug"] for c in out] == ["uno", "dos", "tres"]
     assert pedidas[1].endswith("?abc123_page=2")
-    assert out[1]["fecha"] == "2026-09-29"
+    # Cada una con SU fecha, que va antes del enlace, y no la de la tarjeta siguiente.
+    assert [c["fecha"] for c in out] == ["2026-10-07", "2026-09-29", "2026-09-07"]
 
 
 def test_el_detector_del_comercio_corre_antes_que_el_colector_de_la_card():

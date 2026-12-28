@@ -90,10 +90,10 @@ def test_los_casos_de_camarco_y_bancos_son_los_del_corpus():
 def test_el_corpus_de_afac_tiene_el_texto_de_cada_nota_del_registro():
     textos = {c["id"]: c["texto"] for c in CORPUS_AFAC["casos"]}
     ids = [c["id"] for c in IND["casos"]] + [a["id"] for a in IND["archivados_estadisticos"]]
-    assert sorted(ids) == sorted(textos) and len(ids) == 41
+    assert sorted(ids) == sorted(textos) and len(ids) == 42
     assert all(len(textos[i]) > 150 for i in ids)
-    assert CORPUS_AFAC["_meta"]["total_en_listado"] == len(CORPUS_AFAC["listado"]) == 171
-    assert sum(1 for x in CORPUS_AFAC["listado"] if x["incluido"]) == 41
+    assert CORPUS_AFAC["_meta"]["total_en_listado"] == len(CORPUS_AFAC["listado"]) == 172
+    assert sum(1 for x in CORPUS_AFAC["listado"] if x["incluido"]) == 42
 
 
 @pytest.mark.parametrize("cam", sorted(REGISTROS))
@@ -116,7 +116,7 @@ def test_cada_caso_tiene_las_dos_lecturas_y_ningun_agente_adjudica(cam):
 
 # ── la concordancia ────────────────────────────────────────────────────────
 
-@pytest.mark.parametrize("cam,kp,kd", [("CAMARCO", 0.900, 0.857), ("BANCOS", 0.943, 0.918), ("AFAC", 0.864, 0.829)])
+@pytest.mark.parametrize("cam,kp,kd", [("CAMARCO", 0.900, 0.855), ("BANCOS", 0.943, 0.918), ("AFAC", 0.871, 0.846)])
 def test_el_kappa_se_recalcula_del_registro(cam, kp, kd):
     reg = REGISTROS[cam]
     casos = reg["casos"]
@@ -131,7 +131,7 @@ def test_el_kappa_se_recalcula_del_registro(cam, kp, kd):
 def test_el_kappa_de_afac_sobre_las_41_con_los_informes_es_el_medido():
     """Antes de archivar los informes periódicos el kappa era 0,805 y 0,773: sale
     de las lecturas descartadas que guarda cada archivado."""
-    pares = [(c["pasada_1"], c["pasada_2"]) for c in IND["casos"]] + [
+    pares = [(c["pasada_1"], c["pasada_2"]) for c in IND["casos"] if c["fecha"] <= "2026-10-27"] + [
         (a["lecturas_descartadas"]["pasada_1"], a["lecturas_descartadas"]["pasada_2"]) for a in IND["archivados_estadisticos"]]
     assert len(pares) == 41
     assert abs(_kappa([(a["postura"], b["postura"]) for a, b in pares]) - 0.805) < 0.0015
@@ -157,10 +157,10 @@ def test_las_adjudicaciones_son_las_de_juan():
     assert real == ADJUDICADOS
 
 
-def test_quedan_pendientes_42_desacuerdos_y_ninguno_decide_el_puntaje():
+def test_quedan_pendientes_43_desacuerdos_y_ninguno_decide_el_puntaje():
     pend = {cam: [c for c in reg["casos"] if c["concordancia"] == "pendiente_adjudicacion"]
             for cam, reg in REGISTROS.items()}
-    assert {k: len(v) for k, v in pend.items()} == {"CAMARCO": 40, "BANCOS": 2, "AFAC": 0}
+    assert {k: len(v) for k, v in pend.items()} == {"CAMARCO": 41, "BANCOS": 2, "AFAC": 0}
     for cam, casos in pend.items():
         assert REGISTROS[cam]["_meta"]["concordancia"]["pendientes"] == len(casos)
         for c in casos:

@@ -1,4 +1,5 @@
 """Colector de gestión: estados de las fuentes licitatorias."""
+import pytest
 import sys
 from pathlib import Path
 
@@ -191,3 +192,18 @@ def test_rigi_mide_lo_aprobado_contra_la_promesa(monkeypatch):
     monkeypatch.setattr(gestion, "_rigi_evaluacion", lambda: (40, 400000.0))
     assert gestion.fetch_rigi_inversiones()["valor"] == 76.2
     assert gestion.rigi_sobre_promesa(gestion.RIGI_PROMESA_MUSD) == 100.0
+
+
+@pytest.mark.parametrize("encabezado", [
+    ["provincia", "nombre", "inv-comprometida", "enlace"],
+    ["provincia Provincia", "nombre Nombre del proyecto",
+     "inv-comprometida Inversión total", "enlace Enlace"],   # desde el 24-dic-2026
+])
+def test_rigi_lee_el_sheet_con_o_sin_etiqueta_en_el_encabezado(monkeypatch, encabezado):
+    import gestion
+    filas = [encabezado,
+             ["Mendoza", "Parque Solar", "211", ""],
+             ["Río Negro", "Oleoducto", "2.900", ""],
+             ["Neuquén", "Oleoducto", "2.900", ""]]   # multi-provincia: cuenta una vez
+    monkeypatch.setattr(gestion, "_rigi_sheet_csv", lambda tab: filas)
+    assert gestion._rigi_aprobados() == (2, 3111.0)

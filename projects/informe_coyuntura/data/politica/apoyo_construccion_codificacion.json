@@ -90,14 +90,14 @@
    }
   },
   "concordancia": {
-   "n": 628,
+   "n": 638,
    "kappa_postura": 0.9,
-   "acuerdo_postura": 0.99,
-   "kappa_destinatario": 0.857,
-   "acuerdo_destinatario": 0.941,
-   "desacuerdos": 42,
+   "acuerdo_postura": 0.991,
+   "kappa_destinatario": 0.855,
+   "acuerdo_destinatario": 0.94,
+   "desacuerdos": 43,
    "adjudicados": 2,
-   "pendientes": 40,
+   "pendientes": 41,
    "desacuerdos_que_afectan_el_puntaje": 0,
    "pendientes_que_afectan_el_puntaje": 0,
    "umbral_minimo": 0.7,
@@ -16464,6 +16464,266 @@
    "postura": "neutro",
    "destinatario": "externo_o_propio",
    "motivo": "Renovación de autoridades propias.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "50080",
+   "fecha": "2026-12-03",
+   "titulo": "Nuevas oportunidades de desarrollo profesional para el sector de la construcción en Corrientes",
+   "url": "https://www.camarco.org.ar/2026/12/03/nuevas-oportunidades-de-desarrollo-profesional-para-el-sector-de-la-construccion-en-corrientes/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Informa un convenio entre la delegación Corrientes y un consejo profesional, un acto institucional que no evalúa ninguna medida ni interpela a un poder."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Informa la firma de un convenio de capacitación entre la Delegación Corrientes y un consejo profesional: acto institucional que no comenta ninguna medida ni interpela a un poder."
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Informa un convenio entre la delegación Corrientes y un consejo profesional, un acto institucional que no evalúa ninguna medida ni interpela a un poder.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "50094",
+   "fecha": "2026-12-04",
+   "titulo": "Reunión de CAMARCO JOVEN en la Delegación Santa Fe",
+   "url": "https://www.camarco.org.ar/2026/12/04/reunion-de-camarco-joven-en-la-delegacion-santa-fe/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Es una reunión interna de CAMARCO Joven sobre agenda y organización propias."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Reunión interna de CAMARCO Joven Santa Fe sobre agenda 2027 y representación: asunto propio de la cámara."
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Es una reunión interna de CAMARCO Joven sobre agenda y organización propias.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "50101",
+   "fecha": "2026-12-04",
+   "titulo": "TIIC realizó su cierre anual y presentó a los seleccionados de la Convocatoria 2026",
+   "url": "https://www.camarco.org.ar/2026/12/04/tiic-realizo-su-cierre-anual-y-presento-a-los-seleccionados-de-la-convocatoria-2026/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Informa el cierre anual del espacio de innovación de la cámara y los proyectos seleccionados, un asunto propio."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Cierre anual del espacio de innovación TIIC y presentación de proyectos seleccionados: actividad propia, sin postura sobre medidas."
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Informa el cierre anual del espacio de innovación de la cámara y los proyectos seleccionados, un asunto propio.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "50119",
+   "fecha": "2026-12-04",
+   "titulo": "CAMARCO Equidad en el III Foro Mujer Activa con Voz",
+   "url": "https://www.camarco.org.ar/2026/12/04/camarco-equidad-en-el-iii-foro-mujer-activa-con-voz/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Reporta la participación en un foro del gobierno provincial y, aunque cita elogiosamente el programa, el hecho informado es el encuentro y la cámara no interpela a ningún poder."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "provincias_municipios",
+    "nota": "Informa la participación en un foro organizado por el gobierno de Entre Ríos; los elogios al programa son de la vicegobernadora, no de la cámara, y el único poder al que refiere el texto es el provincial."
+   },
+   "postura": null,
+   "destinatario": null,
+   "motivo": "desacuerdo entre los dos lectores; pendiente de adjudicación humana",
+   "concordancia": "pendiente_adjudicacion",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "50174",
+   "fecha": "2026-12-09",
+   "titulo": "La Comisión de Insumos cerró el año con un análisis sobre la actualidad económica",
+   "url": "https://www.camarco.org.ar/2026/12/09/la-comision-de-insumos-cerro-el-ano-con-un-analisis-sobre-la-actualidad-economica/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Resume la exposición de un economista ante una comisión interna, un diagnóstico descriptivo que no atribuye los problemas a ninguna política ni pide cambios."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Reunión de una comisión interna con un economista; describe una economía de «dos velocidades» sin atribuirla a una decisión de gobierno (regla de diagnóstico estructural)."
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Resume la exposición de un economista ante una comisión interna, un diagnóstico descriptivo que no atribuye los problemas a ninguna política ni pide cambios.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "50222",
+   "fecha": "2026-12-11",
+   "titulo": "CAMARCO participó de la inauguración del nuevo Centro de Formación de Capital Humano",
+   "url": "https://www.camarco.org.ar/2026/12/11/camarco-participo-de-la-inauguracion-del-nuevo-centro-de-formacion-de-capital-humano/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "ejecutivo_nacional",
+    "nota": "Informa la asistencia a un acto encabezado por el Presidente y la ministra de Capital Humano; por la regla de reuniones es neutro, aunque el acto es con el Ejecutivo nacional."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "ejecutivo_nacional",
+    "nota": "Informa la presencia en la inauguración de un centro de formación de Capital Humano encabezada por Milei y Pettovello: es un acto institucional, sin postura explícita, pero referido a una política del Gobierno nacional."
+   },
+   "postura": "neutro",
+   "destinatario": "ejecutivo_nacional",
+   "motivo": "Informa la asistencia a un acto encabezado por el Presidente y la ministra de Capital Humano; por la regla de reuniones es neutro, aunque el acto es con el Ejecutivo nacional.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "50259",
+   "fecha": "2026-12-17",
+   "titulo": "IERIC Cobros: nueva plataforma de pagos",
+   "url": "https://www.camarco.org.ar/2026/12/17/ieric-cobros-nueva-plataforma-de-pagos/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Anuncia una plataforma de pagos del IERIC para el sector, un aviso operativo sin postura."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Aviso de servicio sobre la nueva plataforma de pagos del IERIC, organismo del propio sector; no valora la medida ni interpela a un poder."
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Anuncia una plataforma de pagos del IERIC para el sector, un aviso operativo sin postura.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "50277",
+   "fecha": "2026-12-17",
+   "titulo": "La FIIC brindará un Taller de Integridad",
+   "url": "https://www.camarco.org.ar/2026/12/17/la-fiic-brindara-un-taller-de-integridad/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Convoca a un taller de integridad de la federación interamericana, sin comentar ninguna medida."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Convocatoria a un taller de integridad de la FIIC, federación internacional del sector: agenda institucional."
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Convoca a un taller de integridad de la federación interamericana, sin comentar ninguna medida.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "50086",
+   "fecha": "2026-12-21",
+   "titulo": "Se realizó el Webinar Impacto de la inversión en infraestructura",
+   "url": "https://www.camarco.org.ar/2026/12/21/se-realizo-el-webinar-impacto-de-la-inversion-en-infraestructura/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Reseña un webinar técnico de CICA y FIIC sobre cómo medir el impacto de la infraestructura, sin señalar ninguna decisión de gobierno ni dirigirse a un poder concreto."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Crónica de un webinar técnico de CICA y FIIC sobre cómo medir el impacto de la infraestructura; defiende la inversión en general, sin evaluar una medida ni dirigirse a un gobierno."
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Reseña un webinar técnico de CICA y FIIC sobre cómo medir el impacto de la infraestructura, sin señalar ninguna decisión de gobierno ni dirigirse a un poder concreto.",
+   "concordancia": "acuerdo",
+   "firmantes": [
+    "CAMARCO"
+   ],
+   "g6": false,
+   "afecta_el_puntaje": false
+  },
+  {
+   "camara": "CAMARCO",
+   "id": "50374",
+   "fecha": "2026-12-22",
+   "titulo": "Los Bronces: una advertencia para el futuro del cobre argentino",
+   "url": "https://www.camarco.org.ar/2026/12/22/los-bronces-una-advertencia-para-el-futuro-del-cobre-argentino/",
+   "pasada_1": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Es un análisis sobre el riesgo regulatorio en Chile que no critica ninguna política argentina vigente y solo sugiere reforzar la coordinación del tratado minero binacional."
+   },
+   "pasada_2": {
+    "postura": "neutro",
+    "destinatario": "externo_o_propio",
+    "nota": "Columna firmada por un tercero que analiza el riesgo de depender de infraestructura y permisos chilenos; advierte sobre una condición, no contra una medida argentina, y aclara que «sería incorrecto atribuir el desastre» a las reformas de Kast; el asunto se decide en Chile y en el plano bilateral."
+   },
+   "postura": "neutro",
+   "destinatario": "externo_o_propio",
+   "motivo": "Es un análisis sobre el riesgo regulatorio en Chile que no critica ninguna política argentina vigente y solo sugiere reforzar la coordinación del tratado minero binacional.",
    "concordancia": "acuerdo",
    "firmantes": [
     "CAMARCO"

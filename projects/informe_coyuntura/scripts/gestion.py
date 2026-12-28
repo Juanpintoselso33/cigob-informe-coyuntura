@@ -2644,6 +2644,16 @@ def _rigi_sheet_csv(tab: str) -> list:
     return list(_csv.reader(_io.StringIO(r.text)))
 
 
+def _rigi_columnas(encabezado: list) -> dict:
+    """{clave: posición} de una pestaña del sheet. La celda trae la clave sola
+    («nombre») o la clave y su etiqueta («nombre Nombre del proyecto»): vale el
+    primer token. 'evaluacion' cambió a la segunda forma en jul-2026 y 'dataset'
+    el 24-dic-2026."""
+    claves = [(c or "").split()[0].strip().lower() if (c or "").strip() else ""
+              for c in encabezado]
+    return {k: i for i, k in enumerate(claves) if k}
+
+
 def _rigi_monto(raw: str) -> float:
     """Parsea un monto en millones de USD (es-AR: punto miles, coma decimal)."""
     s = raw.replace(".", "").replace(",", ".").strip()
@@ -2658,7 +2668,7 @@ def _rigi_aprobados() -> tuple:
     pestaña 'dataset'. Dedupe por título: un proyecto multi-provincia ocupa varias
     filas pero cuenta una vez (igual que el `Set(titulo)` del sitio oficial)."""
     rows = _rigi_sheet_csv("dataset")
-    ci = {n: i for i, n in enumerate(rows[0])}
+    ci = _rigi_columnas(rows[0])
     n_idx, inv_idx = ci["nombre"], ci["inv-comprometida"]
     proyectos: dict = {}
     for r in rows[1:]:
@@ -2676,8 +2686,7 @@ def _rigi_evaluacion() -> tuple:
     ahora traen 'clave Etiqueta' en la misma celda y los valores en la fila
     siguiente — se toma el primer token como clave y la primera fila numérica."""
     rows = _rigi_sheet_csv("evaluacion")
-    claves = [(c or "").split()[0].strip().lower() if c else "" for c in rows[0]]
-    ci = {k: i for i, k in enumerate(claves) if k}
+    ci = _rigi_columnas(rows[0])
     for fila in rows[1:]:
         try:
             return int(float(fila[ci["cantidad"]])), _rigi_monto(fila[ci["inversion"]])
@@ -2705,7 +2714,7 @@ def rigi_proyectos_aprobados() -> list:
     en RIGI_FECHAS_PATH y solo se fetchea del BO para proyectos nuevos. Reconstruye
     la serie histórica que la plataforma oficial no publica."""
     rows = _rigi_sheet_csv("dataset")
-    ci = {n: i for i, n in enumerate(rows[0])}
+    ci = _rigi_columnas(rows[0])
     proy: dict = {}
     for r in rows[1:]:
         if not r or not r[0] or r[0] == "Provincia":

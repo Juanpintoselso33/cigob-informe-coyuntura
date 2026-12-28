@@ -3129,8 +3129,11 @@ def _cac_listado(session: requests.Session, paginas: int = 2) -> list[dict]:
         r = session.get(url, timeout=HTTP_TIMEOUT)
         r.raise_for_status()
         r.encoding = "utf-8"
-        for href, _, d in re.findall(
-                r'href="(/noticias/[^"]+)"(.*?)(\d{1,2} de [a-z]+ de \d{4})', r.text, re.S):
+        # En la tarjeta la fecha va ANTES del enlace. Hasta el 28-dic-2026 se
+        # tomaba la que venía después, que es la de la tarjeta siguiente.
+        for d, href in re.findall(
+                r'class="[^"]*fecha[^"]*">[^<\d]*(\d{1,2} de [a-z]+ de \d{4})'
+                r'(?:(?!class="[^"]*fecha).)*?href="(/noticias/[^"]+)"', r.text, re.S):
             m = re.match(r"(\d{1,2}) de (\w+) de (\d{4})", d)
             mes = _MESES_CAC.get(m.group(2).lower()) if m else None
             if mes:

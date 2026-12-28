@@ -316,4 +316,16 @@ def registro_del_mes(series: dict) -> dict:
 
 
 def fetch_consumo_carnes() -> dict:
-    return registro_del_mes(series_por_carne(actualizar_store()))
+    """Si las tres fuentes fallan a la vez, la card sale de lo ya acumulado, que
+    es el mismo dato de SAGYP con su mes: la serie que puntúa lee ese archivo, y
+    con otra fuente (CICCRA) la tarjeta quedaba en un mes y el puntaje en otro
+    (24 al 28-dic-2026: el sitio le daba 404 a GitHub y G4 frenó cinco noches).
+    La antigüedad la vigila el gate (G2) por la fecha del dato."""
+    try:
+        store = actualizar_store()
+    except RuntimeError as e:
+        store = cargar_store()
+        if not all(store[c] for c in CARNES):
+            raise
+        logger.warning("%s — se usa lo acumulado", e)
+    return registro_del_mes(series_por_carne(store))

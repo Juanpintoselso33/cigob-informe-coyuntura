@@ -7,6 +7,7 @@
   "Argentina LNG": "2026-11-25",
   "Bajo del Choique - La Invernada": "2026-10-15",
   "Carbonatos Profundos (DCP)": "2026-01-13",
+  "Desarrollo Integrado Loma Jarillosa Este - Puesto Silva Oeste": "2026-12-21",
   "Diablillos": "2026-05-07",
   "Expansión Fase 1B": "2026-03-31",
   "Fertilizantes": "2026-09-03",
@@ -16,6 +17,7 @@
   "Los Toldos": "2026-10-08",
   "PSJ Cobre Mendocino": "2026-06-01",
   "Parque Eólico Olavarría": "2025-08-26",
+  "Parque Eólico la Rinconada": "2026-11-13",
   "Parque Solar El Quemado y Anexos": "2025-01-07",
   "Proyecto Carbonatos Profundos (DCP)": "2026-01-13",
   "Proyecto Los Azules": "2025-10-13",
@@ -25,6 +27,8 @@
   "Proyecto Terminal Multipropósito Timbúes": "2025-11-19",
   "Proyecto Vaca Muerta Oleoducto Sur (VMOS)": "2025-03-20",
   "Proyecto de Licuefacción de Gas Natural": "2025-04-29",
+  "Proyecto de Procesamiento": "2026-11-12",
+  "Proyecto de Transporte, Fraccionamiento, Almacenamiento y Comercialización": "2026-11-12",
   "Proyecto de la Sucursal Dedicada de Liex S.A": "2026-07-27",
   "Rincón": "2025-05-30",
   "Rincón de Aranda": "2026-07-20",
@@ -36,5 +40,6 @@
   "Toyota": "2026-10-21",
   "UT RIGI Los Toldos": "2026-10-08",
   "Vaca Muerta Oleoducto Sur (VMOS)": "2025-03-20",
-  "Vicuña": "2026-07-28"
+  "Vicuña": "2026-07-28",
+  "YPF LNG": "2026-11-25"
 }

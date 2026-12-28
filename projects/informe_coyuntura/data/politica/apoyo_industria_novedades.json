@@ -5,24 +5,11 @@
   "fuentes": {
    "AFAC": "https://afac.org.ar/Api/api/Noticias/GetByFilter"
   },
-  "inventario_verificado": "2026-12-23",
-  "nuevos_en_la_corrida": 1,
-  "ultima_corrida": "2026-12-23"
+  "inventario_verificado": "2026-12-28",
+  "nuevos_en_la_corrida": 0,
+  "ultima_corrida": "2026-12-28"
  },
- "pendientes": {
-  "AFAC|6270": {
-   "camara": "AFAC",
-   "destinatario": null,
-   "fecha": "2026-12-22",
-   "id": "6270",
-   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
-   "pdf_url": "https://afac.org.ar/Api/imagenes/noticias/20261223_100310_Comunicado%20ADEFA%20AFAC%20Ley%20de%20Presupuesto%20Dic%202026.pdf",
-   "postura": null,
-   "texto": "",
-   "titulo": "Sanción del Presupuesto Nacional: un paso clave para brindar previsibilidad a las inversiones en la cadena automotriz y autopartista",
-   "url": "https://www.afac.org.ar/comunicaciones/comunicadosdeprensa/noticia?id=6270"
-  }
- },
+ "pendientes": {},
  "revisadas": {
   "AFAC|5486": {
    "origen": "no se codifica (ADR-0391): informe estadístico periódico"
