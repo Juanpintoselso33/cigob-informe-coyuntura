@@ -17,6 +17,29 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
 
 ---
 
+## 0a. Edición de diciembre (reunión del 28-dic-2026)
+
+- **Corte: 31-dic. Publicación: miércoles 13-ene, con OK de Juan.** Lo que quiera entrar tiene que estar en
+  la corrida de la medianoche del 31. No usar «publicar» del workflow el 13: congela con los datos de ese día
+  (ver la edición de noviembre). La etiqueta va en el commit de la corrida del 31.
+- **Al publicar, poner al día las fichas** que no se tocaron para no cambiar la edición de noviembre:
+  `ocupacion_eph`, `subocupacion_demandante` y rótulo del IPC (ADR-0451), `icg_utdt` (0455),
+  `consumo_supermercados` (0457), `ipi_manufacturero` y `alquiler_real` (0458). Completar también
+  `indicadores` en esos ADR.
+- **[L] Nafta y luz en «Consumo», suma cero: decidir.** El peso de la dimensión en el índice no cambia. Falta
+  el documento de Luis con las ponderaciones: se buscó el 28-dic en WhatsApp, Drive, correo y Slack y no está.
+  Medido con los datos de ese día (nafta 92,9; luz 99,7; índice de impacto social hoy 100,87):
+  - 5 % cada una, ceden todos en proporción: 100,88.
+  - 10 % cada una, ceden todos en proporción (lo que hacía ADR-0448): 100,90.
+  - 5 % cada una, ceden sólo los dos de vehículos: 100,68.
+  - Los siete por igual: 101,27.
+  Falta decidir también si entra en diciembre o en enero.
+- **[J] Fuentes que publican sólo el último dato: relevarlas.** Si el Monitor se cae unos días, esos datos no
+  se recuperan. Ver cuáles son y si necesitan un aviso propio en Slack.
+- **Con fecha:** conciliación judicial, renovar el 11-ene (vence el tope de 14 días). Clave de la API del
+  INDEC, renovar en abril (vence el 1-may-2027).
+- **Di Tella:** su planilla no se puede leer; la confianza se carga a mano cada mes (ADR-0455).
+
 ## 0. Edición de noviembre (publicada el 1-dic-2026, retirada el 2-dic, republicada el 3-dic con la lectura de Luis)
 
 - **Republicada el 3-dic con `lectura-del-mes/2026-11.md`**, el texto de Luis tal como lo mandó (pidió no
