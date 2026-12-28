@@ -1,5 +1,5 @@
 {
-  "revisado_en": "2026-10-15",
+  "revisado_en": "2026-12-28",
   "criterio": "Quién pidió cada sesión de Diputados que quedó en minoría (ADR-0358). oposicion = la pidieron bloques no oficialistas: no cuenta en veto_quorum. oficialismo = la pidió LLA o un aliado con apoyo de LLA (Ficha Limpia, PRO): cuenta. Cada entrada lleva la fuente que lo dice. Desde el 12-nov-2026 el id es «período-reunión» del índice de Diputados (el portal dejó de exponer el id numérico); id_anterior es el viejo.",
   "sesiones": [
     {
@@ -121,6 +121,15 @@
       "quien": "8 bloques (32 diputados firmantes): UxP, Provincias Unidas, Frente de Izquierda, Coalición Cívica, Encuentro Federal, Primero San Luis, Defendamos Córdoba, Coherencia. Resultado (121 presentes) no verificado en fuente, viene del pedido",
       "fuente": "https://www.perfil.com/noticias/politica/diputados-la-oposicion-pidio-sesion-para-tratar-el-dnu-7023-discapacidad-y-endeudamiento-familiar.phtml",
       "cita": "Ocho bloques firmaron el pedido; sumados reúnen 122 legisladores, siete menos que los 129 necesarios"
+    },
+    {
+      "id": "144-10",
+      "fecha": "2026-11-18",
+      "convocante": "oficialismo",
+      "tema": "Ley de Defensa de la Soberanía Nacional («Ley Malvinas»), reforma de la Carta Orgánica del Banco Central y otros cinco proyectos",
+      "quien": "La Libertad Avanza (Gabriel Bornoroni, jefe del bloque, y otros diputados oficialistas); 126 presentes de 129. No dieron quórum Provincias Unidas ni el MID",
+      "fuente": "https://adnsur.com.ar/politica/por-falta-de-quorum--se-cayo-la-sesion-en-diputados-que-debatia-la-ley-malvinas-y-la-reforma-del-banco-central_a6afdcbfad6e1c370fe9c2eda",
+      "cita": "La convocatoria había sido solicitada por el presidente del bloque de La Libertad Avanza, Gabriel Bornoroni, junto con otros diputados oficialistas"
     }
   ]
 }
