@@ -205,6 +205,32 @@ def eph(series_id: str, timeout=None) -> list:
     return filas
 
 
+def leer(servicio: str, filtros: dict, timeout=None) -> dict:
+    """{'YYYY-MM': valor} de un servicio mensual, para las series que no reemplazan a una de
+    datos.gob.ar (ADR-0457). Dos filas del mismo mes son un filtro incompleto: levanta."""
+    token = _token()
+    if not token:
+        raise RuntimeError("no hay INDEC_API_TOKEN en el entorno")
+    consulta, serie, offset = {k: f"eq.{v}" for k, v in filtros.items()}, {}, 0
+    while True:
+        pagina = _pedir(servicio, {**consulta, "order": "periodo", "limit": PAGINA, "offset": offset},
+                        token, timeout)
+        for f in pagina:
+            valor, p = _numero(f.get("valor")), str(f["periodo"])
+            if valor is None:
+                continue
+            mes = f"{p[:4]}-{p[4:6]}"
+            if mes in serie:
+                raise ValueError(f"{servicio}: {mes} vino repetido; los filtros no aíslan una sola serie")
+            serie[mes] = valor
+        if len(pagina) < PAGINA:
+            break
+        offset += PAGINA
+    if not serie:
+        raise ValueError(f"el Catálogo API-INDEC no trajo filas para {servicio}")
+    return serie
+
+
 def _filas(series_id: str, timeout=None) -> list:
     """[[YYYY-MM-01, valor]] ascendente, con la escala de datos.gob.ar."""
     if series_id in _cache:

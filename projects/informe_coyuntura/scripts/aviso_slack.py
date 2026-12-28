@@ -421,6 +421,21 @@ def problemas_fuentes(log: str) -> list[dict]:
     return out
 
 
+_NO_COINCIDEN = re.compile(r"WARNING\s+collectors\.\w+ — (\w+): (.*no coinciden en .*)$", re.M)
+
+
+def problemas_cotejo_fuentes(log: str) -> list[dict]:
+    """Un dato que se lee por dos caminos y no da lo mismo (ADR-0457). Espera a la segunda corrida:
+    mientras el organismo publica, un archivo puede salir antes que el otro."""
+    return [_problema(
+        f"cotejo-fuentes:{ind}", "🟡", f"«{rotulo(ind)}»: las dos fuentes no coinciden",
+        f"«{rotulo(ind)}»: las dos fuentes vuelven a coincidir", [
+            "*Qué ve la gente:* el dato de la API del INDEC.",
+            f"*Por qué:* {msg[:200]}.",
+            "*Qué hacer:* comparar las dos con el informe del INDEC y ver cuál está bien.",
+        ], huella=ind, umbral=2) for ind, msg in dict(_NO_COINCIDEN.findall(log)).items()]
+
+
 def midio_las_fuentes(log: str) -> bool:
     """¿Llegó la corrida al final de los colectores? Si se cortó antes, que una fuente no aparezca
     en el log no quiere decir que haya vuelto."""
@@ -736,6 +751,7 @@ def problemas_degradado(log: str, log_bq: str = "", estado_bq: str = "",
             f"«{rotulo(ind)}» ya no tiene registros para cotejar", cuerpo, huella="\n".join(sorted(d["registro"] for d in items))))
 
     out += problemas_fuentes(log)
+    out += problemas_cotejo_fuentes(log)
 
     archivo = analizar_bigquery(log_bq, estado_bq)
     if archivo:

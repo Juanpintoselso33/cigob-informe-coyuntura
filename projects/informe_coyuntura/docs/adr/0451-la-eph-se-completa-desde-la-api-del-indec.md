@@ -6,7 +6,7 @@ fecha: 2026-12-23
 cinturon: 'transversal'
 indice: 'ITCIS'
 archivos: ['scripts/indec_api.py', 'scripts/datos_gob.py', 'scripts/vida_cotidiana.py', 'tests/test_indec_api.py']
-relacionado: ['0383', '0417', '0418', '0445']
+relacionado: ['0383', '0417', '0418', '0445', '0457']
 ambito: 'Fuentes · el último trimestre de la EPH sale de la API del INDEC, y una demora aislada de esa API se reintenta'
 origen: 'Revisión de la API del INDEC pedida por Juan el 23-dic-2026: «fijate lo del indec más en detalle […] hacele análisis, mantenimiento».'
 ---

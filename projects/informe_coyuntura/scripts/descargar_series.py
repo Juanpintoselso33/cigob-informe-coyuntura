@@ -3303,7 +3303,7 @@ VIDA_DERIVADAS += [
     # corrida, igual que la DNRPA.
     ("consumo_supermercados", "índice (2017 = 100, desestacionalizado)",
      "INDEC — Encuesta de supermercados, ventas a precios constantes "
-     "(serie_supermercados.xlsx, Cuadro 1)",
+     "(Catálogo API-INDEC; respaldo: serie_supermercados.xlsx)",
      fetch_consumo_supermercados_serie),
     # inseguridad = IVI mensual (ADR-0032); el SNIC anual sigue como serie de
     # contraste bajo clave propia (sin card: alimenta la ficha y validaciones)

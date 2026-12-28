@@ -15,7 +15,14 @@ victimización. Ninguno mira lo que el hogar se llevó de la góndola.
 Medido antes de incorporarlo: el 43% de su nivel y el **82% de su movimiento
 mes a mes** no los puede reproducir el ITCIS con sus seis dimensiones juntas.
 
-## La serie sale del INDEC, no de su espejo (ADR-0256)
+## Primero la API del INDEC, después su planilla (ADR-0457)
+
+Desde el 28-dic-2026 la serie sale de `encuesta_supermercados`, en el Catálogo API-INDEC, con la
+planilla de abajo como respaldo y como control: si las dos traen el mismo último mes y algún valor
+no coincide, se publica la API y sale un aviso. Si la planilla tiene un mes más, manda la planilla.
+Un token vencido no frena esta serie, a diferencia de las que no tienen respaldo al día.
+
+## La planilla sale del INDEC, no de su espejo (ADR-0256)
 
 `Cuadro 1` de `serie_supermercados.xlsx`, columna **serie desestacionalizada**:
 el mismo número que publica el INDEC en su informe técnico. Se toma la
@@ -53,6 +60,7 @@ no arranca con la firma de un zip, no es un xlsx y el colector levanta.
 import datetime as dt
 import io
 import logging
+import os
 import re
 import statistics
 
@@ -63,6 +71,7 @@ from pathlib import Path as _Path
 if str(_Path(__file__).resolve().parents[2]) not in _sys.path:
     _sys.path.append(str(_Path(__file__).resolve().parents[2]))  # scripts/: datos_gob
 import datos_gob  # noqa: E402
+import indec_api  # noqa: E402
 
 logger = logging.getLogger(__name__)
 
@@ -81,6 +90,11 @@ HTTP_TIMEOUT = 60
 # `/Nivel4/Tema/3/1/34`, la vista parcial que arma la página de Supermercados.
 FUENTE_XLSX = "https://www.indec.gob.ar/ftp/cuadros/economia/serie_supermercados.xlsx"
 HOJA = "Cuadro 1"
+API_SERVICIO = "encuesta_supermercados"
+API_FILTROS = {"cuadro_web": "1", "jurisdiccion_cod": "00", "tipo_de_indicador": "Índice",
+               "tipo_de_precios": "Precios Constantes"}
+# Los dos archivos dan el mismo número con más de seis decimales (118 meses, 28-dic-2026).
+COINCIDEN_MAX = 0.05
 FILA_ENCABEZADO = 3          # 'Período' | 'Serie original' | 'Serie desestacionalizada (1)'
 FILA_PRIMER_DATO = 7
 
@@ -214,6 +228,43 @@ def _serie_del_libro(contenido: bytes) -> tuple[dict, int, str]:
     return serie, base_declarada(titulo), cobertura_declarada(titulo)
 
 
+def _serie_de_la_api() -> tuple[dict, int] | None:
+    """(serie, año base) desde la API del INDEC, o `None` si no se pudo: queda la planilla.
+
+    La API no escribe la base, pero se comprueba con sus datos: es el año en que el índice
+    original promedia 100."""
+    if "INDEC_API_TOKEN" not in os.environ:
+        return None
+    try:
+        serie = indec_api.leer(API_SERVICIO, {**API_FILTROS, "serie": "Desestacionalizada"})
+        original = indec_api.leer(API_SERVICIO, {**API_FILTROS, "serie": "Original"})
+        bases = [a for a in sorted({m[:4] for m in original})
+                 if len(v := [x for m, x in original.items() if m[:4] == a]) == 12
+                 and abs(sum(v) / 12 - 100) < 0.01]
+        if len(bases) != 1:
+            raise ValueError(f"no se reconoce el año base del índice (candidatos: {bases})")
+        return serie, int(bases[0])
+    except Exception as e:                                    # noqa: BLE001
+        logger.warning("consumo_supermercados: la API del INDEC no sirvió (%s); se lee la planilla", e)
+        return None
+
+
+def _elegir(api: dict, planilla: dict) -> bool:
+    """¿Se publica la API? Avisa si las dos llegan al mismo mes y no dicen lo mismo."""
+    if max(planilla) > max(api):
+        logger.warning("consumo_supermercados: la planilla llega a %s y la API a %s; se usa la planilla",
+                       max(planilla), max(api))
+        return False
+    if max(planilla) == max(api):
+        distintos = [m for m in sorted(set(api) & set(planilla)) if abs(api[m] - planilla[m]) > COINCIDEN_MAX]
+        if distintos:
+            m = distintos[-1]
+            # `aviso_slack.problemas_cotejo_fuentes` busca esta frase.
+            logger.warning("consumo_supermercados: la API y la planilla del INDEC no coinciden en %d meses "
+                           "(%s: %.2f y %.2f); se publica la API", len(distintos), m, api[m], planilla[m])
+    return True
+
+
 def _serie_del_espejo() -> dict | None:
     """La misma serie en la API de datos.gob.ar, o `None` si no contesta.
 
@@ -232,7 +283,7 @@ def _serie_del_espejo() -> dict | None:
         return None
 
 
-def _contrastar(serie: dict, espejo: dict) -> float | None:
+def _contrastar(serie: dict, espejo: dict, contra: str = "espejo de datos.gob.ar") -> float | None:
     """Divergencia mediana en variación m/m, en pp. Levanta si se pasa del tope.
 
     Compara **variaciones**, no niveles: si el INDEC rebasea el índice, los
@@ -253,7 +304,7 @@ def _contrastar(serie: dict, espejo: dict) -> float | None:
     dif = statistics.median(abs(a[m] - b[m]) * 100 for m in comunes)
     if dif > CONTRASTE_MAX_PP:
         raise ValueError(
-            f"{HOJA}: la serie leída diverge del espejo de datos.gob.ar en "
+            f"{HOJA}: la serie leída diverge de {contra} en "
             f"{dif:.3f} pp de variación mensual mediana sobre {len(comunes)} meses "
             f"(tope {CONTRASTE_MAX_PP}). Las dos publican la MISMA serie: esto no "
             "es una revisión, es una columna distinta")
@@ -269,7 +320,19 @@ def fetch_consumo_supermercados() -> dict:
     La unidad también sale de acá (ADR-0243), leída del título del cuadro:
     card, serie y web dejan de tener cada una su copia del rótulo.
     """
-    serie, anio_base, ult_declarado = _serie_del_libro(_descargar_xlsx())
+    api = _serie_de_la_api()
+    try:
+        serie, anio_base, ult_declarado = _serie_del_libro(_descargar_xlsx())
+    except Exception as e:                                    # noqa: BLE001
+        if api is None:
+            raise
+        logger.warning("consumo_supermercados: la planilla de respaldo no se pudo leer (%s)", e)
+        serie, ult_declarado = {}, None
+    planilla = None
+    if api and (not serie or _elegir(api[0], serie)):
+        planilla = serie or None
+        serie, anio_base = api
+        ult_declarado = max(serie)
     if not serie:
         raise ValueError(f"{HOJA}: la planilla no devolvió ningún punto")
 
@@ -291,8 +354,11 @@ def fetch_consumo_supermercados() -> dict:
             f"{HOJA}: el título declara cobertura hasta {ult_declarado} y la "
             f"lectura llegó a {ult}; la planilla y su encabezado no coinciden")
 
-    espejo = _serie_del_espejo()
-    dif = _contrastar(serie, espejo) if espejo else None
+    if planilla:
+        dif = _contrastar(serie, planilla, "la planilla del INDEC")
+    else:
+        espejo = _serie_del_espejo()
+        dif = _contrastar(serie, espejo) if espejo else None
 
     unidad = f"índice ({anio_base} = 100, desestacionalizado)"
     logger.info("consumo_supermercados OK: %s = %.1f (%d meses, %s%s)",

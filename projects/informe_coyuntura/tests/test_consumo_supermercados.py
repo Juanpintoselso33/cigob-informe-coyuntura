@@ -465,3 +465,79 @@ class _RequestsConHTML:
 class _RequestsQueExplota:
     RequestException = Exception
     def get(self, *a, **k): raise RuntimeError("timeout")
+
+
+# ── La API del INDEC primero, la planilla de respaldo y control (ADR-0457) ──
+LARGA = [(f"{a}-{m:02d}", 90.0 + (a * 7 + m * 3) % 11) for a in range(2017, 2027) for m in range(1, 13)
+         if (a, m) <= (2026, 10)]
+
+
+def _con_api(monkeypatch, serie):
+    monkeypatch.setattr(_col, "_serie_de_la_api", lambda: (dict(serie), 2017) if serie else None)
+
+
+def _sin_planilla(monkeypatch):
+    def cae():
+        raise _col.FuenteINDECError("no se pudo descargar")
+    monkeypatch.setattr(_col, "_descargar_xlsx", cae)
+
+
+def test_manda_la_api_y_la_planilla_controla(monkeypatch, caplog):
+    _con_api(monkeypatch, LARGA)
+    _con_libro(monkeypatch, LARGA)
+    d = _col.fetch_consumo_supermercados()["consumo_supermercados"]
+    assert (d["fecha"], d["anio_base"]) == ("2026-10", 2017)
+    assert "no coinciden" not in caplog.text
+
+
+def test_si_no_coinciden_se_publica_la_api_y_sale_el_aviso(monkeypatch, caplog):
+    _con_api(monkeypatch, LARGA[:-1] + [("2026-10", 80.3)])
+    _con_libro(monkeypatch, LARGA[:-1] + [("2026-10", 81.0)])
+    assert _col.fetch_consumo_supermercados()["consumo_supermercados"]["valor"] == 80.3
+    import aviso_slack
+    linea = next(r.getMessage() for r in caplog.records if "no coinciden" in r.getMessage())
+    log = f"16:09:12 WARNING collectors.indec_supermercados — {linea}"
+    [p] = aviso_slack.problemas_cotejo_fuentes(log)
+    assert p["clave"] == "cotejo-fuentes:consumo_supermercados"
+    assert p["clave"] in {x["clave"] for x in aviso_slack.problemas_degradado(log)}
+
+
+def test_sin_api_entra_la_planilla_y_sin_planilla_entra_la_api(monkeypatch):
+    _con_api(monkeypatch, None)
+    _con_libro(monkeypatch, LARGA)
+    assert _col.fetch_consumo_supermercados()["consumo_supermercados"]["fecha"] == "2026-10"
+    _con_api(monkeypatch, LARGA)
+    _sin_planilla(monkeypatch)
+    assert _col.fetch_consumo_supermercados()["consumo_supermercados"]["fecha"] == "2026-10"
+    _con_api(monkeypatch, None)
+    with pytest.raises(_col.FuenteINDECError):
+        _col.fetch_consumo_supermercados()
+
+
+def test_la_api_atrasada_no_hace_retroceder_la_card(monkeypatch):
+    _con_api(monkeypatch, LARGA[:-1])
+    _con_libro(monkeypatch, LARGA)
+    assert _col.fetch_consumo_supermercados()["consumo_supermercados"]["fecha"] == "2026-10"
+
+
+def test_un_token_vencido_no_frena_la_serie_y_la_base_sale_de_los_datos(monkeypatch):
+    monkeypatch.setenv("INDEC_API_TOKEN", "x.y.z")
+
+    def vencido(*a, **k):
+        raise _col.indec_api.TokenRechazado("vencido")
+    monkeypatch.setattr(_col.indec_api, "leer", vencido)
+    assert _col._serie_de_la_api() is None
+
+    original = {f"{a}-{m:02d}": (100.0 if a == 2017 else 90.0) + (1 if m % 2 else -1)
+                for a in (2017, 2018) for m in range(1, 13)}
+    monkeypatch.setattr(_col.indec_api, "leer",
+                        lambda s, f: original if f["serie"] == "Original" else dict(LARGA))
+    assert _col._serie_de_la_api() == (dict(LARGA), 2017)
+
+
+def test_un_filtro_que_mezcla_series_levanta(monkeypatch):
+    monkeypatch.setenv("INDEC_API_TOKEN", "x.y.z")
+    monkeypatch.setattr(_col.indec_api, "_pedir", lambda *a, **k: [{"periodo": 202610, "valor": 1},
+                                                                   {"periodo": 202610, "valor": 2}])
+    with pytest.raises(ValueError, match="repetido"):
+        _col.indec_api.leer("encuesta_supermercados", {})

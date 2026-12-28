@@ -5,7 +5,6 @@ estado: 'aceptado'
 fecha: 2026-12-28
 cinturon: 'vida'
 indice: 'ITCIS'
-indicadores: [icg_utdt]
 archivos: ['scripts/descargar_series.py', 'scripts/vida_cotidiana/collectors/utdt_icc.py', 'data/vida/utdt_publicado.json', 'tests/test_utdt_publicado.py']
 relacionado: ['0242', '0345', '0454']
 ambito: 'ITCIS · `icg_utdt` e `icc_utdt` · qué se usa cuando la planilla de la UTDT no se puede leer'
@@ -31,6 +30,10 @@ páginas de resultados. El Monitor quedó en noviembre con diciembre ya difundid
 Opción 1. `data/vida/utdt_publicado.json` guarda cada valor con su fuente. Se usa sólo si la planilla
 falla por la red y sólo agrega meses posteriores; cuando la planilla vuelve a leerse, manda ella. La 2
 va contra lo que pide el sitio.
+
+**Pendiente con la edición de diciembre.** Toca `icg_utdt`, pero `indicadores` va vacío y la ficha no lo cuenta
+todavía: las fichas se ven también en la edición mensual publicada (noviembre), como en ADR-0451. Al publicar
+diciembre hay que completar `indicadores` y anotar en la ficha de `icg_utdt` que diciembre (1,94) se tomó de lo que difunde la universidad, con dos decimales.
 
 ### Consecuencias
 
