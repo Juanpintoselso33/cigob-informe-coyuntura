@@ -1,6 +1,6 @@
 {
   "fecha_padron": "2026-06-05",
-  "revisado_hasta": "2026-12-12",
+  "revisado_hasta": "2026-12-28",
   "estado": "reconstruccion_estimada_con_limites",
   "criterio": "Ajustes documentados del flujo de titulares sobre el universo habilitado del padrón. No equivalen a cargos en ejercicio: el momento de jura puede diferir del nombramiento.",
   "limites": [
@@ -13,7 +13,8 @@
     "Revisión del 2026-10-08: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada). El Consejo de la Magistratura entre el 29 de septiembre y el 8 de octubre no publicó destituciones: las juras del 29-sep (Catania y Galván Greenway, decretos 1092 y 1093/2026) y del 5-oct (Fernández Escarguel y Rastellino, decretos 913 y 922/2026, que ya figuran en el CSV) corresponden a designaciones ya registradas, y la audiencia de debate ante el Jurado de Enjuiciamiento contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) empezó el 6-oct sin resolución, así que todavía no es una baja. En la Primera Sección del Boletín Oficial del 29 de septiembre al 8 de octubre no hay decretos del rubro Justicia con nombramientos ni renuncias de jueces; los dos decretos de renuncia de esas fechas son del Ministerio Público y quedan fuera del universo del padrón (1148/2026, defensora pública oficial federal de Corrientes, desde el 1-nov; 1154/2026, fiscal general adjunto ante la Cámara Criminal y Correccional Federal, desde el 1-sep). Ningún juez del padrón figura entre los fallecimientos de la semana.",
     "Revisión del 2026-10-20: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 9 al 20 de octubre (ediciones del 9, 13, 14, 15, 16, 19 y 20; el 12 fue feriado) no hay decretos de nombramiento ni renuncia de jueces ni del Ministerio Público, y las tres leyes del período (27.826, 27.827 y 27.828) no crean cargos judiciales. El Consejo de la Magistratura no publicó destituciones: el Jurado de Enjuiciamiento escuchó los alegatos contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) el 14-oct y pasó a deliberar sin fallo, así que todavía no es una baja; las juras del 15 y 16-oct (Battilana en el Juzgado Criminal y Correccional N° 30, Di Giorgio en el Tribunal Oral Criminal y Correccional N° 10 y Polizza en el N° 14) corresponden a los decretos 929, 935 y 637/2026, que ya figuran en el CSV. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas).",
     "Revisión del 2026-11-03: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 21 de octubre al 3 de noviembre (ediciones del 21, 22, 23, 26, 27, 28, 29 y 30 de octubre y del 2 y 3 de noviembre) no hay decretos de nombramiento, renuncia ni traslado de jueces, ni leyes que creen cargos judiciales; el único decreto del rubro es la renuncia 1275/2026 (BO 27-oct) de una fiscal ante el Juzgado Federal de Bell Ville, del Ministerio Público y fuera del universo. El Jurado de Enjuiciamiento destituyó el 29-oct a Gastón Salmain, titular del Juzgado Federal N° 1 de Rosario: se registra como baja desde esa fecha. El Consejo de la Magistratura no publicó otras destituciones ni juras en la ventana. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas).",
-    "Revisión del 2026-12-12: los CSV de designaciones y renuncias de datos.jus.gob.ar no traen filas posteriores al 2026-11-16. En la Primera Sección del Boletín Oficial del 17 de noviembre al 11 de diciembre (sin ediciones el 21, 22, 23, 28 y 29-nov ni del 5 al 8 y el 12-dic; los decretos 1371 a 1489/2026 salen contiguos) se registran tres renuncias de jueces (1379/2026, Reconquista, desde el 1-dic; 1380/2026, Sala II de la Cámara del Trabajo, desde el 1-feb-2027; 1419/2026, San Rafael, desde el 1-ene-2027) y diecisiete nombramientos firmados el 9-dic (1447 a 1452, 1454 a 1462, 1480 y 1481): doce suman un titular nuevo, cuatro son titulares del padrón que cambian de cargo (Romero, D'Alessandro, Almeida Pons y Moreno Espeja) y uno va al Tribunal Federal de Juicio de Resistencia, no habilitado en el padrón. Los decretos 1465 a 1467/2026 nombran conjueces y no cubren cargos titulares; los del Ministerio Público quedan fuera del universo. El Consejo de la Magistratura no publicó destituciones ni fallecimientos en la ventana (la destitución de Salmain, del 29-oct, ya está registrada); no reemplaza un censo de acordadas."
+    "Revisión del 2026-12-12: los CSV de designaciones y renuncias de datos.jus.gob.ar no traen filas posteriores al 2026-11-16. En la Primera Sección del Boletín Oficial del 17 de noviembre al 11 de diciembre (sin ediciones el 21, 22, 23, 28 y 29-nov ni del 5 al 8 y el 12-dic; los decretos 1371 a 1489/2026 salen contiguos) se registran tres renuncias de jueces (1379/2026, Reconquista, desde el 1-dic; 1380/2026, Sala II de la Cámara del Trabajo, desde el 1-feb-2027; 1419/2026, San Rafael, desde el 1-ene-2027) y diecisiete nombramientos firmados el 9-dic (1447 a 1452, 1454 a 1462, 1480 y 1481): doce suman un titular nuevo, cuatro son titulares del padrón que cambian de cargo (Romero, D'Alessandro, Almeida Pons y Moreno Espeja) y uno va al Tribunal Federal de Juicio de Resistencia, no habilitado en el padrón. Los decretos 1465 a 1467/2026 nombran conjueces y no cubren cargos titulares; los del Ministerio Público quedan fuera del universo. El Consejo de la Magistratura no publicó destituciones ni fallecimientos en la ventana (la destitución de Salmain, del 29-oct, ya está registrada); no reemplaza un censo de acordadas.",
+    "Revisión del 2026-12-28: la planilla de designaciones de datos.jus.gob.ar ya incluye los decretos del 9-dic, que estaban cargados desde el Boletín Oficial, y la de renuncias no trae normas posteriores al 25-nov; ninguna agrega movimientos nuevos. En la Primera Sección del Boletín Oficial del 11 al 28 de diciembre (ediciones del 11, 14 al 18, 21 al 24 y 28; los decretos 1485 a 1530/2026 salen contiguos) hay tres nombramientos de jueces firmados el 22-dic: el 1521/2026 (Juzgado Federal N° 1 de San Juan) y el 1522/2026 (Tribunal Oral en lo Criminal y Correccional N° 22) suman un titular nuevo cada uno, y el 1520/2026 pasa al titular del Juzgado Federal N° 2 de Corrientes al N° 1, sin efecto neto. Coinciden con los pliegos aprobados por el Senado el 17-dic. El 1523 y el 1526/2026 son del Ministerio Público de la Defensa, fuera del universo, y no hay renuncias de jueces ni leyes que creen cargos judiciales. El Consejo de la Magistratura no publicó destituciones: sólo juras de designaciones ya registradas y el sorteo del Jurado de Enjuiciamiento. No se encontraron en la prensa fallecimientos de jueces en actividad; la búsqueda no es exhaustiva."
   ],
   "movimientos": [
     {
@@ -1204,6 +1205,42 @@
       "motivo": "Lista de conjueces; no cubre cargos titulares.",
       "fuente": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351559/20261210",
       "clasificacion": "conjueces",
+      "cargo_previo": []
+    },
+    {
+      "norma": "1520/2026",
+      "tipo": "designacion",
+      "fecha": "2026-12-22",
+      "delta": 0,
+      "motivo": "Titular ya presente en el universo del padrón; cambio de cargo, no nueva persona titular.",
+      "persona": "VALLEJOS, Juan Carlos",
+      "cargo_nuevo": "Juzgado Federal de Primera Instancia N° 1 de Corrientes",
+      "fuente": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352244/20261223",
+      "clasificacion": "designacion",
+      "cargo_previo": "Juzgado Federal de Primera Instancia N° 2 de Corrientes"
+    },
+    {
+      "norma": "1521/2026",
+      "tipo": "designacion",
+      "fecha": "2026-12-22",
+      "delta": 1,
+      "motivo": "Designación de un nuevo titular en un cargo vacante del padrón; el designado no figura como titular en el padrón.",
+      "persona": "GASSULL, Gonzalo Luis",
+      "cargo_nuevo": "Juzgado Federal de Primera Instancia N° 1 de San Juan",
+      "fuente": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352245/20261223",
+      "clasificacion": "designacion",
+      "cargo_previo": []
+    },
+    {
+      "norma": "1522/2026",
+      "tipo": "designacion",
+      "fecha": "2026-12-22",
+      "delta": 1,
+      "motivo": "Designación de un nuevo titular en un cargo vacante del padrón; la designada venía del Ministerio Público (fiscal, decreto 1142/2013) y no figura como titular en el padrón.",
+      "persona": "BELLOQUI, Laura",
+      "cargo_nuevo": "Tribunal Oral en lo Criminal y Correccional N° 22",
+      "fuente": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352243/20261223",
+      "clasificacion": "designacion",
       "cargo_previo": []
     }
   ]
