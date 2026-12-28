@@ -4,7 +4,7 @@ id: '0454'
 estado: 'aceptado'
 fecha: 2026-12-28
 archivos: ['scripts/aviso_slack.py', 'tests/test_aviso_fuentes.py']
-relacionado: ['0309', '0350', '0453', '0455']
+relacionado: ['0309', '0350', '0453', '0455', '0456']
 ambito: 'Avisos a #monitor-alertas · fuentes que rechazan al colector'
 origen: 'Juan, 28-dic-2026: «1 y revisá más posibilidades», al ver que la Rural nos rechazaba desde hacía una semana sin un aviso.'
 ---

@@ -538,3 +538,4 @@ Los ADR son inmutables en su decisión: si se revierte, se crea un ADR nuevo que
 |---|---|---|---|
 | [0437](0437-pestana-equipo.md) | Pestaña «Equipo» |  | vigente |
 | [0454](0454-una-fuente-que-no-se-deja-leer-avisa.md) | Una fuente que no se deja leer avisa en la tercera corrida |  | vigente |
+| [0456](0456-un-vigia-avisa-si-la-corrida-no-arranca.md) | Otro proceso avisa si la corrida nocturna no arranca |  | vigente |

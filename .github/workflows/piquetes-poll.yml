@@ -56,3 +56,22 @@ jobs:
             git pull --rebase origin main
             git push
           fi
+
+  # No tiene que ver con los piquetes: está acá porque este workflow corre dos veces por día y es
+  # OTRO. Si la corrida nocturna no arranca, no puede avisar ella (ADR-0456). Job aparte: si el
+  # muestreo falla, el vigía corre igual.
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v6
+      - name: ¿Arrancó la corrida nocturna?
+        working-directory: projects/informe_coyuntura
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_CANAL_ALERTAS: ${{ secrets.SLACK_CANAL_ALERTAS }}
+        run: python3 scripts/vigia_corrida.py
