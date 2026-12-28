@@ -1,0 +1,24 @@
+{
+ "_meta": {
+  "descripcion": "Valores mensuales que la UTDT difundió en sus páginas de resultados o en la prensa, cargados a mano cuando su planilla no se puede leer (ADR-0455). Sólo agregan los meses posteriores a la última lectura de la planilla; cuando la planilla vuelve a leerse, manda ella.",
+  "por_que": "Desde el 23-dic-2026 el sitio rechaza al colector y su robots.txt no permite a los programas bajar /download.php, donde están las planillas."
+ },
+ "icg_utdt": [
+  {
+   "fecha": "2026-12-01",
+   "valor": 1.94,
+   "url": "https://www.utdt.edu/listado_contenidos.php?id_item_menu=2964",
+   "cita": "El ICG de diciembre fue de 1,94 puntos, nivel que representa un descenso de 4,7% respecto del mes anterior.",
+   "corroboracion": "https://infobae.com/politica/2026/12/28/la-confianza-en-el-gobierno-cerro-2026-en-su-nivel-mas-bajo-cayo-213-con-respecto-al-ano-pasado"
+  }
+ ],
+ "icc_utdt": [
+  {
+   "fecha": "2026-12-01",
+   "valor": 42.95,
+   "url": "https://lanacion.com.ar/politica/la-confianza-del-consumidor-subio-en-diciembre-un-48-potenciada-por-los-hogares-de-ingresos-altos-nid22122026",
+   "cita": "el Índice de Confianza del Consumidor (ICC) se ubicó en 42,95 puntos en diciembre, lo que representó un aumento del 4,79% en relación a noviembre",
+   "corroboracion": "https://www.utdt.edu/listado_contenidos.php?id_item_menu=4982"
+  }
+ ]
+}

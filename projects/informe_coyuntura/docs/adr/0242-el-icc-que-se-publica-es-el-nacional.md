@@ -6,7 +6,7 @@ fecha: 2026-08-25
 cinturon: 'vida'
 indicadores: [icc_utdt]
 archivos: ['scripts/vida_cotidiana/collectors/utdt_icc.py', 'scripts/descargar_series.py', 'tests/test_utdt_icc_columna_nacional.py', 'tests/fixtures/utdt_icc_regiones.json']
-relacionado: ['0175']
+relacionado: ['0175', '0455']
 ambito: 'Cinturón vida cotidiana · ITVC · `icc_utdt` · qué columna del cuadro de la UTDT es el índice que se publica'
 origen: 'Auditoría externa de indicadores, 25-ago-2026: «39,87 corresponde a CABA; el total nacional del mismo corte es 40,23»'
 ---

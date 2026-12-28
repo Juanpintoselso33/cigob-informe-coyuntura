@@ -3469,6 +3469,7 @@ export const FICHAS: Record<string, Ficha> = {
     faltantes: "Si la universidad no publica un mes, la tarjeta conserva el último dato y la frescura avisa a los 90 días. Si faltara, la dimensión queda sin componentes y su peso se reparte entre las otras cinco.",
     revisiones: "Cada planilla nueva reemplaza la serie completa; la universidad no suele revisar meses anteriores.",
     cambios: [
+      { fecha: "2026-12-28", cambio: "Cuando la planilla de la universidad no se puede leer, el mes nuevo se toma del valor que ella misma difunde en su página de resultados, con dos decimales en vez de tres. Se usa para diciembre de 2026 (1,94). No cambia el cálculo.", adr: "0455" },
       { fecha: "2026-10-07", cambio: "Entra al índice de impacto social como componente de la dimensión de confianza y percepción, que estaba vacía desde agosto. Hasta ahora la serie se usaba sólo para validar el índice político; deja de hacerlo porque una estadística que integra un índice no puede validar otro. Con los datos de septiembre (1,937) el componente vale 105,8 y el índice de impacto social pasa de 92,5 a cerca de 93,6.", adr: "0345" },
     ],
   },

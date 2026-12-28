@@ -2133,8 +2133,31 @@ def fetch_icc_serie(meses: int = 60) -> list:
     return out[-meses:]
 
 
+UTDT_PUBLICADO = Path(__file__).resolve().parents[1] / "data" / "vida" / "utdt_publicado.json"
+
+
+def _con_lo_publicado(indicador: str, bajar, decimales: int) -> list:
+    """La serie de la planilla de la UTDT o, si el sitio no la entrega, la guardada más los meses
+    que la universidad ya difundió y están en `utdt_publicado.json` (ADR-0455).
+
+    Sólo ante un error de red: un cambio de formato tiene que seguir fallando. Sin un mes nuevo
+    en el registro también falla, y la serie se conserva como siempre."""
+    try:
+        return bajar()
+    except requests.RequestException as e:
+        previa = sorted([r[0], float(r[2])] for r in _filas_previas("vida_cotidiana", {indicador}))
+        if not previa:
+            raise
+        registro = json.loads(UTDT_PUBLICADO.read_text(encoding="utf-8"))[indicador]
+        nuevos = sorted([x["fecha"], round(float(x["valor"]), decimales)] for x in registro)
+        if not nuevos or nuevos[-1][0] < previa[-1][0]:
+            raise
+        print(f"  [WARN] {indicador}: planilla UTDT no disponible ({e}); se suma lo publicado a la serie del store")
+        return previa + [x for x in nuevos if x[0] > previa[-1][0]]
+
+
 VIDA_DERIVADAS.append(
-    ("icc_utdt", "índice", "UTDT (ICC, serie XLS)", fetch_icc_serie)
+    ("icc_utdt", "índice", "UTDT (ICC, serie XLS)", lambda: _con_lo_publicado("icc_utdt", fetch_icc_serie, 1))
 )
 
 
@@ -3996,7 +4019,8 @@ def fetch_desregulacion_serie() -> list:
 # su serie vive en vida_cotidiana.csv. Antes estaba en gestión como insumo de
 # validación (del ITCG primero, del ITCP después).
 VIDA_DERIVADAS.append(
-    ("icg_utdt", "índice 0-5 (confianza en el gobierno)", "UTDT (ICG, serie XLS)", fetch_icg_serie))
+    ("icg_utdt", "índice 0-5 (confianza en el gobierno)", "UTDT (ICG, serie XLS)",
+     lambda: _con_lo_publicado("icg_utdt", fetch_icg_serie, 3)))
 
 
 GESTION_DERIVADAS = [

@@ -7,7 +7,7 @@ cinturon: 'vida'
 indice: 'ITVC'
 indicadores: [icg_utdt]
 archivos: ['scripts/itvc.py', 'scripts/publicar.py', 'scripts/descargar_series.py', 'scripts/validacion_externa.py', 'scripts/panel_validacion.py', 'scripts/procedencia_anclas.py', 'config.py', 'web/src/lib/datos.ts', 'web/src/lib/descripciones.ts', 'web/src/lib/formulas.ts', 'web/src/lib/fichas.ts']
-relacionado: ['0245', '0248', '0314', '0336', '0344']
+relacionado: ['0245', '0248', '0314', '0336', '0344', '0455']
 ambito: 'Cinturón impacto social · ITCIS · entra `icg_utdt` en «Confianza y percepción»; el ITCP pierde su factor común de validación'
 origen: 'Reunión del 6-oct-2026 sobre el Monitor (punto 5 de docs/261006_reunion_pendientes.md): «agregar el Índice de Confianza en el Gobierno de la UTDT a vida cotidiana».'
 ---

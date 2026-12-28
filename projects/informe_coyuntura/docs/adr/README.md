@@ -421,6 +421,7 @@ Los ADR son inmutables en su decisión: si se revierte, se crea un ADR nuevo que
 | [0447](0447-las-series-de-consumo-de-los-hogares-se-guardan-y-no-se-publican.md) | Las series de consumo de los hogares se guardan y no se publican |  | vigente |
 | [0448](0448-nafta-y-luz-entran-a-consumo.md) | Nafta y luz entran a «Consumo» | `consumo_naftas`, `consumo_electricidad`, `consumo_supermercados` | superado por [0450](0450-nafta-y-luz-vuelven-a-guardarse-sin-publicarse.md) |
 | [0450](0450-nafta-y-luz-vuelven-a-guardarse-sin-publicarse.md) | Nafta y luz vuelven a guardarse sin publicarse | `consumo_naftas`, `consumo_electricidad`, `consumo_supermercados` | vigente |
+| [0455](0455-la-confianza-de-di-tella-se-completa-con-lo-que-publica.md) | La confianza de Di Tella se completa con lo que la universidad difunde | `icg_utdt` | vigente |
 
 ### Espíritu de época
 

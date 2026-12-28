@@ -5,8 +5,10 @@ Método: scraping del listado para obtener el fname del XLS más reciente,
 Verificado: HTTP 200, descarga exitosa (184 KB), formato BIFF/OLE2.
 """
 import io
+import json
 import logging
 import re
+from pathlib import Path
 
 import requests
 import xlrd  # pip install xlrd==1.2.0  (necesario para archivos .xls OLE2)
@@ -14,6 +16,7 @@ import xlrd  # pip install xlrd==1.2.0  (necesario para archivos .xls OLE2)
 from config import UTDT_ICC_LISTADO, UTDT_ICC_DOWNLOAD_BASE, HTTP_HEADERS, HTTP_TIMEOUT
 
 logger = logging.getLogger(__name__)
+PUBLICADO = Path(__file__).resolve().parents[3] / "data" / "vida" / "utdt_publicado.json"
 
 
 def _get_latest_xls_fname() -> str:
@@ -152,6 +155,12 @@ def fetch_icc() -> dict:
         icc = _parse_icc_xls(r.content)
         results["icc_utdt"] = icc
         logger.info("ICC UTDT OK: %s = %s", icc["fecha"], icc["valor"])
+    except requests.RequestException as e:
+        logger.error("ICC UTDT FAIL: %s", e)
+        # El mismo registro que usa la serie (ADR-0455): card y serie muestran el mismo mes.
+        ultimo = max(json.loads(PUBLICADO.read_text(encoding="utf-8"))["icc_utdt"], key=lambda x: x["fecha"])
+        results["icc_utdt"] = {"valor": ultimo["valor"], "fecha": ultimo["fecha"], "unidad": "Índice",
+                               "cobertura": "total nacional"}
     except Exception as e:
         logger.error("ICC UTDT FAIL: %s", e)
     _fetch_indice_lider(results)
