@@ -1,7 +1,7 @@
 {
   "_meta": {
     "adr": "0019 Decisión 6",
-    "generated_at": "2026-12-23T18:50:48.227035+00:00",
+    "generated_at": "2026-12-28T16:41:16.472382+00:00",
     "nota": "Ancla externa: ICC UTDT (ADR-0314). También panel y factor común"
   },
   "serie_itvc": {
@@ -459,7 +459,7 @@
         "meta_reservas_fmi": -0.821,
         "recaudacion": -0.353,
         "rem_ipc_12m": 0.839,
-        "reservas_bcra": -0.309,
+        "reservas_bcra": -0.308,
         "reservas_brutas": 0.335,
         "resultado_primario": 0.779,
         "saldo_comercial_12m": 0.285,
@@ -669,7 +669,7 @@
       "reservas_bcra": {
         "actividad_tributaria": -0.226,
         "costo_financiamiento_tesoro": 0.088,
-        "credito_privado": -0.309,
+        "credito_privado": -0.308,
         "desequilibrio_monetario": -0.54,
         "emae_difusion": -0.272,
         "emae_ia": -0.351,
@@ -1176,9 +1176,9 @@
         "asistencia_directa": 0.532,
         "concesiones_infraestructura": 0.329,
         "desregulacion_normativa": 0.898,
-        "fal_modernizacion_laboral": 0.279,
+        "fal_modernizacion_laboral": 0.28,
         "gasto_funcionamiento": 0.851,
-        "juicios_trabajo_capital": -0.377,
+        "juicios_trabajo_capital": -0.378,
         "libertad_opcion_salud": 0.902,
         "privatizaciones": 0.789,
         "protocolo_antipiquetes": 0.264,
@@ -1216,7 +1216,7 @@
       "fal_modernizacion_laboral": {
         "apertura_comercial": 0.119,
         "asistencia_directa": 0.159,
-        "cepo_mulc": 0.279,
+        "cepo_mulc": 0.28,
         "concesiones_infraestructura": 0.919,
         "desregulacion_normativa": 0.54,
         "gasto_funcionamiento": 0.387,
@@ -1243,7 +1243,7 @@
       },
       "juicios_trabajo_capital": {
         "apertura_comercial": -0.302,
-        "cepo_mulc": -0.377,
+        "cepo_mulc": -0.378,
         "concesiones_infraestructura": -0.813,
         "desregulacion_normativa": -0.899,
         "fal_modernizacion_laboral": -0.747,
@@ -1620,21 +1620,21 @@
   "redundancia_itcp": {
     "diferencias": {
       "n_pares": 78,
-      "r_abs_medio": 0.199,
+      "r_abs_medio": 0.197,
       "share_altos": 0.0
     },
     "umbral": 0.7,
     "n_indicadores": 14,
     "n_pares": 78,
-    "r_abs_medio": 0.406,
+    "r_abs_medio": 0.398,
     "share_altos": 0.115,
-    "share_bajos": 0.385,
+    "share_bajos": 0.397,
     "matriz": {
       "adhesion_reformas_provincial": {
         "alineamiento_senadores_prov": -0.038,
         "apoyo_campo": 0.948,
         "apoyo_construccion": -0.191,
-        "apoyo_empresario": -0.332,
+        "apoyo_empresario": -0.331,
         "cobertura_judicial": -0.32,
         "cohesion_bloque": 0.565,
         "conflictividad_nacional": -0.267,
@@ -1648,7 +1648,7 @@
         "adhesion_reformas_provincial": -0.038,
         "apoyo_campo": 0.849,
         "apoyo_construccion": 0.086,
-        "apoyo_empresario": -0.077,
+        "apoyo_empresario": -0.079,
         "cobertura_judicial": 0.363,
         "cohesion_bloque": 0.302,
         "conflictividad_nacional": -0.399,
@@ -1662,7 +1662,7 @@
         "adhesion_reformas_provincial": 0.948,
         "alineamiento_senadores_prov": 0.849,
         "apoyo_construccion": 0.264,
-        "apoyo_empresario": 0.444,
+        "apoyo_empresario": 0.536,
         "cobertura_judicial": 0.725,
         "cohesion_bloque": -0.466,
         "conflictividad_nacional": -0.812,
@@ -1676,7 +1676,7 @@
         "adhesion_reformas_provincial": -0.191,
         "alineamiento_senadores_prov": 0.086,
         "apoyo_campo": 0.264,
-        "apoyo_empresario": 0.852,
+        "apoyo_empresario": 0.799,
         "cobertura_judicial": 0.47,
         "cohesion_bloque": -0.362,
         "conflictividad_nacional": 0.282,
@@ -1687,25 +1687,25 @@
         "votos_sobre_bancas": 0.066
       },
       "apoyo_empresario": {
-        "adhesion_reformas_provincial": -0.332,
-        "alineamiento_senadores_prov": -0.077,
-        "apoyo_campo": 0.444,
-        "apoyo_construccion": 0.852,
-        "cobertura_judicial": 0.648,
-        "cohesion_bloque": -0.606,
-        "conflictividad_nacional": 0.211,
-        "eficacia_legislativa": -0.436,
-        "insistencias_vetos": 0.935,
-        "jornadas_individuales_no_trabajadas_12m": -0.55,
-        "rechazos_decretos": 0.579,
-        "votos_sobre_bancas": 0.654
+        "adhesion_reformas_provincial": -0.331,
+        "alineamiento_senadores_prov": -0.079,
+        "apoyo_campo": 0.536,
+        "apoyo_construccion": 0.799,
+        "cobertura_judicial": 0.574,
+        "cohesion_bloque": -0.609,
+        "conflictividad_nacional": 0.216,
+        "eficacia_legislativa": -0.166,
+        "insistencias_vetos": 0.896,
+        "jornadas_individuales_no_trabajadas_12m": -0.539,
+        "rechazos_decretos": 0.502,
+        "votos_sobre_bancas": 0.432
       },
       "cobertura_judicial": {
         "adhesion_reformas_provincial": -0.32,
         "alineamiento_senadores_prov": 0.363,
         "apoyo_campo": 0.725,
         "apoyo_construccion": 0.47,
-        "apoyo_empresario": 0.648,
+        "apoyo_empresario": 0.574,
         "cohesion_bloque": -0.192,
         "conflictividad_nacional": -0.441,
         "eficacia_legislativa": -0.113,
@@ -1719,7 +1719,7 @@
         "alineamiento_senadores_prov": 0.302,
         "apoyo_campo": -0.466,
         "apoyo_construccion": -0.362,
-        "apoyo_empresario": -0.606,
+        "apoyo_empresario": -0.609,
         "cobertura_judicial": -0.192,
         "conflictividad_nacional": -0.337,
         "eficacia_legislativa": 0.114,
@@ -1733,7 +1733,7 @@
         "alineamiento_senadores_prov": -0.399,
         "apoyo_campo": -0.812,
         "apoyo_construccion": 0.282,
-        "apoyo_empresario": 0.211,
+        "apoyo_empresario": 0.216,
         "cobertura_judicial": -0.441,
         "cohesion_bloque": -0.337,
         "eficacia_legislativa": 0.689,
@@ -1747,7 +1747,7 @@
         "alineamiento_senadores_prov": -0.657,
         "apoyo_campo": -0.502,
         "apoyo_construccion": 0.238,
-        "apoyo_empresario": -0.436,
+        "apoyo_empresario": -0.166,
         "cobertura_judicial": -0.113,
         "cohesion_bloque": 0.114,
         "conflictividad_nacional": 0.689,
@@ -1761,7 +1761,7 @@
         "alineamiento_senadores_prov": 0.255,
         "apoyo_campo": 0.406,
         "apoyo_construccion": 0.727,
-        "apoyo_empresario": 0.935,
+        "apoyo_empresario": 0.896,
         "cobertura_judicial": 0.723,
         "cohesion_bloque": -0.372,
         "conflictividad_nacional": -0.248,
@@ -1775,7 +1775,7 @@
         "alineamiento_senadores_prov": -0.24,
         "apoyo_campo": -0.588,
         "apoyo_construccion": -0.403,
-        "apoyo_empresario": -0.55,
+        "apoyo_empresario": -0.539,
         "cobertura_judicial": -0.52,
         "cohesion_bloque": 0.246,
         "conflictividad_nacional": 0.189,
@@ -1789,7 +1789,7 @@
         "alineamiento_senadores_prov": 0.507,
         "apoyo_campo": 0.558,
         "apoyo_construccion": 0.43,
-        "apoyo_empresario": 0.579,
+        "apoyo_empresario": 0.502,
         "cobertura_judicial": 0.848,
         "cohesion_bloque": -0.058,
         "conflictividad_nacional": -0.487,
@@ -1803,7 +1803,7 @@
         "alineamiento_senadores_prov": -0.111,
         "apoyo_campo": -0.13,
         "apoyo_construccion": 0.066,
-        "apoyo_empresario": 0.654,
+        "apoyo_empresario": 0.432,
         "cobertura_judicial": -0.255,
         "cohesion_bloque": -0.388,
         "conflictividad_nacional": 0.228,
@@ -1827,21 +1827,11 @@
       {
         "a": "apoyo_empresario",
         "b": "insistencias_vetos",
-        "r": 0.935,
-        "n": 23,
+        "r": 0.896,
+        "n": 25,
         "dimension_a": "sector_privado",
         "dimension_b": "poder_legislativo",
         "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "apoyo_construccion",
-        "b": "apoyo_empresario",
-        "r": 0.852,
-        "n": 22,
-        "dimension_a": "sector_privado",
-        "dimension_b": "sector_privado",
-        "misma_dimension": true,
         "por_diseno": null
       },
       {
@@ -1872,6 +1862,16 @@
         "dimension_a": "sector_privado",
         "dimension_b": "conflicto_social",
         "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
+        "a": "apoyo_construccion",
+        "b": "apoyo_empresario",
+        "r": 0.799,
+        "n": 24,
+        "dimension_a": "sector_privado",
+        "dimension_b": "sector_privado",
+        "misma_dimension": true,
         "por_diseno": null
       },
       {
@@ -2636,13 +2636,13 @@
     "2026-02": 66.4,
     "2026-03": 67.3,
     "2026-04": 63.1,
-    "2026-05": 65.0,
-    "2026-06": 66.6,
+    "2026-05": 67.2,
+    "2026-06": 68.9,
     "2026-07": 66.6,
     "2026-08": 71.2,
     "2026-09": 75.8,
-    "2026-10": 80.8,
-    "2026-11": 79.8
+    "2026-10": 79.0,
+    "2026-11": 79.7
   },
   "series_dimensiones": {
     "itvc": {
@@ -3499,13 +3499,13 @@
           "2026-02": 48.7,
           "2026-03": 49.5,
           "2026-04": 48.7,
-          "2026-05": 36.1,
-          "2026-06": 34.0,
+          "2026-05": 52.1,
+          "2026-06": 50.5,
           "2026-07": 55.0,
           "2026-08": 62.0,
           "2026-09": 65.8,
-          "2026-10": 82.8,
-          "2026-11": 73.7
+          "2026-10": 70.2,
+          "2026-11": 72.9
         }
       }
     }
@@ -3803,19 +3803,19 @@
   },
   "correlaciones_itcp": {
     "niveles (ITCP vs EPU Argentina)": {
-      "r": -0.142,
+      "r": -0.169,
       "n": 22
     },
     "primeras diferencias (ITCP vs EPU)": {
-      "r": -0.087,
+      "r": -0.067,
       "n": 21
     },
     "ITCP adelantado 1 mes vs EPU": {
-      "r": -0.096,
+      "r": -0.136,
       "n": 21
     },
     "EPU adelantado 1 mes vs ITCP": {
-      "r": -0.269,
+      "r": -0.296,
       "n": 22
     },
     "niveles, sin la dimensión de sector privado": {
@@ -5290,8 +5290,8 @@
           "etiqueta": "Ventas en autoservicios mayoristas",
           "fuente": "INDEC",
           "propia": false,
-          "r_niveles": 0.405,
-          "r_diferencias": -0.18,
+          "r_niveles": 0.387,
+          "r_diferencias": -0.163,
           "n": 19
         },
         {
@@ -5299,8 +5299,8 @@
           "etiqueta": "Ventas en centros de compras",
           "fuente": "INDEC",
           "propia": false,
-          "r_niveles": 0.213,
-          "r_diferencias": -0.13,
+          "r_niveles": 0.214,
+          "r_diferencias": -0.119,
           "n": 19
         },
         {
@@ -5308,8 +5308,8 @@
           "etiqueta": "Demanda eléctrica residencial",
           "fuente": "CAMMESA",
           "propia": false,
-          "r_niveles": 0.114,
-          "r_diferencias": 0.319,
+          "r_niveles": 0.145,
+          "r_diferencias": 0.355,
           "n": 20
         },
         {
@@ -5317,8 +5317,8 @@
           "etiqueta": "Incertidumbre de política (EPU)",
           "fuente": "Banco de España / SECMCA",
           "propia": true,
-          "r_niveles": -0.142,
-          "r_diferencias": -0.087,
+          "r_niveles": -0.169,
+          "r_diferencias": -0.067,
           "n": 22
         },
         {
@@ -5326,8 +5326,8 @@
           "etiqueta": "Financiamiento externo a empresas",
           "fuente": "BCRA",
           "propia": false,
-          "r_niveles": -0.23,
-          "r_diferencias": 0.091,
+          "r_niveles": -0.237,
+          "r_diferencias": 0.096,
           "n": 19
         },
         {
@@ -5335,8 +5335,8 @@
           "etiqueta": "Consumo residencial de gas",
           "fuente": "Sec. de Energía",
           "propia": false,
-          "r_niveles": 0.002,
-          "r_diferencias": -0.06,
+          "r_niveles": 0.053,
+          "r_diferencias": -0.007,
           "n": 19
         },
         {
@@ -5344,8 +5344,8 @@
           "etiqueta": "Confianza del Consumidor (ICC de la UTDT)",
           "fuente": "UTDT",
           "propia": false,
-          "r_niveles": 0.319,
-          "r_diferencias": 0.628,
+          "r_niveles": 0.318,
+          "r_diferencias": 0.648,
           "n": 22
         },
         {
@@ -5353,8 +5353,8 @@
           "etiqueta": "Índice Líder de actividad",
           "fuente": "UTDT",
           "propia": false,
-          "r_niveles": 0.445,
-          "r_diferencias": 0.343,
+          "r_niveles": 0.464,
+          "r_diferencias": 0.366,
           "n": 21
         },
         {
@@ -5362,8 +5362,8 @@
           "etiqueta": "Inversión directa de no residentes",
           "fuente": "BCRA",
           "propia": false,
-          "r_niveles": -0.17,
-          "r_diferencias": -0.063,
+          "r_niveles": -0.199,
+          "r_diferencias": -0.112,
           "n": 19
         },
         {
@@ -5371,8 +5371,8 @@
           "etiqueta": "Inversión de cartera de no residentes",
           "fuente": "BCRA",
           "propia": false,
-          "r_niveles": -0.281,
-          "r_diferencias": -0.216,
+          "r_niveles": -0.298,
+          "r_diferencias": -0.279,
           "n": 19
         },
         {
@@ -5380,8 +5380,8 @@
           "etiqueta": "Pasajeros en transporte público",
           "fuente": "INDEC",
           "propia": false,
-          "r_niveles": 0.473,
-          "r_diferencias": 0.061,
+          "r_niveles": 0.49,
+          "r_diferencias": 0.073,
           "n": 19
         },
         {
@@ -5389,24 +5389,24 @@
           "etiqueta": "Ventas de naftas",
           "fuente": "Sec. de Energía",
           "propia": false,
-          "r_niveles": 0.124,
-          "r_diferencias": 0.182,
+          "r_niveles": 0.136,
+          "r_diferencias": 0.244,
           "n": 20
         }
       ],
       "n_propias": 1,
       "n_ajenas": 11,
       "niveles": {
-        "convergente": 0.142,
-        "discriminante": 0.252,
-        "brecha": -0.11
+        "convergente": 0.169,
+        "discriminante": 0.267,
+        "brecha": -0.098
       },
       "diferencias": {
-        "convergente": 0.087,
-        "discriminante": 0.207,
-        "brecha": -0.12
+        "convergente": 0.067,
+        "discriminante": 0.224,
+        "brecha": -0.157
       },
-      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con la única estadística de su propio terreno es 0,142 y con las 11 ajenas es 0,252. En los cambios mes a mes la separación no se sostiene: 0,087 con lo propio contra 0,207 con lo ajeno. En este plano, la asociación en magnitud es tanto o más alta con estadísticas de otros terrenos que con las del suyo. Se publica porque el estándar pide explicar las diferencias, no informar sólo las que confirman: con unos treinta meses de historia y un panel corto, es un resultado a vigilar antes que un veredicto. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
+      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con la única estadística de su propio terreno es 0,169 y con las 11 ajenas es 0,267. En los cambios mes a mes la separación no se sostiene: 0,067 con lo propio contra 0,224 con lo ajeno. En este plano, la asociación en magnitud es tanto o más alta con estadísticas de otros terrenos que con las del suyo. Se publica porque el estándar pide explicar las diferencias, no informar sólo las que confirman: con unos treinta meses de historia y un panel corto, es un resultado a vigilar antes que un veredicto. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
     }
   }
 }

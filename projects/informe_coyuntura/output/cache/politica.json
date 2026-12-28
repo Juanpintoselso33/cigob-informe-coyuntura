@@ -1,16 +1,16 @@
 {
   "cinturon": "politica",
-  "generated_at": "2026-12-23T18:10:46.634829",
-  "score": 2.1,
+  "generated_at": "2026-12-28T16:03:09.239981",
+  "score": 2.0,
   "itcp": {
-    "valor": 78.8,
+    "valor": 79.6,
     "banda": "moderadamente_aflojado",
     "banda_legible": "Moderadamente aflojado",
     "dimensiones": {
       "poder_legislativo": {
         "nombre": "Poder legislativo",
         "peso": 0.3871,
-        "puntaje": 73.3,
+        "puntaje": 73.4,
         "indicadores": {
           "eficacia_legislativa": {
             "peso": 0.55,
@@ -21,9 +21,9 @@
           },
           "cobertura_judicial": {
             "peso": 0.2,
-            "puntaje_banda": 64.4,
-            "puntaje_aplicado": 64.4,
-            "valor": 74.76,
+            "puntaje_banda": 64.9,
+            "puntaje_aplicado": 64.9,
+            "valor": 74.97,
             "peso_efectivo": 0.0774
           },
           "insistencias_vetos": {
@@ -46,13 +46,13 @@
       "alianzas_territoriales": {
         "nombre": "Alianzas territoriales",
         "peso": 0.2043,
-        "puntaje": 86.0,
+        "puntaje": 87.0,
         "indicadores": {
           "alineamiento_senadores_prov": {
             "peso": 0.3,
-            "puntaje_banda": 79.6,
-            "puntaje_aplicado": 79.6,
-            "valor": 61.3,
+            "puntaje_banda": 81.6,
+            "puntaje_aplicado": 81.6,
+            "valor": 62.8,
             "peso_efectivo": 0.1022
           },
           "adhesion_reformas_provincial": {
@@ -68,13 +68,13 @@
       "cohesion_interna": {
         "nombre": "Cohesión interna del oficialismo",
         "peso": 0.1613,
-        "puntaje": 85.4,
+        "puntaje": 84.2,
         "indicadores": {
           "cohesion_bloque": {
             "peso": 0.5,
-            "puntaje_banda": 90.3,
-            "puntaje_aplicado": 90.3,
-            "valor": 99.1,
+            "puntaje_banda": 87.9,
+            "puntaje_aplicado": 87.9,
+            "valor": 98.9,
             "peso_efectivo": 0.0806
           },
           "votos_sobre_bancas": {
@@ -112,13 +112,13 @@
       "sector_privado": {
         "nombre": "Sector empresarial",
         "peso": 0.1398,
-        "puntaje": 70.0,
+        "puntaje": 75.2,
         "indicadores": {
           "apoyo_empresario": {
             "peso": 0.25,
-            "puntaje_banda": 32.5,
-            "puntaje_aplicado": 32.5,
-            "valor": -0.45,
+            "puntaje_banda": 44.2,
+            "puntaje_aplicado": 44.2,
+            "valor": -0.333,
             "peso_efectivo": 0.035
           },
           "apoyo_comercio": {
@@ -130,9 +130,9 @@
           },
           "apoyo_campo": {
             "peso": 0.25,
-            "puntaje_banda": 54.8,
-            "puntaje_aplicado": 54.8,
-            "valor": -0.163,
+            "puntaje_banda": 64.3,
+            "puntaje_aplicado": 64.3,
+            "valor": -0.011,
             "peso_efectivo": 0.035
           },
           "apoyo_construccion": {
@@ -159,10 +159,10 @@
       "ventana_dias": 365,
       "unidad": "decretos de necesidad y urgencia publicados por ley publicada, sin contar las leyes que aprueban tratados internacionales",
       "fuente": "InfoLeg — Ministerio de Justicia (base de normas nacionales)",
-      "fecha_dato": "2026-12-23",
+      "fecha_dato": "2026-12-28",
       "desactualizado": false,
-      "ventana_desde": "2025-12-24",
-      "ventana_hasta": "2026-12-23",
+      "ventana_desde": "2025-12-29",
+      "ventana_hasta": "2026-12-28",
       "inventario_dnu": [
         {
           "norma": "Decreto DNU 942 / 2025",
@@ -395,8 +395,8 @@
           "fecha_pub": "2026-02-26"
         }
       ],
-      "detalle_txt": "38 decretos de necesidad y urgencia y 25 leyes publicados en el Boletín Oficial entre el 24/12/2025 y el 23/12/2026, sin contar 19 leyes que aprueban tratados internacionales: 1,52 decretos por ley",
-      "obtenido_en": "2026-12-23T17:56:30",
+      "detalle_txt": "38 decretos de necesidad y urgencia y 25 leyes publicados en el Boletín Oficial entre el 29/12/2025 y el 28/12/2026, sin contar 19 leyes que aprueban tratados internacionales: 1,52 decretos por ley",
+      "obtenido_en": "2026-12-28T15:41:19",
       "en_indice": false
     },
     "brecha_obra_publica": {
@@ -409,45 +409,44 @@
       "desactualizado": false,
       "variacion_12m": -5.3,
       "detalle_txt": "Brecha de -3,2 puntos porcentuales entre lo que esperan las constructoras de obra pública y las de obra privada (promedio de 12 meses). Último horizonte consultado: 2026-11 a 2027-01; la fecha identifica su inicio, no una realización observada ni la fecha de publicación. Negativa = las que dependen del Estado esperan peor que sus pares privadas.",
-      "obtenido_en": "2026-12-23T17:56:32",
+      "obtenido_en": "2026-12-28T15:41:21",
       "en_indice": false
     },
     "apoyo_empresario": {
-      "valor": -0.45,
+      "valor": -0.333,
       "unidad": "saldo de postura (−1 a +1, 12m móviles)",
       "fuente": "Comunicados de la Unión Industrial Argentina (UIA) y la Asociación de Fábricas Argentinas de Componentes (AFAC) — codificación CIGOB",
-      "fecha_dato": "2026-09-01",
-      "desactualizado": true,
-      "variacion_12m": null,
-      "comunicados_ventana": 14,
+      "fecha_dato": "2026-12-01",
+      "desactualizado": false,
+      "variacion_12m": 0.667,
+      "comunicados_ventana": 12,
       "apoyos_ventana": 4,
-      "criticas_ventana": 10,
-      "pendientes_de_codificar": 6,
+      "criticas_ventana": 8,
+      "pendientes_de_codificar": 0,
       "saldos_por_camara": {
-        "AFAC": -0.5,
-        "UIA": -0.4
+        "UIA": -0.333
       },
-      "detalle_txt": "En los últimos doce meses las cámaras de la industria se pronunciaron 14 veces sobre medidas del Gobierno nacional: 4 de apoyo y 10 de crítica. El saldo es el promedio simple de los saldos de cada cámara (AFAC −0,5 (1 de apoyo, 3 de crítica); la UIA −0,4 (3 de apoyo, 7 de crítica)): −0,45 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 6 comunicados detectados sin codificar.",
-      "obtenido_en": "2026-12-23T17:56:32",
+      "detalle_txt": "En los últimos doce meses las cámaras de la industria se pronunciaron 12 veces sobre medidas del Gobierno nacional: 4 de apoyo y 8 de crítica. El saldo es el promedio simple de los saldos de cada cámara (la UIA −0,333 (4 de apoyo, 8 de crítica)): −0,333 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
+      "obtenido_en": "2026-12-28T15:41:21",
       "en_indice": true,
       "dimension": "sector_privado",
-      "puntaje_itcp": 32.5,
-      "puntaje_banda": 32.5,
+      "puntaje_itcp": 44.2,
+      "puntaje_banda": 44.2,
       "peso_efectivo": 0.035
     },
     "apoyo_comercio": {
       "valor": 1.0,
       "unidad": "saldo de postura (−1 a +1, 12m móviles)",
       "fuente": "Comunicados de la Cámara Argentina de Comercio y Servicios (CAC) — codificación CIGOB",
-      "fecha_dato": "2026-10-01",
-      "desactualizado": true,
+      "fecha_dato": "2026-12-01",
+      "desactualizado": false,
       "variacion_12m": 0.0,
-      "comunicados_ventana": 4,
-      "apoyos_ventana": 4,
+      "comunicados_ventana": 5,
+      "apoyos_ventana": 5,
       "criticas_ventana": 0,
-      "pendientes_de_codificar": 3,
-      "detalle_txt": "En los últimos doce meses la Cámara Argentina de Comercio y Servicios se pronunció 4 veces sobre medidas del Gobierno nacional: 4 de apoyo y 0 de crítica. Saldo 1,0 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 3 comunicados detectados sin codificar.",
-      "obtenido_en": "2026-12-23T17:56:32",
+      "pendientes_de_codificar": 0,
+      "detalle_txt": "En los últimos doce meses la Cámara Argentina de Comercio y Servicios se pronunció 5 veces sobre medidas del Gobierno nacional: 5 de apoyo y 0 de crítica. Saldo 1,0 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
+      "obtenido_en": "2026-12-28T15:41:21",
       "en_indice": true,
       "dimension": "sector_privado",
       "puntaje_itcp": 100.0,
@@ -455,42 +454,42 @@
       "peso_efectivo": 0.035
     },
     "apoyo_campo": {
-      "valor": -0.163,
+      "valor": -0.011,
       "unidad": "saldo de postura (−1 a +1, 12m móviles)",
       "fuente": "Comunicados de Coninagro, la Sociedad Rural Argentina (SRA) y las Confederaciones Rurales Argentinas (CRA) — codificación CIGOB",
-      "fecha_dato": "2026-11-01",
-      "desactualizado": true,
+      "fecha_dato": "2026-12-01",
+      "desactualizado": false,
       "variacion_12m": null,
-      "comunicados_ventana": 51,
-      "apoyos_ventana": 12,
-      "criticas_ventana": 39,
-      "pendientes_de_codificar": 1,
+      "comunicados_ventana": 45,
+      "apoyos_ventana": 9,
+      "criticas_ventana": 36,
+      "pendientes_de_codificar": 0,
       "saldos_por_camara": {
         "CONINAGRO": -0.2,
-        "CRA": -0.789,
-        "SRA": 0.5
+        "CRA": -0.833,
+        "SRA": 1.0
       },
-      "detalle_txt": "En los últimos doce meses las cámaras del campo se pronunciaron 51 veces sobre medidas del Gobierno nacional: 12 de apoyo y 39 de crítica. El saldo es el promedio simple de los saldos de cada cámara (Coninagro −0,2 (2 de apoyo, 3 de crítica); CRA −0,789 (4 de apoyo, 34 de crítica); la SRA 0,5 (6 de apoyo, 2 de crítica)): −0,163 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 1 comunicado detectado sin codificar.",
-      "obtenido_en": "2026-12-23T17:56:32",
+      "detalle_txt": "En los últimos doce meses las cámaras del campo se pronunciaron 45 veces sobre medidas del Gobierno nacional: 9 de apoyo y 36 de crítica. El saldo es el promedio simple de los saldos de cada cámara (Coninagro −0,2 (2 de apoyo, 3 de crítica); CRA −0,833 (3 de apoyo, 33 de crítica); la SRA 1,0 (4 de apoyo, 0 de crítica)): −0,011 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
+      "obtenido_en": "2026-12-28T15:41:21",
       "en_indice": true,
       "dimension": "sector_privado",
-      "puntaje_itcp": 54.8,
-      "puntaje_banda": 54.8,
+      "puntaje_itcp": 64.3,
+      "puntaje_banda": 64.3,
       "peso_efectivo": 0.035
     },
     "apoyo_construccion": {
       "valor": 0.5,
       "unidad": "saldo de postura (−1 a +1, 12m móviles)",
       "fuente": "Comunicados de la Cámara Argentina de la Construcción (CAMARCO) — codificación CIGOB",
-      "fecha_dato": "2026-11-01",
-      "desactualizado": true,
+      "fecha_dato": "2026-12-01",
+      "desactualizado": false,
       "variacion_12m": 0.833,
       "comunicados_ventana": 4,
       "apoyos_ventana": 3,
       "criticas_ventana": 1,
-      "pendientes_de_codificar": 10,
-      "detalle_txt": "En los últimos doce meses la Cámara Argentina de la Construcción se pronunció 4 veces sobre medidas del Gobierno nacional: 3 de apoyo y 1 de crítica. Saldo 0,5 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 10 comunicados detectados sin codificar.",
-      "obtenido_en": "2026-12-23T17:56:32",
+      "pendientes_de_codificar": 0,
+      "detalle_txt": "En los últimos doce meses la Cámara Argentina de la Construcción se pronunció 4 veces sobre medidas del Gobierno nacional: 3 de apoyo y 1 de crítica. Saldo 0,5 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
+      "obtenido_en": "2026-12-28T15:41:21",
       "en_indice": true,
       "dimension": "sector_privado",
       "puntaje_itcp": 92.5,
@@ -507,7 +506,7 @@
       "cobertura_hasta": "2026-12-18",
       "referencia_temporal": "mes de inicio de las semanas ACLED",
       "desactualizado": false,
-      "obtenido_en": "2026-12-23T17:56:50",
+      "obtenido_en": "2026-12-28T15:41:37",
       "detalle_txt": "1944 eventos de protesta y disturbios en el país en 12 meses (grupos hasta 2026-11) frente a 2605 en la base 2023 (-25,4%) — cuenta marchas, concentraciones y disturbios de ACLED en las 24 jurisdicciones. Agrupa semanas sábado–viernes por su mes de inicio; las semanas que cruzan de mes no se dividen.",
       "en_indice": true,
       "dimension": "conflicto_social",
@@ -522,7 +521,7 @@
       "fecha_dato": "2026-10-01",
       "desactualizado": false,
       "detalle_txt": "5.403.382 jornadas en los últimos 12 meses. La fuente las calcula como huelguistas × duración del paro y permite sumar los meses; mide intensidad laboral, no cantidad de protestas.",
-      "obtenido_en": "2026-12-23T17:56:53",
+      "obtenido_en": "2026-12-28T15:41:40",
       "en_indice": true,
       "dimension": "conflicto_social",
       "puntaje_itcp": 80.0,
@@ -540,7 +539,7 @@
       "fuente": "https://centrocepa.com.ar/documentos/informes/893-conflictividad-laboral-en-el-gobierno-de-milei-datos-de-enero-2024-a-noviembre-2026",
       "fecha_dato": "2026-11-12",
       "desactualizado": false,
-      "obtenido_en": "2026-12-23T17:56:59",
+      "obtenido_en": "2026-12-28T15:41:47",
       "en_indice": false
     },
     "iaf_transferencias": {
@@ -555,7 +554,7 @@
       "detalle_txt": "12 meses a noviembre 2026: +32.4% nominal contra un deflactor de 33.1% ponderado por el flujo de cada mes → -0.5% real",
       "fecha_dato": "2026-11-30",
       "desactualizado": false,
-      "obtenido_en": "2026-12-23T17:57:10",
+      "obtenido_en": "2026-12-28T15:42:03",
       "en_indice": false
     },
     "transferencias_no_automaticas": {
@@ -570,21 +569,21 @@
       "detalle_txt": "12 meses a noviembre 2026: $1,29 billones devengados (Aportes del Tesoro Nacional $0,28 · transferencias corrientes $0,86 · de capital $0,14). A precios de noviembre 2026, $1,48 billones contra $8,30 de todo 2023 → -82.2% real (diciembre 2025–noviembre 2026 frente a 2023); cada mes deflactado por su índice de precios al consumidor",
       "fecha_dato": "2026-11-30",
       "desactualizado": false,
-      "obtenido_en": "2026-12-23T17:57:50",
+      "obtenido_en": "2026-12-28T15:42:41",
       "en_indice": false
     },
     "eficacia_legislativa": {
       "valor": 22.2,
       "aprobados_n": 2,
       "enviados_n": 9,
-      "cohorte_desde": "2024-12-23",
-      "cohorte_hasta": "2025-12-23",
+      "cohorte_desde": "2024-12-28",
+      "cohorte_hasta": "2025-12-28",
       "dias_madurado_min": 365,
       "unidad": "% de proyectos",
       "fuente": "hcdn.gob.ar — buscador de proyectos (proyectos del Ejecutivo y su sanción)",
-      "fecha_dato": "2026-12-23",
+      "fecha_dato": "2026-12-28",
       "desactualizado": false,
-      "obtenido_en": "2026-12-23T17:58:31",
+      "obtenido_en": "2026-12-28T15:43:18",
       "en_indice": true,
       "dimension": "poder_legislativo",
       "puntaje_itcp": 64.4,
@@ -598,11 +597,11 @@
       "excluidas_oposicion_n": 2,
       "unidad": "% de sesiones",
       "fuente": "Cámara de Diputados — índice oficial de sesiones y versiones taquigráficas",
-      "fecha_dato": "2026-12-23",
+      "fecha_dato": "2026-12-28",
       "desactualizado": false,
       "ultima_reunion_registrada": "2026-12-22",
       "detalle_txt": "1 de 12 reuniones legislativas registradas en los 12 meses calendario hasta la fecha de consulta quedaron en minoría. No cuentan 2 sesiones que pidió la oposición y no juntaron quórum: ahí el que gana es el oficialismo. Última reunión: 2026-12-22. El mes en curso es parcial; se excluyen convocatorias futuras y citadas no efectuadas.",
-      "obtenido_en": "2026-12-23T17:58:32",
+      "obtenido_en": "2026-12-28T15:43:19",
       "en_indice": false
     },
     "comisiones_caidas": {
@@ -613,16 +612,16 @@
       "ventana_dias": 365,
       "unidad": "% de proyectos",
       "fuente": "hcdn.gob.ar — buscador de proyectos (dictámenes y sanciones)",
-      "fecha_dato": "2026-12-23",
+      "fecha_dato": "2026-12-28",
       "desactualizado": false,
-      "obtenido_en": "2026-12-23T18:00:06",
+      "obtenido_en": "2026-12-28T15:46:55",
       "en_indice": false
     },
     "adhesion_reformas_provincial": {
       "valor": 75.0,
       "unidad": "% de jurisdicciones (sobre 24) adheridas al RIGI",
       "fuente": "Ministerio de Agricultura, Ganadería y Pesca (MAGyP) — catálogo de adhesiones · leyes provinciales complementarias verificadas",
-      "fecha_dato": "2026-12-23",
+      "fecha_dato": "2026-12-28",
       "n_provincias": 18,
       "jurisdicciones": [
         "CABA",
@@ -646,7 +645,7 @@
       ],
       "detalle_txt": "18 de 24 jurisdicciones con adhesión formal documentada. Catálogo MAGyP complementado con leyes publicadas de Santa Fe y CABA, omitidas en esa tabla al 8-sep-2026. No mide inversiones realizadas ni certifica ausencia de cambios normativos posteriores.",
       "desactualizado": false,
-      "obtenido_en": "2026-12-23T18:00:28",
+      "obtenido_en": "2026-12-28T15:47:17",
       "en_indice": true,
       "dimension": "alianzas_territoriales",
       "puntaje_itcp": 92.5,
@@ -662,22 +661,22 @@
       "detalle_txt": "sin derrotas legislativas en los últimos 12 meses (ni vetos insistidos ni decretos rechazados en el recinto)",
       "unidad": "Derrotas del Ejecutivo en el recinto, últimos 12 meses (vetos insistidos + decretos rechazados)",
       "fuente": "InfoLeg (vetos e insistencias) + actas de votación del Senado (decretos, ley 26.122) — elaboración CIGOB",
-      "fecha_dato": "2026-12-23",
+      "fecha_dato": "2026-12-28",
       "desactualizado": false,
-      "obtenido_en": "2026-12-23T18:00:59",
+      "obtenido_en": "2026-12-28T15:47:45",
       "en_indice": false
     },
     "rotacion_gabinete": {
       "valor": 2,
       "unidad": "salidas de rango ministerial (acumulado de 12 meses)",
       "fuente": "Decretos de designación y renuncia — Boletín Oficial (registro curado CIGOB)",
-      "fecha_dato": "2026-12-23",
+      "fecha_dato": "2026-12-28",
       "desactualizado": false,
       "salidas_politicas": 2,
       "salidas_estructurales": 0,
       "ultima_salida": "Manuel Adorni — Jefe de Gabinete de Ministros (2026-06)",
       "detalle_txt": "2 salidas en 12 meses = 2 políticas · 0 por bancas electorales — Mariano Cuneo Libarona (2026-03), Manuel Adorni (2026-06)",
-      "obtenido_en": "2026-12-23T18:01:06",
+      "obtenido_en": "2026-12-28T15:47:51",
       "en_indice": false
     },
     "protestas_caba": {
@@ -688,7 +687,7 @@
       "cobertura_hasta": "2026-12-18",
       "referencia_temporal": "mes de inicio de las semanas ACLED",
       "desactualizado": false,
-      "obtenido_en": "2026-12-23T18:01:06",
+      "obtenido_en": "2026-12-28T15:47:51",
       "eventos_2023": 240,
       "var_vs_2023": 18.8,
       "detalle_txt": "285 eventos en 12 meses (grupos hasta 2026-11) frente a 240 en la base 2023 (+18,8%) — semanas sábado–viernes agrupadas por su mes de inicio. Cuenta marchas y concentraciones, no cortes: contrastar con el protocolo",
@@ -698,15 +697,15 @@
       "valor": 138.5,
       "unidad": "diputados a favor",
       "fuente": "Votaciones nominales de Diputados — elaboración CIGOB",
-      "fecha_dato": "2026-12-23",
+      "fecha_dato": "2026-12-28",
       "ultima_votacion_incluida": "2026-12-16",
       "mes_votacion": "2026-12",
       "n_actas": 2,
-      "corrida_exitosa_en": "2026-12-23",
+      "corrida_exitosa_en": "2026-12-28",
       "desactualizado": false,
       "detalle_txt": "Promedio de diputados a favor en 2 votaciones de ley de diciembre de 2026. Mayoría absoluta: 129 de 257. Hay 14 votaciones de ley de los últimos 12 meses en Diputados (la más reciente del 22/12/2026) cuyo origen todavía no se pudo confirmar; no entran al promedio hasta que se confirme, y entonces el valor puede cambiar.",
       "sin_origen_resuelto": 14,
-      "obtenido_en": "2026-12-23T18:05:00",
+      "obtenido_en": "2026-12-28T15:57:59",
       "en_indice": true,
       "dimension": "cohesion_interna",
       "puntaje_itcp": 80.5,
@@ -714,33 +713,33 @@
       "peso_efectivo": 0.0806
     },
     "cohesion_bloque": {
-      "valor": 99.1,
+      "valor": 98.9,
       "unidad": "% cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días)",
       "fuente": "Votaciones nominales de Diputados y Senado — elaboración CIGOB",
       "fecha_dato": "2026-12-22",
-      "n_actas": 150,
+      "n_actas": 133,
       "desactualizado": false,
       "componentes": {
         "diputados": {
           "valor": 99.7,
           "fecha_dato": "2026-12-22",
           "n_actas": 73,
-          "corrida_exitosa_en": "2026-12-23",
+          "corrida_exitosa_en": "2026-12-28",
           "desactualizado": false
         },
         "senado": {
-          "valor": 98.0,
+          "valor": 97.4,
           "fecha_dato": "2026-12-17",
-          "n_actas": 77,
-          "corrida_exitosa_en": "2026-12-23",
+          "n_actas": 60,
+          "corrida_exitosa_en": "2026-12-28",
           "desactualizado": false
         }
       },
-      "obtenido_en": "2026-12-23T18:07:30",
+      "obtenido_en": "2026-12-28T16:00:22",
       "en_indice": true,
       "dimension": "cohesion_interna",
-      "puntaje_itcp": 90.3,
-      "puntaje_banda": 90.3,
+      "puntaje_itcp": 87.9,
+      "puntaje_banda": 87.9,
       "peso_efectivo": 0.0806
     },
     "bloqueo_sostenido": {
@@ -751,10 +750,10 @@
       "sostenidas_12m": 0,
       "unidad": "% de normas desafiadas en el recinto que siguen en pie, últimos 12 meses",
       "fuente": "Actas de votación de Diputados y Senado + InfoLeg — elaboración CIGOB",
-      "fecha_dato": "2026-12-23",
+      "fecha_dato": "2026-12-28",
       "desactualizado": false,
       "detalle_txt": "No hubo normas desafiadas en la ventana de doce meses. Sin denominador no hay tasa de bloqueo: no se asigna cero ni se conserva una tasa de otra ventana. El peso se redistribuye entre los componentes observados de la dimensión legislativa.",
-      "obtenido_en": "2026-12-23T18:08:23",
+      "obtenido_en": "2026-12-28T16:00:26",
       "en_indice": false,
       "dimension": "poder_legislativo"
     },
@@ -765,23 +764,23 @@
       "ultimo_desafio": null,
       "unidad": "normas del Ejecutivo desafiadas en el recinto, últimos 12 meses",
       "fuente": "Actas de votación de Diputados y Senado + InfoLeg (vetos e insistencias) — elaboración CIGOB",
-      "fecha_dato": "2026-12-23",
+      "fecha_dato": "2026-12-28",
       "desactualizado": false,
       "detalle_txt": "Ninguna norma del Ejecutivo fue desafiada en el recinto en los últimos 12 meses — cero desafíos es la señal, no un dato faltante. Cuando los hubo (histórico completo: 16 normas desde marzo de 2024), el 43,8% siguió en pie (7 de 16).",
-      "obtenido_en": "2026-12-23T18:08:23",
+      "obtenido_en": "2026-12-28T16:00:26",
       "en_indice": false
     },
     "insistencias_vetos": {
       "valor": 0.0,
       "unidad": "vetos insistidos por las dos cámaras, últimos 12 meses",
       "fuente": "Actas de votación de Diputados y Senado + InfoLeg — elaboración CIGOB",
-      "fecha_dato": "2026-12-23",
+      "fecha_dato": "2026-12-28",
       "desactualizado": false,
       "detalle_txt": "Ninguna en los últimos 12 meses: cero es la señal, no un dato faltante. La última fue ley 27.796 (Emergencia sanitaria pediátrica del Hospital Garrahan y residencias), el 02/10/2025.",
       "eventos_12m": [],
       "total_mandato": 3,
       "que": "insistencias",
-      "obtenido_en": "2026-12-23T18:08:23",
+      "obtenido_en": "2026-12-28T16:00:26",
       "en_indice": true,
       "dimension": "poder_legislativo",
       "puntaje_itcp": 100.0,
@@ -792,13 +791,13 @@
       "valor": 0.0,
       "unidad": "decretos derogados por las dos cámaras, últimos 12 meses",
       "fuente": "Actas de votación de Diputados y Senado + InfoLeg — elaboración CIGOB",
-      "fecha_dato": "2026-12-23",
+      "fecha_dato": "2026-12-28",
       "desactualizado": false,
       "detalle_txt": "Ninguna en los últimos 12 meses: cero es la señal, no un dato faltante. La última fue Decreto delegado 462/2025 (Transformación de los institutos nacionales de Tecnología Agropecuaria, de Tecnología Industrial, de Vitivinicultura y de la Propiedad Industrial; disolución de otros tres organismos), el 21/08/2025.",
       "eventos_12m": [],
       "total_mandato": 6,
       "que": "rechazos",
-      "obtenido_en": "2026-12-23T18:08:23",
+      "obtenido_en": "2026-12-28T16:00:26",
       "en_indice": true,
       "dimension": "poder_legislativo",
       "puntaje_itcp": 100.0,
@@ -815,7 +814,7 @@
       "ultima_sancion_registrada": "2026-09-24",
       "referencia_temporal": "12 meses calendarios completos según el catálogo consultado",
       "detalle_txt": "31 leyes distintas en los 12 meses completos hasta 2026-11, sin las vetadas en su totalidad (0 en la ventana). Última sanción registrada: 2026-09-24; la consulta no certifica que el catálogo contenga todas las sanciones posteriores. Catálogo más complementos documentados: 1435 leyes distintas de 2008-2025 (79.7 por año). El umbral de diseño se mantiene en 74.",
-      "obtenido_en": "2026-12-23T18:08:41",
+      "obtenido_en": "2026-12-28T16:01:14",
       "en_indice": false
     },
     "judicializacion": {
@@ -835,7 +834,7 @@
       "fecha_dato": "2025-12-31",
       "desactualizado": false,
       "detalle_txt": "En 2025 la Corte resolvió 26.524 expedientes sobre 58.424 ingresados. Por encima de 100% descarga atraso; por debajo lo acumula.",
-      "obtenido_en": "2026-12-23T18:08:43",
+      "obtenido_en": "2026-12-28T16:01:15",
       "en_indice": false
     },
     "paralisis_denuncias": {
@@ -936,11 +935,11 @@
       ],
       "criterio_conjuntas": "Cada comisión que sesiona aporta un evento, aunque la nota agrupe varias comisiones o documente una sesión conjunta; fecha y comisión se deduplican. Las audiencias no cuentan.",
       "detalle_txt": "11 sesiones de las comisiones de Acusación y Disciplina en los últimos 12 meses, incluidas ordinarias, extraordinarias y las publicadas junto con otras comisiones; las audiencias no cuentan (rango de la serie: 11 a 18, promedio 15.0).",
-      "obtenido_en": "2026-12-23T18:08:49",
+      "obtenido_en": "2026-12-28T16:01:22",
       "en_indice": false
     },
     "cobertura_judicial": {
-      "valor": 74.76,
+      "valor": 74.97,
       "serie_reconstruida": {
         "2023-12": 73.4,
         "2024-01": 73.3,
@@ -978,13 +977,13 @@
         "2026-09": 73.93,
         "2026-10": 73.72,
         "2026-11": 73.72,
-        "2026-12": 74.76
+        "2026-12": 74.97
       },
       "unidad": "% estimado de cargos con juez designado",
       "fuente": "Ministerio de Justicia — padrón de magistrados, designaciones y renuncias; Boletín Oficial y Consejo de la Magistratura",
       "fecha_dato": "2026-12-01",
       "desactualizado": false,
-      "obtenido_en": "2026-12-23T18:09:00",
+      "obtenido_en": "2026-12-28T16:01:35",
       "estimado": true,
       "limites_metodologicos": [
         "No incorpora órganos no habilitados en el padrón sin una fuente de habilitación.",
@@ -996,11 +995,12 @@
         "Revisión del 2026-10-08: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada). El Consejo de la Magistratura entre el 29 de septiembre y el 8 de octubre no publicó destituciones: las juras del 29-sep (Catania y Galván Greenway, decretos 1092 y 1093/2026) y del 5-oct (Fernández Escarguel y Rastellino, decretos 913 y 922/2026, que ya figuran en el CSV) corresponden a designaciones ya registradas, y la audiencia de debate ante el Jurado de Enjuiciamiento contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) empezó el 6-oct sin resolución, así que todavía no es una baja. En la Primera Sección del Boletín Oficial del 29 de septiembre al 8 de octubre no hay decretos del rubro Justicia con nombramientos ni renuncias de jueces; los dos decretos de renuncia de esas fechas son del Ministerio Público y quedan fuera del universo del padrón (1148/2026, defensora pública oficial federal de Corrientes, desde el 1-nov; 1154/2026, fiscal general adjunto ante la Cámara Criminal y Correccional Federal, desde el 1-sep). Ningún juez del padrón figura entre los fallecimientos de la semana.",
         "Revisión del 2026-10-20: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 9 al 20 de octubre (ediciones del 9, 13, 14, 15, 16, 19 y 20; el 12 fue feriado) no hay decretos de nombramiento ni renuncia de jueces ni del Ministerio Público, y las tres leyes del período (27.826, 27.827 y 27.828) no crean cargos judiciales. El Consejo de la Magistratura no publicó destituciones: el Jurado de Enjuiciamiento escuchó los alegatos contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) el 14-oct y pasó a deliberar sin fallo, así que todavía no es una baja; las juras del 15 y 16-oct (Battilana en el Juzgado Criminal y Correccional N° 30, Di Giorgio en el Tribunal Oral Criminal y Correccional N° 10 y Polizza en el N° 14) corresponden a los decretos 929, 935 y 637/2026, que ya figuran en el CSV. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas).",
         "Revisión del 2026-11-03: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 21 de octubre al 3 de noviembre (ediciones del 21, 22, 23, 26, 27, 28, 29 y 30 de octubre y del 2 y 3 de noviembre) no hay decretos de nombramiento, renuncia ni traslado de jueces, ni leyes que creen cargos judiciales; el único decreto del rubro es la renuncia 1275/2026 (BO 27-oct) de una fiscal ante el Juzgado Federal de Bell Ville, del Ministerio Público y fuera del universo. El Jurado de Enjuiciamiento destituyó el 29-oct a Gastón Salmain, titular del Juzgado Federal N° 1 de Rosario: se registra como baja desde esa fecha. El Consejo de la Magistratura no publicó otras destituciones ni juras en la ventana. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas).",
-        "Revisión del 2026-12-12: los CSV de designaciones y renuncias de datos.jus.gob.ar no traen filas posteriores al 2026-11-16. En la Primera Sección del Boletín Oficial del 17 de noviembre al 11 de diciembre (sin ediciones el 21, 22, 23, 28 y 29-nov ni del 5 al 8 y el 12-dic; los decretos 1371 a 1489/2026 salen contiguos) se registran tres renuncias de jueces (1379/2026, Reconquista, desde el 1-dic; 1380/2026, Sala II de la Cámara del Trabajo, desde el 1-feb-2027; 1419/2026, San Rafael, desde el 1-ene-2027) y diecisiete nombramientos firmados el 9-dic (1447 a 1452, 1454 a 1462, 1480 y 1481): doce suman un titular nuevo, cuatro son titulares del padrón que cambian de cargo (Romero, D'Alessandro, Almeida Pons y Moreno Espeja) y uno va al Tribunal Federal de Juicio de Resistencia, no habilitado en el padrón. Los decretos 1465 a 1467/2026 nombran conjueces y no cubren cargos titulares; los del Ministerio Público quedan fuera del universo. El Consejo de la Magistratura no publicó destituciones ni fallecimientos en la ventana (la destitución de Salmain, del 29-oct, ya está registrada); no reemplaza un censo de acordadas."
+        "Revisión del 2026-12-12: los CSV de designaciones y renuncias de datos.jus.gob.ar no traen filas posteriores al 2026-11-16. En la Primera Sección del Boletín Oficial del 17 de noviembre al 11 de diciembre (sin ediciones el 21, 22, 23, 28 y 29-nov ni del 5 al 8 y el 12-dic; los decretos 1371 a 1489/2026 salen contiguos) se registran tres renuncias de jueces (1379/2026, Reconquista, desde el 1-dic; 1380/2026, Sala II de la Cámara del Trabajo, desde el 1-feb-2027; 1419/2026, San Rafael, desde el 1-ene-2027) y diecisiete nombramientos firmados el 9-dic (1447 a 1452, 1454 a 1462, 1480 y 1481): doce suman un titular nuevo, cuatro son titulares del padrón que cambian de cargo (Romero, D'Alessandro, Almeida Pons y Moreno Espeja) y uno va al Tribunal Federal de Juicio de Resistencia, no habilitado en el padrón. Los decretos 1465 a 1467/2026 nombran conjueces y no cubren cargos titulares; los del Ministerio Público quedan fuera del universo. El Consejo de la Magistratura no publicó destituciones ni fallecimientos en la ventana (la destitución de Salmain, del 29-oct, ya está registrada); no reemplaza un censo de acordadas.",
+        "Revisión del 2026-12-28: la planilla de designaciones de datos.jus.gob.ar ya incluye los decretos del 9-dic, que estaban cargados desde el Boletín Oficial, y la de renuncias no trae normas posteriores al 25-nov; ninguna agrega movimientos nuevos. En la Primera Sección del Boletín Oficial del 11 al 28 de diciembre (ediciones del 11, 14 al 18, 21 al 24 y 28; los decretos 1485 a 1530/2026 salen contiguos) hay tres nombramientos de jueces firmados el 22-dic: el 1521/2026 (Juzgado Federal N° 1 de San Juan) y el 1522/2026 (Tribunal Oral en lo Criminal y Correccional N° 22) suman un titular nuevo cada uno, y el 1520/2026 pasa al titular del Juzgado Federal N° 2 de Corrientes al N° 1, sin efecto neto. Coinciden con los pliegos aprobados por el Senado el 17-dic. El 1523 y el 1526/2026 son del Ministerio Público de la Defensa, fuera del universo, y no hay renuncias de jueces ni leyes que creen cargos judiciales. El Consejo de la Magistratura no publicó destituciones: sólo juras de designaciones ya registradas y el sorteo del Jurado de Enjuiciamiento. No se encontraron en la prensa fallecimientos de jueces en actividad; la búsqueda no es exhaustiva."
       ],
-      "cargos_con_juez": 714,
+      "cargos_con_juez": 716,
       "cargos_totales": 955,
-      "fecha_corte": "2026-12-12",
+      "fecha_corte": "2026-12-28",
       "fecha_padron": "2026-06-05",
       "padron_con_juez": 609,
       "padron_con_juez_original": 610,
@@ -1009,28 +1009,28 @@
       "padron_titular": 604,
       "padron_subrogante": 282,
       "padron_sin_cubrir": 69,
-      "designaciones_desde_padron": 117,
+      "designaciones_desde_padron": 119,
       "renuncias_desde_padron": 10,
-      "detalle_txt": "Cobertura estimada: 714 de 955 cargos al 2026-12-12. Padrón original al 2026-06-05: 610 no vacantes; menos 1 bajas omitidas en esa foto = 609. Después: +117 altas netas, −10 renuncias y −2 otras bajas. Traslados y renovaciones no suman una nueva cobertura. Universo fijo; no certifica juras ni exhaustividad de fallecimientos. No incorpora órganos no habilitados en el padrón sin una fuente de habilitación. No certifica el calendario de juras ni la exhaustividad de fallecimientos. Cambios de persona entre cargos se tratan como continuidad neta del titular; el caso de destino fuera del universo requiere verificar el cargo de origen. Revisión del 2026-09-20: cotejadas las tres fuentes y además la ventana del Boletín Oficial que la revisión anterior había dejado sin cubrir. Las planillas de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada; de las 66 normas de septiembre, las 21 ausentes de este registro son todas Ministerio Público, fuera del universo del padrón). El archivo de septiembre del Consejo de la Magistratura sólo tiene juras y notas administrativas, sin destituciones. En la Primera Sección del Boletín Oficial entre el 12 y el 20 de septiembre hay 8 avisos que nombran jueces: 6 de aduana, concursos o selección de magistrados, y 2 leyes que crean cargos judiciales. Leyes 27.821 y 27.822 (BO 15-sep-2026): crean un cargo de Juez de Cámara en la Cámara Federal de Apelaciones de Tucumán —llevándola a seis miembros— y una segunda Sala con sus cargos en la de Mar del Plata. NO entran al universo todavía, y no es una omisión: las dos condicionan la toma de posesión al crédito presupuestario («tomará posesión una vez acreditada la existencia del crédito presupuestario correspondiente», ley 27.821 art. 2; «sólo tomarán posesión cuando se produzca aquella condición de índole financiera», ley 27.822 art. 6), así que son cargos creados y no habilitados. Cuando el crédito exista, el denominador de este indicador crece y hay que sumarlos. Revisión del 2026-09-29: las planillas de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada). El Consejo de la Magistratura entre el 19 y el 29 de septiembre sólo publicó juras y notas administrativas, sin destituciones; la jura del 21-sep en la Sala II del Trabajo corresponde al decreto 632/2026, ya registrado. En la Primera Sección del Boletín Oficial del 21 al 29 de septiembre hay seis decretos de jueces, cargados desde el aviso porque todavía no están en la planilla: los nombramientos 1092/2026 y 1093/2026 son promociones de titulares de juzgados en lo Penal Económico a la Cámara del fuero (efecto neto nulo), el 1094/2026 es un alta en el Tribunal Oral en lo Criminal y Correccional N° 8, y las renuncias 1065, 1066 y 1067/2026 restan desde su fecha de efecto (11-oct, 1-dic y 1-nov de 2026). El decreto 1066 nombra el cargo como «Tribunal Federal de Juicio de Corrientes», que en el padrón figura como Tribunal Oral en lo Criminal Federal de Corrientes, con el mismo titular. Revisión del 2026-10-08: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada). El Consejo de la Magistratura entre el 29 de septiembre y el 8 de octubre no publicó destituciones: las juras del 29-sep (Catania y Galván Greenway, decretos 1092 y 1093/2026) y del 5-oct (Fernández Escarguel y Rastellino, decretos 913 y 922/2026, que ya figuran en el CSV) corresponden a designaciones ya registradas, y la audiencia de debate ante el Jurado de Enjuiciamiento contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) empezó el 6-oct sin resolución, así que todavía no es una baja. En la Primera Sección del Boletín Oficial del 29 de septiembre al 8 de octubre no hay decretos del rubro Justicia con nombramientos ni renuncias de jueces; los dos decretos de renuncia de esas fechas son del Ministerio Público y quedan fuera del universo del padrón (1148/2026, defensora pública oficial federal de Corrientes, desde el 1-nov; 1154/2026, fiscal general adjunto ante la Cámara Criminal y Correccional Federal, desde el 1-sep). Ningún juez del padrón figura entre los fallecimientos de la semana. Revisión del 2026-10-20: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 9 al 20 de octubre (ediciones del 9, 13, 14, 15, 16, 19 y 20; el 12 fue feriado) no hay decretos de nombramiento ni renuncia de jueces ni del Ministerio Público, y las tres leyes del período (27.826, 27.827 y 27.828) no crean cargos judiciales. El Consejo de la Magistratura no publicó destituciones: el Jurado de Enjuiciamiento escuchó los alegatos contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) el 14-oct y pasó a deliberar sin fallo, así que todavía no es una baja; las juras del 15 y 16-oct (Battilana en el Juzgado Criminal y Correccional N° 30, Di Giorgio en el Tribunal Oral Criminal y Correccional N° 10 y Polizza en el N° 14) corresponden a los decretos 929, 935 y 637/2026, que ya figuran en el CSV. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas). Revisión del 2026-11-03: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 21 de octubre al 3 de noviembre (ediciones del 21, 22, 23, 26, 27, 28, 29 y 30 de octubre y del 2 y 3 de noviembre) no hay decretos de nombramiento, renuncia ni traslado de jueces, ni leyes que creen cargos judiciales; el único decreto del rubro es la renuncia 1275/2026 (BO 27-oct) de una fiscal ante el Juzgado Federal de Bell Ville, del Ministerio Público y fuera del universo. El Jurado de Enjuiciamiento destituyó el 29-oct a Gastón Salmain, titular del Juzgado Federal N° 1 de Rosario: se registra como baja desde esa fecha. El Consejo de la Magistratura no publicó otras destituciones ni juras en la ventana. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas). Revisión del 2026-12-12: los CSV de designaciones y renuncias de datos.jus.gob.ar no traen filas posteriores al 2026-11-16. En la Primera Sección del Boletín Oficial del 17 de noviembre al 11 de diciembre (sin ediciones el 21, 22, 23, 28 y 29-nov ni del 5 al 8 y el 12-dic; los decretos 1371 a 1489/2026 salen contiguos) se registran tres renuncias de jueces (1379/2026, Reconquista, desde el 1-dic; 1380/2026, Sala II de la Cámara del Trabajo, desde el 1-feb-2027; 1419/2026, San Rafael, desde el 1-ene-2027) y diecisiete nombramientos firmados el 9-dic (1447 a 1452, 1454 a 1462, 1480 y 1481): doce suman un titular nuevo, cuatro son titulares del padrón que cambian de cargo (Romero, D'Alessandro, Almeida Pons y Moreno Espeja) y uno va al Tribunal Federal de Juicio de Resistencia, no habilitado en el padrón. Los decretos 1465 a 1467/2026 nombran conjueces y no cubren cargos titulares; los del Ministerio Público quedan fuera del universo. El Consejo de la Magistratura no publicó destituciones ni fallecimientos en la ventana (la destitución de Salmain, del 29-oct, ya está registrada); no reemplaza un censo de acordadas.",
+      "detalle_txt": "Cobertura estimada: 716 de 955 cargos al 2026-12-28. Padrón original al 2026-06-05: 610 no vacantes; menos 1 bajas omitidas en esa foto = 609. Después: +119 altas netas, −10 renuncias y −2 otras bajas. Traslados y renovaciones no suman una nueva cobertura. Universo fijo; no certifica juras ni exhaustividad de fallecimientos. No incorpora órganos no habilitados en el padrón sin una fuente de habilitación. No certifica el calendario de juras ni la exhaustividad de fallecimientos. Cambios de persona entre cargos se tratan como continuidad neta del titular; el caso de destino fuera del universo requiere verificar el cargo de origen. Revisión del 2026-09-20: cotejadas las tres fuentes y además la ventana del Boletín Oficial que la revisión anterior había dejado sin cubrir. Las planillas de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada; de las 66 normas de septiembre, las 21 ausentes de este registro son todas Ministerio Público, fuera del universo del padrón). El archivo de septiembre del Consejo de la Magistratura sólo tiene juras y notas administrativas, sin destituciones. En la Primera Sección del Boletín Oficial entre el 12 y el 20 de septiembre hay 8 avisos que nombran jueces: 6 de aduana, concursos o selección de magistrados, y 2 leyes que crean cargos judiciales. Leyes 27.821 y 27.822 (BO 15-sep-2026): crean un cargo de Juez de Cámara en la Cámara Federal de Apelaciones de Tucumán —llevándola a seis miembros— y una segunda Sala con sus cargos en la de Mar del Plata. NO entran al universo todavía, y no es una omisión: las dos condicionan la toma de posesión al crédito presupuestario («tomará posesión una vez acreditada la existencia del crédito presupuestario correspondiente», ley 27.821 art. 2; «sólo tomarán posesión cuando se produzca aquella condición de índole financiera», ley 27.822 art. 6), así que son cargos creados y no habilitados. Cuando el crédito exista, el denominador de este indicador crece y hay que sumarlos. Revisión del 2026-09-29: las planillas de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada). El Consejo de la Magistratura entre el 19 y el 29 de septiembre sólo publicó juras y notas administrativas, sin destituciones; la jura del 21-sep en la Sala II del Trabajo corresponde al decreto 632/2026, ya registrado. En la Primera Sección del Boletín Oficial del 21 al 29 de septiembre hay seis decretos de jueces, cargados desde el aviso porque todavía no están en la planilla: los nombramientos 1092/2026 y 1093/2026 son promociones de titulares de juzgados en lo Penal Económico a la Cámara del fuero (efecto neto nulo), el 1094/2026 es un alta en el Tribunal Oral en lo Criminal y Correccional N° 8, y las renuncias 1065, 1066 y 1067/2026 restan desde su fecha de efecto (11-oct, 1-dic y 1-nov de 2026). El decreto 1066 nombra el cargo como «Tribunal Federal de Juicio de Corrientes», que en el padrón figura como Tribunal Oral en lo Criminal Federal de Corrientes, con el mismo titular. Revisión del 2026-10-08: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada). El Consejo de la Magistratura entre el 29 de septiembre y el 8 de octubre no publicó destituciones: las juras del 29-sep (Catania y Galván Greenway, decretos 1092 y 1093/2026) y del 5-oct (Fernández Escarguel y Rastellino, decretos 913 y 922/2026, que ya figuran en el CSV) corresponden a designaciones ya registradas, y la audiencia de debate ante el Jurado de Enjuiciamiento contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) empezó el 6-oct sin resolución, así que todavía no es una baja. En la Primera Sección del Boletín Oficial del 29 de septiembre al 8 de octubre no hay decretos del rubro Justicia con nombramientos ni renuncias de jueces; los dos decretos de renuncia de esas fechas son del Ministerio Público y quedan fuera del universo del padrón (1148/2026, defensora pública oficial federal de Corrientes, desde el 1-nov; 1154/2026, fiscal general adjunto ante la Cámara Criminal y Correccional Federal, desde el 1-sep). Ningún juez del padrón figura entre los fallecimientos de la semana. Revisión del 2026-10-20: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 9 al 20 de octubre (ediciones del 9, 13, 14, 15, 16, 19 y 20; el 12 fue feriado) no hay decretos de nombramiento ni renuncia de jueces ni del Ministerio Público, y las tres leyes del período (27.826, 27.827 y 27.828) no crean cargos judiciales. El Consejo de la Magistratura no publicó destituciones: el Jurado de Enjuiciamiento escuchó los alegatos contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) el 14-oct y pasó a deliberar sin fallo, así que todavía no es una baja; las juras del 15 y 16-oct (Battilana en el Juzgado Criminal y Correccional N° 30, Di Giorgio en el Tribunal Oral Criminal y Correccional N° 10 y Polizza en el N° 14) corresponden a los decretos 929, 935 y 637/2026, que ya figuran en el CSV. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas). Revisión del 2026-11-03: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 21 de octubre al 3 de noviembre (ediciones del 21, 22, 23, 26, 27, 28, 29 y 30 de octubre y del 2 y 3 de noviembre) no hay decretos de nombramiento, renuncia ni traslado de jueces, ni leyes que creen cargos judiciales; el único decreto del rubro es la renuncia 1275/2026 (BO 27-oct) de una fiscal ante el Juzgado Federal de Bell Ville, del Ministerio Público y fuera del universo. El Jurado de Enjuiciamiento destituyó el 29-oct a Gastón Salmain, titular del Juzgado Federal N° 1 de Rosario: se registra como baja desde esa fecha. El Consejo de la Magistratura no publicó otras destituciones ni juras en la ventana. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas). Revisión del 2026-12-12: los CSV de designaciones y renuncias de datos.jus.gob.ar no traen filas posteriores al 2026-11-16. En la Primera Sección del Boletín Oficial del 17 de noviembre al 11 de diciembre (sin ediciones el 21, 22, 23, 28 y 29-nov ni del 5 al 8 y el 12-dic; los decretos 1371 a 1489/2026 salen contiguos) se registran tres renuncias de jueces (1379/2026, Reconquista, desde el 1-dic; 1380/2026, Sala II de la Cámara del Trabajo, desde el 1-feb-2027; 1419/2026, San Rafael, desde el 1-ene-2027) y diecisiete nombramientos firmados el 9-dic (1447 a 1452, 1454 a 1462, 1480 y 1481): doce suman un titular nuevo, cuatro son titulares del padrón que cambian de cargo (Romero, D'Alessandro, Almeida Pons y Moreno Espeja) y uno va al Tribunal Federal de Juicio de Resistencia, no habilitado en el padrón. Los decretos 1465 a 1467/2026 nombran conjueces y no cubren cargos titulares; los del Ministerio Público quedan fuera del universo. El Consejo de la Magistratura no publicó destituciones ni fallecimientos en la ventana (la destitución de Salmain, del 29-oct, ya está registrada); no reemplaza un censo de acordadas. Revisión del 2026-12-28: la planilla de designaciones de datos.jus.gob.ar ya incluye los decretos del 9-dic, que estaban cargados desde el Boletín Oficial, y la de renuncias no trae normas posteriores al 25-nov; ninguna agrega movimientos nuevos. En la Primera Sección del Boletín Oficial del 11 al 28 de diciembre (ediciones del 11, 14 al 18, 21 al 24 y 28; los decretos 1485 a 1530/2026 salen contiguos) hay tres nombramientos de jueces firmados el 22-dic: el 1521/2026 (Juzgado Federal N° 1 de San Juan) y el 1522/2026 (Tribunal Oral en lo Criminal y Correccional N° 22) suman un titular nuevo cada uno, y el 1520/2026 pasa al titular del Juzgado Federal N° 2 de Corrientes al N° 1, sin efecto neto. Coinciden con los pliegos aprobados por el Senado el 17-dic. El 1523 y el 1526/2026 son del Ministerio Público de la Defensa, fuera del universo, y no hay renuncias de jueces ni leyes que creen cargos judiciales. El Consejo de la Magistratura no publicó destituciones: sólo juras de designaciones ya registradas y el sorteo del Jurado de Enjuiciamiento. No se encontraron en la prensa fallecimientos de jueces en actividad; la búsqueda no es exhaustiva.",
       "en_indice": true,
       "dimension": "poder_legislativo",
-      "puntaje_itcp": 64.4,
-      "puntaje_banda": 64.4,
+      "puntaje_itcp": 64.9,
+      "puntaje_banda": 64.9,
       "peso_efectivo": 0.0774
     },
     "alineamiento_senadores_prov": {
-      "valor": 61.3,
+      "valor": 62.8,
       "unidad": "% votos de senadores no-LLA alineados con LLA, por provincia",
       "fuente": "Votaciones nominales del Senado — elaboración CIGOB",
       "fecha_dato": "2026-12-17",
       "n_provincias": 24,
-      "corrida_exitosa_en": "2026-12-23",
+      "corrida_exitosa_en": "2026-12-28",
       "desactualizado": false,
-      "obtenido_en": "2026-12-23T18:10:46",
+      "obtenido_en": "2026-12-28T16:03:09",
       "en_indice": true,
       "dimension": "alianzas_territoriales",
-      "puntaje_itcp": 79.6,
-      "puntaje_banda": 79.6,
+      "puntaje_itcp": 81.6,
+      "puntaje_banda": 81.6,
       "peso_efectivo": 0.1022
     }
   }

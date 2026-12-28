@@ -177,6 +177,8 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
 2024-01-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
 2023-12-01,tcr_terminos_intercambio,57.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
+2026-12-24,tc_mayorista,1629.9277,ARS/USD,BCRA
+2026-12-23,tc_mayorista,1629.2208,ARS/USD,BCRA
 2026-12-22,tc_mayorista,1627.707,ARS/USD,BCRA
 2026-12-21,tc_mayorista,1627.8935,ARS/USD,BCRA
 2026-12-18,tc_mayorista,1622.943,ARS/USD,BCRA
@@ -1203,7 +1205,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,resultado_primario,-2.78,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
 2024-01-01,resultado_primario,-6.09,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
 2023-12-01,resultado_primario,-12.02,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
-2026-12-01,reservas_brutas,51833.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
+2026-12-01,reservas_brutas,52115.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-11-01,reservas_brutas,47434.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-10-01,reservas_brutas,48565.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-09-01,reservas_brutas,46092.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
@@ -1364,19 +1366,21 @@ fecha,indicador,valor,unidad,fuente
 2022-03-01,recaudacion,100.3,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2022-02-01,recaudacion,101.1,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2022-01-01,recaudacion,100.2,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
-2026-12-18,prestamos_privados,159579484.0,M ARS,BCRA
-2026-12-17,prestamos_privados,158799008.0,M ARS,BCRA
-2026-12-16,prestamos_privados,158398779.0,M ARS,BCRA
-2026-12-15,prestamos_privados,158450827.0,M ARS,BCRA
-2026-12-14,prestamos_privados,157789424.0,M ARS,BCRA
-2026-12-11,prestamos_privados,157692973.0,M ARS,BCRA
-2026-12-10,prestamos_privados,158189253.0,M ARS,BCRA
+2026-12-22,prestamos_privados,160807463.0,M ARS,BCRA
+2026-12-21,prestamos_privados,159697721.0,M ARS,BCRA
+2026-12-18,prestamos_privados,159538021.0,M ARS,BCRA
+2026-12-17,prestamos_privados,158801701.0,M ARS,BCRA
+2026-12-16,prestamos_privados,158473168.0,M ARS,BCRA
+2026-12-15,prestamos_privados,158573913.0,M ARS,BCRA
+2026-12-14,prestamos_privados,157790454.0,M ARS,BCRA
+2026-12-11,prestamos_privados,157696696.0,M ARS,BCRA
+2026-12-10,prestamos_privados,158190547.0,M ARS,BCRA
 2026-12-09,prestamos_privados,157345967.0,M ARS,BCRA
 2026-12-04,prestamos_privados,157460630.0,M ARS,BCRA
 2026-12-03,prestamos_privados,157308360.0,M ARS,BCRA
 2026-12-02,prestamos_privados,158096888.0,M ARS,BCRA
 2026-12-01,prestamos_privados,158458962.0,M ARS,BCRA
-2026-11-30,prestamos_privados,157815164.0,M ARS,BCRA
+2026-11-30,prestamos_privados,157810629.0,M ARS,BCRA
 2026-11-27,prestamos_privados,157017442.0,M ARS,BCRA
 2026-11-26,prestamos_privados,156525065.0,M ARS,BCRA
 2026-11-25,prestamos_privados,156201599.0,M ARS,BCRA
@@ -2240,7 +2244,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,ipc_nucleo,12.29,% mensual,INDEC — IPC núcleo nacional (vía datos.gob.ar)
 2024-01-01,ipc_nucleo,20.22,% mensual,INDEC — IPC núcleo nacional (vía datos.gob.ar)
 2023-12-01,ipc_nucleo,28.26,% mensual,INDEC — IPC núcleo nacional (vía datos.gob.ar)
-2026-11-01,idm,-0.88,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
+2026-11-01,idm,-0.91,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
 2026-10-01,idm,1.52,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
 2026-09-01,idm,1.62,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
 2026-08-01,idm,2.15,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
@@ -2485,7 +2489,7 @@ fecha,indicador,valor,unidad,fuente
 2023-12-01,emae_difusion,53.33,% de sectores en crecimiento i.a.,INDEC — EMAE apertura sectorial (Catálogo API-INDEC)
 2026-10-01,desequilibrio_monetario,74.23,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
 2026-09-01,desequilibrio_monetario,67.51,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
-2026-08-01,desequilibrio_monetario,64.02,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
+2026-08-01,desequilibrio_monetario,64.0,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
 2026-07-01,desequilibrio_monetario,58.19,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
 2026-06-01,desequilibrio_monetario,37.97,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
 2026-05-01,desequilibrio_monetario,52.65,pts de tensión (0-100),"BCRA (M2 transaccional privado, circulante, depósitos privados y Mercado de Cambios)"
@@ -2512,7 +2516,7 @@ fecha,indicador,valor,unidad,fuente
 2024-07-01,cuenta_corriente,927.0,M USD (acum. 4 trimestres),INDEC — balanza de pagos (vía datos.gob.ar)
 2024-04-01,cuenta_corriente,-6099.5,M USD (acum. 4 trimestres),INDEC — balanza de pagos (vía datos.gob.ar)
 2024-01-01,cuenta_corriente,-16422.5,M USD (acum. 4 trimestres),INDEC — balanza de pagos (vía datos.gob.ar)
-2026-11-01,credito_privado,-0.9,% i.a. real (crédito en pesos),"BCRA (préstamos al sector privado en pesos, var. 117) + IPC INDEC"
+2026-11-01,credito_privado,-0.8,% i.a. real (crédito en pesos),"BCRA (préstamos al sector privado en pesos, var. 117) + IPC INDEC"
 2026-10-01,credito_privado,-1.1,% i.a. real (crédito en pesos),"BCRA (préstamos al sector privado en pesos, var. 117) + IPC INDEC"
 2026-09-01,credito_privado,-0.5,% i.a. real (crédito en pesos),"BCRA (préstamos al sector privado en pesos, var. 117) + IPC INDEC"
 2026-08-01,credito_privado,-0.3,% i.a. real (crédito en pesos),"BCRA (préstamos al sector privado en pesos, var. 117) + IPC INDEC"
@@ -2582,6 +2586,8 @@ fecha,indicador,valor,unidad,fuente
 2024-04-01,costo_financiamiento_tesoro,-10.39,% real anual,Sec. de Finanzas (colocaciones) + BCRA (REM)
 2024-03-01,costo_financiamiento_tesoro,-13.58,% real anual,Sec. de Finanzas (colocaciones) + BCRA (REM)
 2023-12-01,costo_financiamiento_tesoro,-12.24,% real anual,Sec. de Finanzas (colocaciones) + BCRA (REM)
+2026-12-22,base_monetaria,51918830.0,M ARS,BCRA
+2026-12-21,base_monetaria,51569899.0,M ARS,BCRA
 2026-12-18,base_monetaria,51367009.0,M ARS,BCRA
 2026-12-17,base_monetaria,51129277.0,M ARS,BCRA
 2026-12-16,base_monetaria,51575276.0,M ARS,BCRA
@@ -3317,6 +3323,8 @@ fecha,indicador,valor,unidad,fuente
 2023-12-05,base_monetaria,8913664.0,M ARS,BCRA
 2023-12-04,base_monetaria,8457920.0,M ARS,BCRA
 2023-12-01,base_monetaria,8510332.0,M ARS,BCRA
+2026-12-23,badlar,23.25,% anual,BCRA
+2026-12-22,badlar,23.6875,% anual,BCRA
 2026-12-21,badlar,23.25,% anual,BCRA
 2026-12-18,badlar,22.8125,% anual,BCRA
 2026-12-17,badlar,23.9375,% anual,BCRA

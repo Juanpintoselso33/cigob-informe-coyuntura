@@ -224,7 +224,7 @@ Suma de pesos: 100%.
 
 **Bandas**: > 0.6 → 100 · 0.2–0.6 → 85 · -0.2–0.2 → 65 · -0.6–-0.2 → 40 · ≤ -0.6 → 10
 
-**Lo gobiernan**: [ADR-0380](../adr/0380-mas-camaras-en-la-postura-empresaria.md) Más cámaras en la postura empresaria: entra el comercio · [ADR-0391](../adr/0391-la-construccion-y-las-autopartistas-entran-a-la-postura-empresaria.md) La construcción y las autopartistas entran a la postura empresaria
+**Lo gobiernan**: [ADR-0380](../adr/0380-mas-camaras-en-la-postura-empresaria.md) Más cámaras en la postura empresaria: entra el comercio · [ADR-0391](../adr/0391-la-construccion-y-las-autopartistas-entran-a-la-postura-empresaria.md) La construcción y las autopartistas entran a la postura empresaria · [ADR-0452](../adr/0452-las-fechas-de-la-cac-son-las-de-cada-nota.md) Las fechas de los comunicados de la CAC son las de cada nota
 
 #### Postura pública del campo
 
@@ -324,7 +324,7 @@ histórica.
 
 ## Todos los ADR vigentes de este cinturón
 
-120 en total. El índice completo, con los superados y rechazados, está en [docs/adr/README.md](../adr/README.md).
+121 en total. El índice completo, con los superados y rechazados, está en [docs/adr/README.md](../adr/README.md).
 
 - [0012](../adr/0012-reconstruccion-series-historicas.md) — Reconstrucción de series históricas para indicadores sin histórico (backfill)
 - [0036](../adr/0036-itcp-parametrica-politica.md) — ITCP: el cinturón de política se puntúa con la paramétrica de 5 dimensiones (decisión editorial, sin doc CIGOB)
@@ -446,3 +446,4 @@ histórica.
 - [0434](../adr/0434-actas-de-diputados-desde-argentinadatos-si-la-camara-no-las-da.md) — Si la Cámara no da un acta de Diputados, se lee de ArgentinaDatos
 - [0435](../adr/0435-produccion-legislativa-desde-la-base-abierta-de-infoleg.md) — Si el catálogo de Diputados no responde, la producción legislativa sale de la base abierta de InfoLeg
 - [0436](../adr/0436-comisiones-caidas-desde-el-buscador-con-cache-incremental.md) — Comisiones caídas sale del buscador de Diputados, con una caché incremental
+- [0452](../adr/0452-las-fechas-de-la-cac-son-las-de-cada-nota.md) — Las fechas de los comunicados de la CAC son las de cada nota

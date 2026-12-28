@@ -72,7 +72,8 @@ fecha,indicador,valor,unidad,fuente
 2021-02-01,siniestralidad_laboral,-31.5,"% variación del índice de incidencia de AT y EP (mismo período, año contra año)",SRT — Informe provisorio de accidentabilidad laboral y Serie histórica de indicadores de AT y EP
 2021-01-01,siniestralidad_laboral,-31.5,"% variación del índice de incidencia de AT y EP (mismo período, año contra año)",SRT — Informe provisorio de accidentabilidad laboral y Serie histórica de indicadores de AT y EP
 2020-12-01,siniestralidad_laboral,-31.5,"% variación del índice de incidencia de AT y EP (mismo período, año contra año)",SRT — Informe provisorio de accidentabilidad laboral y Serie histórica de indicadores de AT y EP
-2026-11-01,rigi_inversiones,126923,US$ M aprobados (acum.),Min. Economía RIGI + BO (fechas de sanción)
+2026-12-01,rigi_inversiones,131467,US$ M aprobados (acum.),Min. Economía RIGI + BO (fechas de sanción)
+2026-11-01,rigi_inversiones,130399,US$ M aprobados (acum.),Min. Economía RIGI + BO (fechas de sanción)
 2026-10-01,rigi_inversiones,76173,US$ M aprobados (acum.),Min. Economía RIGI + BO (fechas de sanción)
 2026-09-01,rigi_inversiones,49766,US$ M aprobados (acum.),Min. Economía RIGI + BO (fechas de sanción)
 2026-08-01,rigi_inversiones,47073,US$ M aprobados (acum.),Min. Economía RIGI + BO (fechas de sanción)
@@ -687,7 +688,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,concesiones_infraestructura,0.0,% km adjudicados RFC,Boletín Oficial + RFC (hitos fechados)
 2024-01-01,concesiones_infraestructura,0.0,% km adjudicados RFC,Boletín Oficial + RFC (hitos fechados)
 2023-12-01,concesiones_infraestructura,0.0,% km adjudicados RFC,Boletín Oficial + RFC (hitos fechados)
-2026-12-01,cepo_mulc,7.95,% de brecha entre el contado con liquidación y el mayorista (promedio mensual),ArgentinaDatos (contado con liquidación) + Banco Central (referencia oficial del dólar mayorista)
+2026-12-01,cepo_mulc,7.88,% de brecha entre el contado con liquidación y el mayorista (promedio mensual),ArgentinaDatos (contado con liquidación) + Banco Central (referencia oficial del dólar mayorista)
 2026-11-01,cepo_mulc,9.41,% de brecha entre el contado con liquidación y el mayorista (promedio mensual),ArgentinaDatos (contado con liquidación) + Banco Central (referencia oficial del dólar mayorista)
 2026-10-01,cepo_mulc,6.91,% de brecha entre el contado con liquidación y el mayorista (promedio mensual),ArgentinaDatos (contado con liquidación) + Banco Central (referencia oficial del dólar mayorista)
 2026-09-01,cepo_mulc,5.66,% de brecha entre el contado con liquidación y el mayorista (promedio mensual),ArgentinaDatos (contado con liquidación) + Banco Central (referencia oficial del dólar mayorista)

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.2.0",
-  "generated_at": "2026-12-23T18:51:01.238760+00:00",
+  "generated_at": "2026-12-28T16:41:27.116723+00:00",
   "period": "2026-12",
-  "score_global": 3.3,
+  "score_global": 3.2,
   "ponderacion": {
     "fase": "temprana",
     "mandato_inicio": "2023-12-10",
@@ -25,7 +25,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — índice de precios al consumidor nacional (vía datos.gob.ar, completado con la planilla del INDEC cuando la API se atrasa)",
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T17:52:26",
+          "obtenido_en": "2026-12-28T15:37:05",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 62.0,
@@ -81,7 +81,7 @@
           "estimacion_cigob": 10055.0,
           "metodo": "sdds_estricto",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T17:52:28",
+          "obtenido_en": "2026-12-28T15:37:09",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 45.6,
@@ -123,26 +123,26 @@
           }
         },
         "reservas_brutas": {
-          "valor": 51833.0,
+          "valor": 52115.0,
           "unidad": "Millones de dólares",
           "fuente": "Banco Central de la República Argentina (BCRA) — reservas internacionales (API de estadísticas monetarias)",
-          "fecha_dato": "2026-12-18",
+          "fecha_dato": "2026-12-22",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T17:52:29",
+          "obtenido_en": "2026-12-28T15:37:09",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
-          "puntaje_itcm": 66.4,
-          "puntaje_banda": 66.4,
+          "puntaje_itcm": 66.9,
+          "puntaje_banda": 66.9,
           "peso_efectivo": 0.0163,
           "metodo_obtencion": "automatico",
-          "aporte_score": 3.4,
-          "aporte_formula": "Anclas del índice macroeconómico: >68.123 → 100 · 56.748–68.123 → 85 · 45.373–56.748 → 65 · 33.998–45.373 → 45 · 22.623–33.998 → 25 · ≤22.623 → 10 (puntaje interpolado entre anclas: 66.4; pesa 1,6% del índice macroeconómico)",
+          "aporte_score": 3.3,
+          "aporte_formula": "Anclas del índice macroeconómico: >68.123 → 100 · 56.748–68.123 → 85 · 45.373–56.748 → 65 · 33.998–45.373 → 45 · 22.623–33.998 → 25 · ≤22.623 → 10 (puntaje interpolado entre anclas: 66.9; pesa 1,6% del índice macroeconómico)",
           "aporte_nota": null,
           "aporte_lectura": "Leído solo en la escala del índice macroeconómico, este indicador está en amarillo (tensión moderada).",
           "aporte_input_txt": null,
           "semaforo": {
             "color": "amarillo",
-            "tension": 3.4,
+            "tension": 3.3,
             "umbrales": [
               {
                 "color": "rojo",
@@ -166,7 +166,7 @@
               }
             ],
             "unidad": "Millones de dólares",
-            "por_que": "51.833 Millones de dólares está en Amarillo, a 4.915 del límite con Verde (56.748)."
+            "por_que": "52.115 Millones de dólares está en Amarillo, a 4.633 del límite con Verde (56.748)."
           }
         },
         "meta_reservas_fmi": {
@@ -187,7 +187,7 @@
           "netas_mes": 5532.0,
           "netas_base": -2712.0,
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T17:52:30",
+          "obtenido_en": "2026-12-28T15:37:10",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 81.2,
@@ -241,13 +241,13 @@
           "niveles": {
             "tasa_real_pp": 0.32,
             "dep_real_ia_pct": -3.3,
-            "holgura_pct": 14.1
+            "holgura_pct": 14.0
           },
           "ventana": "2017-12 → 2026-11 (108 meses)",
           "badlar_real_mensual": 0.32,
           "banda_idc": "amarillo",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T17:52:32",
+          "obtenido_en": "2026-12-28T15:37:12",
           "en_indice": true,
           "dimension": "financiamiento",
           "puntaje_itcm": 48.3,
@@ -258,7 +258,7 @@
           "aporte_formula": "Anclas del índice macroeconómico: >1 → 100 · 0,5–1 → 85 · -0,5 a 0,5 → 60 · -1 a -0,5 → 35 · ≤-1 → 10 (puntaje interpolado entre anclas: 48.3; pesa 3,4% del índice macroeconómico)",
           "aporte_nota": null,
           "aporte_lectura": "Leído solo en la escala del índice macroeconómico, este indicador está en naranja (tensión alta).",
-          "aporte_input_txt": "−0,35 σ = precio 0,44 · volumen −0,25 · asignación −1,27 (banda propia de este indicador: amarillo) — niveles: tasa real 0,32 puntos porcentuales · depósitos −3,3% interanual real · holgura 14,1%",
+          "aporte_input_txt": "−0,35 σ = precio 0,44 · volumen −0,25 · asignación −1,27 (banda propia de este indicador: amarillo) — niveles: tasa real 0,32 puntos porcentuales · depósitos −3,3% interanual real · holgura 14,0%",
           "semaforo": {
             "color": "naranja",
             "tension": 5.2,
@@ -294,7 +294,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — estimador mensual de actividad económica (EMAE) (Catálogo API-INDEC)",
           "fecha_dato": "2026-10-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T17:52:34",
+          "obtenido_en": "2026-12-28T15:37:14",
           "en_indice": true,
           "dimension": "actividad",
           "puntaje_itcm": 33.3,
@@ -406,7 +406,7 @@
             }
           ],
           "detalle_txt": "4 de 15 sectores crecen · lidera Explotación de minas y canteras (11,53%) · el que más cae es Pesca (-51,1%)",
-          "obtenido_en": "2026-12-23T17:52:53",
+          "obtenido_en": "2026-12-28T15:37:37",
           "en_indice": true,
           "dimension": "actividad",
           "puntaje_itcm": 10.0,
@@ -453,7 +453,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — índice de producción industrial (IPI) manufacturero, nivel general (planilla original vigente)",
           "fecha_dato": "2026-10-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T17:52:57",
+          "obtenido_en": "2026-12-28T15:37:41",
           "en_indice": true,
           "dimension": "actividad",
           "puntaje_itcm": 28.3,
@@ -503,7 +503,7 @@
           "iva_var_ia_real": -2.0,
           "cheque_var_ia_real": -8.7,
           "detalle_txt": "Compuesto 0,6×IVA-DGI + 0,4×cheque, ambos en variación interanual real: IVA-DGI -2,0%, cheque -8,7%, compuesto -4,7%. El cheque capta además bancarización, no sólo actividad; el IVA responde también a evasión y cambios de alícuota.",
-          "obtenido_en": "2026-12-23T17:52:59",
+          "obtenido_en": "2026-12-28T15:37:42",
           "en_indice": true,
           "dimension": "cuentas_fiscales",
           "puntaje_itcm": 46.3,
@@ -553,7 +553,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — Intercambio Comercial Argentino, cuadro original vigente + historia datos.gob.ar",
           "fuente_url": "https://www.indec.gob.ar/ftp/cuadros/economia/ica_cuadros_18_12_26.xls",
           "advertencia_fuente": null,
-          "obtenido_en": "2026-12-23T17:53:04",
+          "obtenido_en": "2026-12-28T15:37:48",
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
           "expo_12m": 104069.0,
@@ -620,7 +620,7 @@
             "diverge": true,
             "meses_atraso": 0
           },
-          "obtenido_en": "2026-12-23T17:53:08",
+          "obtenido_en": "2026-12-28T15:37:53",
           "en_indice": true,
           "dimension": "cuentas_fiscales",
           "puntaje_itcm": 60.2,
@@ -667,7 +667,7 @@
           "fuente": "Banco Central de la República Argentina (BCRA) — Índice de Tipo de Cambio Real Multilateral",
           "fecha_dato": "2026-09-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T17:53:13",
+          "obtenido_en": "2026-12-28T15:37:58",
           "en_indice": true,
           "dimension": "sector_externo",
           "puntaje_itcm": 49.7,
@@ -716,7 +716,7 @@
           "desactualizado": false,
           "trimestre": "3T-2026",
           "posicion": 0.763,
-          "obtenido_en": "2026-12-23T17:53:22",
+          "obtenido_en": "2026-12-28T15:38:08",
           "en_indice": true,
           "dimension": "sector_externo",
           "puntaje_itcm": 78.6,
@@ -763,7 +763,7 @@
           "fuente": "Banco Central de la República Argentina (BCRA) — Relevamiento de Expectativas de Mercado (REM), expectativas de inflación (API monetarias)",
           "fecha_dato": "2026-11-30",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T17:53:31",
+          "obtenido_en": "2026-12-28T15:38:17",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 55.6,
@@ -818,7 +818,7 @@
           "posicion_a": 0.1083,
           "posicion_b": 0.6381,
           "celda": "liquidez_y_presion",
-          "obtenido_en": "2026-12-23T17:53:47",
+          "obtenido_en": "2026-12-28T15:38:32",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_banda": 25.8,
@@ -870,7 +870,7 @@
           },
           "pesos_nota": "ISAC 65% · BK importados 35% (patentamientos comerciales: acumulando histórico DNRPA)",
           "detalle_txt": "-1.0 % interanual = construcción -3.2% · bienes de capital importados +2.9% (mes común: 2026-10) — BK 2026-11 (provisorio, no puntúa): +14.6%",
-          "obtenido_en": "2026-12-23T17:53:54",
+          "obtenido_en": "2026-12-28T15:38:40",
           "en_indice": true,
           "dimension": "actividad",
           "puntaje_itcm": 58.9,
@@ -912,27 +912,27 @@
           }
         },
         "credito_privado": {
-          "valor": -0.9,
+          "valor": -0.8,
           "unidad": "% interanual real (crédito en pesos)",
           "fuente": "Banco Central de la República Argentina (BCRA: préstamos al sector privado en pesos, var. 117) + índice de precios al consumidor del Instituto Nacional de Estadística y Censos",
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
-          "nominal_ia": 30.7,
+          "nominal_ia": 30.8,
           "moneda": "pesos",
-          "usd_ia": 45.4,
-          "usd_saldo_mm": 26830,
-          "me_en_pesos_ia_real": 22.2,
+          "usd_ia": 45.1,
+          "usd_saldo_mm": 26787,
+          "me_en_pesos_ia_real": 22.0,
           "total_ia_real": 4.2,
-          "detalle_txt": "nominal 30,7% interanual deflactado por el índice de precios al consumidor, sólo crédito EN PESOS — crédito realizado, no capacidad prestable (mes común: 2026-11) · aparte, la cartera en moneda extranjera 22,2% real medida en pesos y 45,4% en dólares; los dos universos juntos, 4,2% real — al 2026-12-17 (provisorio, no puntúa): -0,5% real con deflactor de 2026-11",
-          "obtenido_en": "2026-12-23T17:54:05",
+          "detalle_txt": "nominal 30,8% interanual deflactado por el índice de precios al consumidor, sólo crédito EN PESOS — crédito realizado, no capacidad prestable (mes común: 2026-11) · aparte, la cartera en moneda extranjera 22,0% real medida en pesos y 45,1% en dólares; los dos universos juntos, 4,2% real — al 2026-12-21 (provisorio, no puntúa): -1,4% real con deflactor de 2026-11",
+          "obtenido_en": "2026-12-28T15:38:50",
           "en_indice": true,
           "dimension": "financiamiento",
-          "puntaje_itcm": 53.8,
-          "puntaje_banda": 53.8,
+          "puntaje_itcm": 53.9,
+          "puntaje_banda": 53.9,
           "peso_efectivo": 0.032,
           "metodo_obtencion": "automatico",
           "aporte_score": 4.6,
-          "aporte_formula": "Anclas del índice macroeconómico: >28,9 → 100 · 14,5–28,9 → 85 · 0–14,5 → 65 · -14,5 a 0 → 45 · -28,9 a -14,5 → 25 · ≤-28,9 → 10 (puntaje interpolado entre anclas: 53.8; pesa 3,2% del índice macroeconómico)",
+          "aporte_formula": "Anclas del índice macroeconómico: >28,9 → 100 · 14,5–28,9 → 85 · 0–14,5 → 65 · -14,5 a 0 → 45 · -28,9 a -14,5 → 25 · ≤-28,9 → 10 (puntaje interpolado entre anclas: 53.9; pesa 3,2% del índice macroeconómico)",
           "aporte_nota": null,
           "aporte_lectura": "Leído solo en la escala del índice macroeconómico, este indicador está en amarillo (tensión moderada).",
           "aporte_input_txt": null,
@@ -962,7 +962,7 @@
               }
             ],
             "unidad": "% interanual real (crédito en pesos)",
-            "por_que": "−0,9 % interanual real (crédito en pesos) está en Amarillo, a 2,73 del límite con Naranja (−3,62)."
+            "por_que": "−0,8 % interanual real (crédito en pesos) está en Amarillo, a 2,83 del límite con Naranja (−3,62)."
           }
         },
         "costo_financiamiento_tesoro": {
@@ -1013,7 +1013,7 @@
           ],
           "detalle_txt": "2026-11: TIREA de corte 30.8% en 4 colocación/es a tasa fija en pesos contra inflación esperada 23.5% → +5.9% real",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T17:54:09",
+          "obtenido_en": "2026-12-28T15:39:06",
           "en_indice": true,
           "dimension": "financiamiento",
           "puntaje_itcm": 87.8,
@@ -1076,7 +1076,7 @@
           "fecha_dato": "2026-10-01",
           "detalle_txt": "2026-10: superávit primario de 6.5% de la recaudación acumulada de doce meses",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T17:54:13",
+          "obtenido_en": "2026-12-28T15:39:10",
           "en_indice": true,
           "dimension": "cuentas_fiscales",
           "puntaje_itcm": 66.5,
@@ -1152,9 +1152,9 @@
               },
               "reservas_brutas": {
                 "peso": 0.05190839694656488,
-                "puntaje_banda": 66.4,
-                "puntaje_aplicado": 66.4,
-                "valor": 51833.0,
+                "puntaje_banda": 66.9,
+                "puntaje_aplicado": 66.9,
+                "valor": 52115.0,
                 "peso_efectivo": 0.0163
               },
               "reservas_bcra": {
@@ -1685,7 +1685,7 @@
           "financiamiento": {
             "nombre": "Capacidad y costo del financiamiento",
             "peso": 0.1056,
-            "puntaje": 64.9,
+            "puntaje": 65.0,
             "indicadores": {
               "idc": {
                 "peso": 0.3181818181818182,
@@ -1703,9 +1703,9 @@
               },
               "credito_privado": {
                 "peso": 0.30303030303030304,
-                "puntaje_banda": 53.8,
-                "puntaje_aplicado": 53.8,
-                "valor": -0.9,
+                "puntaje_banda": 53.9,
+                "puntaje_aplicado": 53.9,
+                "valor": -0.8,
                 "peso_efectivo": 0.032
               }
             },
@@ -1857,7 +1857,7 @@
               "color": "amarillo",
               "umbrales": null,
               "unidad": null,
-              "por_que": "El puntaje de la dimensión, 64,9/100, está en amarillo (tensión moderada) en la escala del informe.",
+              "por_que": "El puntaje de la dimensión, 65,0/100, está en amarillo (tensión moderada) en la escala del informe.",
               "tension": 3.5
             }
           },
@@ -2050,7 +2050,7 @@
         },
         "ajustes_aplicados": [],
         "robustez": {
-          "p05": 52.1,
+          "p05": 52.2,
           "p95": 55.4,
           "tension_rango": [
             4.5,
@@ -2067,40 +2067,40 @@
             2,
             7,
             6,
-            3,
-            16,
-            23,
-            25,
-            33,
-            42,
-            35,
-            53,
-            51,
-            76,
-            74,
-            59,
-            68,
-            84,
-            55,
-            62,
-            41,
-            44,
-            36,
-            30,
-            18,
-            10,
+            4,
             15,
+            22,
+            26,
+            31,
+            42,
+            39,
+            50,
+            50,
+            78,
+            74,
+            58,
+            68,
+            82,
+            55,
+            66,
+            39,
+            44,
+            37,
+            28,
+            20,
+            8,
+            18,
             8,
             7,
-            6,
-            2,
+            5,
             1,
+            2,
             3,
             2,
             1
           ],
-          "hist_min": 50.86,
-          "hist_max": 56.95,
+          "hist_min": 50.87,
+          "hist_max": 56.96,
           "metodo": "pesos ±20% + insumos ±5% del rango entre anclas, re-puntuados por interpolación (Monte Carlo). El error del índice de precios se sortea una sola vez por corrida y se propaga a los indicadores que lo usan como deflactor, en lugar de suponer que cada uno se equivoca por su cuenta."
         },
         "serie_mensual": [
@@ -2531,27 +2531,27 @@
           "sub_detalle": "Eso responde qué tan tensa está la macroeconomía hoy, pero no cuánto se movió desde lo que se recibió. Reconstruido con el mismo método, el índice del mes del traspaso funciona como referencia permanente."
         },
         "vintages": {
-          "dias_promedio": 73,
-          "meses_promedio": 2.4,
+          "dias_promedio": 78,
+          "meses_promedio": 2.6,
           "fecha_mas_vieja": "1 de julio de 2026",
-          "fecha_mas_nueva": "18 de diciembre de 2026",
-          "span_dias": 170,
+          "fecha_mas_nueva": "22 de diciembre de 2026",
+          "span_dias": 174,
           "rezagados": [
             {
               "indicador": "terminos_intercambio",
               "fecha": "1 de julio de 2026",
-              "meses": 5.7
+              "meses": 5.9
             },
             {
               "indicador": "tcrm",
               "fecha": "1 de septiembre de 2026",
-              "meses": 3.7
+              "meses": 3.9
             }
           ],
           "titulo": "¿De qué fecha es cada dato del índice?",
           "sub": "Los componentes no se publican al mismo ritmo: algunos son diarios y otros llegan con meses de demora. El índice los combina igual en un puntaje mensual, así que el «mes» del índice es en rigor un mosaico de datos de distintas fechas. Acá se muestra ese rango.",
-          "conclusion": "El dato más reciente es del 18 de diciembre de 2026 y el más antiguo del 1 de julio de 2026: un rango de 170 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,4 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
-          "resumen": "El dato más reciente es del 18 de diciembre de 2026 y el más antiguo del 1 de julio de 2026: un rango de 170 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,4 meses.",
+          "conclusion": "El dato más reciente es del 22 de diciembre de 2026 y el más antiguo del 1 de julio de 2026: un rango de 174 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,6 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
+          "resumen": "El dato más reciente es del 22 de diciembre de 2026 y el más antiguo del 1 de julio de 2026: un rango de 174 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,6 meses.",
           "detalle_texto": "Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento."
         },
         "semaforo": {
@@ -2565,41 +2565,40 @@
       "score_explicacion": "Índice macroeconómico (paramétrico, 0–100, mayor = menos tensión) ponderado por 5 dimensiones: estabilidad monetaria-inflacionaria 31%, cuentas fiscales 19%, sector externo 16%, capacidad y costo del financiamiento 11%, actividad e inversión 23%. La tensión del cinturón es (100 − índice) / 10."
     },
     "politica": {
-      "score": 2.1,
+      "score": 2.0,
       "estado": "estable",
       "barbarismo_riesgo": "político",
       "indicadores": {
         "apoyo_empresario": {
-          "valor": -0.45,
+          "valor": -0.333,
           "unidad": "saldo de postura (−1 a +1, 12m móviles)",
           "fuente": "Comunicados de la Unión Industrial Argentina (UIA) y la Asociación de Fábricas Argentinas de Componentes (AFAC) — codificación CIGOB",
-          "fecha_dato": "2026-09-01",
-          "desactualizado": true,
-          "variacion_12m": null,
-          "comunicados_ventana": 14,
+          "fecha_dato": "2026-12-01",
+          "desactualizado": false,
+          "variacion_12m": 0.667,
+          "comunicados_ventana": 12,
           "apoyos_ventana": 4,
-          "criticas_ventana": 10,
-          "pendientes_de_codificar": 6,
+          "criticas_ventana": 8,
+          "pendientes_de_codificar": 0,
           "saldos_por_camara": {
-            "AFAC": -0.5,
-            "UIA": -0.4
+            "UIA": -0.333
           },
-          "detalle_txt": "En los últimos doce meses las cámaras de la industria se pronunciaron 14 veces sobre medidas del Gobierno nacional: 4 de apoyo y 10 de crítica. El saldo es el promedio simple de los saldos de cada cámara (AFAC −0,5 (1 de apoyo, 3 de crítica); la UIA −0,4 (3 de apoyo, 7 de crítica)): −0,45 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 6 comunicados detectados sin codificar.",
-          "obtenido_en": "2026-12-23T17:56:32",
+          "detalle_txt": "En los últimos doce meses las cámaras de la industria se pronunciaron 12 veces sobre medidas del Gobierno nacional: 4 de apoyo y 8 de crítica. El saldo es el promedio simple de los saldos de cada cámara (la UIA −0,333 (4 de apoyo, 8 de crítica)): −0,333 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
+          "obtenido_en": "2026-12-28T15:41:21",
           "en_indice": true,
           "dimension": "sector_privado",
-          "puntaje_itcp": 32.5,
-          "puntaje_banda": 32.5,
+          "puntaje_itcp": 44.2,
+          "puntaje_banda": 44.2,
           "peso_efectivo": 0.035,
           "metodo_obtencion": "semiautomatico",
-          "aporte_score": 6.8,
-          "aporte_formula": "Anclas del índice político: >0,6 → 100 · 0,2–0,6 → 85 · -0,2 a 0,2 → 65 · -0,6 a -0,2 → 40 · ≤-0,6 → 10 (puntaje interpolado entre anclas: 32.5; pesa 3,5% del índice político)",
+          "aporte_score": 5.6,
+          "aporte_formula": "Anclas del índice político: >0,6 → 100 · 0,2–0,6 → 85 · -0,2 a 0,2 → 65 · -0,6 a -0,2 → 40 · ≤-0,6 → 10 (puntaje interpolado entre anclas: 44.2; pesa 3,5% del índice político)",
           "aporte_nota": null,
           "aporte_lectura": "Leído solo en la escala del índice político, este indicador está en naranja (tensión alta).",
-          "aporte_input_txt": "En los últimos doce meses las cámaras de la industria se pronunciaron 14 veces sobre medidas del Gobierno nacional: 4 de apoyo y 10 de crítica. El saldo es el promedio simple de los saldos de cada cámara (AFAC −0,5 (1 de apoyo, 3 de crítica); la UIA −0,4 (3 de apoyo, 7 de crítica)): −0,45 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 6 comunicados detectados sin codificar.",
+          "aporte_input_txt": "En los últimos doce meses las cámaras de la industria se pronunciaron 12 veces sobre medidas del Gobierno nacional: 4 de apoyo y 8 de crítica. El saldo es el promedio simple de los saldos de cada cámara (la UIA −0,333 (4 de apoyo, 8 de crítica)): −0,333 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
           "semaforo": {
             "color": "naranja",
-            "tension": 6.8,
+            "tension": 5.6,
             "umbrales": [
               {
                 "color": "rojo",
@@ -2623,22 +2622,22 @@
               }
             ],
             "unidad": "saldo de postura (−1 a +1, 12m móviles)",
-            "por_que": "−0,45 saldo de postura (−1 a +1, 12m móviles) está en Naranja, a 0,05 del límite con Rojo (−0,5)."
+            "por_que": "−0,333 saldo de postura (−1 a +1, 12m móviles) está en Naranja, a 0,09 del límite con Amarillo (−0,24)."
           }
         },
         "apoyo_comercio": {
           "valor": 1.0,
           "unidad": "saldo de postura (−1 a +1, 12m móviles)",
           "fuente": "Comunicados de la Cámara Argentina de Comercio y Servicios (CAC) — codificación CIGOB",
-          "fecha_dato": "2026-10-01",
-          "desactualizado": true,
+          "fecha_dato": "2026-12-01",
+          "desactualizado": false,
           "variacion_12m": 0.0,
-          "comunicados_ventana": 4,
-          "apoyos_ventana": 4,
+          "comunicados_ventana": 5,
+          "apoyos_ventana": 5,
           "criticas_ventana": 0,
-          "pendientes_de_codificar": 3,
-          "detalle_txt": "En los últimos doce meses la Cámara Argentina de Comercio y Servicios se pronunció 4 veces sobre medidas del Gobierno nacional: 4 de apoyo y 0 de crítica. Saldo 1,0 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 3 comunicados detectados sin codificar.",
-          "obtenido_en": "2026-12-23T17:56:32",
+          "pendientes_de_codificar": 0,
+          "detalle_txt": "En los últimos doce meses la Cámara Argentina de Comercio y Servicios se pronunció 5 veces sobre medidas del Gobierno nacional: 5 de apoyo y 0 de crítica. Saldo 1,0 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
+          "obtenido_en": "2026-12-28T15:41:21",
           "en_indice": true,
           "dimension": "sector_privado",
           "puntaje_itcp": 100.0,
@@ -2649,7 +2648,7 @@
           "aporte_formula": "Anclas del índice político: >0,6 → 100 · 0,2–0,6 → 85 · -0,2 a 0,2 → 65 · -0,6 a -0,2 → 40 · ≤-0,6 → 10 (puntaje interpolado entre anclas: 100.0; pesa 3,5% del índice político)",
           "aporte_nota": null,
           "aporte_lectura": "Leído solo en la escala del índice político, este indicador está en verde (sin tensión relevante): puntaje pleno o casi pleno — en la escala del índice este frente hoy no agrega tensión. Da 100 porque el valor (1,0) llega al punto desde el que la escala da el máximo (0,6 o más); más allá de ese punto la escala ya no distingue.",
-          "aporte_input_txt": "En los últimos doce meses la Cámara Argentina de Comercio y Servicios se pronunció 4 veces sobre medidas del Gobierno nacional: 4 de apoyo y 0 de crítica. Saldo 1,0 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 3 comunicados detectados sin codificar.",
+          "aporte_input_txt": "En los últimos doce meses la Cámara Argentina de Comercio y Servicios se pronunció 5 veces sobre medidas del Gobierno nacional: 5 de apoyo y 0 de crítica. Saldo 1,0 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
           "semaforo": {
             "color": "verde",
             "tension": 0.0,
@@ -2680,37 +2679,37 @@
           }
         },
         "apoyo_campo": {
-          "valor": -0.163,
+          "valor": -0.011,
           "unidad": "saldo de postura (−1 a +1, 12m móviles)",
           "fuente": "Comunicados de Coninagro, la Sociedad Rural Argentina (SRA) y las Confederaciones Rurales Argentinas (CRA) — codificación CIGOB",
-          "fecha_dato": "2026-11-01",
-          "desactualizado": true,
+          "fecha_dato": "2026-12-01",
+          "desactualizado": false,
           "variacion_12m": null,
-          "comunicados_ventana": 51,
-          "apoyos_ventana": 12,
-          "criticas_ventana": 39,
-          "pendientes_de_codificar": 1,
+          "comunicados_ventana": 45,
+          "apoyos_ventana": 9,
+          "criticas_ventana": 36,
+          "pendientes_de_codificar": 0,
           "saldos_por_camara": {
             "CONINAGRO": -0.2,
-            "CRA": -0.789,
-            "SRA": 0.5
+            "CRA": -0.833,
+            "SRA": 1.0
           },
-          "detalle_txt": "En los últimos doce meses las cámaras del campo se pronunciaron 51 veces sobre medidas del Gobierno nacional: 12 de apoyo y 39 de crítica. El saldo es el promedio simple de los saldos de cada cámara (Coninagro −0,2 (2 de apoyo, 3 de crítica); CRA −0,789 (4 de apoyo, 34 de crítica); la SRA 0,5 (6 de apoyo, 2 de crítica)): −0,163 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 1 comunicado detectado sin codificar.",
-          "obtenido_en": "2026-12-23T17:56:32",
+          "detalle_txt": "En los últimos doce meses las cámaras del campo se pronunciaron 45 veces sobre medidas del Gobierno nacional: 9 de apoyo y 36 de crítica. El saldo es el promedio simple de los saldos de cada cámara (Coninagro −0,2 (2 de apoyo, 3 de crítica); CRA −0,833 (3 de apoyo, 33 de crítica); la SRA 1,0 (4 de apoyo, 0 de crítica)): −0,011 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
+          "obtenido_en": "2026-12-28T15:41:21",
           "en_indice": true,
           "dimension": "sector_privado",
-          "puntaje_itcp": 54.8,
-          "puntaje_banda": 54.8,
+          "puntaje_itcp": 64.3,
+          "puntaje_banda": 64.3,
           "peso_efectivo": 0.035,
           "metodo_obtencion": "semiautomatico",
-          "aporte_score": 4.5,
-          "aporte_formula": "Anclas del índice político: >0,6 → 100 · 0,2–0,6 → 85 · -0,2 a 0,2 → 65 · -0,6 a -0,2 → 40 · ≤-0,6 → 10 (puntaje interpolado entre anclas: 54.8; pesa 3,5% del índice político)",
+          "aporte_score": 3.6,
+          "aporte_formula": "Anclas del índice político: >0,6 → 100 · 0,2–0,6 → 85 · -0,2 a 0,2 → 65 · -0,6 a -0,2 → 40 · ≤-0,6 → 10 (puntaje interpolado entre anclas: 64.3; pesa 3,5% del índice político)",
           "aporte_nota": null,
           "aporte_lectura": "Leído solo en la escala del índice político, este indicador está en amarillo (tensión moderada).",
-          "aporte_input_txt": "En los últimos doce meses las cámaras del campo se pronunciaron 51 veces sobre medidas del Gobierno nacional: 12 de apoyo y 39 de crítica. El saldo es el promedio simple de los saldos de cada cámara (Coninagro −0,2 (2 de apoyo, 3 de crítica); CRA −0,789 (4 de apoyo, 34 de crítica); la SRA 0,5 (6 de apoyo, 2 de crítica)): −0,163 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 1 comunicado detectado sin codificar.",
+          "aporte_input_txt": "En los últimos doce meses las cámaras del campo se pronunciaron 45 veces sobre medidas del Gobierno nacional: 9 de apoyo y 36 de crítica. El saldo es el promedio simple de los saldos de cada cámara (Coninagro −0,2 (2 de apoyo, 3 de crítica); CRA −0,833 (3 de apoyo, 33 de crítica); la SRA 1,0 (4 de apoyo, 0 de crítica)): −0,011 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
           "semaforo": {
             "color": "amarillo",
-            "tension": 4.5,
+            "tension": 3.6,
             "umbrales": [
               {
                 "color": "rojo",
@@ -2734,22 +2733,22 @@
               }
             ],
             "unidad": "saldo de postura (−1 a +1, 12m móviles)",
-            "por_que": "−0,163 saldo de postura (−1 a +1, 12m móviles) está en Amarillo, a 0,08 del límite con Naranja (−0,24)."
+            "por_que": "−0,011 saldo de postura (−1 a +1, 12m móviles) está en Amarillo, a 0,21 del límite con Verde (0,2)."
           }
         },
         "apoyo_construccion": {
           "valor": 0.5,
           "unidad": "saldo de postura (−1 a +1, 12m móviles)",
           "fuente": "Comunicados de la Cámara Argentina de la Construcción (CAMARCO) — codificación CIGOB",
-          "fecha_dato": "2026-11-01",
-          "desactualizado": true,
+          "fecha_dato": "2026-12-01",
+          "desactualizado": false,
           "variacion_12m": 0.833,
           "comunicados_ventana": 4,
           "apoyos_ventana": 3,
           "criticas_ventana": 1,
-          "pendientes_de_codificar": 10,
-          "detalle_txt": "En los últimos doce meses la Cámara Argentina de la Construcción se pronunció 4 veces sobre medidas del Gobierno nacional: 3 de apoyo y 1 de crítica. Saldo 0,5 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 10 comunicados detectados sin codificar.",
-          "obtenido_en": "2026-12-23T17:56:32",
+          "pendientes_de_codificar": 0,
+          "detalle_txt": "En los últimos doce meses la Cámara Argentina de la Construcción se pronunció 4 veces sobre medidas del Gobierno nacional: 3 de apoyo y 1 de crítica. Saldo 0,5 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
+          "obtenido_en": "2026-12-28T15:41:21",
           "en_indice": true,
           "dimension": "sector_privado",
           "puntaje_itcp": 92.5,
@@ -2760,7 +2759,7 @@
           "aporte_formula": "Anclas del índice político: >0,6 → 100 · 0,2–0,6 → 85 · -0,2 a 0,2 → 65 · -0,6 a -0,2 → 40 · ≤-0,6 → 10 (puntaje interpolado entre anclas: 92.5; pesa 3,5% del índice político)",
           "aporte_nota": null,
           "aporte_lectura": "Leído solo en la escala del índice político, este indicador está en verde (sin tensión relevante).",
-          "aporte_input_txt": "En los últimos doce meses la Cámara Argentina de la Construcción se pronunció 4 veces sobre medidas del Gobierno nacional: 3 de apoyo y 1 de crítica. Saldo 0,5 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 10 comunicados detectados sin codificar.",
+          "aporte_input_txt": "En los últimos doce meses la Cámara Argentina de la Construcción se pronunció 4 veces sobre medidas del Gobierno nacional: 3 de apoyo y 1 de crítica. Saldo 0,5 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
           "semaforo": {
             "color": "verde",
             "tension": 0.8,
@@ -2800,7 +2799,7 @@
           "cobertura_hasta": "2026-12-18",
           "referencia_temporal": "mes de inicio de las semanas ACLED",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T17:56:50",
+          "obtenido_en": "2026-12-28T15:41:37",
           "detalle_txt": "1944 eventos de protesta y disturbios en el país en 12 meses (grupos hasta 2026-11) frente a 2605 en la base 2023 (-25,4%) — cuenta marchas, concentraciones y disturbios de ACLED en las 24 jurisdicciones. Agrupa semanas sábado–viernes por su mes de inicio; las semanas que cruzan de mes no se dividen.",
           "en_indice": true,
           "dimension": "conflicto_social",
@@ -2849,7 +2848,7 @@
           "fecha_dato": "2026-10-01",
           "desactualizado": false,
           "detalle_txt": "5.403.382 jornadas en los últimos 12 meses. La fuente las calcula como huelguistas × duración del paro y permite sumar los meses; mide intensidad laboral, no cantidad de protestas.",
-          "obtenido_en": "2026-12-23T17:56:53",
+          "obtenido_en": "2026-12-28T15:41:40",
           "en_indice": true,
           "dimension": "conflicto_social",
           "puntaje_itcp": 80.0,
@@ -2894,14 +2893,14 @@
           "valor": 22.2,
           "aprobados_n": 2,
           "enviados_n": 9,
-          "cohorte_desde": "2024-12-23",
-          "cohorte_hasta": "2025-12-23",
+          "cohorte_desde": "2024-12-28",
+          "cohorte_hasta": "2025-12-28",
           "dias_madurado_min": 365,
           "unidad": "% de proyectos",
           "fuente": "hcdn.gob.ar — buscador de proyectos (proyectos del Ejecutivo y su sanción)",
-          "fecha_dato": "2026-12-23",
+          "fecha_dato": "2026-12-28",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T17:58:31",
+          "obtenido_en": "2026-12-28T15:43:18",
           "en_indice": true,
           "dimension": "poder_legislativo",
           "puntaje_itcp": 64.4,
@@ -2946,7 +2945,7 @@
           "valor": 75.0,
           "unidad": "% de jurisdicciones (sobre 24) adheridas al RIGI",
           "fuente": "Ministerio de Agricultura, Ganadería y Pesca (MAGyP) — catálogo de adhesiones · leyes provinciales complementarias verificadas",
-          "fecha_dato": "2026-12-23",
+          "fecha_dato": "2026-12-28",
           "n_provincias": 18,
           "jurisdicciones": [
             "CABA",
@@ -2970,7 +2969,7 @@
           ],
           "detalle_txt": "18 de 24 jurisdicciones con adhesión formal documentada. Catálogo MAGyP complementado con leyes publicadas de Santa Fe y CABA, omitidas en esa tabla al 8-sep-2026. No mide inversiones realizadas ni certifica ausencia de cambios normativos posteriores.",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T18:00:28",
+          "obtenido_en": "2026-12-28T15:47:17",
           "en_indice": true,
           "dimension": "alianzas_territoriales",
           "puntaje_itcp": 92.5,
@@ -3015,15 +3014,15 @@
           "valor": 138.5,
           "unidad": "diputados a favor",
           "fuente": "Votaciones nominales de Diputados — elaboración CIGOB",
-          "fecha_dato": "2026-12-23",
+          "fecha_dato": "2026-12-28",
           "ultima_votacion_incluida": "2026-12-16",
           "mes_votacion": "2026-12",
           "n_actas": 2,
-          "corrida_exitosa_en": "2026-12-23",
+          "corrida_exitosa_en": "2026-12-28",
           "desactualizado": false,
           "detalle_txt": "Promedio de diputados a favor en 2 votaciones de ley de diciembre de 2026. Mayoría absoluta: 129 de 257. Hay 14 votaciones de ley de los últimos 12 meses en Diputados (la más reciente del 22/12/2026) cuyo origen todavía no se pudo confirmar; no entran al promedio hasta que se confirme, y entonces el valor puede cambiar.",
           "sin_origen_resuelto": 14,
-          "obtenido_en": "2026-12-23T18:05:00",
+          "obtenido_en": "2026-12-28T15:57:59",
           "en_indice": true,
           "dimension": "cohesion_interna",
           "puntaje_itcp": 80.5,
@@ -3065,43 +3064,43 @@
           }
         },
         "cohesion_bloque": {
-          "valor": 99.1,
+          "valor": 98.9,
           "unidad": "% cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días)",
           "fuente": "Votaciones nominales de Diputados y Senado — elaboración CIGOB",
           "fecha_dato": "2026-12-22",
-          "n_actas": 150,
+          "n_actas": 133,
           "desactualizado": false,
           "componentes": {
             "diputados": {
               "valor": 99.7,
               "fecha_dato": "2026-12-22",
               "n_actas": 73,
-              "corrida_exitosa_en": "2026-12-23",
+              "corrida_exitosa_en": "2026-12-28",
               "desactualizado": false
             },
             "senado": {
-              "valor": 98.0,
+              "valor": 97.4,
               "fecha_dato": "2026-12-17",
-              "n_actas": 77,
-              "corrida_exitosa_en": "2026-12-23",
+              "n_actas": 60,
+              "corrida_exitosa_en": "2026-12-28",
               "desactualizado": false
             }
           },
-          "obtenido_en": "2026-12-23T18:07:30",
+          "obtenido_en": "2026-12-28T16:00:22",
           "en_indice": true,
           "dimension": "cohesion_interna",
-          "puntaje_itcp": 90.3,
-          "puntaje_banda": 90.3,
+          "puntaje_itcp": 87.9,
+          "puntaje_banda": 87.9,
           "peso_efectivo": 0.0806,
           "metodo_obtencion": "automatico",
-          "aporte_score": 1.0,
-          "aporte_formula": "Anclas del índice político: >99,9 → 100 · 97–99,9 → 65 · 93,4–97 → 40 · 89,8–93,4 → 10 · ≤89,8 → 10 (puntaje interpolado entre anclas: 90.3; pesa 8,1% del índice político)",
+          "aporte_score": 1.2,
+          "aporte_formula": "Anclas del índice político: >99,9 → 100 · 97–99,9 → 65 · 93,4–97 → 40 · 89,8–93,4 → 10 · ≤89,8 → 10 (puntaje interpolado entre anclas: 87.9; pesa 8,1% del índice político)",
           "aporte_nota": null,
           "aporte_lectura": "Leído solo en la escala del índice político, este indicador está en verde (sin tensión relevante).",
-          "aporte_input_txt": "99,1% = Diputados 99,7% (peso 65%, 73 actas) · última acta 2026-12-22 · Senado 98,0% (peso 35%, 77 actas) · última acta 2026-12-17",
+          "aporte_input_txt": "98,9% = Diputados 99,7% (peso 65%, 73 actas) · última acta 2026-12-22 · Senado 97,4% (peso 35%, 60 actas) · última acta 2026-12-17",
           "semaforo": {
             "color": "verde",
-            "tension": 1.0,
+            "tension": 1.2,
             "umbrales": [
               {
                 "color": "rojo",
@@ -3125,20 +3124,20 @@
               }
             ],
             "unidad": "% cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días)",
-            "por_que": "99,1 % cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días) está en Verde, a 1,27 del límite con Amarillo (97,8)."
+            "por_que": "98,9 % cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días) está en Verde, a 1,07 del límite con Amarillo (97,8)."
           }
         },
         "insistencias_vetos": {
           "valor": 0.0,
           "unidad": "vetos insistidos por las dos cámaras, últimos 12 meses",
           "fuente": "Actas de votación de Diputados y Senado + InfoLeg — elaboración CIGOB",
-          "fecha_dato": "2026-12-23",
+          "fecha_dato": "2026-12-28",
           "desactualizado": false,
           "detalle_txt": "Ninguna en los últimos 12 meses: cero es la señal, no un dato faltante. La última fue ley 27.796 (Emergencia sanitaria pediátrica del Hospital Garrahan y residencias), el 02/10/2025.",
           "eventos_12m": [],
           "total_mandato": 3,
           "que": "insistencias",
-          "obtenido_en": "2026-12-23T18:08:23",
+          "obtenido_en": "2026-12-28T16:00:26",
           "en_indice": true,
           "dimension": "poder_legislativo",
           "puntaje_itcp": 100.0,
@@ -3183,13 +3182,13 @@
           "valor": 0.0,
           "unidad": "decretos derogados por las dos cámaras, últimos 12 meses",
           "fuente": "Actas de votación de Diputados y Senado + InfoLeg — elaboración CIGOB",
-          "fecha_dato": "2026-12-23",
+          "fecha_dato": "2026-12-28",
           "desactualizado": false,
           "detalle_txt": "Ninguna en los últimos 12 meses: cero es la señal, no un dato faltante. La última fue Decreto delegado 462/2025 (Transformación de los institutos nacionales de Tecnología Agropecuaria, de Tecnología Industrial, de Vitivinicultura y de la Propiedad Industrial; disolución de otros tres organismos), el 21/08/2025.",
           "eventos_12m": [],
           "total_mandato": 6,
           "que": "rechazos",
-          "obtenido_en": "2026-12-23T18:08:23",
+          "obtenido_en": "2026-12-28T16:00:26",
           "en_indice": true,
           "dimension": "poder_legislativo",
           "puntaje_itcp": 100.0,
@@ -3231,7 +3230,7 @@
           }
         },
         "cobertura_judicial": {
-          "valor": 74.76,
+          "valor": 74.97,
           "serie_reconstruida": {
             "2023-12": 73.4,
             "2024-01": 73.3,
@@ -3269,13 +3268,13 @@
             "2026-09": 73.93,
             "2026-10": 73.72,
             "2026-11": 73.72,
-            "2026-12": 74.76
+            "2026-12": 74.97
           },
           "unidad": "% estimado de cargos con juez designado",
           "fuente": "Ministerio de Justicia — padrón de magistrados, designaciones y renuncias; Boletín Oficial y Consejo de la Magistratura",
           "fecha_dato": "2026-12-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T18:09:00",
+          "obtenido_en": "2026-12-28T16:01:35",
           "estimado": true,
           "limites_metodologicos": [
             "No incorpora órganos no habilitados en el padrón sin una fuente de habilitación.",
@@ -3287,11 +3286,12 @@
             "Revisión del 2026-10-08: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada). El Consejo de la Magistratura entre el 29 de septiembre y el 8 de octubre no publicó destituciones: las juras del 29-sep (Catania y Galván Greenway, decretos 1092 y 1093/2026) y del 5-oct (Fernández Escarguel y Rastellino, decretos 913 y 922/2026, que ya figuran en el CSV) corresponden a designaciones ya registradas, y la audiencia de debate ante el Jurado de Enjuiciamiento contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) empezó el 6-oct sin resolución, así que todavía no es una baja. En la Primera Sección del Boletín Oficial del 29 de septiembre al 8 de octubre no hay decretos del rubro Justicia con nombramientos ni renuncias de jueces; los dos decretos de renuncia de esas fechas son del Ministerio Público y quedan fuera del universo del padrón (1148/2026, defensora pública oficial federal de Corrientes, desde el 1-nov; 1154/2026, fiscal general adjunto ante la Cámara Criminal y Correccional Federal, desde el 1-sep). Ningún juez del padrón figura entre los fallecimientos de la semana.",
             "Revisión del 2026-10-20: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 9 al 20 de octubre (ediciones del 9, 13, 14, 15, 16, 19 y 20; el 12 fue feriado) no hay decretos de nombramiento ni renuncia de jueces ni del Ministerio Público, y las tres leyes del período (27.826, 27.827 y 27.828) no crean cargos judiciales. El Consejo de la Magistratura no publicó destituciones: el Jurado de Enjuiciamiento escuchó los alegatos contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) el 14-oct y pasó a deliberar sin fallo, así que todavía no es una baja; las juras del 15 y 16-oct (Battilana en el Juzgado Criminal y Correccional N° 30, Di Giorgio en el Tribunal Oral Criminal y Correccional N° 10 y Polizza en el N° 14) corresponden a los decretos 929, 935 y 637/2026, que ya figuran en el CSV. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas).",
             "Revisión del 2026-11-03: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 21 de octubre al 3 de noviembre (ediciones del 21, 22, 23, 26, 27, 28, 29 y 30 de octubre y del 2 y 3 de noviembre) no hay decretos de nombramiento, renuncia ni traslado de jueces, ni leyes que creen cargos judiciales; el único decreto del rubro es la renuncia 1275/2026 (BO 27-oct) de una fiscal ante el Juzgado Federal de Bell Ville, del Ministerio Público y fuera del universo. El Jurado de Enjuiciamiento destituyó el 29-oct a Gastón Salmain, titular del Juzgado Federal N° 1 de Rosario: se registra como baja desde esa fecha. El Consejo de la Magistratura no publicó otras destituciones ni juras en la ventana. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas).",
-            "Revisión del 2026-12-12: los CSV de designaciones y renuncias de datos.jus.gob.ar no traen filas posteriores al 2026-11-16. En la Primera Sección del Boletín Oficial del 17 de noviembre al 11 de diciembre (sin ediciones el 21, 22, 23, 28 y 29-nov ni del 5 al 8 y el 12-dic; los decretos 1371 a 1489/2026 salen contiguos) se registran tres renuncias de jueces (1379/2026, Reconquista, desde el 1-dic; 1380/2026, Sala II de la Cámara del Trabajo, desde el 1-feb-2027; 1419/2026, San Rafael, desde el 1-ene-2027) y diecisiete nombramientos firmados el 9-dic (1447 a 1452, 1454 a 1462, 1480 y 1481): doce suman un titular nuevo, cuatro son titulares del padrón que cambian de cargo (Romero, D'Alessandro, Almeida Pons y Moreno Espeja) y uno va al Tribunal Federal de Juicio de Resistencia, no habilitado en el padrón. Los decretos 1465 a 1467/2026 nombran conjueces y no cubren cargos titulares; los del Ministerio Público quedan fuera del universo. El Consejo de la Magistratura no publicó destituciones ni fallecimientos en la ventana (la destitución de Salmain, del 29-oct, ya está registrada); no reemplaza un censo de acordadas."
+            "Revisión del 2026-12-12: los CSV de designaciones y renuncias de datos.jus.gob.ar no traen filas posteriores al 2026-11-16. En la Primera Sección del Boletín Oficial del 17 de noviembre al 11 de diciembre (sin ediciones el 21, 22, 23, 28 y 29-nov ni del 5 al 8 y el 12-dic; los decretos 1371 a 1489/2026 salen contiguos) se registran tres renuncias de jueces (1379/2026, Reconquista, desde el 1-dic; 1380/2026, Sala II de la Cámara del Trabajo, desde el 1-feb-2027; 1419/2026, San Rafael, desde el 1-ene-2027) y diecisiete nombramientos firmados el 9-dic (1447 a 1452, 1454 a 1462, 1480 y 1481): doce suman un titular nuevo, cuatro son titulares del padrón que cambian de cargo (Romero, D'Alessandro, Almeida Pons y Moreno Espeja) y uno va al Tribunal Federal de Juicio de Resistencia, no habilitado en el padrón. Los decretos 1465 a 1467/2026 nombran conjueces y no cubren cargos titulares; los del Ministerio Público quedan fuera del universo. El Consejo de la Magistratura no publicó destituciones ni fallecimientos en la ventana (la destitución de Salmain, del 29-oct, ya está registrada); no reemplaza un censo de acordadas.",
+            "Revisión del 2026-12-28: la planilla de designaciones de datos.jus.gob.ar ya incluye los decretos del 9-dic, que estaban cargados desde el Boletín Oficial, y la de renuncias no trae normas posteriores al 25-nov; ninguna agrega movimientos nuevos. En la Primera Sección del Boletín Oficial del 11 al 28 de diciembre (ediciones del 11, 14 al 18, 21 al 24 y 28; los decretos 1485 a 1530/2026 salen contiguos) hay tres nombramientos de jueces firmados el 22-dic: el 1521/2026 (Juzgado Federal N° 1 de San Juan) y el 1522/2026 (Tribunal Oral en lo Criminal y Correccional N° 22) suman un titular nuevo cada uno, y el 1520/2026 pasa al titular del Juzgado Federal N° 2 de Corrientes al N° 1, sin efecto neto. Coinciden con los pliegos aprobados por el Senado el 17-dic. El 1523 y el 1526/2026 son del Ministerio Público de la Defensa, fuera del universo, y no hay renuncias de jueces ni leyes que creen cargos judiciales. El Consejo de la Magistratura no publicó destituciones: sólo juras de designaciones ya registradas y el sorteo del Jurado de Enjuiciamiento. No se encontraron en la prensa fallecimientos de jueces en actividad; la búsqueda no es exhaustiva."
           ],
-          "cargos_con_juez": 714,
+          "cargos_con_juez": 716,
           "cargos_totales": 955,
-          "fecha_corte": "2026-12-12",
+          "fecha_corte": "2026-12-28",
           "fecha_padron": "2026-06-05",
           "padron_con_juez": 609,
           "padron_con_juez_original": 610,
@@ -3300,23 +3300,23 @@
           "padron_titular": 604,
           "padron_subrogante": 282,
           "padron_sin_cubrir": 69,
-          "designaciones_desde_padron": 117,
+          "designaciones_desde_padron": 119,
           "renuncias_desde_padron": 10,
-          "detalle_txt": "Cobertura estimada: 714 de 955 cargos al 2026-12-12. Padrón original al 2026-06-05: 610 no vacantes; menos 1 bajas omitidas en esa foto = 609. Después: +117 altas netas, −10 renuncias y −2 otras bajas. Traslados y renovaciones no suman una nueva cobertura. Universo fijo; no certifica juras ni exhaustividad de fallecimientos. No incorpora órganos no habilitados en el padrón sin una fuente de habilitación. No certifica el calendario de juras ni la exhaustividad de fallecimientos. Cambios de persona entre cargos se tratan como continuidad neta del titular; el caso de destino fuera del universo requiere verificar el cargo de origen. Revisión del 2026-09-20: cotejadas las tres fuentes y además la ventana del Boletín Oficial que la revisión anterior había dejado sin cubrir. Las planillas de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada; de las 66 normas de septiembre, las 21 ausentes de este registro son todas Ministerio Público, fuera del universo del padrón). El archivo de septiembre del Consejo de la Magistratura sólo tiene juras y notas administrativas, sin destituciones. En la Primera Sección del Boletín Oficial entre el 12 y el 20 de septiembre hay 8 avisos que nombran jueces: 6 de aduana, concursos o selección de magistrados, y 2 leyes que crean cargos judiciales. Leyes 27.821 y 27.822 (BO 15-sep-2026): crean un cargo de Juez de Cámara en la Cámara Federal de Apelaciones de Tucumán —llevándola a seis miembros— y una segunda Sala con sus cargos en la de Mar del Plata. NO entran al universo todavía, y no es una omisión: las dos condicionan la toma de posesión al crédito presupuestario («tomará posesión una vez acreditada la existencia del crédito presupuestario correspondiente», ley 27.821 art. 2; «sólo tomarán posesión cuando se produzca aquella condición de índole financiera», ley 27.822 art. 6), así que son cargos creados y no habilitados. Cuando el crédito exista, el denominador de este indicador crece y hay que sumarlos. Revisión del 2026-09-29: las planillas de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada). El Consejo de la Magistratura entre el 19 y el 29 de septiembre sólo publicó juras y notas administrativas, sin destituciones; la jura del 21-sep en la Sala II del Trabajo corresponde al decreto 632/2026, ya registrado. En la Primera Sección del Boletín Oficial del 21 al 29 de septiembre hay seis decretos de jueces, cargados desde el aviso porque todavía no están en la planilla: los nombramientos 1092/2026 y 1093/2026 son promociones de titulares de juzgados en lo Penal Económico a la Cámara del fuero (efecto neto nulo), el 1094/2026 es un alta en el Tribunal Oral en lo Criminal y Correccional N° 8, y las renuncias 1065, 1066 y 1067/2026 restan desde su fecha de efecto (11-oct, 1-dic y 1-nov de 2026). El decreto 1066 nombra el cargo como «Tribunal Federal de Juicio de Corrientes», que en el padrón figura como Tribunal Oral en lo Criminal Federal de Corrientes, con el mismo titular. Revisión del 2026-10-08: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada). El Consejo de la Magistratura entre el 29 de septiembre y el 8 de octubre no publicó destituciones: las juras del 29-sep (Catania y Galván Greenway, decretos 1092 y 1093/2026) y del 5-oct (Fernández Escarguel y Rastellino, decretos 913 y 922/2026, que ya figuran en el CSV) corresponden a designaciones ya registradas, y la audiencia de debate ante el Jurado de Enjuiciamiento contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) empezó el 6-oct sin resolución, así que todavía no es una baja. En la Primera Sección del Boletín Oficial del 29 de septiembre al 8 de octubre no hay decretos del rubro Justicia con nombramientos ni renuncias de jueces; los dos decretos de renuncia de esas fechas son del Ministerio Público y quedan fuera del universo del padrón (1148/2026, defensora pública oficial federal de Corrientes, desde el 1-nov; 1154/2026, fiscal general adjunto ante la Cámara Criminal y Correccional Federal, desde el 1-sep). Ningún juez del padrón figura entre los fallecimientos de la semana. Revisión del 2026-10-20: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 9 al 20 de octubre (ediciones del 9, 13, 14, 15, 16, 19 y 20; el 12 fue feriado) no hay decretos de nombramiento ni renuncia de jueces ni del Ministerio Público, y las tres leyes del período (27.826, 27.827 y 27.828) no crean cargos judiciales. El Consejo de la Magistratura no publicó destituciones: el Jurado de Enjuiciamiento escuchó los alegatos contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) el 14-oct y pasó a deliberar sin fallo, así que todavía no es una baja; las juras del 15 y 16-oct (Battilana en el Juzgado Criminal y Correccional N° 30, Di Giorgio en el Tribunal Oral Criminal y Correccional N° 10 y Polizza en el N° 14) corresponden a los decretos 929, 935 y 637/2026, que ya figuran en el CSV. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas). Revisión del 2026-11-03: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 21 de octubre al 3 de noviembre (ediciones del 21, 22, 23, 26, 27, 28, 29 y 30 de octubre y del 2 y 3 de noviembre) no hay decretos de nombramiento, renuncia ni traslado de jueces, ni leyes que creen cargos judiciales; el único decreto del rubro es la renuncia 1275/2026 (BO 27-oct) de una fiscal ante el Juzgado Federal de Bell Ville, del Ministerio Público y fuera del universo. El Jurado de Enjuiciamiento destituyó el 29-oct a Gastón Salmain, titular del Juzgado Federal N° 1 de Rosario: se registra como baja desde esa fecha. El Consejo de la Magistratura no publicó otras destituciones ni juras en la ventana. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas). Revisión del 2026-12-12: los CSV de designaciones y renuncias de datos.jus.gob.ar no traen filas posteriores al 2026-11-16. En la Primera Sección del Boletín Oficial del 17 de noviembre al 11 de diciembre (sin ediciones el 21, 22, 23, 28 y 29-nov ni del 5 al 8 y el 12-dic; los decretos 1371 a 1489/2026 salen contiguos) se registran tres renuncias de jueces (1379/2026, Reconquista, desde el 1-dic; 1380/2026, Sala II de la Cámara del Trabajo, desde el 1-feb-2027; 1419/2026, San Rafael, desde el 1-ene-2027) y diecisiete nombramientos firmados el 9-dic (1447 a 1452, 1454 a 1462, 1480 y 1481): doce suman un titular nuevo, cuatro son titulares del padrón que cambian de cargo (Romero, D'Alessandro, Almeida Pons y Moreno Espeja) y uno va al Tribunal Federal de Juicio de Resistencia, no habilitado en el padrón. Los decretos 1465 a 1467/2026 nombran conjueces y no cubren cargos titulares; los del Ministerio Público quedan fuera del universo. El Consejo de la Magistratura no publicó destituciones ni fallecimientos en la ventana (la destitución de Salmain, del 29-oct, ya está registrada); no reemplaza un censo de acordadas.",
+          "detalle_txt": "Cobertura estimada: 716 de 955 cargos al 2026-12-28. Padrón original al 2026-06-05: 610 no vacantes; menos 1 bajas omitidas en esa foto = 609. Después: +119 altas netas, −10 renuncias y −2 otras bajas. Traslados y renovaciones no suman una nueva cobertura. Universo fijo; no certifica juras ni exhaustividad de fallecimientos. No incorpora órganos no habilitados en el padrón sin una fuente de habilitación. No certifica el calendario de juras ni la exhaustividad de fallecimientos. Cambios de persona entre cargos se tratan como continuidad neta del titular; el caso de destino fuera del universo requiere verificar el cargo de origen. Revisión del 2026-09-20: cotejadas las tres fuentes y además la ventana del Boletín Oficial que la revisión anterior había dejado sin cubrir. Las planillas de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada; de las 66 normas de septiembre, las 21 ausentes de este registro son todas Ministerio Público, fuera del universo del padrón). El archivo de septiembre del Consejo de la Magistratura sólo tiene juras y notas administrativas, sin destituciones. En la Primera Sección del Boletín Oficial entre el 12 y el 20 de septiembre hay 8 avisos que nombran jueces: 6 de aduana, concursos o selección de magistrados, y 2 leyes que crean cargos judiciales. Leyes 27.821 y 27.822 (BO 15-sep-2026): crean un cargo de Juez de Cámara en la Cámara Federal de Apelaciones de Tucumán —llevándola a seis miembros— y una segunda Sala con sus cargos en la de Mar del Plata. NO entran al universo todavía, y no es una omisión: las dos condicionan la toma de posesión al crédito presupuestario («tomará posesión una vez acreditada la existencia del crédito presupuestario correspondiente», ley 27.821 art. 2; «sólo tomarán posesión cuando se produzca aquella condición de índole financiera», ley 27.822 art. 6), así que son cargos creados y no habilitados. Cuando el crédito exista, el denominador de este indicador crece y hay que sumarlos. Revisión del 2026-09-29: las planillas de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada). El Consejo de la Magistratura entre el 19 y el 29 de septiembre sólo publicó juras y notas administrativas, sin destituciones; la jura del 21-sep en la Sala II del Trabajo corresponde al decreto 632/2026, ya registrado. En la Primera Sección del Boletín Oficial del 21 al 29 de septiembre hay seis decretos de jueces, cargados desde el aviso porque todavía no están en la planilla: los nombramientos 1092/2026 y 1093/2026 son promociones de titulares de juzgados en lo Penal Económico a la Cámara del fuero (efecto neto nulo), el 1094/2026 es un alta en el Tribunal Oral en lo Criminal y Correccional N° 8, y las renuncias 1065, 1066 y 1067/2026 restan desde su fecha de efecto (11-oct, 1-dic y 1-nov de 2026). El decreto 1066 nombra el cargo como «Tribunal Federal de Juicio de Corrientes», que en el padrón figura como Tribunal Oral en lo Criminal Federal de Corrientes, con el mismo titular. Revisión del 2026-10-08: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada). El Consejo de la Magistratura entre el 29 de septiembre y el 8 de octubre no publicó destituciones: las juras del 29-sep (Catania y Galván Greenway, decretos 1092 y 1093/2026) y del 5-oct (Fernández Escarguel y Rastellino, decretos 913 y 922/2026, que ya figuran en el CSV) corresponden a designaciones ya registradas, y la audiencia de debate ante el Jurado de Enjuiciamiento contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) empezó el 6-oct sin resolución, así que todavía no es una baja. En la Primera Sección del Boletín Oficial del 29 de septiembre al 8 de octubre no hay decretos del rubro Justicia con nombramientos ni renuncias de jueces; los dos decretos de renuncia de esas fechas son del Ministerio Público y quedan fuera del universo del padrón (1148/2026, defensora pública oficial federal de Corrientes, desde el 1-nov; 1154/2026, fiscal general adjunto ante la Cámara Criminal y Correccional Federal, desde el 1-sep). Ningún juez del padrón figura entre los fallecimientos de la semana. Revisión del 2026-10-20: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 9 al 20 de octubre (ediciones del 9, 13, 14, 15, 16, 19 y 20; el 12 fue feriado) no hay decretos de nombramiento ni renuncia de jueces ni del Ministerio Público, y las tres leyes del período (27.826, 27.827 y 27.828) no crean cargos judiciales. El Consejo de la Magistratura no publicó destituciones: el Jurado de Enjuiciamiento escuchó los alegatos contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) el 14-oct y pasó a deliberar sin fallo, así que todavía no es una baja; las juras del 15 y 16-oct (Battilana en el Juzgado Criminal y Correccional N° 30, Di Giorgio en el Tribunal Oral Criminal y Correccional N° 10 y Polizza en el N° 14) corresponden a los decretos 929, 935 y 637/2026, que ya figuran en el CSV. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas). Revisión del 2026-11-03: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 21 de octubre al 3 de noviembre (ediciones del 21, 22, 23, 26, 27, 28, 29 y 30 de octubre y del 2 y 3 de noviembre) no hay decretos de nombramiento, renuncia ni traslado de jueces, ni leyes que creen cargos judiciales; el único decreto del rubro es la renuncia 1275/2026 (BO 27-oct) de una fiscal ante el Juzgado Federal de Bell Ville, del Ministerio Público y fuera del universo. El Jurado de Enjuiciamiento destituyó el 29-oct a Gastón Salmain, titular del Juzgado Federal N° 1 de Rosario: se registra como baja desde esa fecha. El Consejo de la Magistratura no publicó otras destituciones ni juras en la ventana. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas). Revisión del 2026-12-12: los CSV de designaciones y renuncias de datos.jus.gob.ar no traen filas posteriores al 2026-11-16. En la Primera Sección del Boletín Oficial del 17 de noviembre al 11 de diciembre (sin ediciones el 21, 22, 23, 28 y 29-nov ni del 5 al 8 y el 12-dic; los decretos 1371 a 1489/2026 salen contiguos) se registran tres renuncias de jueces (1379/2026, Reconquista, desde el 1-dic; 1380/2026, Sala II de la Cámara del Trabajo, desde el 1-feb-2027; 1419/2026, San Rafael, desde el 1-ene-2027) y diecisiete nombramientos firmados el 9-dic (1447 a 1452, 1454 a 1462, 1480 y 1481): doce suman un titular nuevo, cuatro son titulares del padrón que cambian de cargo (Romero, D'Alessandro, Almeida Pons y Moreno Espeja) y uno va al Tribunal Federal de Juicio de Resistencia, no habilitado en el padrón. Los decretos 1465 a 1467/2026 nombran conjueces y no cubren cargos titulares; los del Ministerio Público quedan fuera del universo. El Consejo de la Magistratura no publicó destituciones ni fallecimientos en la ventana (la destitución de Salmain, del 29-oct, ya está registrada); no reemplaza un censo de acordadas. Revisión del 2026-12-28: la planilla de designaciones de datos.jus.gob.ar ya incluye los decretos del 9-dic, que estaban cargados desde el Boletín Oficial, y la de renuncias no trae normas posteriores al 25-nov; ninguna agrega movimientos nuevos. En la Primera Sección del Boletín Oficial del 11 al 28 de diciembre (ediciones del 11, 14 al 18, 21 al 24 y 28; los decretos 1485 a 1530/2026 salen contiguos) hay tres nombramientos de jueces firmados el 22-dic: el 1521/2026 (Juzgado Federal N° 1 de San Juan) y el 1522/2026 (Tribunal Oral en lo Criminal y Correccional N° 22) suman un titular nuevo cada uno, y el 1520/2026 pasa al titular del Juzgado Federal N° 2 de Corrientes al N° 1, sin efecto neto. Coinciden con los pliegos aprobados por el Senado el 17-dic. El 1523 y el 1526/2026 son del Ministerio Público de la Defensa, fuera del universo, y no hay renuncias de jueces ni leyes que creen cargos judiciales. El Consejo de la Magistratura no publicó destituciones: sólo juras de designaciones ya registradas y el sorteo del Jurado de Enjuiciamiento. No se encontraron en la prensa fallecimientos de jueces en actividad; la búsqueda no es exhaustiva.",
           "en_indice": true,
           "dimension": "poder_legislativo",
-          "puntaje_itcp": 64.4,
-          "puntaje_banda": 64.4,
+          "puntaje_itcp": 64.9,
+          "puntaje_banda": 64.9,
           "peso_efectivo": 0.0774,
           "metodo_obtencion": "semiautomatico",
-          "aporte_score": 3.6,
-          "aporte_formula": "Anclas del índice político: >90 → 100 · 80–90 → 85 · 70–80 → 65 · 60–70 → 40 · ≤60 → 10 (puntaje interpolado entre anclas: 64.4; pesa 7,7% del índice político)",
+          "aporte_score": 3.5,
+          "aporte_formula": "Anclas del índice político: >90 → 100 · 80–90 → 85 · 70–80 → 65 · 60–70 → 40 · ≤60 → 10 (puntaje interpolado entre anclas: 64.9; pesa 7,7% del índice político)",
           "aporte_nota": null,
           "aporte_lectura": "Leído solo en la escala del índice político, este indicador está en amarillo (tensión moderada).",
-          "aporte_input_txt": "Cobertura estimada: 714 de 955 cargos al 2026-12-12. Padrón original al 2026-06-05: 610 no vacantes; menos 1 bajas omitidas en esa foto = 609. Después: +117 altas netas, −10 renuncias y −2 otras bajas. Traslados y renovaciones no suman una nueva cobertura. Universo fijo; no certifica juras ni exhaustividad de fallecimientos. No incorpora órganos no habilitados en el padrón sin una fuente de habilitación. No certifica el calendario de juras ni la exhaustividad de fallecimientos. Cambios de persona entre cargos se tratan como continuidad neta del titular; el caso de destino fuera del universo requiere verificar el cargo de origen. Revisión del 2026-09-20: cotejadas las tres fuentes y además la ventana del Boletín Oficial que la revisión anterior había dejado sin cubrir. Las planillas de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada; de las 66 normas de septiembre, las 21 ausentes de este registro son todas Ministerio Público, fuera del universo del padrón). El archivo de septiembre del Consejo de la Magistratura sólo tiene juras y notas administrativas, sin destituciones. En la Primera Sección del Boletín Oficial entre el 12 y el 20 de septiembre hay 8 avisos que nombran jueces: 6 de aduana, concursos o selección de magistrados, y 2 leyes que crean cargos judiciales. Leyes 27.821 y 27.822 (BO 15-sep-2026): crean un cargo de Juez de Cámara en la Cámara Federal de Apelaciones de Tucumán —llevándola a seis miembros— y una segunda Sala con sus cargos en la de Mar del Plata. NO entran al universo todavía, y no es una omisión: las dos condicionan la toma de posesión al crédito presupuestario («tomará posesión una vez acreditada la existencia del crédito presupuestario correspondiente», ley 27.821 art. 2; «sólo tomarán posesión cuando se produzca aquella condición de índole financiera», ley 27.822 art. 6), así que son cargos creados y no habilitados. Cuando el crédito exista, el denominador de este indicador crece y hay que sumarlos. Revisión del 2026-09-29: las planillas de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada). El Consejo de la Magistratura entre el 19 y el 29 de septiembre sólo publicó juras y notas administrativas, sin destituciones; la jura del 21-sep en la Sala II del Trabajo corresponde al decreto 632/2026, ya registrado. En la Primera Sección del Boletín Oficial del 21 al 29 de septiembre hay seis decretos de jueces, cargados desde el aviso porque todavía no están en la planilla: los nombramientos 1092/2026 y 1093/2026 son promociones de titulares de juzgados en lo Penal Económico a la Cámara del fuero (efecto neto nulo), el 1094/2026 es un alta en el Tribunal Oral en lo Criminal y Correccional N° 8, y las renuncias 1065, 1066 y 1067/2026 restan desde su fecha de efecto (11-oct, 1-dic y 1-nov de 2026). El decreto 1066 nombra el cargo como «Tribunal Federal de Juicio de Corrientes», que en el padrón figura como Tribunal Oral en lo Criminal Federal de Corrientes, con el mismo titular. Revisión del 2026-10-08: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada). El Consejo de la Magistratura entre el 29 de septiembre y el 8 de octubre no publicó destituciones: las juras del 29-sep (Catania y Galván Greenway, decretos 1092 y 1093/2026) y del 5-oct (Fernández Escarguel y Rastellino, decretos 913 y 922/2026, que ya figuran en el CSV) corresponden a designaciones ya registradas, y la audiencia de debate ante el Jurado de Enjuiciamiento contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) empezó el 6-oct sin resolución, así que todavía no es una baja. En la Primera Sección del Boletín Oficial del 29 de septiembre al 8 de octubre no hay decretos del rubro Justicia con nombramientos ni renuncias de jueces; los dos decretos de renuncia de esas fechas son del Ministerio Público y quedan fuera del universo del padrón (1148/2026, defensora pública oficial federal de Corrientes, desde el 1-nov; 1154/2026, fiscal general adjunto ante la Cámara Criminal y Correccional Federal, desde el 1-sep). Ningún juez del padrón figura entre los fallecimientos de la semana. Revisión del 2026-10-20: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 9 al 20 de octubre (ediciones del 9, 13, 14, 15, 16, 19 y 20; el 12 fue feriado) no hay decretos de nombramiento ni renuncia de jueces ni del Ministerio Público, y las tres leyes del período (27.826, 27.827 y 27.828) no crean cargos judiciales. El Consejo de la Magistratura no publicó destituciones: el Jurado de Enjuiciamiento escuchó los alegatos contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) el 14-oct y pasó a deliberar sin fallo, así que todavía no es una baja; las juras del 15 y 16-oct (Battilana en el Juzgado Criminal y Correccional N° 30, Di Giorgio en el Tribunal Oral Criminal y Correccional N° 10 y Polizza en el N° 14) corresponden a los decretos 929, 935 y 637/2026, que ya figuran en el CSV. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas). Revisión del 2026-11-03: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 21 de octubre al 3 de noviembre (ediciones del 21, 22, 23, 26, 27, 28, 29 y 30 de octubre y del 2 y 3 de noviembre) no hay decretos de nombramiento, renuncia ni traslado de jueces, ni leyes que creen cargos judiciales; el único decreto del rubro es la renuncia 1275/2026 (BO 27-oct) de una fiscal ante el Juzgado Federal de Bell Ville, del Ministerio Público y fuera del universo. El Jurado de Enjuiciamiento destituyó el 29-oct a Gastón Salmain, titular del Juzgado Federal N° 1 de Rosario: se registra como baja desde esa fecha. El Consejo de la Magistratura no publicó otras destituciones ni juras en la ventana. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas). Revisión del 2026-12-12: los CSV de designaciones y renuncias de datos.jus.gob.ar no traen filas posteriores al 2026-11-16. En la Primera Sección del Boletín Oficial del 17 de noviembre al 11 de diciembre (sin ediciones el 21, 22, 23, 28 y 29-nov ni del 5 al 8 y el 12-dic; los decretos 1371 a 1489/2026 salen contiguos) se registran tres renuncias de jueces (1379/2026, Reconquista, desde el 1-dic; 1380/2026, Sala II de la Cámara del Trabajo, desde el 1-feb-2027; 1419/2026, San Rafael, desde el 1-ene-2027) y diecisiete nombramientos firmados el 9-dic (1447 a 1452, 1454 a 1462, 1480 y 1481): doce suman un titular nuevo, cuatro son titulares del padrón que cambian de cargo (Romero, D'Alessandro, Almeida Pons y Moreno Espeja) y uno va al Tribunal Federal de Juicio de Resistencia, no habilitado en el padrón. Los decretos 1465 a 1467/2026 nombran conjueces y no cubren cargos titulares; los del Ministerio Público quedan fuera del universo. El Consejo de la Magistratura no publicó destituciones ni fallecimientos en la ventana (la destitución de Salmain, del 29-oct, ya está registrada); no reemplaza un censo de acordadas.",
+          "aporte_input_txt": "Cobertura estimada: 716 de 955 cargos al 2026-12-28. Padrón original al 2026-06-05: 610 no vacantes; menos 1 bajas omitidas en esa foto = 609. Después: +119 altas netas, −10 renuncias y −2 otras bajas. Traslados y renovaciones no suman una nueva cobertura. Universo fijo; no certifica juras ni exhaustividad de fallecimientos. No incorpora órganos no habilitados en el padrón sin una fuente de habilitación. No certifica el calendario de juras ni la exhaustividad de fallecimientos. Cambios de persona entre cargos se tratan como continuidad neta del titular; el caso de destino fuera del universo requiere verificar el cargo de origen. Revisión del 2026-09-20: cotejadas las tres fuentes y además la ventana del Boletín Oficial que la revisión anterior había dejado sin cubrir. Las planillas de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada; de las 66 normas de septiembre, las 21 ausentes de este registro son todas Ministerio Público, fuera del universo del padrón). El archivo de septiembre del Consejo de la Magistratura sólo tiene juras y notas administrativas, sin destituciones. En la Primera Sección del Boletín Oficial entre el 12 y el 20 de septiembre hay 8 avisos que nombran jueces: 6 de aduana, concursos o selección de magistrados, y 2 leyes que crean cargos judiciales. Leyes 27.821 y 27.822 (BO 15-sep-2026): crean un cargo de Juez de Cámara en la Cámara Federal de Apelaciones de Tucumán —llevándola a seis miembros— y una segunda Sala con sus cargos en la de Mar del Plata. NO entran al universo todavía, y no es una omisión: las dos condicionan la toma de posesión al crédito presupuestario («tomará posesión una vez acreditada la existencia del crédito presupuestario correspondiente», ley 27.821 art. 2; «sólo tomarán posesión cuando se produzca aquella condición de índole financiera», ley 27.822 art. 6), así que son cargos creados y no habilitados. Cuando el crédito exista, el denominador de este indicador crece y hay que sumarlos. Revisión del 2026-09-29: las planillas de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada). El Consejo de la Magistratura entre el 19 y el 29 de septiembre sólo publicó juras y notas administrativas, sin destituciones; la jura del 21-sep en la Sala II del Trabajo corresponde al decreto 632/2026, ya registrado. En la Primera Sección del Boletín Oficial del 21 al 29 de septiembre hay seis decretos de jueces, cargados desde el aviso porque todavía no están en la planilla: los nombramientos 1092/2026 y 1093/2026 son promociones de titulares de juzgados en lo Penal Económico a la Cámara del fuero (efecto neto nulo), el 1094/2026 es un alta en el Tribunal Oral en lo Criminal y Correccional N° 8, y las renuncias 1065, 1066 y 1067/2026 restan desde su fecha de efecto (11-oct, 1-dic y 1-nov de 2026). El decreto 1066 nombra el cargo como «Tribunal Federal de Juicio de Corrientes», que en el padrón figura como Tribunal Oral en lo Criminal Federal de Corrientes, con el mismo titular. Revisión del 2026-10-08: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha 2026-09-07, ya registrada). El Consejo de la Magistratura entre el 29 de septiembre y el 8 de octubre no publicó destituciones: las juras del 29-sep (Catania y Galván Greenway, decretos 1092 y 1093/2026) y del 5-oct (Fernández Escarguel y Rastellino, decretos 913 y 922/2026, que ya figuran en el CSV) corresponden a designaciones ya registradas, y la audiencia de debate ante el Jurado de Enjuiciamiento contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) empezó el 6-oct sin resolución, así que todavía no es una baja. En la Primera Sección del Boletín Oficial del 29 de septiembre al 8 de octubre no hay decretos del rubro Justicia con nombramientos ni renuncias de jueces; los dos decretos de renuncia de esas fechas son del Ministerio Público y quedan fuera del universo del padrón (1148/2026, defensora pública oficial federal de Corrientes, desde el 1-nov; 1154/2026, fiscal general adjunto ante la Cámara Criminal y Correccional Federal, desde el 1-sep). Ningún juez del padrón figura entre los fallecimientos de la semana. Revisión del 2026-10-20: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 9 al 20 de octubre (ediciones del 9, 13, 14, 15, 16, 19 y 20; el 12 fue feriado) no hay decretos de nombramiento ni renuncia de jueces ni del Ministerio Público, y las tres leyes del período (27.826, 27.827 y 27.828) no crean cargos judiciales. El Consejo de la Magistratura no publicó destituciones: el Jurado de Enjuiciamiento escuchó los alegatos contra Gastón Salmain (Juzgado Federal N° 1 de Rosario) el 14-oct y pasó a deliberar sin fallo, así que todavía no es una baja; las juras del 15 y 16-oct (Battilana en el Juzgado Criminal y Correccional N° 30, Di Giorgio en el Tribunal Oral Criminal y Correccional N° 10 y Polizza en el N° 14) corresponden a los decretos 929, 935 y 637/2026, que ya figuran en el CSV. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas). Revisión del 2026-11-03: los CSV de designaciones y renuncias de datos.jus.gob.ar siguen siendo el snapshot del 2026-09-11 (última norma_fecha de designaciones 2026-09-07 y de renuncias 2026-08-28, ya registradas). En la Primera Sección del Boletín Oficial del 21 de octubre al 3 de noviembre (ediciones del 21, 22, 23, 26, 27, 28, 29 y 30 de octubre y del 2 y 3 de noviembre) no hay decretos de nombramiento, renuncia ni traslado de jueces, ni leyes que creen cargos judiciales; el único decreto del rubro es la renuncia 1275/2026 (BO 27-oct) de una fiscal ante el Juzgado Federal de Bell Ville, del Ministerio Público y fuera del universo. El Jurado de Enjuiciamiento destituyó el 29-oct a Gastón Salmain, titular del Juzgado Federal N° 1 de Rosario: se registra como baja desde esa fecha. El Consejo de la Magistratura no publicó otras destituciones ni juras en la ventana. Ningún juez en actividad figura entre los fallecimientos del período (búsqueda en prensa; no reemplaza un censo de acordadas). Revisión del 2026-12-12: los CSV de designaciones y renuncias de datos.jus.gob.ar no traen filas posteriores al 2026-11-16. En la Primera Sección del Boletín Oficial del 17 de noviembre al 11 de diciembre (sin ediciones el 21, 22, 23, 28 y 29-nov ni del 5 al 8 y el 12-dic; los decretos 1371 a 1489/2026 salen contiguos) se registran tres renuncias de jueces (1379/2026, Reconquista, desde el 1-dic; 1380/2026, Sala II de la Cámara del Trabajo, desde el 1-feb-2027; 1419/2026, San Rafael, desde el 1-ene-2027) y diecisiete nombramientos firmados el 9-dic (1447 a 1452, 1454 a 1462, 1480 y 1481): doce suman un titular nuevo, cuatro son titulares del padrón que cambian de cargo (Romero, D'Alessandro, Almeida Pons y Moreno Espeja) y uno va al Tribunal Federal de Juicio de Resistencia, no habilitado en el padrón. Los decretos 1465 a 1467/2026 nombran conjueces y no cubren cargos titulares; los del Ministerio Público quedan fuera del universo. El Consejo de la Magistratura no publicó destituciones ni fallecimientos en la ventana (la destitución de Salmain, del 29-oct, ya está registrada); no reemplaza un censo de acordadas. Revisión del 2026-12-28: la planilla de designaciones de datos.jus.gob.ar ya incluye los decretos del 9-dic, que estaban cargados desde el Boletín Oficial, y la de renuncias no trae normas posteriores al 25-nov; ninguna agrega movimientos nuevos. En la Primera Sección del Boletín Oficial del 11 al 28 de diciembre (ediciones del 11, 14 al 18, 21 al 24 y 28; los decretos 1485 a 1530/2026 salen contiguos) hay tres nombramientos de jueces firmados el 22-dic: el 1521/2026 (Juzgado Federal N° 1 de San Juan) y el 1522/2026 (Tribunal Oral en lo Criminal y Correccional N° 22) suman un titular nuevo cada uno, y el 1520/2026 pasa al titular del Juzgado Federal N° 2 de Corrientes al N° 1, sin efecto neto. Coinciden con los pliegos aprobados por el Senado el 17-dic. El 1523 y el 1526/2026 son del Ministerio Público de la Defensa, fuera del universo, y no hay renuncias de jueces ni leyes que creen cargos judiciales. El Consejo de la Magistratura no publicó destituciones: sólo juras de designaciones ya registradas y el sorteo del Jurado de Enjuiciamiento. No se encontraron en la prensa fallecimientos de jueces en actividad; la búsqueda no es exhaustiva.",
           "semaforo": {
             "color": "amarillo",
-            "tension": 3.6,
+            "tension": 3.5,
             "umbrales": [
               {
                 "color": "rojo",
@@ -3340,32 +3340,32 @@
               }
             ],
             "unidad": "% estimado de cargos con juez designado",
-            "por_que": "74,76 % estimado de cargos con juez designado está en Amarillo, a 5,24 del límite con Verde (80,0)."
+            "por_que": "74,97 % estimado de cargos con juez designado está en Amarillo, a 5,03 del límite con Verde (80,0)."
           }
         },
         "alineamiento_senadores_prov": {
-          "valor": 61.3,
+          "valor": 62.8,
           "unidad": "% votos de senadores no-LLA alineados con LLA, por provincia",
           "fuente": "Votaciones nominales del Senado — elaboración CIGOB",
           "fecha_dato": "2026-12-17",
           "n_provincias": 24,
-          "corrida_exitosa_en": "2026-12-23",
+          "corrida_exitosa_en": "2026-12-28",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T18:10:46",
+          "obtenido_en": "2026-12-28T16:03:09",
           "en_indice": true,
           "dimension": "alianzas_territoriales",
-          "puntaje_itcp": 79.6,
-          "puntaje_banda": 79.6,
+          "puntaje_itcp": 81.6,
+          "puntaje_banda": 81.6,
           "peso_efectivo": 0.1022,
           "metodo_obtencion": "automatico",
-          "aporte_score": 2.0,
-          "aporte_formula": "Anclas del índice político: >77 → 100 · 50–77 → 65 · 25–50 → 10 · ≤25 → 10 (puntaje interpolado entre anclas: 79.6; pesa 10,2% del índice político)",
+          "aporte_score": 1.8,
+          "aporte_formula": "Anclas del índice político: >77 → 100 · 50–77 → 65 · 25–50 → 10 · ≤25 → 10 (puntaje interpolado entre anclas: 81.6; pesa 10,2% del índice político)",
           "aporte_nota": null,
           "aporte_lectura": "Leído solo en la escala del índice político, este indicador está en verde (sin tensión relevante).",
           "aporte_input_txt": null,
           "semaforo": {
             "color": "verde",
-            "tension": 2.0,
+            "tension": 1.8,
             "umbrales": [
               {
                 "color": "rojo",
@@ -3389,20 +3389,20 @@
               }
             ],
             "unidad": "% votos de senadores no-LLA alineados con LLA, por provincia",
-            "por_que": "61,3 % votos de senadores no-LLA alineados con LLA, por provincia está en Verde, a 3,59 del límite con Amarillo (57,7)."
+            "por_que": "62,8 % votos de senadores no-LLA alineados con LLA, por provincia está en Verde, a 5,09 del límite con Amarillo (57,7)."
           }
         }
       },
       "alerta": null,
       "itcp": {
-        "valor": 78.8,
+        "valor": 79.6,
         "banda": "moderadamente_aflojado",
         "banda_legible": "Moderadamente aflojado",
         "dimensiones": {
           "poder_legislativo": {
             "nombre": "Poder legislativo",
             "peso": 0.3871,
-            "puntaje": 73.3,
+            "puntaje": 73.4,
             "indicadores": {
               "eficacia_legislativa": {
                 "peso": 0.55,
@@ -3413,9 +3413,9 @@
               },
               "cobertura_judicial": {
                 "peso": 0.2,
-                "puntaje_banda": 64.4,
-                "puntaje_aplicado": 64.4,
-                "valor": 74.76,
+                "puntaje_banda": 64.9,
+                "puntaje_aplicado": 64.9,
+                "valor": 74.97,
                 "peso_efectivo": 0.0774
               },
               "insistencias_vetos": {
@@ -3529,20 +3529,20 @@
               "color": "amarillo",
               "umbrales": null,
               "unidad": null,
-              "por_que": "El puntaje de la dimensión, 73,3/100, está en amarillo (tensión moderada) en la escala del informe.",
+              "por_que": "El puntaje de la dimensión, 73,4/100, está en amarillo (tensión moderada) en la escala del informe.",
               "tension": 2.7
             }
           },
           "alianzas_territoriales": {
             "nombre": "Alianzas territoriales",
             "peso": 0.2043,
-            "puntaje": 86.0,
+            "puntaje": 87.0,
             "indicadores": {
               "alineamiento_senadores_prov": {
                 "peso": 0.3,
-                "puntaje_banda": 79.6,
-                "puntaje_aplicado": 79.6,
-                "valor": 61.3,
+                "puntaje_banda": 81.6,
+                "puntaje_aplicado": 81.6,
+                "valor": 62.8,
                 "peso_efectivo": 0.1022
               },
               "adhesion_reformas_provincial": {
@@ -3649,20 +3649,20 @@
               "color": "verde",
               "umbrales": null,
               "unidad": null,
-              "por_que": "El puntaje de la dimensión, 86,0/100, está en verde (sin tensión relevante) en la escala del informe.",
-              "tension": 1.4
+              "por_que": "El puntaje de la dimensión, 87,0/100, está en verde (sin tensión relevante) en la escala del informe.",
+              "tension": 1.3
             }
           },
           "cohesion_interna": {
             "nombre": "Cohesión interna del oficialismo",
             "peso": 0.1613,
-            "puntaje": 85.4,
+            "puntaje": 84.2,
             "indicadores": {
               "cohesion_bloque": {
                 "peso": 0.5,
-                "puntaje_banda": 90.3,
-                "puntaje_aplicado": 90.3,
-                "valor": 99.1,
+                "puntaje_banda": 87.9,
+                "puntaje_aplicado": 87.9,
+                "valor": 98.9,
                 "peso_efectivo": 0.0806
               },
               "votos_sobre_bancas": {
@@ -3769,8 +3769,8 @@
               "color": "verde",
               "umbrales": null,
               "unidad": null,
-              "por_que": "El puntaje de la dimensión, 85,4/100, está en verde (sin tensión relevante) en la escala del informe.",
-              "tension": 1.5
+              "por_que": "El puntaje de la dimensión, 84,2/100, está en verde (sin tensión relevante) en la escala del informe.",
+              "tension": 1.6
             }
           },
           "conflicto_social": {
@@ -3896,13 +3896,13 @@
           "sector_privado": {
             "nombre": "Sector empresarial",
             "peso": 0.1398,
-            "puntaje": 70.0,
+            "puntaje": 75.2,
             "indicadores": {
               "apoyo_empresario": {
                 "peso": 0.25,
-                "puntaje_banda": 32.5,
-                "puntaje_aplicado": 32.5,
-                "valor": -0.45,
+                "puntaje_banda": 44.2,
+                "puntaje_aplicado": 44.2,
+                "valor": -0.333,
                 "peso_efectivo": 0.035
               },
               "apoyo_comercio": {
@@ -3914,9 +3914,9 @@
               },
               "apoyo_campo": {
                 "peso": 0.25,
-                "puntaje_banda": 54.8,
-                "puntaje_aplicado": 54.8,
-                "valor": -0.163,
+                "puntaje_banda": 64.3,
+                "puntaje_aplicado": 64.3,
+                "valor": -0.011,
                 "peso_efectivo": 0.035
               },
               "apoyo_construccion": {
@@ -3992,11 +3992,11 @@
               ],
               [
                 "2026-05",
-                36.1
+                52.1
               ],
               [
                 "2026-06",
-                34.0
+                50.5
               ],
               [
                 "2026-07",
@@ -4012,75 +4012,75 @@
               ],
               [
                 "2026-10",
-                82.8
+                70.2
               ],
               [
                 "2026-11",
-                73.7
+                72.9
               ]
             ],
             "semaforo": {
-              "color": "amarillo",
+              "color": "verde",
               "umbrales": null,
               "unidad": null,
-              "por_que": "El puntaje de la dimensión, 70,0/100, está en amarillo (tensión moderada) en la escala del informe.",
-              "tension": 3.0
+              "por_que": "El puntaje de la dimensión, 75,2/100, está en verde (sin tensión relevante) en la escala del informe.",
+              "tension": 2.5
             }
           }
         },
         "ajustes_aplicados": [],
         "robustez": {
-          "p05": 77.0,
-          "p95": 80.0,
+          "p05": 77.8,
+          "p95": 80.7,
           "tension_rango": [
-            2.0,
-            2.3
+            1.9,
+            2.2
           ],
           "dominante": {
             "indicador": "eficacia_legislativa",
-            "indice_sin": 83.0
+            "indice_sin": 83.8
           },
           "n_draws": 1000,
           "hist": [
-            2,
-            2,
+            1,
+            1,
             3,
-            10,
+            4,
+            7,
+            9,
             5,
             8,
-            10,
-            17,
-            18,
+            19,
+            29,
             26,
-            39,
-            36,
-            40,
-            46,
-            52,
-            56,
-            70,
-            72,
-            81,
-            51,
-            63,
-            58,
+            24,
+            47,
+            47,
             45,
-            44,
-            37,
-            36,
+            40,
+            67,
+            68,
+            76,
+            68,
+            63,
+            66,
+            60,
+            50,
+            35,
+            35,
+            27,
             20,
-            13,
-            10,
-            13,
+            18,
+            9,
             6,
-            4,
-            2,
+            7,
+            5,
             1,
             2,
             2
           ],
-          "hist_min": 75.8,
-          "hist_max": 81.34,
+          "hist_min": 76.51,
+          "hist_max": 81.95,
           "metodo": "pesos ±20% + insumos ±5% del rango entre anclas, re-puntuados por interpolación (Monte Carlo). El error del índice de precios se sortea una sola vez por corrida y se propaga a los indicadores que lo usan como deflactor, en lugar de suponer que cada uno se equivoca por su cuenta."
         },
         "serie_mensual": [
@@ -4146,11 +4146,11 @@
           ],
           [
             "2026-05",
-            65.0
+            67.2
           ],
           [
             "2026-06",
-            66.6
+            68.9
           ],
           [
             "2026-07",
@@ -4166,11 +4166,11 @@
           ],
           [
             "2026-10",
-            80.8
+            79.0
           ],
           [
             "2026-11",
-            79.8
+            79.7
           ]
         ],
         "dimensiones_serie": {
@@ -4185,8 +4185,8 @@
           "nota": "El índice es el promedio ponderado de estas dimensiones, y su valor agregado puede quedarse quieto porque nada se mueve o porque dos cosas grandes se mueven en direcciones opuestas. Estas series separan los dos casos: cada una es la misma dimensión que se lee arriba, mes a mes, en la misma escala (puntaje 0-100 de las bandas del índice). Se calculan con el motor del índice y no con una cuenta aparte: el promedio ponderado de los componentes de la dimensión, renormalizando por el peso que efectivamente tiene dato ese mes, es el mismo paso que el índice ya da para llegar a su propio número. Vienen de la reconstrucción histórica —las series de cada componente pasadas por el motor, sin ajustes del analista—, así que llegan hasta el último mes con cobertura suficiente y ese mes puede ser anterior al de la card. Un mes en el que ninguna componente de la dimensión tiene dato no deja punto: el hueco se muestra como hueco, no se arrastra ni se interpola."
         },
         "validacion": {
-          "r_niveles": -0.142,
-          "r_diferencias": -0.087,
+          "r_niveles": -0.169,
+          "r_diferencias": -0.067,
           "n": 22,
           "pares": [
             [
@@ -4266,12 +4266,12 @@
             ],
             [
               "2026-05",
-              65.0,
+              67.2,
               95.2
             ],
             [
               "2026-06",
-              66.6,
+              68.9,
               105.3
             ],
             [
@@ -4291,12 +4291,12 @@
             ],
             [
               "2026-10",
-              80.8,
+              79.0,
               133.1
             ],
             [
               "2026-11",
-              79.8,
+              79.7,
               154.9
             ]
           ],
@@ -4307,9 +4307,9 @@
           "externa_label": "Incertidumbre de política en la prensa (EPU, invertido)",
           "trans_label": "series normalizadas al rango del período; la incertidumbre de política se muestra invertida",
           "r_sin_sector_privado": 0.821,
-          "conclusion": "Contra la incertidumbre de política en la prensa —la única estadística propia del panel desde octubre de 2026— la correlación es −0,142 en niveles y −0,087 en los cambios mes a mes: el signo negativo es el esperado, más moderado que en macro o gestión. Sin la dimensión de sector empresarial —incorporada en julio de 2026— la correlación sería 0,821, y conviene explicar la diferencia en lugar de omitirla. El contraste mide incertidumbre de política económica en la prensa, y no cubre la relación del Gobierno con los empresarios: pedirle que valide una dimensión que no abarca es pedirle lo que no mide.",
+          "conclusion": "Contra la incertidumbre de política en la prensa —la única estadística propia del panel desde octubre de 2026— la correlación es −0,169 en niveles y −0,067 en los cambios mes a mes: el signo negativo es el esperado, más moderado que en macro o gestión. Sin la dimensión de sector empresarial —incorporada en julio de 2026— la correlación sería 0,821, y conviene explicar la diferencia en lugar de omitirla. El contraste mide incertidumbre de política económica en la prensa, y no cubre la relación del Gobierno con los empresarios: pedirle que valide una dimensión que no abarca es pedirle lo que no mide.",
           "panel": {
-            "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con la única estadística de su propio terreno es 0,142 y con las 11 ajenas es 0,252. En los cambios mes a mes la separación no se sostiene: 0,087 con lo propio contra 0,207 con lo ajeno. En este plano, la asociación en magnitud es tanto o más alta con estadísticas de otros terrenos que con las del suyo. Se publica porque el estándar pide explicar las diferencias, no informar sólo las que confirman: con unos treinta meses de historia y un panel corto, es un resultado a vigilar antes que un veredicto. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva.",
+            "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con la única estadística de su propio terreno es 0,169 y con las 11 ajenas es 0,267. En los cambios mes a mes la separación no se sostiene: 0,067 con lo propio contra 0,224 con lo ajeno. En este plano, la asociación en magnitud es tanto o más alta con estadísticas de otros terrenos que con las del suyo. Se publica porque el estándar pide explicar las diferencias, no informar sólo las que confirman: con unos treinta meses de historia y un panel corto, es un resultado a vigilar antes que un veredicto. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva.",
             "nota_factor": "El peso y el signo de cada estadística los fija el cálculo, no el autor: a la que se mueve al revés le sale carga negativa sola. Se estiman con las estadísticas externas únicamente —el índice no participa—, y por eso el contraste no se puede acomodar.",
             "perfil": [
               {
@@ -4317,8 +4317,8 @@
                 "etiqueta": "Ventas en autoservicios mayoristas",
                 "fuente": "INDEC",
                 "propia": false,
-                "r_niveles": 0.405,
-                "r_diferencias": -0.18,
+                "r_niveles": 0.387,
+                "r_diferencias": -0.163,
                 "n": 19
               },
               {
@@ -4326,8 +4326,8 @@
                 "etiqueta": "Ventas en centros de compras",
                 "fuente": "INDEC",
                 "propia": false,
-                "r_niveles": 0.213,
-                "r_diferencias": -0.13,
+                "r_niveles": 0.214,
+                "r_diferencias": -0.119,
                 "n": 19
               },
               {
@@ -4335,8 +4335,8 @@
                 "etiqueta": "Demanda eléctrica residencial",
                 "fuente": "CAMMESA",
                 "propia": false,
-                "r_niveles": 0.114,
-                "r_diferencias": 0.319,
+                "r_niveles": 0.145,
+                "r_diferencias": 0.355,
                 "n": 20
               },
               {
@@ -4344,8 +4344,8 @@
                 "etiqueta": "Incertidumbre de política (EPU)",
                 "fuente": "Banco de España / SECMCA",
                 "propia": true,
-                "r_niveles": -0.142,
-                "r_diferencias": -0.087,
+                "r_niveles": -0.169,
+                "r_diferencias": -0.067,
                 "n": 22
               },
               {
@@ -4353,8 +4353,8 @@
                 "etiqueta": "Financiamiento externo a empresas",
                 "fuente": "BCRA",
                 "propia": false,
-                "r_niveles": -0.23,
-                "r_diferencias": 0.091,
+                "r_niveles": -0.237,
+                "r_diferencias": 0.096,
                 "n": 19
               },
               {
@@ -4362,8 +4362,8 @@
                 "etiqueta": "Consumo residencial de gas",
                 "fuente": "Sec. de Energía",
                 "propia": false,
-                "r_niveles": 0.002,
-                "r_diferencias": -0.06,
+                "r_niveles": 0.053,
+                "r_diferencias": -0.007,
                 "n": 19
               },
               {
@@ -4371,8 +4371,8 @@
                 "etiqueta": "Confianza del Consumidor (ICC de la UTDT)",
                 "fuente": "UTDT",
                 "propia": false,
-                "r_niveles": 0.319,
-                "r_diferencias": 0.628,
+                "r_niveles": 0.318,
+                "r_diferencias": 0.648,
                 "n": 22
               },
               {
@@ -4380,8 +4380,8 @@
                 "etiqueta": "Índice Líder de actividad",
                 "fuente": "UTDT",
                 "propia": false,
-                "r_niveles": 0.445,
-                "r_diferencias": 0.343,
+                "r_niveles": 0.464,
+                "r_diferencias": 0.366,
                 "n": 21
               },
               {
@@ -4389,8 +4389,8 @@
                 "etiqueta": "Inversión directa de no residentes",
                 "fuente": "BCRA",
                 "propia": false,
-                "r_niveles": -0.17,
-                "r_diferencias": -0.063,
+                "r_niveles": -0.199,
+                "r_diferencias": -0.112,
                 "n": 19
               },
               {
@@ -4398,8 +4398,8 @@
                 "etiqueta": "Inversión de cartera de no residentes",
                 "fuente": "BCRA",
                 "propia": false,
-                "r_niveles": -0.281,
-                "r_diferencias": -0.216,
+                "r_niveles": -0.298,
+                "r_diferencias": -0.279,
                 "n": 19
               },
               {
@@ -4407,8 +4407,8 @@
                 "etiqueta": "Pasajeros en transporte público",
                 "fuente": "INDEC",
                 "propia": false,
-                "r_niveles": 0.473,
-                "r_diferencias": 0.061,
+                "r_niveles": 0.49,
+                "r_diferencias": 0.073,
                 "n": 19
               },
               {
@@ -4416,25 +4416,25 @@
                 "etiqueta": "Ventas de naftas",
                 "fuente": "Sec. de Energía",
                 "propia": false,
-                "r_niveles": 0.124,
-                "r_diferencias": 0.182,
+                "r_niveles": 0.136,
+                "r_diferencias": 0.244,
                 "n": 20
               }
             ],
             "niveles": {
-              "convergente": 0.142,
-              "discriminante": 0.252,
-              "brecha": -0.11
+              "convergente": 0.169,
+              "discriminante": 0.267,
+              "brecha": -0.098
             },
             "diferencias": {
-              "convergente": 0.087,
-              "discriminante": 0.207,
-              "brecha": -0.12
+              "convergente": 0.067,
+              "discriminante": 0.224,
+              "brecha": -0.157
             },
             "n_propias": 1,
             "n_ajenas": 11
           },
-          "resumen": "Contra la incertidumbre de política en la prensa —la única estadística propia del panel desde octubre de 2026— la correlación es −0,142 en niveles y −0,087 en los cambios mes a mes: el signo negativo es el esperado, más moderado que en macro o gestión.",
+          "resumen": "Contra la incertidumbre de política en la prensa —la única estadística propia del panel desde octubre de 2026— la correlación es −0,169 en niveles y −0,067 en los cambios mes a mes: el signo negativo es el esperado, más moderado que en macro o gestión.",
           "detalle_texto": "Sin la dimensión de sector empresarial —incorporada en julio de 2026— la correlación sería 0,821, y conviene explicar la diferencia en lugar de omitirla. El contraste mide incertidumbre de política económica en la prensa, y no cubre la relación del Gobierno con los empresarios: pedirle que valide una dimensión que no abarca es pedirle lo que no mide.",
           "sub_resumen": "El contraste natural del cinturón político no es un precio de mercado sino la lectura pública de la política misma: el índice de incertidumbre de política económica (EPU, por su sigla en inglés) de la Argentina mide, con minería de texto sobre diarios locales, cuánto se habla de incertidumbre alrededor del gobierno y sus políticas.",
           "sub_detalle": "Lo elaboran el Banco de España y el Consejo Monetario Centroamericano con la misma familia metodológica que el índice de Baker, Bloom y Davis. El índice político se reconstruye mes a mes desde las series de sus componentes (sin los ajustes del analista: el nivel puede diferir del publicado — lo que valida es su evolución); varios de los 14 componentes tienen historia corta o recién se automatizaron en julio de 2026 (cohesión del bloque oficialista, alineamiento de senadores por provincia, adhesión provincial al Régimen de Incentivo para Grandes Inversiones), así que la reconstrucción de los meses más antiguos se apoya sobre todo en poder legislativo y la protesta social — límite que se declara, no se esconde."
@@ -4442,14 +4442,14 @@
         "redundancia": {
           "n_indicadores": 14,
           "n_pares": 78,
-          "r_abs_medio": 0.406,
+          "r_abs_medio": 0.398,
           "share_altos": 0.115,
-          "share_bajos": 0.385,
+          "share_bajos": 0.397,
           "umbral": 0.7,
           "pares_cruzados": 6,
           "diferencias": {
             "n_pares": 78,
-            "r_abs_medio": 0.199,
+            "r_abs_medio": 0.197,
             "share_altos": 0.0
           },
           "top": [
@@ -4463,15 +4463,8 @@
             {
               "a": "apoyo_empresario",
               "b": "insistencias_vetos",
-              "r": 0.935,
+              "r": 0.896,
               "cruzado": true,
-              "por_diseno": null
-            },
-            {
-              "a": "apoyo_construccion",
-              "b": "apoyo_empresario",
-              "r": 0.852,
-              "cruzado": false,
               "por_diseno": null
             },
             {
@@ -4494,13 +4487,20 @@
               "r": -0.812,
               "cruzado": true,
               "por_diseno": null
+            },
+            {
+              "a": "apoyo_construccion",
+              "b": "apoyo_empresario",
+              "r": 0.799,
+              "cruzado": false,
+              "por_diseno": null
             }
           ],
           "titulo": "¿Cuánta información distinta aporta cada componente?",
           "sub": "Un índice que promedia sus componentes supone que cada uno aporta algo que los demás no. Para comprobarlo se cruzan los puntajes mensuales de los 14 componentes que tienen serie histórica, 78 pares en total, y se mide cuánto se mueven juntos.",
-          "conclusion": "La correlación media entre pares es 0,406: ni componentes independientes ni una sola señal repetida. Un 12% de los pares se mueve muy junto (por encima de 0,7) y un 38% es prácticamente independiente. El dato decisivo es qué queda de ese acoplamiento al mirar los cambios mes a mes en vez de los niveles, que es lo que separa una tendencia compartida de información repetida: la correlación media cae a 0,199 y ningún par supera el umbral. Es decir que los componentes suben y bajan con el ciclo, pero sus movimientos de cada mes son en buena medida propios: lo que parecía redundancia es sobre todo una época en común. De los 9 pares que superan el umbral en niveles, 6 acoplan indicadores de dimensiones distintas sin una razón de diseño que lo explique, y son los que conviene seguir. Los demás, o comparten dimensión —donde su peso conjunto está acotado— o están acoplados a propósito. La consecuencia práctica para el lector se mantiene: cuando varias dimensiones coinciden en el diagnóstico, eso no debe leerse como varias confirmaciones independientes del mismo resultado.",
-          "resumen": "La correlación media entre pares es 0,406: ni componentes independientes ni una sola señal repetida. Un 12% de los pares se mueve muy junto (por encima de 0,7) y un 38% es prácticamente independiente.",
-          "detalle_texto": "El dato decisivo es qué queda de ese acoplamiento al mirar los cambios mes a mes en vez de los niveles, que es lo que separa una tendencia compartida de información repetida: la correlación media cae a 0,199 y ningún par supera el umbral. Es decir que los componentes suben y bajan con el ciclo, pero sus movimientos de cada mes son en buena medida propios: lo que parecía redundancia es sobre todo una época en común. De los 9 pares que superan el umbral en niveles, 6 acoplan indicadores de dimensiones distintas sin una razón de diseño que lo explique, y son los que conviene seguir. Los demás, o comparten dimensión —donde su peso conjunto está acotado— o están acoplados a propósito. La consecuencia práctica para el lector se mantiene: cuando varias dimensiones coinciden en el diagnóstico, eso no debe leerse como varias confirmaciones independientes del mismo resultado."
+          "conclusion": "La correlación media entre pares es 0,398: ni componentes independientes ni una sola señal repetida. Un 12% de los pares se mueve muy junto (por encima de 0,7) y un 40% es prácticamente independiente. El dato decisivo es qué queda de ese acoplamiento al mirar los cambios mes a mes en vez de los niveles, que es lo que separa una tendencia compartida de información repetida: la correlación media cae a 0,197 y ningún par supera el umbral. Es decir que los componentes suben y bajan con el ciclo, pero sus movimientos de cada mes son en buena medida propios: lo que parecía redundancia es sobre todo una época en común. De los 9 pares que superan el umbral en niveles, 6 acoplan indicadores de dimensiones distintas sin una razón de diseño que lo explique, y son los que conviene seguir. Los demás, o comparten dimensión —donde su peso conjunto está acotado— o están acoplados a propósito. La consecuencia práctica para el lector se mantiene: cuando varias dimensiones coinciden en el diagnóstico, eso no debe leerse como varias confirmaciones independientes del mismo resultado.",
+          "resumen": "La correlación media entre pares es 0,398: ni componentes independientes ni una sola señal repetida. Un 12% de los pares se mueve muy junto (por encima de 0,7) y un 40% es prácticamente independiente.",
+          "detalle_texto": "El dato decisivo es qué queda de ese acoplamiento al mirar los cambios mes a mes en vez de los niveles, que es lo que separa una tendencia compartida de información repetida: la correlación media cae a 0,197 y ningún par supera el umbral. Es decir que los componentes suben y bajan con el ciclo, pero sus movimientos de cada mes son en buena medida propios: lo que parecía redundancia es sobre todo una época en común. De los 9 pares que superan el umbral en niveles, 6 acoplan indicadores de dimensiones distintas sin una razón de diseño que lo explique, y son los que conviene seguir. Los demás, o comparten dimensión —donde su peso conjunto está acotado— o están acoplados a propósito. La consecuencia práctica para el lector se mantiene: cuando varias dimensiones coinciden en el diagnóstico, eso no debe leerse como varias confirmaciones independientes del mismo resultado."
         },
         "rezago": {
           "promedio_meses": 6.5,
@@ -4528,7 +4528,7 @@
               "clave": "capacidad",
               "nombre": "Capacidad propia",
               "glosa": "lo que el Gobierno consigue, o cuánto sostiene",
-              "puntaje": 71.9,
+              "puntaje": 71.6,
               "share": 0.452,
               "componentes": [
                 {
@@ -4537,7 +4537,7 @@
                 },
                 {
                   "indicador": "cobertura_judicial",
-                  "puntaje": 64.4
+                  "puntaje": 64.9
                 },
                 {
                   "indicador": "votos_sobre_bancas",
@@ -4545,7 +4545,7 @@
                 },
                 {
                   "indicador": "cohesion_bloque",
-                  "puntaje": 90.3
+                  "puntaje": 87.9
                 }
               ]
             },
@@ -4553,24 +4553,24 @@
               "clave": "tension",
               "nombre": "Tensión externa",
               "glosa": "lo que otros actores le hacen al Gobierno",
-              "puntaje": 84.5,
+              "puntaje": 86.2,
               "share": 0.549,
               "componentes": [
                 {
                   "indicador": "apoyo_empresario",
-                  "puntaje": 32.5
+                  "puntaje": 44.2
                 },
                 {
                   "indicador": "apoyo_campo",
-                  "puntaje": 54.8
-                },
-                {
-                  "indicador": "alineamiento_senadores_prov",
-                  "puntaje": 79.6
+                  "puntaje": 64.3
                 },
                 {
                   "indicador": "jornadas_individuales_no_trabajadas_12m",
                   "puntaje": 80.0
+                },
+                {
+                  "indicador": "alineamiento_senadores_prov",
+                  "puntaje": 81.6
                 },
                 {
                   "indicador": "conflictividad_nacional",
@@ -4601,30 +4601,24 @@
           ],
           "titulo": "¿Qué tipo de cosa está midiendo el índice?",
           "sub": "El índice reúne tres preguntas distintas: cuánta presión ejercen sobre el Gobierno los demás actores, cuánto consigue el Gobierno por su cuenta, y con qué recursos cuenta para negociar. El promedio de las tres no responde ninguna por separado, así que acá se muestran abiertas. Es una separación de lectura: el índice se calcula igual y los pesos no cambian. Cada familia muestra qué porción del índice carga, porque ese reparto se mueve cuando entran o salen indicadores y explica parte de lo que cambia entre lecturas.",
-          "conclusion": "Leído por partes, lo más flojo del cinturón es «capacidad propia» (71,9) y lo más sólido, «tensión externa» (84,5): una diferencia de 12,6 puntos. Importa para leer el número general, porque las tres cosas no se compensan entre sí: un Gobierno puede tener con qué negociar y aun así no lograr que sus normas prosperen, y esas dos situaciones exigen respuestas distintas.",
-          "resumen": "Leído por partes, lo más flojo del cinturón es «capacidad propia» (71,9) y lo más sólido, «tensión externa» (84,5): una diferencia de 12,6 puntos.",
+          "conclusion": "Leído por partes, lo más flojo del cinturón es «capacidad propia» (71,6) y lo más sólido, «tensión externa» (86,2): una diferencia de 14,6 puntos. Importa para leer el número general, porque las tres cosas no se compensan entre sí: un Gobierno puede tener con qué negociar y aun así no lograr que sus normas prosperen, y esas dos situaciones exigen respuestas distintas.",
+          "resumen": "Leído por partes, lo más flojo del cinturón es «capacidad propia» (71,6) y lo más sólido, «tensión externa» (86,2): una diferencia de 14,6 puntos.",
           "detalle_texto": "Importa para leer el número general, porque las tres cosas no se compensan entre sí: un Gobierno puede tener con qué negociar y aun así no lograr que sus normas prosperen, y esas dos situaciones exigen respuestas distintas.",
           "sub_resumen": "El índice reúne tres preguntas distintas: cuánta presión ejercen sobre el Gobierno los demás actores, cuánto consigue el Gobierno por su cuenta, y con qué recursos cuenta para negociar.",
           "sub_detalle": "El promedio de las tres no responde ninguna por separado, así que acá se muestran abiertas. Es una separación de lectura: el índice se calcula igual y los pesos no cambian. Cada familia muestra qué porción del índice carga, porque ese reparto se mueve cuando entran o salen indicadores y explica parte de lo que cambia entre lecturas."
         },
         "vintages": {
-          "dias_promedio": 20,
-          "meses_promedio": 0.7,
-          "fecha_mas_vieja": "1 de septiembre de 2026",
-          "fecha_mas_nueva": "23 de diciembre de 2026",
-          "span_dias": 113,
-          "rezagados": [
-            {
-              "indicador": "apoyo_empresario",
-              "fecha": "1 de septiembre de 2026",
-              "meses": 3.7
-            }
-          ],
+          "dias_promedio": 15,
+          "meses_promedio": 0.5,
+          "fecha_mas_vieja": "1 de octubre de 2026",
+          "fecha_mas_nueva": "28 de diciembre de 2026",
+          "span_dias": 88,
+          "rezagados": [],
           "titulo": "¿De qué fecha es cada dato del índice?",
           "sub": "Los componentes no se publican al mismo ritmo: algunos son diarios y otros llegan con meses de demora. El índice los combina igual en un puntaje mensual, así que el «mes» del índice es en rigor un mosaico de datos de distintas fechas. Acá se muestra ese rango.",
-          "conclusion": "El dato más reciente es del 23 de diciembre de 2026 y el más antiguo del 1 de septiembre de 2026: un rango de 113 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 0,7 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
-          "resumen": "El dato más reciente es del 23 de diciembre de 2026 y el más antiguo del 1 de septiembre de 2026: un rango de 113 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 0,7 meses.",
-          "detalle_texto": "Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento."
+          "conclusion": "El dato más reciente es del 28 de diciembre de 2026 y el más antiguo del 1 de octubre de 2026: un rango de 88 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 0,5 meses. Ningún componente supera el trimestre de antigüedad. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
+          "resumen": "El dato más reciente es del 28 de diciembre de 2026 y el más antiguo del 1 de octubre de 2026: un rango de 88 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 0,5 meses.",
+          "detalle_texto": "Ningún componente supera el trimestre de antigüedad. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento."
         },
         "semaforo": {
           "color": "verde",
@@ -4648,7 +4642,7 @@
           "fecha_dato": "2026-10-01",
           "desactualizado": false,
           "detalle_txt": "RIPTE / CBT del mismo mes (2026-10): canastas cubiertas por el salario imponible promedio — CBT de 2026-11 ya publicada ($549,233): esa brecha queda provisoria hasta que salga el RIPTE",
-          "obtenido_en": "2026-12-23T18:13:14.389109",
+          "obtenido_en": "2026-12-28T16:05:24.541923",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "ingresos",
@@ -4674,7 +4668,7 @@
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
           "detalle_txt": "Inflación de alimentos del mes: 0,1 %",
-          "obtenido_en": "2026-12-23T18:13:14.389109",
+          "obtenido_en": "2026-12-28T16:05:24.541923",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "precios",
@@ -4703,7 +4697,7 @@
           "cobertura_costos_pct": 54.0,
           "transporte_pct_canasta": 54.0,
           "fuente_url": "https://economicas.uba.ar/iiep/reporte-de-tarifas-y-subsidios-diciembre-2026/",
-          "obtenido_en": "2026-12-23T18:13:14.389109",
+          "obtenido_en": "2026-12-28T16:05:24.541923",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "precios",
@@ -4729,7 +4723,7 @@
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
           "fuente_url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_ipc_aperturas.xls",
-          "obtenido_en": "2026-12-23T18:13:14.389109",
+          "obtenido_en": "2026-12-28T16:05:24.541923",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "precios",
@@ -4755,7 +4749,7 @@
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
           "fuente_url": "https://drive.google.com/file/d/1BszaFByXvTWTUz8jtsd_ECwh4KXNzfev/view",
-          "obtenido_en": "2026-12-23T18:13:14.389109",
+          "obtenido_en": "2026-12-28T16:05:24.541923",
           "metodo_obtencion": "manual",
           "en_indice": true,
           "dimension": "precios",
@@ -4828,7 +4822,7 @@
             "2026-10": 45.24,
             "2026-11": 45.48
           },
-          "obtenido_en": "2026-12-23T18:13:14.389109",
+          "obtenido_en": "2026-12-28T16:05:24.541923",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "consumo",
@@ -4900,7 +4894,7 @@
             "2026-09": 113.61,
             "2026-10": 113.0
           },
-          "obtenido_en": "2026-12-23T18:13:14.389109",
+          "obtenido_en": "2026-12-28T16:05:24.541923",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "consumo",
@@ -4925,7 +4919,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — Encuesta Permanente de Hogares (EPH)",
           "fecha_dato": "2026-07-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T18:13:14.389109",
+          "obtenido_en": "2026-12-28T16:05:24.541923",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "empleo",
@@ -4951,7 +4945,7 @@
           "fecha_dato": "2026-07-01",
           "desactualizado": false,
           "detalle_txt": "Tasa de empleo 44,6% de la población total, contra 45,5% en el mismo trimestre de 2023",
-          "obtenido_en": "2026-12-23T18:13:14.389109",
+          "obtenido_en": "2026-12-28T16:05:24.541923",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "empleo",
@@ -4976,7 +4970,7 @@
           "fuente": "Universidad Torcuato Di Tella (UTDT) — Índice de Victimización del Laboratorio de Investigaciones sobre Crimen, Instituciones y Políticas (LICIP)",
           "fecha_dato": "2026-10",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T18:13:14.389109",
+          "obtenido_en": "2026-12-28T16:05:24.541923",
           "detalle_txt": "Encuesta mensual de victimización en 40 centros urbanos: incluye los delitos NO denunciados (la cifra negra) — contraste del Sistema Nacional de Información Criminal (denuncias registradas, año 2025): 2.418.600 hechos. Por tipo: Robos (excluye los agravados por el resultado de lesiones y/o muertes): 360.946; Hurtos: 308.523; Amenazas: 217.883; Lesiones dolosas: 179.710; Robos agravados por el resultado de lesiones y/o muertes: 8.293; Abusos sexuales con acceso carnal (violaciones): 6.344; Homicidios dolosos: 1.613",
           "metodo_obtencion": "automatico",
           "en_indice": true,
@@ -5004,7 +4998,7 @@
           "fuente": "Sistema Nacional de Información Criminal (SNIC) — Ministerio de Seguridad (tasa oficial, calidad grado A según la Oficina de las Naciones Unidas contra la Droga y el Delito)",
           "fecha_dato": "2025-12-31",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T18:13:14.389109",
+          "obtenido_en": "2026-12-28T16:05:24.541923",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "seguridad",
@@ -5032,7 +5026,7 @@
           "fecha_dato": "2025-12-31",
           "desactualizado": false,
           "detalle_txt": "La tasa cae de 1.002,8 (2024) a 778,1 (2025), −22,4% en un año sin evento conocido que lo explique; Hurtos cae en proporción similar (−17,4%) mientras Robos agravados por el resultado de lesiones/muertes SUBE 45,5% el mismo año. El patrón es compatible con reporte incompleto de alguna jurisdicción al cierre de 2025 y no se pudo confirmar ni descartar contra un informe metodológico público del Sistema Nacional de Información Criminal. Se publica el dato oficial vigente con esta limitación declarada.",
-          "obtenido_en": "2026-12-23T18:13:14.389109",
+          "obtenido_en": "2026-12-28T16:05:24.541923",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "seguridad",
@@ -5115,7 +5109,7 @@
             "motos_var": 43.6192385869574,
             "total_var": 16.976636398650015
           },
-          "obtenido_en": "2026-12-23T18:13:14.389109",
+          "obtenido_en": "2026-12-28T16:05:24.541923",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "consumo",
@@ -5142,7 +5136,7 @@
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
           "detalle_txt": "Más motos por auto se lee como DETERIORO: la motorización total cuenta todo patentamiento como señal positiva sin distinguir de qué vehículo viene, y este ratio existe para detectar que ese crecimiento sea un corrimiento hacia la moto y no una mejora pareja.",
-          "obtenido_en": "2026-12-23T18:13:14.389109",
+          "obtenido_en": "2026-12-28T16:05:24.541923",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "consumo",
@@ -5167,7 +5161,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — Encuesta de supermercados (ventas a precios constantes)",
           "fecha_dato": "2026-09-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T18:13:14.389109",
+          "obtenido_en": "2026-12-28T16:05:24.541923",
           "metodo_obtencion": "automatico",
           "en_indice": true,
           "dimension": "consumo",
@@ -8101,8 +8095,8 @@
           "movimiento_neto": 3.2
         },
         "vintages": {
-          "dias_promedio": 101,
-          "meses_promedio": 3.3,
+          "dias_promedio": 106,
+          "meses_promedio": 3.5,
           "fecha_mas_vieja": "31 de diciembre de 2025",
           "fecha_mas_nueva": "1 de diciembre de 2026",
           "span_dias": 335,
@@ -8110,38 +8104,38 @@
             {
               "indicador": "tasa_homicidios",
               "fecha": "31 de diciembre de 2025",
-              "meses": 11.7
+              "meses": 11.9
             },
             {
               "indicador": "tasa_robos",
               "fecha": "31 de diciembre de 2025",
-              "meses": 11.7
+              "meses": 11.9
             },
             {
               "indicador": "carga_servicio_deuda_hogares",
               "fecha": "abril de 2026",
-              "meses": 8.7
+              "meses": 8.9
             },
             {
               "indicador": "informalidad",
               "fecha": "1 de julio de 2026",
-              "meses": 5.7
+              "meses": 5.9
             },
             {
               "indicador": "ocupacion_eph",
               "fecha": "1 de julio de 2026",
-              "meses": 5.7
+              "meses": 5.9
             },
             {
               "indicador": "consumo_supermercados",
               "fecha": "1 de septiembre de 2026",
-              "meses": 3.7
+              "meses": 3.9
             }
           ],
           "titulo": "¿De qué fecha es cada dato del índice?",
           "sub": "Los componentes no se publican al mismo ritmo: algunos son diarios y otros llegan con meses de demora. El índice los combina igual en un puntaje mensual, así que el «mes» del índice es en rigor un mosaico de datos de distintas fechas. Acá se muestra ese rango.",
-          "conclusion": "El dato más reciente es del 1 de diciembre de 2026 y el más antiguo del 31 de diciembre de 2025: un rango de 335 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 3,3 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
-          "resumen": "El dato más reciente es del 1 de diciembre de 2026 y el más antiguo del 31 de diciembre de 2025: un rango de 335 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 3,3 meses.",
+          "conclusion": "El dato más reciente es del 1 de diciembre de 2026 y el más antiguo del 31 de diciembre de 2025: un rango de 335 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 3,5 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
+          "resumen": "El dato más reciente es del 1 de diciembre de 2026 y el más antiguo del 31 de diciembre de 2025: un rango de 335 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 3,5 meses.",
           "detalle_texto": "Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento."
         },
         "semaforo": {
@@ -8152,7 +8146,7 @@
           "tension": null
         }
       },
-      "fuente_enriquecida": "vida_cotidiana_20261223_1820.json",
+      "fuente_enriquecida": "vida_cotidiana_20261228_1611.json",
       "score_explicacion": "Índice de impacto social (de seguimiento: los componentes usan 100 = promedio del 4º trimestre de 2023, salvo servicios públicos, que usa umbrales internacionales por rubro; mayor = mejores condiciones de vida) ponderado por 7 dimensiones: ingresos 20%, consumo 8%, presión de precios 25%, vulnerabilidad financiera 10%, empleo 24%, confianza y percepción 8%, seguridad 5%. La tensión del cinturón es 5 − (índice − 100) × 0,2."
     },
     "gestion": {
@@ -8161,37 +8155,37 @@
       "barbarismo_riesgo": "gerencial",
       "indicadores": {
         "cepo_mulc": {
-          "valor": 7.5,
+          "valor": 7.71,
           "unidad": "% de brecha entre el contado con liquidación y el mayorista",
           "fuente": "dolarapi.com (agregador privado) — contado con liquidación y mayorista (el mayorista replica la referencia oficial del Banco Central)",
-          "fecha_dato": "2026-12-23",
+          "fecha_dato": "2026-12-28",
           "cotizaciones": {
             "ccl": {
-              "venta": 1752.3,
-              "actualizado_en": "2026-12-23T15:05:00-03:00"
+              "venta": 1755.6,
+              "actualizado_en": "2026-12-28T12:05:00-03:00"
             },
             "mayorista": {
               "venta": 1630.0,
-              "actualizado_en": "2026-12-23T11:06:00-03:00"
+              "actualizado_en": "2026-12-28T07:09:00-03:00"
             }
           },
-          "detalle_txt": "Contado con liquidación venta 1752.30 (2026-12-23T15:05:00-03:00) / mayorista venta 1630.00 (2026-12-23T11:06:00-03:00). Corte: fecha de la cotización más antigua; no equivale a una medición de restricciones legales.",
+          "detalle_txt": "Contado con liquidación venta 1755.60 (2026-12-28T12:05:00-03:00) / mayorista venta 1630.00 (2026-12-28T07:09:00-03:00). Corte: fecha de la cotización más antigua; no equivale a una medición de restricciones legales.",
           "desactualizado": false,
-          "obtenido_en": "2026-12-23T18:10:50",
+          "obtenido_en": "2026-12-28T16:03:12",
           "en_indice": true,
           "dimension": "reformas_economicas",
-          "puntaje_itcg": 85.0,
-          "puntaje_banda": 85.0,
+          "puntaje_itcg": 84.2,
+          "puntaje_banda": 84.2,
           "peso_efectivo": 0.14,
           "metodo_obtencion": "automatico",
-          "aporte_score": 1.5,
-          "aporte_formula": "Anclas del índice de gestión: ≤5 → 100 · 5–10 → 85 · 10–15 → 65 · 15–25 → 40 · >25 → 10 (puntaje interpolado entre anclas: 85.0; pesa 14,0% del índice de gestión)",
+          "aporte_score": 1.6,
+          "aporte_formula": "Anclas del índice de gestión: ≤5 → 100 · 5–10 → 85 · 10–15 → 65 · 15–25 → 40 · >25 → 10 (puntaje interpolado entre anclas: 84.2; pesa 14,0% del índice de gestión)",
           "aporte_nota": null,
           "aporte_lectura": "Leído solo en la escala del índice de gestión, este indicador está en verde (sin tensión relevante).",
-          "aporte_input_txt": "Contado con liquidación venta 1752.30 (2026-12-23T15:05:00-03:00) / mayorista venta 1630.00 (2026-12-23T11:06:00-03:00). Corte: fecha de la cotización más antigua; no equivale a una medición de restricciones legales.",
+          "aporte_input_txt": "Contado con liquidación venta 1755.60 (2026-12-28T12:05:00-03:00) / mayorista venta 1630.00 (2026-12-28T07:09:00-03:00). Corte: fecha de la cotización más antigua; no equivale a una medición de restricciones legales.",
           "semaforo": {
             "color": "verde",
-            "tension": 1.5,
+            "tension": 1.6,
             "umbrales": [
               {
                 "color": "verde",
@@ -8215,7 +8209,7 @@
               }
             ],
             "unidad": "% de brecha entre el contado con liquidación y el mayorista",
-            "por_que": "7,5 % de brecha entre el contado con liquidación y el mayorista está en Verde, a 2,5 del límite con Amarillo (10,0)."
+            "por_que": "7,71 % de brecha entre el contado con liquidación y el mayorista está en Verde, a 2,29 del límite con Amarillo (10,0)."
           }
         },
         "apertura_comercial": {
@@ -8226,7 +8220,7 @@
           "desactualizado": false,
           "fuente_url": "https://www.indec.gob.ar/ftp/cuadros/economia/ica_cuadros_18_12_26.xls",
           "advertencia_fuente": null,
-          "obtenido_en": "2026-12-23T18:10:57",
+          "obtenido_en": "2026-12-28T16:03:19",
           "detalle_txt": "US$ 1.045 M recaudados por derechos de impo+expo y tasa de estadística sobre US$ 16.793 M de intercambio (2026-10) · canal aduanero sin fuente pública",
           "en_indice": true,
           "dimension": "reformas_economicas",
@@ -8291,7 +8285,7 @@
             "Sector Inmobiliario": 18
           },
           "detalle_txt": "19.775 artículos modificados o eliminados desde el 10 de diciembre de 2023 (+1774 en el mes) · los produjeron 881 normas de desregulación, que modificaron o eliminaron 4418 normas anteriores",
-          "obtenido_en": "2026-12-23T18:11:04",
+          "obtenido_en": "2026-12-28T16:03:25",
           "en_indice": true,
           "dimension": "reformas_economicas",
           "puntaje_itcg": 79.1,
@@ -8346,7 +8340,7 @@
           "var_planta_civil": -19.0,
           "fecha_desglose_fuerzas": "2026-02",
           "detalle_txt": "178.285 agentes (2026-10) frente a 231.305 en diciembre de 2023 · universo: Administración Pública Nacional, INCLUYE fuerzas armadas y de seguridad (~10% de la dotación), NO incluye empresas del Estado · fuerzas armadas y de seguridad se redujeron menos (-15,24%): sin ellas, la planta civil varía -19,0% (a 2026-02) · empresas del Estado varían -23,32% aparte; el universo completo varía -23,05%",
-          "obtenido_en": "2026-12-23T18:11:05",
+          "obtenido_en": "2026-12-28T16:03:27",
           "en_indice": true,
           "dimension": "reforma_estado",
           "puntaje_itcg": 90.3,
@@ -8394,7 +8388,7 @@
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
           "detalle_txt": "Promedio mensual de diciembre de 2025 a noviembre de 2026 contra el de enero a diciembre de 2023, descontada la inflación",
-          "obtenido_en": "2026-12-23T18:11:11",
+          "obtenido_en": "2026-12-28T16:03:31",
           "en_indice": true,
           "dimension": "reforma_estado",
           "puntaje_itcg": 100.0,
@@ -8439,10 +8433,10 @@
           "valor": 90.0,
           "unidad": "Índice 0–100 (FAL: cinco hitos de construcción y adopción)",
           "fuente": "InfoLeg y Boletín Oficial — Ley 27.802, Decreto 408/2026, RG CNV 1167/2026 y RG ARCA 5907/2026 · oferta de los bancos · estado judicial de la Ley 27.802 · CNV (registro de FCI)",
-          "fecha_dato": "2026-12-23",
+          "fecha_dato": "2026-12-28",
           "referencia_temporal": "evaluación con registros de distintas fechas",
-          "evaluado_en": "2026-12-23",
-          "consulta_cnv_en": "2026-12-23",
+          "evaluado_en": "2026-12-28",
+          "consulta_cnv_en": "2026-12-28",
           "revision_normativa_en": "2026-10-26",
           "revision_judicial_en": "2026-10-20",
           "desactualizado": false,
@@ -8511,8 +8505,8 @@
           "causa_de_fondo": "CGTRA c/ Estado Nacional s/ Acción Declarativa",
           "fci_cese_registrados": 0,
           "menciones_bo": 11,
-          "detalle_txt": "Evaluación al 2026-12-23; consulta CNV de esa fecha. Revisión normativa del 2026-10-26 y judicial del 2026-10-20; la descarga CNV no actualiza esas revisiones. Según el registro curado: 2 de 2 actos fundamentales vigentes (Ley 27.802 2026-03-06 · Decreto 408/2026 2026-06-01) · 5 de 5 hitos de construcción · Resolución General 1167/2026 2026-09-17 · Resolución General 5907/2026 2026-10-01 · Oferta bancaria 2026-10-24 · régimen VIGENTE · 0 fondos de asistencia laboral registrados en CNV · la inconstitucionalidad de la ley todavía se discute en «CGTRA c/ Estado Nacional s/ Acción Declarativa» · contexto: 0 fondos de cese en CNV · 11 menciones del Fondo de Asistencia Laboral en el Boletín Oficial desde marzo de 2026",
-          "obtenido_en": "2026-12-23T18:11:37",
+          "detalle_txt": "Evaluación al 2026-12-28; consulta CNV de esa fecha. Revisión normativa del 2026-10-26 y judicial del 2026-10-20; la descarga CNV no actualiza esas revisiones. Según el registro curado: 2 de 2 actos fundamentales vigentes (Ley 27.802 2026-03-06 · Decreto 408/2026 2026-06-01) · 5 de 5 hitos de construcción · Resolución General 1167/2026 2026-09-17 · Resolución General 5907/2026 2026-10-01 · Oferta bancaria 2026-10-24 · régimen VIGENTE · 0 fondos de asistencia laboral registrados en CNV · la inconstitucionalidad de la ley todavía se discute en «CGTRA c/ Estado Nacional s/ Acción Declarativa» · contexto: 0 fondos de cese en CNV · 11 menciones del Fondo de Asistencia Laboral en el Boletín Oficial desde marzo de 2026",
+          "obtenido_en": "2026-12-28T16:03:55",
           "en_indice": true,
           "dimension": "reforma_laboral",
           "puntaje_itcg": 100.0,
@@ -8523,7 +8517,7 @@
           "aporte_formula": "Anclas del índice de gestión: >90 → 100 · 62,5–90 → 80 · 37,5–62,5 → 55 · 10–37,5 → 30 · ≤10 → 10 (puntaje interpolado entre anclas: 100.0; pesa 7,5% del índice de gestión)",
           "aporte_nota": null,
           "aporte_lectura": "Leído solo en la escala del índice de gestión, este indicador está en verde (sin tensión relevante): puntaje pleno o casi pleno — en la escala del índice este frente hoy no agrega tensión. Da 100 porque el valor (90,0) llega al punto desde el que la escala da el máximo (90,0 o más); más allá de ese punto la escala ya no distingue.",
-          "aporte_input_txt": "Evaluación al 2026-12-23; consulta CNV de esa fecha. Revisión normativa del 2026-10-26 y judicial del 2026-10-20; la descarga CNV no actualiza esas revisiones. Según el registro curado: 2 de 2 actos fundamentales vigentes (Ley 27.802 2026-03-06 · Decreto 408/2026 2026-06-01) · 5 de 5 hitos de construcción · Resolución General 1167/2026 2026-09-17 · Resolución General 5907/2026 2026-10-01 · Oferta bancaria 2026-10-24 · régimen VIGENTE · 0 fondos de asistencia laboral registrados en CNV · la inconstitucionalidad de la ley todavía se discute en «CGTRA c/ Estado Nacional s/ Acción Declarativa» · contexto: 0 fondos de cese en CNV · 11 menciones del Fondo de Asistencia Laboral en el Boletín Oficial desde marzo de 2026",
+          "aporte_input_txt": "Evaluación al 2026-12-28; consulta CNV de esa fecha. Revisión normativa del 2026-10-26 y judicial del 2026-10-20; la descarga CNV no actualiza esas revisiones. Según el registro curado: 2 de 2 actos fundamentales vigentes (Ley 27.802 2026-03-06 · Decreto 408/2026 2026-06-01) · 5 de 5 hitos de construcción · Resolución General 1167/2026 2026-09-17 · Resolución General 5907/2026 2026-10-01 · Oferta bancaria 2026-10-24 · régimen VIGENTE · 0 fondos de asistencia laboral registrados en CNV · la inconstitucionalidad de la ley todavía se discute en «CGTRA c/ Estado Nacional s/ Acción Declarativa» · contexto: 0 fondos de cese en CNV · 11 menciones del Fondo de Asistencia Laboral en el Boletín Oficial desde marzo de 2026",
           "semaforo": {
             "color": "verde",
             "tension": 0.0,
@@ -8561,7 +8555,7 @@
           "desactualizado": false,
           "indice_por_mil": 14.92,
           "detalle_txt": "Enero a junio de 2026: 149.066 casos de AT y EP con baja (14,92 por mil cubiertos) contra 159.671 (15,7 por mil) en el mismo período del año anterior",
-          "obtenido_en": "2026-12-23T18:11:41",
+          "obtenido_en": "2026-12-28T16:03:59",
           "en_indice": true,
           "dimension": "reforma_laboral",
           "puntaje_itcg": 75.0,
@@ -8610,7 +8604,7 @@
           "desactualizado": false,
           "juicios_12m": 61853,
           "detalle_txt": "61.853 juicios entrados en 1ª instancia en los 12 meses hasta el 1º semestre de 2026 frente a 55.040 en los 12 previos (sólo Capital)",
-          "obtenido_en": "2026-12-23T18:11:55",
+          "obtenido_en": "2026-12-28T16:04:13",
           "en_indice": true,
           "dimension": "reforma_laboral",
           "puntaje_itcg": 40.2,
@@ -8786,7 +8780,7 @@
             "relectura_pendiente": []
           },
           "detalle_txt": "8 empresas · etapa promedio 2,12/4 · cerradas: Transener · 4 norma(s) nueva(s) del Boletín Oficial sin revisar",
-          "obtenido_en": "2026-12-23T18:12:08",
+          "obtenido_en": "2026-12-28T16:04:26",
           "en_indice": true,
           "dimension": "privatizaciones_inversion",
           "puntaje_itcg": 73.1,
@@ -8831,14 +8825,14 @@
           "valor": 131.5,
           "unidad": "% de la promesa de US$ 100.000 M aprobado",
           "fuente": "Ministerio de Economía — Plataforma oficial del Régimen de Incentivo para Grandes Inversiones (RIGI)",
-          "fecha_dato": "2026-12-23",
+          "fecha_dato": "2026-12-28",
           "desactualizado": false,
           "proyectos_aprobados": 32,
           "inversion_aprobada_musd": 131467,
-          "proyectos_evaluacion": 22,
-          "inversion_evaluacion_musd": 103839,
+          "proyectos_evaluacion": 25,
+          "inversion_evaluacion_musd": 135250,
           "detalle_txt": "32 proyectos aprobados por US$ 131.467M → 131,5% de la promesa de US$ 100.000M",
-          "obtenido_en": "2026-12-23T18:12:09",
+          "obtenido_en": "2026-12-28T16:04:26",
           "en_indice": true,
           "dimension": "privatizaciones_inversion",
           "puntaje_itcg": 100.0,
@@ -8883,7 +8877,7 @@
           "valor": 100.0,
           "unidad": "% de km adjudicados / km del plan (Red Federal de Concesiones)",
           "fuente": "Boletín Oficial (resoluciones de adjudicación) + página oficial RFC; CONTRAT.AR (UOC 504) como detector",
-          "fecha_dato": "2026-12-23",
+          "fecha_dato": "2026-12-28",
           "desactualizado": false,
           "km_adjudicados": 9091,
           "km_totales": 9091,
@@ -8938,7 +8932,7 @@
             "etapa_ii_b": 100.0
           },
           "detalle_txt": "9.091 de 9.091 km adjudicados · I: adjudicada por Resolución 80 / 2025 (2025-11-19) · II-B: adjudicada por Resolución 1149 / 2026 (2026-07-28) · II: adjudicada por Resolución 706 / 2026 (2026-05-15) · III: adjudicada por Resolución 1379 / 2026 (2026-08-24)",
-          "obtenido_en": "2026-12-23T18:12:15",
+          "obtenido_en": "2026-12-28T16:04:31",
           "en_indice": true,
           "dimension": "privatizaciones_inversion",
           "puntaje_itcg": 100.0,
@@ -8983,7 +8977,7 @@
           "valor": 100.0,
           "unidad": "hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja)",
           "fuente": "Boletín Oficial — Resolución 84/2024 del Ministerio de Capital Humano; contexto: API Presupuesto Abierto",
-          "fecha_dato": "2026-12-23",
+          "fecha_dato": "2026-12-28",
           "desactualizado": false,
           "hito": {
             "fecha": "2024-04-10",
@@ -8992,7 +8986,7 @@
             "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/305588/20240410"
           },
           "detalle_txt": "Unidades de gestión y de certificación sin actividad desde el 2024-04-10 (Resolución 84/2024 del Ministerio de Capital Humano, art. 6: «cese de las actividades de las Unidades de Gestión y de las Unidades de Certificación del Potenciar Trabajo») · Contexto: el devengado 2026 de Volver al Trabajo y Acompañamiento Social está 100,0% clasificado como ayudas a personas (Potenciar Trabajo 2023: 98,3%); ese porcentaje no mide la intermediación y no puntúa. · Mide el acto que eliminó a los intermediarios del circuito; no acredita cómo se paga cada prestación ni que no haya intermediación informal.",
-          "obtenido_en": "2026-12-23T18:12:48",
+          "obtenido_en": "2026-12-28T16:04:47",
           "en_indice": true,
           "dimension": "social_orden",
           "puntaje_itcg": 100.0,
@@ -9045,7 +9039,7 @@
           },
           "advertencia_fuente": "",
           "detalle_txt": "240 cortes en la Ciudad de Buenos Aires en 2025 frente a 931 en 2023 (Diagnóstico Político, consultora privada; base 2023 estimada desde una participación redondeada)",
-          "obtenido_en": "2026-12-23T18:12:48",
+          "obtenido_en": "2026-12-28T16:04:47",
           "en_indice": true,
           "dimension": "social_orden",
           "puntaje_itcg": 99.0,
@@ -9151,7 +9145,7 @@
             }
           },
           "detalle_txt": "5 de 5 hitos cumplidos. Contexto: 32.2 % de los usuarios de prepagas con aportes derivados directo — 2.796.899 beneficiarios derivados directo a 72 prepagas inscriptas (09/2026) / 8.693.041 usuarios de prepagas (RNEMP 08/2026); canal inexistente pre-DNU 70/23. El portal referencia RNEMP con un enlace inactivo; el archivo público responde.",
-          "obtenido_en": "2026-12-23T18:12:51",
+          "obtenido_en": "2026-12-28T16:05:02",
           "en_indice": true,
           "dimension": "social_orden",
           "puntaje_itcg": 100.0,
@@ -9195,20 +9189,20 @@
       },
       "alerta": null,
       "itcg": {
-        "valor": 84.4,
+        "valor": 84.2,
         "banda": "moderadamente_aflojado",
         "banda_legible": "Moderadamente aflojado",
         "dimensiones": {
           "reformas_economicas": {
             "nombre": "Reformas económicas fundamentales",
             "peso": 0.35,
-            "puntaje": 73.2,
+            "puntaje": 72.9,
             "indicadores": {
               "cepo_mulc": {
                 "peso": 0.4,
-                "puntaje_banda": 85.0,
-                "puntaje_aplicado": 85.0,
-                "valor": 7.5,
+                "puntaje_banda": 84.2,
+                "puntaje_aplicado": 84.2,
+                "valor": 7.71,
                 "peso_efectivo": 0.14
               },
               "apertura_comercial": {
@@ -9378,7 +9372,7 @@
               "color": "amarillo",
               "umbrales": null,
               "unidad": null,
-              "por_que": "El puntaje de la dimensión, 73,2/100, está en amarillo (tensión moderada) en la escala del informe.",
+              "por_que": "El puntaje de la dimensión, 72,9/100, está en amarillo (tensión moderada) en la escala del informe.",
               "tension": 2.7
             }
           },
@@ -10110,15 +10104,15 @@
         },
         "ajustes_aplicados": [],
         "robustez": {
-          "p05": 82.5,
-          "p95": 86.0,
+          "p05": 82.4,
+          "p95": 85.8,
           "tension_rango": [
             1.4,
             1.8
           ],
           "dominante": {
             "indicador": "apertura_comercial",
-            "indice_sin": 87.8
+            "indice_sin": 87.6
           },
           "n_draws": 1000,
           "hist": [
@@ -10126,41 +10120,41 @@
             1,
             0,
             2,
-            3,
-            3,
-            14,
-            16,
-            12,
-            24,
-            34,
-            30,
-            28,
-            49,
-            49,
-            63,
-            58,
-            67,
-            63,
-            61,
-            74,
-            66,
-            45,
-            45,
-            43,
-            40,
-            34,
-            16,
-            26,
-            11,
+            1,
+            5,
             10,
+            16,
+            16,
+            20,
+            36,
+            23,
+            29,
+            51,
+            49,
+            66,
+            59,
+            63,
+            60,
+            70,
+            65,
+            68,
+            44,
+            57,
+            39,
+            36,
+            36,
+            18,
+            28,
+            11,
+            8,
             3,
             0,
-            3,
             2,
+            3,
             2
           ],
-          "hist_min": 81.05,
-          "hist_max": 87.32,
+          "hist_min": 80.89,
+          "hist_max": 87.15,
           "metodo": "pesos ±20% + insumos ±5% del rango entre anclas, re-puntuados por interpolación (Monte Carlo). El error del índice de precios se sortea una sola vez por corrida y se propaga a los indicadores que lo usan como deflactor, en lugar de suponer que cada uno se equivoca por su cuenta."
         },
         "serie_mensual": [
@@ -10394,37 +10388,37 @@
           "detalle_texto": "El dato decisivo es qué queda de ese acoplamiento al mirar los cambios mes a mes en vez de los niveles, que es lo que separa una tendencia compartida de información repetida: la correlación media cae a 0,128 y ningún par supera el umbral. Es decir que los componentes suben y bajan con el ciclo, pero sus movimientos de cada mes son en buena medida propios: lo que parecía redundancia es sobre todo una época en común. De los 29 pares que superan el umbral en niveles, 26 acoplan indicadores de dimensiones distintas sin una razón de diseño que lo explique, y son los que conviene seguir. Los demás, o comparten dimensión —donde su peso conjunto está acotado— o están acoplados a propósito. La consecuencia práctica para el lector se mantiene: cuando varias dimensiones coinciden en el diagnóstico, eso no debe leerse como varias confirmaciones independientes del mismo resultado."
         },
         "vintages": {
-          "dias_promedio": 67,
-          "meses_promedio": 2.2,
+          "dias_promedio": 71,
+          "meses_promedio": 2.3,
           "fecha_mas_vieja": "31 de diciembre de 2025",
-          "fecha_mas_nueva": "23 de diciembre de 2026",
-          "span_dias": 357,
+          "fecha_mas_nueva": "28 de diciembre de 2026",
+          "span_dias": 362,
           "rezagados": [
             {
               "indicador": "protocolo_antipiquetes",
               "fecha": "31 de diciembre de 2025",
-              "meses": 11.7
+              "meses": 11.9
             },
             {
               "indicador": "siniestralidad_laboral",
               "fecha": "1 de junio de 2026",
-              "meses": 6.7
+              "meses": 6.9
             },
             {
               "indicador": "juicios_trabajo_capital",
               "fecha": "1 de junio de 2026",
-              "meses": 6.7
+              "meses": 6.9
             },
             {
               "indicador": "libertad_opcion_salud",
               "fecha": "1 de septiembre de 2026",
-              "meses": 3.7
+              "meses": 3.9
             }
           ],
           "titulo": "¿De qué fecha es cada dato del índice?",
           "sub": "Los componentes no se publican al mismo ritmo: algunos son diarios y otros llegan con meses de demora. El índice los combina igual en un puntaje mensual, así que el «mes» del índice es en rigor un mosaico de datos de distintas fechas. Acá se muestra ese rango.",
-          "conclusion": "El dato más reciente es del 23 de diciembre de 2026 y el más antiguo del 31 de diciembre de 2025: un rango de 357 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,2 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
-          "resumen": "El dato más reciente es del 23 de diciembre de 2026 y el más antiguo del 31 de diciembre de 2025: un rango de 357 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,2 meses.",
+          "conclusion": "El dato más reciente es del 28 de diciembre de 2026 y el más antiguo del 31 de diciembre de 2025: un rango de 362 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,3 meses. Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento.",
+          "resumen": "El dato más reciente es del 28 de diciembre de 2026 y el más antiguo del 31 de diciembre de 2025: un rango de 362 días. Ponderando cada componente por el peso que tiene en el índice, la antigüedad media del dato es de 2,3 meses.",
           "detalle_texto": "Los que más la arrastran son los que se publican con mayor demora o cuya fuente dejó de actualizarse. Conviene tenerlo presente al leer el número del mes: no todos sus componentes describen el mismo momento."
         },
         "semaforo": {
@@ -10441,9 +10435,7 @@
   "barbarismo_activo": "político",
   "cinturon_dominante": "vida_cotidiana",
   "alerta_multicinturon": false,
-  "flags": [
-    "desactualizado:politica:apoyo_empresario,apoyo_comercio,apoyo_campo,apoyo_construccion"
-  ],
+  "flags": [],
   "semaforo_cortes": [
     {
       "color": "verde",
@@ -10509,19 +10501,19 @@
         "nombre": "Índice político",
         "propio": "epu",
         "lider": {
-          "r": 0.44,
+          "r": 0.46,
           "n": 21,
-          "rd": 0.34
+          "rd": 0.37
         },
         "volumen_hogar": {
-          "r": 0.11,
+          "r": 0.16,
           "n": 19,
-          "rd": 0.28
+          "rd": 0.34
         },
         "epu": {
-          "r": -0.14,
+          "r": -0.17,
           "n": 22,
-          "rd": -0.09
+          "rd": -0.07
         }
       }
     ],
@@ -10541,9 +10533,9 @@
     ],
     "titulo": "¿Cada índice mide lo suyo?",
     "sub": "Los tres índices que tienen contraste externo se reconstruyen mes a mes y se comparan contra los tres contrastes a la vez. Cada uno tiene el propio: la macroeconomía con la marcha de la actividad, el impacto social con el factor común de los volúmenes que el hogar consume —luz, gas, transporte, combustible—, la política con la incertidumbre de política que mide la prensa argentina (el índice de incertidumbre de política económica, EPU por su sigla en inglés). La gestión no figura: mide lo que el gobierno hace y no tiene contraste externo posible. Si cada índice mide su propio terreno, debería correlacionar con su par natural al menos tanto como con los ajenos. Es la prueba clásica de que un indicador no mide \"todo junto\".",
-    "conclusion": "Los tres pares propios dan el signo esperado. Índice macroeconómico +0,71 con la actividad, índice de impacto social -0,07 con el volumen que consume el hogar, índice político -0,14 con la incertidumbre de política — este último más moderado que los otros dos, coherente con un índice con varios componentes recién automatizados y con historia corta. La separación es parcial, y se declara: en 2 de los 3 índices la correlación más fuerte no es con su par propio (el índice de impacto social correlaciona +0,19 con la actividad contra -0,07 con su propio par; el índice político correlaciona +0,44 con la actividad contra -0,14 con su propio par). En una muestra de unos treinta meses en la que toda la economía y la política se movieron juntas, los contrastes externos comparten buena parte de la tendencia del período, así que el nivel no alcanza para separarlos; los cambios mes a mes que acompañan a cada celda son la lectura más exigente.",
+    "conclusion": "Los tres pares propios dan el signo esperado. Índice macroeconómico +0,71 con la actividad, índice de impacto social -0,07 con el volumen que consume el hogar, índice político -0,17 con la incertidumbre de política — este último más moderado que los otros dos, coherente con un índice con varios componentes recién automatizados y con historia corta. La separación es parcial, y se declara: en 2 de los 3 índices la correlación más fuerte no es con su par propio (el índice de impacto social correlaciona +0,19 con la actividad contra -0,07 con su propio par; el índice político correlaciona +0,46 con la actividad contra -0,17 con su propio par). En una muestra de unos treinta meses en la que toda la economía y la política se movieron juntas, los contrastes externos comparten buena parte de la tendencia del período, así que el nivel no alcanza para separarlos; los cambios mes a mes que acompañan a cada celda son la lectura más exigente.",
     "resumen": "Los tres pares propios dan el signo esperado.",
-    "detalle_texto": "Índice macroeconómico +0,71 con la actividad, índice de impacto social -0,07 con el volumen que consume el hogar, índice político -0,14 con la incertidumbre de política — este último más moderado que los otros dos, coherente con un índice con varios componentes recién automatizados y con historia corta. La separación es parcial, y se declara: en 2 de los 3 índices la correlación más fuerte no es con su par propio (el índice de impacto social correlaciona +0,19 con la actividad contra -0,07 con su propio par; el índice político correlaciona +0,44 con la actividad contra -0,14 con su propio par). En una muestra de unos treinta meses en la que toda la economía y la política se movieron juntas, los contrastes externos comparten buena parte de la tendencia del período, así que el nivel no alcanza para separarlos; los cambios mes a mes que acompañan a cada celda son la lectura más exigente.",
+    "detalle_texto": "Índice macroeconómico +0,71 con la actividad, índice de impacto social -0,07 con el volumen que consume el hogar, índice político -0,17 con la incertidumbre de política — este último más moderado que los otros dos, coherente con un índice con varios componentes recién automatizados y con historia corta. La separación es parcial, y se declara: en 2 de los 3 índices la correlación más fuerte no es con su par propio (el índice de impacto social correlaciona +0,19 con la actividad contra -0,07 con su propio par; el índice político correlaciona +0,46 con la actividad contra -0,17 con su propio par). En una muestra de unos treinta meses en la que toda la economía y la política se movieron juntas, los contrastes externos comparten buena parte de la tendencia del período, así que el nivel no alcanza para separarlos; los cambios mes a mes que acompañan a cada celda son la lectura más exigente.",
     "sub_resumen": "Los tres índices que tienen contraste externo se reconstruyen mes a mes y se comparan contra los tres contrastes a la vez.",
     "sub_detalle": "Cada uno tiene el propio: la macroeconomía con la marcha de la actividad, el impacto social con el factor común de los volúmenes que el hogar consume —luz, gas, transporte, combustible—, la política con la incertidumbre de política que mide la prensa argentina (el índice de incertidumbre de política económica, EPU por su sigla en inglés). La gestión no figura: mide lo que el gobierno hace y no tiene contraste externo posible. Si cada índice mide su propio terreno, debería correlacionar con su par natural al menos tanto como con los ajenos. Es la prueba clásica de que un indicador no mide \"todo junto\"."
   }

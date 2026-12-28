@@ -71,13 +71,13 @@
       "cuit_total": 6192525
     },
     "2026-12": {
-      "fecha_archivo": "2026-12-19",
-      "empleadores": 512787,
-      "juridicas": 292116,
-      "humanas": 220671,
-      "monotributistas": 44512,
-      "blanco": 30460,
-      "cuit_total": 6135230
+      "fecha_archivo": "2026-12-26",
+      "empleadores": 509957,
+      "juridicas": 291125,
+      "humanas": 218832,
+      "monotributistas": 43998,
+      "blanco": 30405,
+      "cuit_total": 6143460
     }
   }
 }

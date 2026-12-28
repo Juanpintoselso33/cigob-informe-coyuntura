@@ -1,7 +1,7 @@
 ---
 periodo: "2026-12"
-generado: "2026-12-23 18:51:01"
-score_global: 3.3
+generado: "2026-12-28 16:41:27"
+score_global: 3.2
 barbarismo_activo: "político"
 cinturon_dominante: "vida_cotidiana"
 alerta_multicinturon: false
@@ -10,7 +10,7 @@ schema_version: "1.2.0"
 
 # Informe de Coyuntura — 2026-12
 
-**Score global:** 3.3/10  |  **Riesgo dominante:** político (vida_cotidiana, 4.8/10)
+**Score global:** 3.2/10  |  **Riesgo dominante:** político (vida_cotidiana, 4.8/10)
 
 ## Cinturones
 
@@ -21,10 +21,10 @@ schema_version: "1.2.0"
 |---|---|---|---|---|
 | ipc_total | 1.52 | % mensual | 2026-11-01 | fresco |
 | reservas_bcra | 5532.0 | Millones de dólares | 2026-11-30 | fresco |
-| reservas_brutas | 51833.0 | Millones de dólares | 2026-12-18 | fresco |
+| reservas_brutas | 52115.0 | Millones de dólares | 2026-12-22 | fresco |
 | meta_reservas_fmi | 112.4 | % de la meta prorrateada | 2026-11-30 | fresco |
 | idc | -0.35 | σ frente a su historia | 2026-11-01 | fresco |
-| badlar | 23.25 | % anual | 2026-12-21 | fresco |
+| badlar | 23.25 | % anual | 2026-12-23 | fresco |
 | emae_ia | -1.84 | % interanual | 2026-10-01 | fresco |
 | emae_difusion | 26.67 | % de sectores en crecimiento interanual | 2026-10-01 | fresco |
 | ipi_manufacturero | -2.46 | % interanual (promedio de 3 meses) | 2026-10-01 | fresco |
@@ -35,53 +35,53 @@ schema_version: "1.2.0"
 | terminos_intercambio | 143.86 | índice (base 2004 = 100) | 2026-07-01 | fresco |
 | tcr_terminos_intercambio | 49.8 | puntaje (0-100) | 2026-09-01 | ⚠ cache |
 | rem_ipc_12m | 23.5 | % anual esperado | 2026-11-30 | fresco |
-| idm | -0.88 | puntos porcentuales (brecha interanual real) | 2026-11-01 | fresco |
+| idm | -0.91 | puntos porcentuales (brecha interanual real) | 2026-11-01 | fresco |
 | desequilibrio_monetario | 74.23 | puntos de tensión (0-100) | 2026-10-01 | fresco |
 | iai | -1.05 | % interanual ponderado | 2026-10-01 | fresco |
 | icip | 14.79 | % interanual ponderado | 2026-08-01 | fresco |
-| credito_privado | -0.9 | % interanual real (crédito en pesos) | 2026-11-01 | fresco |
+| credito_privado | -0.8 | % interanual real (crédito en pesos) | 2026-11-01 | fresco |
 | costo_financiamiento_tesoro | 5.94 | % real anual (tasa efectiva anual frente a la inflación esperada) | 2026-11-01 | fresco |
 | resultado_primario | 6.53 | % de la recaudación (acumulado de 12 meses) | 2026-10-01 | fresco |
-| prestamos_privados | 4.02 | % mensual nominal | 2026-12-17 | fresco |
-| base_monetaria | 8.95 | % mensual nominal | 2026-12-18 | fresco |
-| tc_mayorista | 2.24 | % mensual | 2026-12-22 | fresco |
+| prestamos_privados | 4.06 | % mensual nominal | 2026-12-21 | fresco |
+| base_monetaria | 9.27 | % mensual nominal | 2026-12-22 | fresco |
+| tc_mayorista | 1.83 | % mensual | 2026-12-24 | fresco |
 
-### 🟢 Politica — score 2.1/10 (estable)
+### 🟢 Politica — score 2.0/10 (estable)
 *Riesgo de barbarismo: político*
 
 | Indicador | Valor | Unidad | Fecha | Estado |
 |---|---|---|---|---|
-| apoyo_empresario | -0.45 | saldo de postura (−1 a +1, 12m móviles) | 2026-09-01 | ⚠ cache |
-| apoyo_comercio | 1.0 | saldo de postura (−1 a +1, 12m móviles) | 2026-10-01 | ⚠ cache |
-| apoyo_campo | -0.163 | saldo de postura (−1 a +1, 12m móviles) | 2026-11-01 | ⚠ cache |
-| apoyo_construccion | 0.5 | saldo de postura (−1 a +1, 12m móviles) | 2026-11-01 | ⚠ cache |
+| apoyo_empresario | -0.333 | saldo de postura (−1 a +1, 12m móviles) | 2026-12-01 | fresco |
+| apoyo_comercio | 1.0 | saldo de postura (−1 a +1, 12m móviles) | 2026-12-01 | fresco |
+| apoyo_campo | -0.011 | saldo de postura (−1 a +1, 12m móviles) | 2026-12-01 | fresco |
+| apoyo_construccion | 0.5 | saldo de postura (−1 a +1, 12m móviles) | 2026-12-01 | fresco |
 | conflictividad_nacional | -25.4 | % frente a 2023 | 2026-11-01 | fresco |
 | jornadas_individuales_no_trabajadas_12m | 5403382 | jornadas individuales no trabajadas (12m) | 2026-10-01 | fresco |
 | movilizacion_cepa | 41.2 | Índice (0–100) | 2026-11-12 | fresco |
-| eficacia_legislativa | 22.2 | % de proyectos | 2026-12-23 | fresco |
-| comisiones_caidas | 94.5 | % de proyectos | 2026-12-23 | fresco |
-| adhesion_reformas_provincial | 75.0 | % de jurisdicciones (sobre 24) adheridas al RIGI | 2026-12-23 | fresco |
-| derrotas_legislativas | 0 | Derrotas del Ejecutivo en el recinto, últimos 12 meses (vetos insistidos + decretos rechazados) | 2026-12-23 | fresco |
-| rotacion_gabinete | 2 | salidas de rango ministerial (acumulado de 12 meses) | 2026-12-23 | fresco |
+| eficacia_legislativa | 22.2 | % de proyectos | 2026-12-28 | fresco |
+| comisiones_caidas | 94.5 | % de proyectos | 2026-12-28 | fresco |
+| adhesion_reformas_provincial | 75.0 | % de jurisdicciones (sobre 24) adheridas al RIGI | 2026-12-28 | fresco |
+| derrotas_legislativas | 0 | Derrotas del Ejecutivo en el recinto, últimos 12 meses (vetos insistidos + decretos rechazados) | 2026-12-28 | fresco |
+| rotacion_gabinete | 2 | salidas de rango ministerial (acumulado de 12 meses) | 2026-12-28 | fresco |
 | protestas_caba | 285 | eventos de protesta en 12 meses (CABA, ACLED) | 2026-11-01 | fresco |
-| votos_sobre_bancas | 138.5 | diputados a favor | 2026-12-23 | fresco |
-| cohesion_bloque | 99.1 | % cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días) | 2026-12-22 | fresco |
-| bloqueo_sostenido | None | % de normas desafiadas en el recinto que siguen en pie, últimos 12 meses | 2026-12-23 | fresco |
-| insistencias_vetos | 0.0 | vetos insistidos por las dos cámaras, últimos 12 meses | 2026-12-23 | fresco |
-| rechazos_decretos | 0.0 | decretos derogados por las dos cámaras, últimos 12 meses | 2026-12-23 | fresco |
-| cobertura_judicial | 74.76 | % estimado de cargos con juez designado | 2026-12-01 | fresco |
-| alineamiento_senadores_prov | 61.3 | % votos de senadores no-LLA alineados con LLA, por provincia | 2026-12-17 | fresco |
+| votos_sobre_bancas | 138.5 | diputados a favor | 2026-12-28 | fresco |
+| cohesion_bloque | 98.9 | % cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días) | 2026-12-22 | fresco |
+| bloqueo_sostenido | None | % de normas desafiadas en el recinto que siguen en pie, últimos 12 meses | 2026-12-28 | fresco |
+| insistencias_vetos | 0.0 | vetos insistidos por las dos cámaras, últimos 12 meses | 2026-12-28 | fresco |
+| rechazos_decretos | 0.0 | decretos derogados por las dos cámaras, últimos 12 meses | 2026-12-28 | fresco |
+| cobertura_judicial | 74.97 | % estimado de cargos con juez designado | 2026-12-01 | fresco |
+| alineamiento_senadores_prov | 62.8 | % votos de senadores no-LLA alineados con LLA, por provincia | 2026-12-17 | fresco |
 
 **Suspendidos — archivo histórico, NO integran el índice ni el score de arriba:**
 
 | Indicador | Último valor | Unidad | Fecha | Suspendido desde | Motivo |
 |---|---|---|---|---|---|
-| ratio_dnu | 1.52 | decretos de necesidad y urgencia publicados por ley publicada, sin contar las leyes que aprueban tratados internacionales | 2026-12-23 | noviembre de 2026 (ADR-0426) | Se retira del índice por decisión de la dirección del Monitor, para revisar su formulación. Mientras tanto la dimensión se lee con la eficacia legislativa, la cobertura de cargos judiciales, los vetos insistidos y los decretos derogados. |
+| ratio_dnu | 1.52 | decretos de necesidad y urgencia publicados por ley publicada, sin contar las leyes que aprueban tratados internacionales | 2026-12-28 | noviembre de 2026 (ADR-0426) | Se retira del índice por decisión de la dirección del Monitor, para revisar su formulación. Mientras tanto la dimensión se lee con la eficacia legislativa, la cobertura de cargos judiciales, los vetos insistidos y los decretos derogados. |
 | brecha_obra_publica | -3.2 | puntos porcentuales de brecha (obra pública − privada, 12 meses) | 2026-11-01 | octubre de 2026 (ADR-0372) | Compara las expectativas de las constructoras que trabajan para el Estado con las de las que trabajan para privados: es la lectura de un solo sector y de expectativas, no de la relación del empresariado con el Gobierno. La dimensión se rearma con la postura pública de las cámaras. |
 | iaf_transferencias | -0.5 | % interanual real | 2026-11-30 | octubre de 2026 (ADR-0378) | Medía la variación real de las transferencias automáticas (coparticipación y fondos de ley del RON): lo que a las provincias les corresponde, no lo que la Nación decide girarles. Lo reemplaza la medida de transferencias no automáticas, con el mismo peso en la dimensión. |
 | transferencias_no_automaticas | -82.2 | % real frente a 2023 | 2026-11-30 | noviembre de 2026 (ADR-0426) | Se retira del índice por decisión de la dirección del Monitor, para revisar su formulación. Mientras tanto la dimensión se lee con el alineamiento de los senadores y la adhesión de las provincias a las reformas. |
-| veto_quorum | 8.3 | % de sesiones | 2026-12-23 | octubre de 2026 (ADR-0377) | Las sesiones que caen por falta de quórum miden si la cámara se reúne, no si el Congreso le da vuelta una norma al Ejecutivo; se reemplaza por las insistencias sobre vetos y los rechazos de decretos. |
-| desafios_legislativos | 0.0 | normas del Ejecutivo desafiadas en el recinto, últimos 12 meses | 2026-12-23 | octubre de 2026 (ADR-0377) | Contaba toda norma del Ejecutivo llevada al recinto, ganara o perdiera: mezclaba el intento con la derrota. Se reemplaza por lo consumado en las dos cámaras: vetos insistidos y decretos derogados. |
+| veto_quorum | 8.3 | % de sesiones | 2026-12-28 | octubre de 2026 (ADR-0377) | Las sesiones que caen por falta de quórum miden si la cámara se reúne, no si el Congreso le da vuelta una norma al Ejecutivo; se reemplaza por las insistencias sobre vetos y los rechazos de decretos. |
+| desafios_legislativos | 0.0 | normas del Ejecutivo desafiadas en el recinto, últimos 12 meses | 2026-12-28 | octubre de 2026 (ADR-0377) | Contaba toda norma del Ejecutivo llevada al recinto, ganara o perdiera: mezclaba el intento con la derrota. Se reemplaza por lo consumado en las dos cámaras: vetos insistidos y decretos derogados. |
 | produccion_legislativa | 31 | leyes sancionadas (12m) | 2026-11-01 | noviembre de 2026 (ADR-0422) | Cuenta cuántas leyes sanciona el Congreso en 12 meses: es la actividad de las cámaras, no algo que diga si el Gobierno consigue lo que necesita. Además cuenta leyes sancionadas mientras decretos por ley cuenta leyes publicadas, así que los dos números no se cruzan. |
 | judicializacion | 1.74 | % de sumarios con medida cautelar | 2026-01-01 | agosto de 2026 (ADR-0255) | El 1,57% son 114 sumarios con la frase «medida cautelar» sobre 7.273 publicados por SAIJ en jurisdicción federal y nacional. Ese corpus no identifica causas contra el Poder Ejecutivo ni contra políticas de su agenda: una cautelar entre privados cuenta igual. El indicador se llamaba «judicialización de la agenda» y medía densidad de menciones en un corpus heterogéneo. |
 | velocidad_resolucion | 45.4 | % de expedientes resueltos sobre ingresados | 2025-12-31 | octubre de 2026 (ADR-0374) | Mide cuántos expedientes resuelve la Corte Suprema sobre los que le entran: la eficiencia de la Justicia, no algo que dependa del Poder Ejecutivo. |
@@ -106,21 +106,21 @@ schema_version: "1.2.0"
 
 | Indicador | Valor | Unidad | Fecha | Estado |
 |---|---|---|---|---|
-| cepo_mulc | 7.5 | % de brecha entre el contado con liquidación y el mayorista | 2026-12-23 | fresco |
+| cepo_mulc | 7.71 | % de brecha entre el contado con liquidación y el mayorista | 2026-12-28 | fresco |
 | apertura_comercial | 6.22 | % del intercambio (alícuota efectiva) | 2026-10-01 | fresco |
 | desregulacion_normativa | 19775.0 | artículos de normas modificados o eliminados, acumulados desde dic-2023 | 2026-11-01 | fresco |
 | reduccion_estado | -22.92 | % de variación frente a diciembre de 2023 (dotación de la Administración Pública Nacional) | 2026-10-01 | fresco |
 | gasto_funcionamiento | -27.71 | % de variación real: promedio de los últimos 12 meses frente al promedio de 2023 | 2026-11-01 | fresco |
-| fal_modernizacion_laboral | 90.0 | Índice 0–100 (FAL: cinco hitos de construcción y adopción) | 2026-12-23 | fresco |
+| fal_modernizacion_laboral | 90.0 | Índice 0–100 (FAL: cinco hitos de construcción y adopción) | 2026-12-28 | fresco |
 | siniestralidad_laboral | -5.0 | % variación del índice de incidencia (mismo período, contra el año anterior) | 2026-06-01 | fresco |
 | juicios_trabajo_capital | 12.4 | % variación juicios entrados (12 meses frente a los 12 meses previos) | 2026-06-01 | fresco |
 | privatizaciones | 53.1 | % de avance (etapas 0-4, cartera Ley Bases) | 2026-11-07 | fresco |
-| rigi_inversiones | 131.5 | % de la promesa de US$ 100.000 M aprobado | 2026-12-23 | fresco |
-| concesiones_infraestructura | 100.0 | % de km adjudicados / km del plan (Red Federal de Concesiones) | 2026-12-23 | fresco |
-| asistencia_directa | 100.0 | hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja) | 2026-12-23 | fresco |
+| rigi_inversiones | 131.5 | % de la promesa de US$ 100.000 M aprobado | 2026-12-28 | fresco |
+| concesiones_infraestructura | 100.0 | % de km adjudicados / km del plan (Red Federal de Concesiones) | 2026-12-28 | fresco |
+| asistencia_directa | 100.0 | hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja) | 2026-12-28 | fresco |
 | protocolo_antipiquetes | 74.2 | % de reducción de cortes por manifestación en la Ciudad de Buenos Aires frente a 2023 | 2025-12-31 | fresco |
 | libertad_opcion_salud | 100.0 | Avance de la libre elección de cobertura de salud (hitos 0–100) | 2026-09-01 | fresco |
-| alertas_manifestacion | 0 | alertas de manifestación (mes corriente, GTFS-RT) | 2026-12-23 | fresco |
+| alertas_manifestacion | 0 | alertas de manifestación (mes corriente, GTFS-RT) | 2026-12-28 | fresco |
 | protestas_caba | 285 | eventos de protesta en 12 meses (CABA, ACLED) | 2026-11-01 | fresco |
 
 **Suspendidos — archivo histórico, NO integran el índice ni el score de arriba:**
@@ -128,12 +128,8 @@ schema_version: "1.2.0"
 | Indicador | Último valor | Unidad | Fecha | Suspendido desde | Motivo |
 |---|---|---|---|---|---|
 | masa_salarial | -29.69 | % de variación real frente a 2023-09 (remuneraciones del sector público nacional) | 2026-09-01 | agosto de 2026 | CIGOB pidió sacarlo del índice: la forma de exponer estos datos genera dudas sobre las afirmaciones que permiten sostener, y no conviene incluirlo hasta tener certeza. El dato se sigue relevando cada mes, pero no puntúa ni se publica como tarjeta. |
-| reestructuracion_organismos | 24.4 | % de avance (proxy InfoLeg, caso por caso) | 2026-12-23 | agosto de 2026 (ADR-0247) | El porcentaje dividía cosas de unidades distintas: 11 son NORMAS —que afectan unas 18 entidades— y 45 es una convención documental, no una meta oficial. Además el buscador se salteaba cierres conocidos como el del ENOHSA. Un avance sobre un denominador que nadie fijó no es un porcentaje de avance. |
+| reestructuracion_organismos | 24.4 | % de avance (proxy InfoLeg, caso por caso) | 2026-12-28 | agosto de 2026 (ADR-0247) | El porcentaje dividía cosas de unidades distintas: 11 son NORMAS —que afectan unas 18 entidades— y 45 es una convención documental, no una meta oficial. Además el buscador se salteaba cierres conocidos como el del ENOHSA. Un avance sobre un denominador que nadie fijó no es un porcentaje de avance. |
 | litigiosidad_laboral | 0.1 | % variación de juicios del sistema de riesgos del trabajo (12 meses frente a los 12 meses previos) | 2026-09-01 | octubre de 2026 (ADR-0385) | Contaba los juicios que llegan al sistema de riesgos del trabajo, no los accidentes y enfermedades que el sistema registra, que es lo que pidió medir la dirección de CiGob. Lo reemplaza la siniestralidad registrada, con el mismo peso en la dimensión. El dato se sigue calculando. |
 
-## Advertencias
-
-- `desactualizado:politica:apoyo_empresario,apoyo_comercio,apoyo_campo,apoyo_construccion`
-
 ---
-*Generado por CIGOB — 2026-12-23 18:51:01 — schema 1.2.0*
+*Generado por CIGOB — 2026-12-28 16:41:27 — schema 1.2.0*
