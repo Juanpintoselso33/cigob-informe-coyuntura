@@ -358,7 +358,7 @@ histórica.
 
 ## Todos los ADR vigentes de este cinturón
 
-69 en total. El índice completo, con los superados y rechazados, está en [docs/adr/README.md](../adr/README.md).
+71 en total. El índice completo, con los superados y rechazados, está en [docs/adr/README.md](../adr/README.md).
 
 - [0018](../adr/0018-itvc-parametrica-vida-cotidiana.md) — ITVC-B100: paramétrica base 100 del cinturón de Vida Cotidiana
 - [0024](../adr/0024-motos-movil-12m-estacionalidad.md) — Motos por acumulado móvil de 12 meses (auditoría de estacionalidad)
@@ -429,3 +429,5 @@ histórica.
 - [0430](../adr/0430-la-card-de-alimentos-muestra-cuanto-subio-sobre-el-ipc.md) — La card de alimentos muestra cuánto subió la comida por encima del IPC
 - [0447](../adr/0447-las-series-de-consumo-de-los-hogares-se-guardan-y-no-se-publican.md) — Las series de consumo de los hogares se guardan y no se publican
 - [0450](../adr/0450-nafta-y-luz-vuelven-a-guardarse-sin-publicarse.md) — Nafta y luz vuelven a guardarse sin publicarse
+- [0455](../adr/0455-la-confianza-de-di-tella-se-completa-con-lo-que-publica.md) — La confianza de Di Tella se completa con lo que la universidad difunde
+- [0457](../adr/0457-supermercados-desde-la-api-del-indec.md) — Supermercados sale de la API del INDEC, con la planilla de respaldo

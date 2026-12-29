@@ -21,10 +21,10 @@
       "reservas_brutas": {
         "cinturon": "macro",
         "color": "amarillo",
-        "tension": 3.3,
-        "valor": 52115.0,
+        "tension": 3.2,
+        "valor": 52676.0,
         "unidad": "Millones de dólares",
-        "fecha_dato": "2026-12-22"
+        "fecha_dato": "2026-12-23"
       },
       "meta_reservas_fmi": {
         "cinturon": "macro",
@@ -208,7 +208,7 @@
         "tension": 3.6,
         "valor": 22.2,
         "unidad": "% de proyectos",
-        "fecha_dato": "2026-12-28"
+        "fecha_dato": "2026-12-29"
       },
       "adhesion_reformas_provincial": {
         "cinturon": "politica",
@@ -216,7 +216,7 @@
         "tension": 0.8,
         "valor": 75.0,
         "unidad": "% de jurisdicciones (sobre 24) adheridas al RIGI",
-        "fecha_dato": "2026-12-28"
+        "fecha_dato": "2026-12-29"
       },
       "votos_sobre_bancas": {
         "cinturon": "politica",
@@ -224,7 +224,7 @@
         "tension": 1.9,
         "valor": 138.5,
         "unidad": "diputados a favor",
-        "fecha_dato": "2026-12-28"
+        "fecha_dato": "2026-12-29"
       },
       "cohesion_bloque": {
         "cinturon": "politica",
@@ -240,7 +240,7 @@
         "tension": 0.0,
         "valor": 0.0,
         "unidad": "vetos insistidos por las dos cámaras, últimos 12 meses",
-        "fecha_dato": "2026-12-28"
+        "fecha_dato": "2026-12-29"
       },
       "rechazos_decretos": {
         "cinturon": "politica",
@@ -248,7 +248,7 @@
         "tension": 0.0,
         "valor": 0.0,
         "unidad": "decretos derogados por las dos cámaras, últimos 12 meses",
-        "fecha_dato": "2026-12-28"
+        "fecha_dato": "2026-12-29"
       },
       "cobertura_judicial": {
         "cinturon": "politica",
@@ -388,11 +388,11 @@
       },
       "consumo_supermercados": {
         "cinturon": "vida_cotidiana",
-        "color": "rojo",
-        "tension": 7.6,
-        "valor": 79.6,
+        "color": "naranja",
+        "tension": 7.4,
+        "valor": 80.3,
         "unidad": "índice (2017 = 100, desestacionalizado)",
-        "fecha_dato": "2026-09-01"
+        "fecha_dato": "2026-10-01"
       },
       "mora_familias": {
         "cinturon": "vida_cotidiana",
@@ -413,16 +413,16 @@
       "icg_utdt": {
         "cinturon": "vida_cotidiana",
         "color": "amarillo",
-        "tension": 2.8,
-        "valor": 2.035,
+        "tension": 3.8,
+        "valor": 1.94,
         "unidad": "índice 0-5",
-        "fecha_dato": "2026-11"
+        "fecha_dato": "2026-12"
       },
       "cepo_mulc": {
         "cinturon": "gestion",
         "color": "verde",
-        "tension": 1.6,
-        "valor": 7.71,
+        "tension": 1.2,
+        "valor": 6.96,
         "unidad": "% de brecha entre el contado con liquidación y el mayorista",
         "fecha_dato": "2026-12-28"
       },
@@ -464,7 +464,7 @@
         "tension": 0.0,
         "valor": 90.0,
         "unidad": "Índice 0–100 (FAL: cinco hitos de construcción y adopción)",
-        "fecha_dato": "2026-12-28"
+        "fecha_dato": "2026-12-29"
       },
       "siniestralidad_laboral": {
         "cinturon": "gestion",
@@ -496,7 +496,7 @@
         "tension": 0.0,
         "valor": 131.5,
         "unidad": "% de la promesa de US$ 100.000 M aprobado",
-        "fecha_dato": "2026-12-28"
+        "fecha_dato": "2026-12-29"
       },
       "concesiones_infraestructura": {
         "cinturon": "gestion",
@@ -504,7 +504,7 @@
         "tension": 0.0,
         "valor": 100.0,
         "unidad": "% de km adjudicados / km del plan (Red Federal de Concesiones)",
-        "fecha_dato": "2026-12-28"
+        "fecha_dato": "2026-12-29"
       },
       "asistencia_directa": {
         "cinturon": "gestion",
@@ -512,7 +512,7 @@
         "tension": 0.0,
         "valor": 100.0,
         "unidad": "hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja)",
-        "fecha_dato": "2026-12-28"
+        "fecha_dato": "2026-12-29"
       },
       "protocolo_antipiquetes": {
         "cinturon": "gestion",
@@ -602,7 +602,7 @@
         "cinturon": "vida_cotidiana",
         "nombre": "Consumo",
         "color": "naranja",
-        "tension": 6.2
+        "tension": 6.0
       },
       "vida_cotidiana.precios": {
         "cinturon": "vida_cotidiana",
@@ -626,7 +626,7 @@
         "cinturon": "vida_cotidiana",
         "nombre": "Confianza y percepción",
         "color": "amarillo",
-        "tension": 2.8
+        "tension": 3.8
       },
       "vida_cotidiana.seguridad": {
         "cinturon": "vida_cotidiana",
@@ -638,7 +638,7 @@
         "cinturon": "gestion",
         "nombre": "Reformas económicas fundamentales",
         "color": "amarillo",
-        "tension": 2.7
+        "tension": 2.5
       },
       "gestion.reforma_estado": {
         "cinturon": "gestion",
@@ -679,11 +679,11 @@
         "estado": "estable"
       },
       "vida_cotidiana": {
-        "score": 4.8,
+        "score": 4.9,
         "estado": "en_tension"
       },
       "gestion": {
-        "score": 1.6,
+        "score": 1.5,
         "estado": "estable"
       }
     }

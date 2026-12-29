@@ -1,7 +1,7 @@
 {
   "cinturon": "vida_cotidiana",
-  "generated_at": "2026-12-28T16:12:10.057449",
-  "score": 4.0,
+  "generated_at": "2026-12-29T03:41:22.657583",
+  "score": 3.8,
   "indicadores": {
     "ipc_total": {
       "valor": 1.52,
@@ -18,11 +18,11 @@
       "desactualizado": false
     },
     "icc_utdt": {
-      "valor": 40.99,
+      "valor": 42.95,
       "unidad": "índice",
       "fuente": "https://www.utdt.edu/listado_contenidos.php?id_item_menu=16458",
-      "fecha_dato": "2026-11-01",
-      "desactualizado": true
+      "fecha_dato": "2026-12-01",
+      "desactualizado": false
     }
   }
 }

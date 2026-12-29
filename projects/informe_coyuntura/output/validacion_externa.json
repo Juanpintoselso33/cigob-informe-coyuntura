@@ -1,7 +1,7 @@
 {
   "_meta": {
     "adr": "0019 Decisión 6",
-    "generated_at": "2026-12-28T16:41:16.472382+00:00",
+    "generated_at": "2026-12-29T04:13:23.139687+00:00",
     "nota": "Ancla externa: ICC UTDT (ADR-0314). También panel y factor común"
   },
   "serie_itvc": {
@@ -39,18 +39,18 @@
     "2026-07": 101.5,
     "2026-08": 102.0,
     "2026-09": 100.3,
-    "2026-10": 101.7,
+    "2026-10": 101.8,
     "2026-11": 100.9,
-    "2026-12": 100.9
+    "2026-12": 100.5
   },
   "correlaciones": {
     "ITCIS vs ICC UTDT (niveles)": {
-      "r": 0.409,
-      "n": 35
+      "r": 0.369,
+      "n": 36
     },
     "ITCIS vs ICC UTDT (diferencias)": {
-      "r": 0.574,
-      "n": 33
+      "r": 0.562,
+      "n": 34
     }
   },
   "serie_itcm": {
@@ -1911,15 +1911,15 @@
   "redundancia_itvc": {
     "diferencias": {
       "n_pares": 166,
-      "r_abs_medio": 0.171,
+      "r_abs_medio": 0.17,
       "share_altos": 0.006
     },
     "umbral": 0.7,
     "n_indicadores": 19,
     "n_pares": 166,
-    "r_abs_medio": 0.422,
+    "r_abs_medio": 0.421,
     "share_altos": 0.169,
-    "share_bajos": 0.392,
+    "share_bajos": 0.398,
     "matriz": {
       "alquiler_real": {
         "alquiler_udesa_real": -0.422,
@@ -1927,7 +1927,7 @@
         "carga_servicio_deuda_hogares": 0.913,
         "consumo_carne_vacuna": 0.413,
         "consumo_carnes_total": -0.277,
-        "consumo_supermercados": -0.198,
+        "consumo_supermercados": -0.262,
         "icg_utdt": 0.587,
         "informalidad": 0.484,
         "inseguridad": -0.017,
@@ -1947,8 +1947,8 @@
         "carga_servicio_deuda_hogares": -0.351,
         "consumo_carne_vacuna": -0.449,
         "consumo_carnes_total": -0.244,
-        "consumo_supermercados": 0.045,
-        "icg_utdt": -0.27,
+        "consumo_supermercados": 0.073,
+        "icg_utdt": -0.268,
         "informalidad": -0.241,
         "inseguridad": 0.203,
         "ipc_alimentos": 0.608,
@@ -1965,8 +1965,8 @@
         "carga_servicio_deuda_hogares": -0.854,
         "consumo_carne_vacuna": -0.258,
         "consumo_carnes_total": 0.335,
-        "consumo_supermercados": 0.342,
-        "icg_utdt": -0.523,
+        "consumo_supermercados": 0.399,
+        "icg_utdt": -0.518,
         "informalidad": -0.498,
         "inseguridad": 0.103,
         "ipc_alimentos": 0.912,
@@ -1985,7 +1985,7 @@
         "brecha_salario_cbt": -0.854,
         "consumo_carne_vacuna": 0.339,
         "consumo_carnes_total": -0.491,
-        "consumo_supermercados": 0.027,
+        "consumo_supermercados": -0.026,
         "icg_utdt": 0.673,
         "informalidad": 0.607,
         "inseguridad": -0.173,
@@ -2005,8 +2005,8 @@
         "brecha_salario_cbt": -0.258,
         "carga_servicio_deuda_hogares": 0.339,
         "consumo_carnes_total": 0.604,
-        "consumo_supermercados": 0.468,
-        "icg_utdt": 0.582,
+        "consumo_supermercados": 0.396,
+        "icg_utdt": 0.593,
         "informalidad": 0.073,
         "inseguridad": -0.084,
         "ipc_alimentos": -0.461,
@@ -2025,8 +2025,8 @@
         "brecha_salario_cbt": 0.335,
         "carga_servicio_deuda_hogares": -0.491,
         "consumo_carne_vacuna": 0.604,
-        "consumo_supermercados": 0.21,
-        "icg_utdt": -0.093,
+        "consumo_supermercados": 0.192,
+        "icg_utdt": -0.086,
         "informalidad": -0.365,
         "inseguridad": 0.152,
         "ipc_alimentos": 0.06,
@@ -2040,44 +2040,44 @@
         "tasa_robos": 0.022
       },
       "consumo_supermercados": {
-        "alquiler_real": -0.198,
-        "alquiler_udesa_real": 0.045,
-        "brecha_salario_cbt": 0.342,
-        "carga_servicio_deuda_hogares": 0.027,
-        "consumo_carne_vacuna": 0.468,
-        "consumo_carnes_total": 0.21,
-        "icg_utdt": 0.284,
-        "informalidad": -0.055,
-        "inseguridad": -0.333,
-        "ipc_alimentos": 0.221,
-        "mora_familias": 0.388,
-        "motorizacion_total": -0.273,
-        "ocupacion_eph": 0.271,
-        "peso_tarifas": 0.645,
-        "pobreza_nowcast": -0.359,
-        "ratio_motos_autos": 0.547,
-        "tasa_homicidios": 0.168,
-        "tasa_robos": -0.496
+        "alquiler_real": -0.262,
+        "alquiler_udesa_real": 0.073,
+        "brecha_salario_cbt": 0.399,
+        "carga_servicio_deuda_hogares": -0.026,
+        "consumo_carne_vacuna": 0.396,
+        "consumo_carnes_total": 0.192,
+        "icg_utdt": 0.216,
+        "informalidad": -0.079,
+        "inseguridad": -0.295,
+        "ipc_alimentos": 0.285,
+        "mora_familias": 0.345,
+        "motorizacion_total": -0.209,
+        "ocupacion_eph": 0.238,
+        "peso_tarifas": 0.526,
+        "pobreza_nowcast": -0.422,
+        "ratio_motos_autos": 0.462,
+        "tasa_homicidios": 0.221,
+        "tasa_robos": -0.458
       },
       "icg_utdt": {
         "alquiler_real": 0.587,
-        "alquiler_udesa_real": -0.27,
-        "brecha_salario_cbt": -0.523,
+        "alquiler_udesa_real": -0.268,
+        "brecha_salario_cbt": -0.518,
         "carga_servicio_deuda_hogares": 0.673,
-        "consumo_carne_vacuna": 0.582,
-        "consumo_carnes_total": -0.093,
-        "consumo_supermercados": 0.284,
-        "informalidad": 0.453,
-        "inseguridad": -0.157,
-        "ipc_alimentos": -0.477,
-        "mora_familias": 0.774,
-        "motorizacion_total": -0.772,
-        "ocupacion_eph": 0.117,
-        "peso_tarifas": 0.768,
-        "pobreza_nowcast": -0.361,
-        "ratio_motos_autos": 0.59,
+        "consumo_carne_vacuna": 0.593,
+        "consumo_carnes_total": -0.086,
+        "consumo_supermercados": 0.216,
+        "informalidad": 0.445,
+        "inseguridad": -0.17,
+        "ipc_alimentos": -0.481,
+        "mora_familias": 0.775,
+        "motorizacion_total": -0.777,
+        "ocupacion_eph": 0.13,
+        "peso_tarifas": 0.812,
+        "pobreza_nowcast": -0.344,
+        "ratio_motos_autos": 0.607,
         "tasa_homicidios": -0.504,
-        "tasa_robos": -0.616
+        "tasa_robos": -0.621
       },
       "informalidad": {
         "alquiler_real": 0.484,
@@ -2086,8 +2086,8 @@
         "carga_servicio_deuda_hogares": 0.607,
         "consumo_carne_vacuna": 0.073,
         "consumo_carnes_total": -0.365,
-        "consumo_supermercados": -0.055,
-        "icg_utdt": 0.453,
+        "consumo_supermercados": -0.079,
+        "icg_utdt": 0.445,
         "inseguridad": 0.028,
         "ipc_alimentos": -0.272,
         "mora_familias": 0.586,
@@ -2106,8 +2106,8 @@
         "carga_servicio_deuda_hogares": -0.173,
         "consumo_carne_vacuna": -0.084,
         "consumo_carnes_total": 0.152,
-        "consumo_supermercados": -0.333,
-        "icg_utdt": -0.157,
+        "consumo_supermercados": -0.295,
+        "icg_utdt": -0.17,
         "informalidad": 0.028,
         "ipc_alimentos": 0.144,
         "mora_familias": -0.208,
@@ -2126,8 +2126,8 @@
         "carga_servicio_deuda_hogares": -0.751,
         "consumo_carne_vacuna": -0.461,
         "consumo_carnes_total": 0.06,
-        "consumo_supermercados": 0.221,
-        "icg_utdt": -0.477,
+        "consumo_supermercados": 0.285,
+        "icg_utdt": -0.481,
         "informalidad": -0.272,
         "inseguridad": 0.144,
         "mora_familias": -0.508,
@@ -2146,8 +2146,8 @@
         "carga_servicio_deuda_hogares": 0.883,
         "consumo_carne_vacuna": 0.537,
         "consumo_carnes_total": -0.303,
-        "consumo_supermercados": 0.388,
-        "icg_utdt": 0.774,
+        "consumo_supermercados": 0.345,
+        "icg_utdt": 0.775,
         "informalidad": 0.586,
         "inseguridad": -0.208,
         "ipc_alimentos": -0.508,
@@ -2166,8 +2166,8 @@
         "carga_servicio_deuda_hogares": -0.947,
         "consumo_carne_vacuna": -0.465,
         "consumo_carnes_total": 0.415,
-        "consumo_supermercados": -0.273,
-        "icg_utdt": -0.772,
+        "consumo_supermercados": -0.209,
+        "icg_utdt": -0.777,
         "informalidad": -0.559,
         "inseguridad": 0.225,
         "ipc_alimentos": 0.599,
@@ -2186,8 +2186,8 @@
         "carga_servicio_deuda_hogares": 0.139,
         "consumo_carne_vacuna": 0.217,
         "consumo_carnes_total": -0.049,
-        "consumo_supermercados": 0.271,
-        "icg_utdt": 0.117,
+        "consumo_supermercados": 0.238,
+        "icg_utdt": 0.13,
         "informalidad": -0.474,
         "inseguridad": -0.172,
         "ipc_alimentos": -0.12,
@@ -2205,8 +2205,8 @@
         "carga_servicio_deuda_hogares": 0.593,
         "consumo_carne_vacuna": 0.879,
         "consumo_carnes_total": 0.862,
-        "consumo_supermercados": 0.645,
-        "icg_utdt": 0.768,
+        "consumo_supermercados": 0.526,
+        "icg_utdt": 0.812,
         "informalidad": -0.382,
         "inseguridad": -0.369,
         "ipc_alimentos": -0.664,
@@ -2222,8 +2222,8 @@
         "carga_servicio_deuda_hogares": -0.794,
         "consumo_carne_vacuna": -0.034,
         "consumo_carnes_total": 0.344,
-        "consumo_supermercados": -0.359,
-        "icg_utdt": -0.361,
+        "consumo_supermercados": -0.422,
+        "icg_utdt": -0.344,
         "informalidad": -0.553,
         "inseguridad": 0.16,
         "ipc_alimentos": -0.082,
@@ -2241,8 +2241,8 @@
         "carga_servicio_deuda_hogares": 0.323,
         "consumo_carne_vacuna": 0.871,
         "consumo_carnes_total": 0.406,
-        "consumo_supermercados": 0.547,
-        "icg_utdt": 0.59,
+        "consumo_supermercados": 0.462,
+        "icg_utdt": 0.607,
         "informalidad": 0.006,
         "inseguridad": -0.066,
         "ipc_alimentos": -0.274,
@@ -2261,7 +2261,7 @@
         "carga_servicio_deuda_hogares": -0.916,
         "consumo_carne_vacuna": -0.218,
         "consumo_carnes_total": 0.502,
-        "consumo_supermercados": 0.168,
+        "consumo_supermercados": 0.221,
         "icg_utdt": -0.504,
         "informalidad": -0.486,
         "inseguridad": 0.138,
@@ -2279,8 +2279,8 @@
         "carga_servicio_deuda_hogares": -0.651,
         "consumo_carne_vacuna": -0.663,
         "consumo_carnes_total": 0.022,
-        "consumo_supermercados": -0.496,
-        "icg_utdt": -0.616,
+        "consumo_supermercados": -0.458,
+        "icg_utdt": -0.621,
         "informalidad": -0.464,
         "inseguridad": 0.044,
         "ipc_alimentos": 0.293,
@@ -2474,6 +2474,16 @@
         "por_diseno": null
       },
       {
+        "a": "icg_utdt",
+        "b": "peso_tarifas",
+        "r": 0.812,
+        "n": 13,
+        "dimension_a": "percepcion",
+        "dimension_b": "precios",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
         "a": "alquiler_real",
         "b": "motorizacion_total",
         "r": -0.797,
@@ -2505,8 +2515,18 @@
       },
       {
         "a": "icg_utdt",
+        "b": "motorizacion_total",
+        "r": -0.777,
+        "n": 37,
+        "dimension_a": "percepcion",
+        "dimension_b": "consumo",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
+        "a": "icg_utdt",
         "b": "mora_familias",
-        "r": 0.774,
+        "r": 0.775,
         "n": 37,
         "dimension_a": "percepcion",
         "dimension_b": "vulnerabilidad",
@@ -2520,26 +2540,6 @@
         "n": 37,
         "dimension_a": "precios",
         "dimension_b": "seguridad",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "icg_utdt",
-        "b": "motorizacion_total",
-        "r": -0.772,
-        "n": 37,
-        "dimension_a": "percepcion",
-        "dimension_b": "consumo",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "icg_utdt",
-        "b": "peso_tarifas",
-        "r": 0.768,
-        "n": 13,
-        "dimension_a": "percepcion",
-        "dimension_b": "precios",
         "misma_dimension": false,
         "por_diseno": null
       },
@@ -2700,36 +2700,36 @@
           "2024-04": 90.3,
           "2024-05": 90.6,
           "2024-06": 90.2,
-          "2024-07": 91.4,
-          "2024-08": 91.3,
-          "2024-09": 91.8,
+          "2024-07": 91.5,
+          "2024-08": 91.5,
+          "2024-09": 92.0,
           "2024-10": 91.0,
-          "2024-11": 92.0,
+          "2024-11": 91.9,
           "2024-12": 91.6,
-          "2025-01": 93.7,
+          "2025-01": 93.8,
           "2025-02": 94.6,
           "2025-03": 96.0,
-          "2025-04": 96.0,
-          "2025-05": 96.2,
-          "2025-06": 96.6,
-          "2025-07": 96.2,
-          "2025-08": 96.1,
-          "2025-09": 96.6,
-          "2025-10": 97.6,
-          "2025-11": 95.2,
+          "2025-04": 96.1,
+          "2025-05": 96.3,
+          "2025-06": 96.7,
+          "2025-07": 96.3,
+          "2025-08": 96.4,
+          "2025-09": 96.8,
+          "2025-10": 97.5,
+          "2025-11": 95.1,
           "2025-12": 96.9,
           "2026-01": 95.7,
           "2026-02": 95.8,
           "2026-03": 95.9,
           "2026-04": 96.3,
-          "2026-05": 96.5,
-          "2026-06": 95.7,
-          "2026-07": 95.0,
-          "2026-08": 94.4,
-          "2026-09": 94.0,
-          "2026-10": 93.9,
-          "2026-11": 94.2,
-          "2026-12": 94.2
+          "2026-05": 96.7,
+          "2026-06": 95.8,
+          "2026-07": 95.1,
+          "2026-08": 94.6,
+          "2026-09": 94.2,
+          "2026-10": 94.6,
+          "2026-11": 94.8,
+          "2026-12": 94.8
         }
       },
       "precios": {
@@ -2901,7 +2901,7 @@
           "2026-09": 105.8,
           "2026-10": 106.7,
           "2026-11": 111.1,
-          "2026-12": 111.1
+          "2026-12": 105.9
         }
       },
       "seguridad": {
@@ -4205,11 +4205,11 @@
       },
       "2024-05": {
         "itvc": 107.4,
-        "rango": 51.2,
+        "rango": 51.1,
         "desvio": 18.3,
         "min": {
           "componente": "consumo_supermercados",
-          "valor": 88.8
+          "valor": 88.9
         },
         "max": {
           "componente": "alquiler_udesa_real",
@@ -4219,11 +4219,11 @@
       },
       "2024-06": {
         "itvc": 107.3,
-        "rango": 51.1,
+        "rango": 51.0,
         "desvio": 17.0,
         "min": {
           "componente": "consumo_supermercados",
-          "valor": 88.9
+          "valor": 89.0
         },
         "max": {
           "componente": "alquiler_udesa_real",
@@ -4610,7 +4610,7 @@
         "n": 19
       },
       "2026-10": {
-        "itvc": 101.7,
+        "itvc": 101.8,
         "rango": 98.8,
         "desvio": 24.1,
         "min": {
@@ -4638,9 +4638,9 @@
         "n": 19
       },
       "2026-12": {
-        "itvc": 100.9,
+        "itvc": 100.5,
         "rango": 101.3,
-        "desvio": 24.4,
+        "desvio": 24.3,
         "min": {
           "componente": "alquiler_real",
           "valor": 49.7
@@ -4669,9 +4669,9 @@
     },
     "ultimo": {
       "mes": "2026-12",
-      "itvc": 100.9,
+      "itvc": 100.5,
       "rango": 101.3,
-      "desvio": 24.4,
+      "desvio": 24.3,
       "min": {
         "componente": "alquiler_real",
         "valor": 49.7
@@ -4682,7 +4682,7 @@
       },
       "n": 19
     },
-    "movimiento_neto": 3.2
+    "movimiento_neto": 3.6
   },
   "estacionalidad_panel": {
     "electricidad_residencial": {
@@ -4723,14 +4723,14 @@
   },
   "panel_anclas": {
     "consumo_mayoristas": {
-      "ultimo": "2026-08",
-      "n": 116,
-      "avanzo": "2026-12-11"
+      "ultimo": "2026-10",
+      "n": 118,
+      "avanzo": "2026-12-29"
     },
     "consumo_shoppings": {
-      "ultimo": "2026-08",
-      "n": 116,
-      "avanzo": "2026-12-11"
+      "ultimo": "2026-10",
+      "n": 118,
+      "avanzo": "2026-12-29"
     },
     "electricidad_residencial": {
       "ultimo": "2026-09",
@@ -4783,9 +4783,9 @@
       "avanzo": "2026-11-19"
     },
     "icc_utdt": {
-      "ultimo": "2026-11",
-      "n": 60,
-      "avanzo": "2026-11-20"
+      "ultimo": "2026-12",
+      "n": 61,
+      "avanzo": "2026-12-29"
     }
   },
   "panel_validacion": {
@@ -4797,18 +4797,18 @@
           "etiqueta": "Ventas en autoservicios mayoristas",
           "fuente": "INDEC",
           "propia": true,
-          "r_niveles": 0.166,
-          "r_diferencias": -0.198,
-          "n": 33
+          "r_niveles": 0.29,
+          "r_diferencias": -0.197,
+          "n": 35
         },
         {
           "estadistica": "consumo_shoppings",
           "etiqueta": "Ventas en centros de compras",
           "fuente": "INDEC",
           "propia": true,
-          "r_niveles": 0.344,
-          "r_diferencias": -0.007,
-          "n": 33
+          "r_niveles": 0.236,
+          "r_diferencias": 0.033,
+          "n": 35
         },
         {
           "estadistica": "electricidad_residencial",
@@ -4824,8 +4824,8 @@
           "etiqueta": "Incertidumbre de política (EPU)",
           "fuente": "Banco de España / SECMCA",
           "propia": false,
-          "r_niveles": -0.414,
-          "r_diferencias": 0.195,
+          "r_niveles": -0.413,
+          "r_diferencias": 0.194,
           "n": 36
         },
         {
@@ -4851,9 +4851,9 @@
           "etiqueta": "Confianza del Consumidor (ICC de la UTDT)",
           "fuente": "UTDT",
           "propia": true,
-          "r_niveles": 0.409,
-          "r_diferencias": 0.574,
-          "n": 35
+          "r_niveles": 0.369,
+          "r_diferencias": 0.562,
+          "n": 36
         },
         {
           "estadistica": "indice_lider",
@@ -4861,7 +4861,7 @@
           "fuente": "UTDT",
           "propia": false,
           "r_niveles": 0.198,
-          "r_diferencias": 0.174,
+          "r_diferencias": 0.173,
           "n": 35
         },
         {
@@ -4904,14 +4904,14 @@
       "n_propias": 7,
       "n_ajenas": 5,
       "niveles": {
-        "convergente": 0.214,
-        "discriminante": 0.241,
-        "brecha": -0.027
+        "convergente": 0.211,
+        "discriminante": 0.24,
+        "brecha": -0.029
       },
       "diferencias": {
-        "convergente": 0.208,
-        "discriminante": 0.145,
-        "brecha": 0.063
+        "convergente": 0.21,
+        "discriminante": 0.144,
+        "brecha": 0.066
       },
       "factor": {
         "cargas": {
@@ -5280,7 +5280,7 @@
           ]
         ]
       },
-      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con las 7 estadísticas de su propio terreno es 0,214 y con las 5 ajenas es 0,241. En los cambios mes a mes, la asociación media es mayor con lo propio: 0,208 con lo propio contra 0,145 con lo ajeno. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
+      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con las 7 estadísticas de su propio terreno es 0,211 y con las 5 ajenas es 0,24. En los cambios mes a mes, la asociación media es mayor con lo propio: 0,21 con lo propio contra 0,144 con lo ajeno. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
     },
     "itcp": {
       "indice": "itcp",
@@ -5290,18 +5290,18 @@
           "etiqueta": "Ventas en autoservicios mayoristas",
           "fuente": "INDEC",
           "propia": false,
-          "r_niveles": 0.387,
-          "r_diferencias": -0.163,
-          "n": 19
+          "r_niveles": 0.135,
+          "r_diferencias": -0.175,
+          "n": 21
         },
         {
           "estadistica": "consumo_shoppings",
           "etiqueta": "Ventas en centros de compras",
           "fuente": "INDEC",
           "propia": false,
-          "r_niveles": 0.214,
-          "r_diferencias": -0.119,
-          "n": 19
+          "r_niveles": 0.236,
+          "r_diferencias": -0.083,
+          "n": 21
         },
         {
           "estadistica": "electricidad_residencial",
@@ -5398,15 +5398,15 @@
       "n_ajenas": 11,
       "niveles": {
         "convergente": 0.169,
-        "discriminante": 0.267,
-        "brecha": -0.098
+        "discriminante": 0.246,
+        "brecha": -0.077
       },
       "diferencias": {
         "convergente": 0.067,
-        "discriminante": 0.224,
-        "brecha": -0.157
+        "discriminante": 0.222,
+        "brecha": -0.155
       },
-      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con la única estadística de su propio terreno es 0,169 y con las 11 ajenas es 0,267. En los cambios mes a mes la separación no se sostiene: 0,067 con lo propio contra 0,224 con lo ajeno. En este plano, la asociación en magnitud es tanto o más alta con estadísticas de otros terrenos que con las del suyo. Se publica porque el estándar pide explicar las diferencias, no informar sólo las que confirman: con unos treinta meses de historia y un panel corto, es un resultado a vigilar antes que un veredicto. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
+      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con la única estadística de su propio terreno es 0,169 y con las 11 ajenas es 0,246. En los cambios mes a mes la separación no se sostiene: 0,067 con lo propio contra 0,222 con lo ajeno. En este plano, la asociación en magnitud es tanto o más alta con estadísticas de otros terrenos que con las del suyo. Se publica porque el estándar pide explicar las diferencias, no informar sólo las que confirman: con unos treinta meses de historia y un panel corto, es un resultado a vigilar antes que un veredicto. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
     }
   }
 }

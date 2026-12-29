@@ -4,7 +4,7 @@
     "semilla": 20260703,
     "ruido_peso": 0.2,
     "ruido_insumo": 0.05,
-    "snapshot": "2026-12-28T16:41:27.116723+00:00",
+    "snapshot": "2026-12-29T04:13:43.523524+00:00",
     "adr": "0019"
   },
   "itcm": {
@@ -14,7 +14,7 @@
     "experimentos": {
       "pesos": {
         "media": 53.8,
-        "p05": 52.7,
+        "p05": 52.8,
         "p95": 54.8,
         "desvio": 0.64
       },
@@ -22,7 +22,7 @@
         "media": 53.7,
         "p05": 52.1,
         "p95": 55.4,
-        "desvio": 1.0
+        "desvio": 0.99
       },
       "insumos": {
         "media": 53.7,
@@ -61,96 +61,96 @@
     }
   },
   "itcg": {
-    "valor_publicado": 84.2,
-    "valor_recomputado": 84.2,
+    "valor_publicado": 84.8,
+    "valor_recomputado": 84.8,
     "n_draws": 2000,
     "experimentos": {
       "pesos": {
-        "media": 84.3,
-        "p05": 83.1,
-        "p95": 85.4,
-        "desvio": 0.73
+        "media": 84.8,
+        "p05": 83.7,
+        "p95": 86.0,
+        "desvio": 0.71
       },
       "combinado": {
-        "media": 84.1,
-        "p05": 82.4,
-        "p95": 85.8,
-        "desvio": 1.01
+        "media": 84.7,
+        "p05": 82.9,
+        "p95": 86.4,
+        "desvio": 1.04
       },
       "insumos": {
-        "media": 84.1,
-        "p05": 83.0,
-        "p95": 85.2,
-        "desvio": 0.67
+        "media": 84.7,
+        "p05": 83.5,
+        "p95": 85.9,
+        "desvio": 0.72
       }
     },
     "leave_one_out": {
-      "apertura_comercial": 87.6,
-      "fal_modernizacion_laboral": 81.1,
+      "apertura_comercial": 88.6,
       "cepo_mulc": 81.6,
-      "juicios_trabajo_capital": 86.2,
-      "privatizaciones": 85.9,
-      "reduccion_estado": 85.7,
-      "gasto_funcionamiento": 83.2,
-      "rigi_inversiones": 83.2,
-      "desregulacion_normativa": 83.7,
-      "concesiones_infraestructura": 83.8,
-      "siniestralidad_laboral": 84.4,
-      "asistencia_directa": 84.2,
-      "protocolo_antipiquetes": 84.3,
-      "libertad_opcion_salud": 84.2
+      "fal_modernizacion_laboral": 81.6,
+      "juicios_trabajo_capital": 86.7,
+      "privatizaciones": 86.4,
+      "reduccion_estado": 86.2,
+      "rigi_inversiones": 83.7,
+      "gasto_funcionamiento": 83.8,
+      "desregulacion_normativa": 84.4,
+      "concesiones_infraestructura": 84.4,
+      "siniestralidad_laboral": 85.0,
+      "asistencia_directa": 84.8,
+      "protocolo_antipiquetes": 84.8,
+      "libertad_opcion_salud": 84.8
     },
     "tension": {
-      "base": 1.6,
+      "base": 1.5,
       "rango_combinado": [
         1.4,
-        1.8
+        1.7
       ]
     }
   },
   "itvc": {
-    "valor_publicado": 100.9,
-    "valor_recomputado": 100.9,
+    "valor_publicado": 100.5,
+    "valor_recomputado": 100.5,
     "n_draws": 2000,
     "experimentos": {
       "pesos": {
-        "media": 100.9,
-        "p05": 100.2,
-        "p95": 101.6,
-        "desvio": 0.44
+        "media": 100.5,
+        "p05": 99.8,
+        "p95": 101.2,
+        "desvio": 0.43
       },
       "combinado": {
-        "media": 100.9,
-        "p05": 100.1,
-        "p95": 101.6,
-        "desvio": 0.45
+        "media": 100.5,
+        "p05": 99.8,
+        "p95": 101.2,
+        "desvio": 0.43
       }
     },
     "leave_one_out": {
-      "brecha_salario_cbt": 99.0,
-      "alquiler_real": 102.3,
-      "consumo_supermercados": 102.1,
-      "alquiler_udesa_real": 99.8,
-      "pobreza_nowcast": 101.9,
-      "ocupacion_eph": 101.9,
-      "ipc_alimentos": 99.9,
+      "brecha_salario_cbt": 98.7,
+      "alquiler_real": 101.9,
+      "consumo_supermercados": 101.7,
+      "alquiler_udesa_real": 99.4,
+      "pobreza_nowcast": 101.5,
+      "ocupacion_eph": 101.5,
+      "ipc_alimentos": 99.5,
+      "mora_familias": 101.3,
+      "informalidad": 99.8,
+      "motorizacion_total": 99.9,
+      "peso_tarifas": 101.0,
       "icg_utdt": 100.0,
-      "mora_familias": 101.7,
-      "informalidad": 100.2,
-      "motorizacion_total": 100.3,
-      "peso_tarifas": 101.4,
-      "carga_servicio_deuda_hogares": 100.5,
-      "inseguridad": 100.7,
-      "ratio_motos_autos": 101.0,
-      "tasa_robos": 101.0,
-      "tasa_homicidios": 100.8,
-      "consumo_carnes_total": 100.9,
-      "consumo_carne_vacuna": 100.9
+      "carga_servicio_deuda_hogares": 100.2,
+      "inseguridad": 100.3,
+      "ratio_motos_autos": 100.6,
+      "tasa_robos": 100.6,
+      "tasa_homicidios": 100.4,
+      "consumo_carnes_total": 100.5,
+      "consumo_carne_vacuna": 100.5
     },
     "tension": {
-      "base": 4.8,
+      "base": 4.9,
       "rango_combinado": [
-        4.7,
+        4.8,
         5.0
       ]
     }
