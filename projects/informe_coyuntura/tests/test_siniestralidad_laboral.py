@@ -6,7 +6,6 @@ pdfplumber de dos ediciones del informe provisorio de la SRT (enero-junio de
 """
 import io
 import json
-import shutil
 import sys
 from pathlib import Path
 
@@ -184,9 +183,16 @@ def test_la_serie_anual_falla_si_la_hoja_ya_no_es_la_que_era():
 
 @pytest.fixture
 def store_tmp(tmp_path, monkeypatch):
+    """El registro real recortado a la edición de enero-junio de 2026 (la del
+    fixture). La corrida diaria le suma cada informe nuevo de la SRT: sin el
+    recorte, un dato nuevo y correcto ponía las pruebas en rojo y frenaba la
+    publicación (30-dic-2026, enero-septiembre)."""
+    store = json.loads(STORE_REAL.read_text(encoding="utf-8"))
+    store["ediciones"] = {"2026-06": store["ediciones"]["2026-06"]}
+    store["anuales"] = {y: v for y, v in store["anuales"].items() if y <= "2025"}
     destino = tmp_path / "srt_siniestralidad.json"
-    shutil.copy(STORE_REAL, destino)
     monkeypatch.setattr(gestion, "SRT_SINIESTRALIDAD_PATH", destino)
+    gestion.srt_guardar_store(store)
     return destino
 
 
@@ -225,13 +231,36 @@ def test_la_serie_termina_en_el_valor_de_la_tarjeta(store_tmp, monkeypatch):
     assert serie[-1][1] == p["valor"] == -5.0
 
 
-def test_el_store_versionado_tiene_la_edicion_vigente_y_los_anuales():
+def test_una_edicion_nueva_pasa_a_ser_el_dato_de_la_tarjeta(store_tmp, monkeypatch):
+    """Enero-septiembre de 2026, con las cifras del Cuadro 1 publicado en diciembre."""
+    nueva = {"anio": 2026, "hasta_mes": 9, "periodo_txt": "enero a septiembre de 2026",
+             "elaboracion": "diciembre de 2026",
+             "anios": {"2025": {"cubiertos": {"total": 10145912}, "casos": {"total": 247092}},
+                       "2026": {"cubiertos": {"total": 9956950}, "casos": {"total": 230401}}}}
+    monkeypatch.setattr(gestion, "_srt_leer_provisorio", lambda: nueva)
+    monkeypatch.setattr(gestion, "_http_get_resiliente",
+                        lambda url: (_ for _ in ()).throw(RuntimeError("sin red")))
+    card = gestion.fetch_siniestralidad_laboral()
+    assert card["fecha_dato"] == "2026-09-01"
+    assert card["valor"] == round(((230401 / 9956950) / (247092 / 10145912) - 1) * 100, 1) == -5.0
+    assert "230.401" in card["detalle_txt"] and "247.092" in card["detalle_txt"]
+    assert list(gestion.srt_cargar_store()["ediciones"]) == ["2026-06", "2026-09"]
+
+
+def test_el_store_versionado_conserva_las_ediciones_y_los_anuales():
+    """El registro real crece solo: se controla que no pierda nada, no cuál es
+    la última edición."""
     store = json.loads(STORE_REAL.read_text(encoding="utf-8"))
+    anuales = sorted(int(y) for y in store["anuales"])
+    assert anuales[0] == 2019 and anuales[-1] >= 2025
+    assert anuales == list(range(2019, anuales[-1] + 1))             # sin huecos
     assert "2026-06" in store["ediciones"]
-    assert sorted(store["anuales"]) == ["2019", "2020", "2021", "2022", "2023", "2024", "2025"]
     puntos = gestion.siniestralidad_puntos(store)
-    assert [p["fecha"][:4] for p in puntos] == ["2020", "2021", "2022", "2023", "2024", "2025", "2026"]
-    assert puntos[-1]["valor"] == -5.0
+    fechas = [p["fecha"] for p in puntos]
+    assert fechas == sorted(set(fechas))
+    assert {f"{y}-12-01" for y in anuales[1:]} <= set(fechas)
+    assert {p["fecha"]: p["valor"] for p in puntos}["2026-06-01"] == -5.0
+    assert fechas[-1] >= max(store["ediciones"]) + "-01"
 
 
 # ── En el índice ─────────────────────────────────────────────────────────────
