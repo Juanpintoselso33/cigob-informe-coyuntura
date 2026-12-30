@@ -74,6 +74,51 @@
         }
       },
       "leida": "2026-10-27"
+    },
+    "2026-09": {
+      "anio": 2026,
+      "hasta_mes": 9,
+      "periodo_txt": "enero a septiembre de 2026",
+      "elaboracion": "diciembre de 2026",
+      "anios": {
+        "2024": {
+          "cubiertos": {
+            "unidades": 9670566,
+            "casas": 528802,
+            "total": 10199368
+          },
+          "casos": {
+            "unidades": 234906,
+            "casas": 2887,
+            "total": 237793
+          }
+        },
+        "2025": {
+          "cubiertos": {
+            "unidades": 9630040,
+            "casas": 515872,
+            "total": 10145912
+          },
+          "casos": {
+            "unidades": 244070,
+            "casas": 3022,
+            "total": 247092
+          }
+        },
+        "2026": {
+          "cubiertos": {
+            "unidades": 9464605,
+            "casas": 492345,
+            "total": 9956950
+          },
+          "casos": {
+            "unidades": 227431,
+            "casas": 2970,
+            "total": 230401
+          }
+        }
+      },
+      "leida": "2026-12-30"
     }
   }
 }
