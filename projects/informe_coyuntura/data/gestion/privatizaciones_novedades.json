@@ -9,9 +9,9 @@
    "textos_fallidos": []
   },
   "descripcion": "Normas del BO que nombran empresas privatizables. Detección automática; la etapa la sigue asignando el analista (ADR-0129). Sacar de 'pendientes' lo ya revisado.",
-  "nuevas_en_la_corrida": 0,
+  "nuevas_en_la_corrida": 6,
   "revision_manual_en": "2026-11-07",
-  "ultima_corrida": "2026-12-30"
+  "ultima_corrida": "2026-12-31"
  },
  "pendientes": {
   "431980": {
@@ -53,6 +53,66 @@
    "periodo": "2026-11",
    "titulo": "Resolución 45 / 2026",
    "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=432435"
+  },
+  "432842": {
+   "coincidencia": "sujeta a privatización",
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [
+    "Belgrano Cargas"
+   ],
+   "periodo": "2026-12",
+   "titulo": "Resolución 2059 / 2026",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=432842"
+  },
+  "433231": {
+   "coincidencia": "sujeta a privatización",
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [
+    "Enarsa"
+   ],
+   "periodo": "2026-12",
+   "titulo": "Resolución 1994 / 2026",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=433231"
+  },
+  "433335": {
+   "coincidencia": "sujeta a privatización",
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [
+    "Belgrano Cargas"
+   ],
+   "periodo": "2026-12",
+   "titulo": "Resolución 2174 / 2026",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=433335"
+  },
+  "433336": {
+   "coincidencia": "sujeta a privatización",
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [
+    "Belgrano Cargas"
+   ],
+   "periodo": "2026-12",
+   "titulo": "Resolución 2175 / 2026",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=433336"
+  },
+  "433337": {
+   "coincidencia": "sujeta a privatización",
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [
+    "Belgrano Cargas"
+   ],
+   "periodo": "2026-12",
+   "titulo": "Resolución 2176 / 2026",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=433337"
+  },
+  "433861": {
+   "coincidencia": "pliego",
+   "empresa": "Transener",
+   "empresas_mencionadas": [
+    "Transener"
+   ],
+   "periodo": "2026-12",
+   "titulo": "Resolución 365 / 2026",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=433861"
   }
  },
  "revisadas": {
@@ -4438,6 +4498,666 @@
    "empresa": "Enarsa",
    "empresas_mencionadas": [],
    "periodo": "2026-11",
+   "version_filtro": 2
+  },
+  "432821": {
+   "del_proceso": false,
+   "empresa": "Transener",
+   "empresas_mencionadas": [
+    "Transener"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "432842": {
+   "del_proceso": true,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [
+    "Belgrano Cargas"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "432852": {
+   "del_proceso": false,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "432921": {
+   "del_proceso": false,
+   "empresa": "SOFSE",
+   "empresas_mencionadas": [
+    "SOFSE"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "432930": {
+   "del_proceso": false,
+   "empresa": "SOFSE",
+   "empresas_mencionadas": [
+    "SOFSE"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "432933": {
+   "del_proceso": false,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "432934": {
+   "del_proceso": false,
+   "empresa": "SOFSE",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "432939": {
+   "del_proceso": false,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "432945": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [
+    "Enarsa"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "432950": {
+   "del_proceso": false,
+   "empresa": "SOFSE",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "432961": {
+   "del_proceso": false,
+   "empresa": "SOFSE",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "432973": {
+   "del_proceso": false,
+   "empresa": "Transener",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "432985": {
+   "del_proceso": false,
+   "empresa": "SOFSE",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433008": {
+   "del_proceso": false,
+   "empresa": "SOFSE",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433073": {
+   "del_proceso": false,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433076": {
+   "del_proceso": false,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433203": {
+   "del_proceso": false,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433204": {
+   "del_proceso": false,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433205": {
+   "del_proceso": false,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433231": {
+   "del_proceso": true,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [
+    "Enarsa"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433251": {
+   "del_proceso": false,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433271": {
+   "del_proceso": false,
+   "empresa": "SOFSE",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433321": {
+   "del_proceso": false,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433335": {
+   "del_proceso": true,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [
+    "Belgrano Cargas"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433336": {
+   "del_proceso": true,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [
+    "Belgrano Cargas"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433337": {
+   "del_proceso": true,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [
+    "Belgrano Cargas"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433373": {
+   "del_proceso": false,
+   "empresa": "Transener",
+   "empresas_mencionadas": [
+    "Transener"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433410": {
+   "del_proceso": false,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433548": {
+   "del_proceso": false,
+   "empresa": "SOFSE",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433598": {
+   "del_proceso": false,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [
+    "Belgrano Cargas",
+    "SOFSE"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433610": {
+   "del_proceso": false,
+   "empresa": "Transener",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433681": {
+   "del_proceso": false,
+   "empresa": "SOFSE",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433747": {
+   "del_proceso": false,
+   "empresa": "SOFSE",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433753": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433764": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [
+    "Enarsa"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433766": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433770": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433771": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433774": {
+   "del_proceso": false,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433780": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433781": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433782": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433783": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433792": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433793": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433794": {
+   "del_proceso": false,
+   "empresa": "Belgrano Cargas",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433801": {
+   "del_proceso": false,
+   "empresa": "Transener",
+   "empresas_mencionadas": [
+    "Transener"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433821": {
+   "del_proceso": false,
+   "empresa": "SOFSE",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433823": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433825": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433830": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433831": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433832": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433833": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433834": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433835": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433836": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433837": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433839": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433841": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433842": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433843": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433844": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433845": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433846": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433847": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433849": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433858": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433860": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433861": {
+   "del_proceso": true,
+   "empresa": "Transener",
+   "empresas_mencionadas": [
+    "Transener"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433864": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433865": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433878": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433881": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433891": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433895": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433898": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433899": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433903": {
+   "del_proceso": false,
+   "empresa": "SOFSE",
+   "empresas_mencionadas": [
+    "SOFSE"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433904": {
+   "del_proceso": false,
+   "empresa": "SOFSE",
+   "empresas_mencionadas": [
+    "SOFSE"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433905": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433909": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [
+    "Enarsa"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433911": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [
+    "Enarsa"
+   ],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433914": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433917": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433926": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433936": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433937": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
+   "version_filtro": 2
+  },
+  "433939": {
+   "del_proceso": false,
+   "empresa": "Enarsa",
+   "empresas_mencionadas": [],
+   "periodo": "2026-12",
    "version_filtro": 2
   }
  },

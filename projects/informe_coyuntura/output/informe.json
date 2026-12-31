@@ -1,8 +1,8 @@
 {
   "schema_version": "1.2.0",
-  "generated_at": "2026-12-30T18:06:52.938051+00:00",
+  "generated_at": "2026-12-31T04:06:00.890204+00:00",
   "period": "2026-12",
-  "score_global": 3.2,
+  "score_global": 3.3,
   "ponderacion": {
     "fase": "temprana",
     "mandato_inicio": "2023-12-10",
@@ -25,7 +25,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — índice de precios al consumidor nacional (vía datos.gob.ar, completado con la planilla del INDEC cuando la API se atrasa)",
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T16:58:50",
+          "obtenido_en": "2026-12-31T03:01:21",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 62.0,
@@ -47,7 +47,7 @@
           "estimacion_cigob": 10055.0,
           "metodo": "sdds_estricto",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T16:58:51",
+          "obtenido_en": "2026-12-31T03:01:25",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 45.6,
@@ -55,16 +55,16 @@
           "peso_efectivo": 0.0163
         },
         "reservas_brutas": {
-          "valor": 52978.0,
+          "valor": 52765.0,
           "unidad": "Millones de dólares",
           "fuente": "Banco Central de la República Argentina (BCRA) — reservas internacionales (API de estadísticas monetarias)",
-          "fecha_dato": "2026-12-24",
+          "fecha_dato": "2026-12-28",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T16:58:52",
+          "obtenido_en": "2026-12-31T03:01:25",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
-          "puntaje_itcm": 68.4,
-          "puntaje_banda": 68.4,
+          "puntaje_itcm": 68.0,
+          "puntaje_banda": 68.0,
           "peso_efectivo": 0.0163
         },
         "meta_reservas_fmi": {
@@ -85,7 +85,7 @@
           "netas_mes": 5532.0,
           "netas_base": -2712.0,
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T16:58:53",
+          "obtenido_en": "2026-12-31T03:01:27",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 81.2,
@@ -93,38 +93,38 @@
           "peso_efectivo": 0.0218
         },
         "idc": {
-          "valor": -0.35,
+          "valor": -0.36,
           "unidad": "σ frente a su historia",
           "fuente": "Banco Central de la República Argentina (BCRA) — tasa BADLAR (var. 7), depósitos privados (var. 100) y préstamos privados (var. 117) + índice de precios al consumidor del Instituto Nacional de Estadística y Censos",
           "fecha_dato": "2026-11-01",
           "componentes": {
             "precio": 0.44,
             "volumen": -0.25,
-            "asignacion": -1.27
+            "asignacion": -1.31
           },
           "niveles": {
             "tasa_real_pp": 0.32,
             "dep_real_ia_pct": -3.3,
-            "holgura_pct": 14.0
+            "holgura_pct": 13.4
           },
           "ventana": "2017-12 → 2026-11 (108 meses)",
           "badlar_real_mensual": 0.32,
           "banda_idc": "amarillo",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T16:58:54",
+          "obtenido_en": "2026-12-31T03:01:28",
           "en_indice": true,
           "dimension": "financiamiento",
-          "puntaje_itcm": 48.3,
-          "puntaje_banda": 48.3,
+          "puntaje_itcm": 48.0,
+          "puntaje_banda": 48.0,
           "peso_efectivo": 0.0336
         },
         "badlar": {
-          "valor": 23.0,
+          "valor": 24.5,
           "unidad": "% anual",
           "fuente": "Banco Central de la República Argentina (BCRA) — tasa BADLAR de bancos privados (API monetarias)",
-          "fecha_dato": "2026-12-28",
+          "fecha_dato": "2026-12-29",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T16:58:55",
+          "obtenido_en": "2026-12-31T03:01:28",
           "en_indice": false
         },
         "emae_ia": {
@@ -133,7 +133,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — estimador mensual de actividad económica (EMAE) (Catálogo API-INDEC)",
           "fecha_dato": "2026-10-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T16:58:57",
+          "obtenido_en": "2026-12-31T03:01:30",
           "en_indice": true,
           "dimension": "actividad",
           "puntaje_itcm": 33.3,
@@ -211,7 +211,7 @@
             }
           ],
           "detalle_txt": "4 de 15 sectores crecen · lidera Explotación de minas y canteras (11,53%) · el que más cae es Pesca (-51,1%)",
-          "obtenido_en": "2026-12-30T16:59:18",
+          "obtenido_en": "2026-12-31T03:01:52",
           "en_indice": true,
           "dimension": "actividad",
           "puntaje_itcm": 10.0,
@@ -224,7 +224,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — índice de producción industrial (IPI) manufacturero, nivel general (planilla original vigente)",
           "fecha_dato": "2026-10-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T16:59:25",
+          "obtenido_en": "2026-12-31T03:01:58",
           "en_indice": true,
           "dimension": "actividad",
           "puntaje_itcm": 28.3,
@@ -240,7 +240,7 @@
           "iva_var_ia_real": -2.0,
           "cheque_var_ia_real": -8.7,
           "detalle_txt": "Compuesto 0,6×IVA-DGI + 0,4×cheque, ambos en variación interanual real: IVA-DGI -2,0%, cheque -8,7%, compuesto -4,7%. El cheque capta además bancarización, no sólo actividad; el IVA responde también a evasión y cambios de alícuota.",
-          "obtenido_en": "2026-12-30T16:59:27",
+          "obtenido_en": "2026-12-31T03:02:00",
           "en_indice": true,
           "dimension": "cuentas_fiscales",
           "puntaje_itcm": 46.3,
@@ -256,7 +256,7 @@
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — Intercambio Comercial Argentino, cuadro original vigente + historia datos.gob.ar",
           "fuente_url": "https://www.indec.gob.ar/ftp/cuadros/economia/ica_cuadros_18_12_26.xls",
           "advertencia_fuente": null,
-          "obtenido_en": "2026-12-30T16:59:32",
+          "obtenido_en": "2026-12-31T03:02:06",
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
           "expo_12m": 104069.0,
@@ -289,7 +289,7 @@
             "diverge": true,
             "meses_atraso": 0
           },
-          "obtenido_en": "2026-12-30T16:59:36",
+          "obtenido_en": "2026-12-31T03:02:11",
           "en_indice": true,
           "dimension": "cuentas_fiscales",
           "puntaje_itcm": 60.2,
@@ -302,7 +302,7 @@
           "fuente": "Banco Central de la República Argentina (BCRA) — Índice de Tipo de Cambio Real Multilateral",
           "fecha_dato": "2026-09-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T16:59:42",
+          "obtenido_en": "2026-12-31T03:02:16",
           "en_indice": true,
           "dimension": "sector_externo",
           "puntaje_itcm": 49.7,
@@ -317,7 +317,7 @@
           "desactualizado": false,
           "trimestre": "3T-2026",
           "posicion": 0.763,
-          "obtenido_en": "2026-12-30T16:59:51",
+          "obtenido_en": "2026-12-31T03:02:27",
           "en_indice": true,
           "dimension": "sector_externo",
           "puntaje_itcm": 78.6,
@@ -345,7 +345,7 @@
           "fuente": "Banco Central de la República Argentina (BCRA) — Relevamiento de Expectativas de Mercado (REM), expectativas de inflación (API monetarias)",
           "fecha_dato": "2026-11-30",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:00:01",
+          "obtenido_en": "2026-12-31T03:02:38",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
           "puntaje_itcm": 55.6,
@@ -355,32 +355,32 @@
           "nota_scoring": "Puntuado por su equivalente mensual (raíz 12): 1.77% mensual, en la misma escala que el índice de precios al consumidor."
         },
         "idm": {
-          "valor": -0.98,
+          "valor": -0.99,
           "unidad": "puntos porcentuales (brecha interanual real)",
           "fuente": "Banco Central de la República Argentina (BCRA: dinero total privado M3 = circulante var. 17 + depósitos privados var. 100; dinero transaccional privado M2 var. 197) + índice de precios al consumidor del Instituto Nacional de Estadística y Censos",
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
-          "m3_real_ia": -3.3,
+          "m3_real_ia": -3.31,
           "m2_real_ia": -2.32,
-          "obtenido_en": "2026-12-30T17:00:03",
+          "obtenido_en": "2026-12-31T03:02:39",
           "en_indice": false
         },
         "desequilibrio_monetario": {
-          "valor": 74.21,
+          "valor": 79.04,
           "unidad": "puntos de tensión (0-100)",
           "fuente": "Banco Central de la República Argentina (BCRA: dinero transaccional privado M2, circulante, depósitos privados en pesos y en dólares, y Mercado de Cambios)",
-          "fecha_dato": "2026-10-01",
+          "fecha_dato": "2026-11-01",
           "desactualizado": false,
-          "puntaje_itcm": 25.8,
-          "componente_a": 31.23,
-          "componente_b": 3070.6,
-          "posicion_a": 0.1087,
-          "posicion_b": 0.6381,
+          "puntaje_itcm": 21.0,
+          "componente_a": 31.28,
+          "componente_b": 4092.1,
+          "posicion_a": 0.1175,
+          "posicion_b": 0.7886,
           "celda": "liquidez_y_presion",
-          "obtenido_en": "2026-12-30T17:00:19",
+          "obtenido_en": "2026-12-31T03:02:53",
           "en_indice": true,
           "dimension": "estabilidad_monetaria",
-          "puntaje_banda": 25.8,
+          "puntaje_banda": 21.0,
           "peso_efectivo": 0.052
         },
         "iai": {
@@ -395,7 +395,7 @@
           },
           "pesos_nota": "ISAC 65% · BK importados 35% (patentamientos comerciales: acumulando histórico DNRPA)",
           "detalle_txt": "-1.0 % interanual = construcción -3.2% · bienes de capital importados +2.9% (mes común: 2026-10) — BK 2026-11 (provisorio, no puntúa): +14.6%",
-          "obtenido_en": "2026-12-30T17:00:27",
+          "obtenido_en": "2026-12-31T03:03:01",
           "en_indice": true,
           "dimension": "actividad",
           "puntaje_itcm": 58.9,
@@ -414,27 +414,27 @@
           },
           "pesos_nota": "Servicios tech 57% · productividad (IPI/empleo) 43%",
           "detalle_txt": "+14.8 % interanual = servicios tecnológicos +27.6% · productividad -2.2% (mes común: 2026-08)",
-          "obtenido_en": "2026-12-30T17:00:37",
+          "obtenido_en": "2026-12-31T03:03:10",
           "en_indice": false
         },
         "credito_privado": {
-          "valor": -0.8,
+          "valor": -0.1,
           "unidad": "% interanual real (crédito en pesos)",
           "fuente": "Banco Central de la República Argentina (BCRA: préstamos al sector privado en pesos, var. 117) + índice de precios al consumidor del Instituto Nacional de Estadística y Censos",
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
-          "nominal_ia": 30.8,
+          "nominal_ia": 31.7,
           "moneda": "pesos",
           "usd_ia": 45.3,
-          "usd_saldo_mm": 26812,
+          "usd_saldo_mm": 26808,
           "me_en_pesos_ia_real": 22.1,
-          "total_ia_real": 4.2,
-          "detalle_txt": "nominal 30,8% interanual deflactado por el índice de precios al consumidor, sólo crédito EN PESOS — crédito realizado, no capacidad prestable (mes común: 2026-11) · aparte, la cartera en moneda extranjera 22,1% real medida en pesos y 45,3% en dólares; los dos universos juntos, 4,2% real — al 2026-12-23 (provisorio, no puntúa): -1,1% real con deflactor de 2026-11",
-          "obtenido_en": "2026-12-30T17:00:39",
+          "total_ia_real": 4.8,
+          "detalle_txt": "nominal 31,7% interanual deflactado por el índice de precios al consumidor, sólo crédito EN PESOS — crédito realizado, no capacidad prestable (mes común: 2026-11) · aparte, la cartera en moneda extranjera 22,1% real medida en pesos y 45,3% en dólares; los dos universos juntos, 4,8% real — al 2026-12-24 (provisorio, no puntúa): -0,9% real con deflactor de 2026-11",
+          "obtenido_en": "2026-12-31T03:03:12",
           "en_indice": true,
           "dimension": "financiamiento",
-          "puntaje_itcm": 53.9,
-          "puntaje_banda": 53.9,
+          "puntaje_itcm": 54.9,
+          "puntaje_banda": 54.9,
           "peso_efectivo": 0.032
         },
         "costo_financiamiento_tesoro": {
@@ -485,7 +485,7 @@
           ],
           "detalle_txt": "2026-11: TIREA de corte 30.8% en 4 colocación/es a tasa fija en pesos contra inflación esperada 23.5% → +5.9% real",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:00:42",
+          "obtenido_en": "2026-12-31T03:03:14",
           "en_indice": true,
           "dimension": "financiamiento",
           "puntaje_itcm": 87.8,
@@ -499,7 +499,7 @@
           "fecha_dato": "2026-10-01",
           "detalle_txt": "2026-10: superávit primario de 6.5% de la recaudación acumulada de doce meses",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:00:44",
+          "obtenido_en": "2026-12-31T03:03:16",
           "en_indice": true,
           "dimension": "cuentas_fiscales",
           "puntaje_itcm": 66.5,
@@ -507,43 +507,43 @@
           "peso_efectivo": 0.096
         },
         "prestamos_privados": {
-          "valor": 3.82,
+          "valor": 3.66,
           "unidad": "% mensual nominal",
           "fuente": "Banco Central de la República Argentina (BCRA) — préstamos al sector privado (API monetarias)",
-          "fecha_dato": "2026-12-23",
+          "fecha_dato": "2026-12-24",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:00:45",
+          "obtenido_en": "2026-12-31T03:03:16",
           "en_indice": false
         },
         "base_monetaria": {
-          "valor": 10.15,
+          "valor": 7.68,
           "unidad": "% mensual nominal",
           "fuente": "Banco Central de la República Argentina (BCRA) — base monetaria (API monetarias)",
-          "fecha_dato": "2026-12-24",
+          "fecha_dato": "2026-12-28",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:00:45",
+          "obtenido_en": "2026-12-31T03:03:17",
           "en_indice": false
         },
         "tc_mayorista": {
-          "valor": 0.66,
+          "valor": 0.69,
           "unidad": "% mensual",
           "fuente": "Banco Central de la República Argentina (BCRA) — tipo de cambio mayorista, Comunicación A 3500 (API monetarias)",
-          "fecha_dato": "2026-12-29",
+          "fecha_dato": "2026-12-30",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:00:45",
+          "obtenido_en": "2026-12-31T03:03:17",
           "en_indice": false
         }
       },
       "alerta": null,
       "itcm": {
-        "valor": 53.8,
+        "valor": 53.6,
         "banda": "moderadamente_apretado",
         "banda_legible": "Moderadamente apretado",
         "dimensiones": {
           "estabilidad_monetaria": {
             "nombre": "Estabilidad monetaria-inflacionaria",
             "peso": 0.3144,
-            "puntaje": 55.8,
+            "puntaje": 54.9,
             "indicadores": {
               "ipc_total": {
                 "peso": 0.4961832061068702,
@@ -561,16 +561,16 @@
               },
               "desequilibrio_monetario": {
                 "peso": 0.1653944020356234,
-                "puntaje_banda": 25.8,
-                "puntaje_aplicado": 25.8,
-                "valor": 74.21,
+                "puntaje_banda": 21.0,
+                "puntaje_aplicado": 21.0,
+                "valor": 79.04,
                 "peso_efectivo": 0.052
               },
               "reservas_brutas": {
                 "peso": 0.05190839694656488,
-                "puntaje_banda": 68.4,
-                "puntaje_aplicado": 68.4,
-                "valor": 52978.0,
+                "puntaje_banda": 68.0,
+                "puntaje_aplicado": 68.0,
+                "valor": 52765.0,
                 "peso_efectivo": 0.0163
               },
               "reservas_bcra": {
@@ -651,13 +651,13 @@
           "financiamiento": {
             "nombre": "Capacidad y costo del financiamiento",
             "peso": 0.1056,
-            "puntaje": 65.0,
+            "puntaje": 65.2,
             "indicadores": {
               "idc": {
                 "peso": 0.3181818181818182,
-                "puntaje_banda": 48.3,
-                "puntaje_aplicado": 48.3,
-                "valor": -0.35,
+                "puntaje_banda": 48.0,
+                "puntaje_aplicado": 48.0,
+                "valor": -0.36,
                 "peso_efectivo": 0.0336
               },
               "costo_financiamiento_tesoro": {
@@ -669,9 +669,9 @@
               },
               "credito_privado": {
                 "peso": 0.30303030303030304,
-                "puntaje_banda": 53.9,
-                "puntaje_aplicado": 53.9,
-                "valor": -0.8,
+                "puntaje_banda": 54.9,
+                "puntaje_aplicado": 54.9,
+                "valor": -0.1,
                 "peso_efectivo": 0.032
               }
             },
@@ -718,7 +718,7 @@
       }
     },
     "politica": {
-      "score": 2.0,
+      "score": 2.1,
       "estado": "estable",
       "barbarismo_riesgo": "político",
       "indicadores": {
@@ -732,10 +732,10 @@
           "ventana_dias": 365,
           "unidad": "decretos de necesidad y urgencia publicados por ley publicada, sin contar las leyes que aprueban tratados internacionales",
           "fuente": "InfoLeg — Ministerio de Justicia (base de normas nacionales)",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "desactualizado": false,
-          "ventana_desde": "2025-12-31",
-          "ventana_hasta": "2026-12-30",
+          "ventana_desde": "2026-01-01",
+          "ventana_hasta": "2026-12-31",
           "inventario_dnu": [
             {
               "norma": "Decreto DNU 942 / 2025",
@@ -972,8 +972,8 @@
               "fecha_pub": "2026-02-26"
             }
           ],
-          "detalle_txt": "38 decretos de necesidad y urgencia y 25 leyes publicados en el Boletín Oficial entre el 31/12/2025 y el 30/12/2026, sin contar 20 leyes que aprueban tratados internacionales: 1,52 decretos por ley",
-          "obtenido_en": "2026-12-30T17:03:04",
+          "detalle_txt": "38 decretos de necesidad y urgencia y 25 leyes publicados en el Boletín Oficial entre el 01/01/2026 y el 31/12/2026, sin contar 20 leyes que aprueban tratados internacionales: 1,52 decretos por ley",
+          "obtenido_en": "2026-12-31T03:05:43",
           "en_indice": false,
           "dimension": "poder_legislativo",
           "suspendido": {
@@ -995,7 +995,7 @@
           "desactualizado": false,
           "variacion_12m": -5.3,
           "detalle_txt": "Brecha de -3,2 puntos porcentuales entre lo que esperan las constructoras de obra pública y las de obra privada (promedio de 12 meses). Último horizonte consultado: 2026-11 a 2027-01; la fecha identifica su inicio, no una realización observada ni la fecha de publicación. Negativa = las que dependen del Estado esperan peor que sus pares privadas.",
-          "obtenido_en": "2026-12-30T17:03:05",
+          "obtenido_en": "2026-12-31T03:05:45",
           "en_indice": false,
           "dimension": "sector_privado",
           "suspendido": {
@@ -1022,7 +1022,7 @@
             "UIA": -0.333
           },
           "detalle_txt": "En los últimos doce meses las cámaras de la industria se pronunciaron 12 veces sobre medidas del Gobierno nacional: 4 de apoyo y 8 de crítica. El saldo es el promedio simple de los saldos de cada cámara (la UIA −0,333 (4 de apoyo, 8 de crítica)): −0,333 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
-          "obtenido_en": "2026-12-30T17:03:05",
+          "obtenido_en": "2026-12-31T03:05:45",
           "en_indice": true,
           "dimension": "sector_privado",
           "puntaje_itcp": 44.2,
@@ -1041,7 +1041,7 @@
           "criticas_ventana": 0,
           "pendientes_de_codificar": 1,
           "detalle_txt": "En los últimos doce meses la Cámara Argentina de Comercio y Servicios se pronunció 5 veces sobre medidas del Gobierno nacional: 5 de apoyo y 0 de crítica. Saldo 1,0 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 1 comunicado detectado sin codificar.",
-          "obtenido_en": "2026-12-30T17:03:05",
+          "obtenido_en": "2026-12-31T03:05:45",
           "en_indice": true,
           "dimension": "sector_privado",
           "puntaje_itcp": 100.0,
@@ -1049,27 +1049,27 @@
           "peso_efectivo": 0.035
         },
         "apoyo_campo": {
-          "valor": -0.011,
+          "valor": -0.163,
           "unidad": "saldo de postura (−1 a +1, 12m móviles)",
           "fuente": "Comunicados de Coninagro, la Sociedad Rural Argentina (SRA) y las Confederaciones Rurales Argentinas (CRA) — codificación CIGOB",
-          "fecha_dato": "2026-12-01",
-          "desactualizado": false,
+          "fecha_dato": "2026-11-01",
+          "desactualizado": true,
           "variacion_12m": null,
-          "comunicados_ventana": 45,
-          "apoyos_ventana": 9,
-          "criticas_ventana": 36,
-          "pendientes_de_codificar": 0,
+          "comunicados_ventana": 51,
+          "apoyos_ventana": 12,
+          "criticas_ventana": 39,
+          "pendientes_de_codificar": 1,
           "saldos_por_camara": {
             "CONINAGRO": -0.2,
-            "CRA": -0.833,
-            "SRA": 1.0
+            "CRA": -0.789,
+            "SRA": 0.5
           },
-          "detalle_txt": "En los últimos doce meses las cámaras del campo se pronunciaron 45 veces sobre medidas del Gobierno nacional: 9 de apoyo y 36 de crítica. El saldo es el promedio simple de los saldos de cada cámara (Coninagro −0,2 (2 de apoyo, 3 de crítica); CRA −0,833 (3 de apoyo, 33 de crítica); la SRA 1,0 (4 de apoyo, 0 de crítica)): −0,011 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
-          "obtenido_en": "2026-12-30T17:03:05",
+          "detalle_txt": "En los últimos doce meses las cámaras del campo se pronunciaron 51 veces sobre medidas del Gobierno nacional: 12 de apoyo y 39 de crítica. El saldo es el promedio simple de los saldos de cada cámara (Coninagro −0,2 (2 de apoyo, 3 de crítica); CRA −0,789 (4 de apoyo, 34 de crítica); la SRA 0,5 (6 de apoyo, 2 de crítica)): −0,163 en una escala de −1 (todo crítica) a +1 (todo apoyo). Hay 1 comunicado detectado sin codificar.",
+          "obtenido_en": "2026-12-31T03:05:45",
           "en_indice": true,
           "dimension": "sector_privado",
-          "puntaje_itcp": 64.3,
-          "puntaje_banda": 64.3,
+          "puntaje_itcp": 54.8,
+          "puntaje_banda": 54.8,
           "peso_efectivo": 0.035
         },
         "apoyo_construccion": {
@@ -1084,7 +1084,7 @@
           "criticas_ventana": 1,
           "pendientes_de_codificar": 0,
           "detalle_txt": "En los últimos doce meses la Cámara Argentina de la Construcción se pronunció 4 veces sobre medidas del Gobierno nacional: 3 de apoyo y 1 de crítica. Saldo 0,5 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
-          "obtenido_en": "2026-12-30T17:03:05",
+          "obtenido_en": "2026-12-31T03:05:45",
           "en_indice": true,
           "dimension": "sector_privado",
           "puntaje_itcp": 92.5,
@@ -1101,7 +1101,7 @@
           "cobertura_hasta": "2026-12-18",
           "referencia_temporal": "mes de inicio de las semanas ACLED",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:03:23",
+          "obtenido_en": "2026-12-31T03:06:02",
           "detalle_txt": "1944 eventos de protesta y disturbios en el país en 12 meses (grupos hasta 2026-11) frente a 2605 en la base 2023 (-25,4%) — cuenta marchas, concentraciones y disturbios de ACLED en las 24 jurisdicciones. Agrupa semanas sábado–viernes por su mes de inicio; las semanas que cruzan de mes no se dividen.",
           "en_indice": true,
           "dimension": "conflicto_social",
@@ -1116,7 +1116,7 @@
           "fecha_dato": "2026-10-01",
           "desactualizado": false,
           "detalle_txt": "5.403.382 jornadas en los últimos 12 meses. La fuente las calcula como huelguistas × duración del paro y permite sumar los meses; mide intensidad laboral, no cantidad de protestas.",
-          "obtenido_en": "2026-12-30T17:03:26",
+          "obtenido_en": "2026-12-31T03:06:05",
           "en_indice": true,
           "dimension": "conflicto_social",
           "puntaje_itcp": 80.0,
@@ -1134,7 +1134,7 @@
           "fuente": "https://centrocepa.com.ar/documentos/informes/893-conflictividad-laboral-en-el-gobierno-de-milei-datos-de-enero-2024-a-noviembre-2026",
           "fecha_dato": "2026-11-12",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:03:31",
+          "obtenido_en": "2026-12-31T03:06:12",
           "en_indice": false
         },
         "iaf_transferencias": {
@@ -1149,7 +1149,7 @@
           "detalle_txt": "12 meses a noviembre 2026: +32.4% nominal contra un deflactor de 33.1% ponderado por el flujo de cada mes → -0.5% real",
           "fecha_dato": "2026-11-30",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:03:46",
+          "obtenido_en": "2026-12-31T03:06:32",
           "en_indice": false,
           "dimension": "alianzas_territoriales",
           "suspendido": {
@@ -1173,7 +1173,7 @@
           "detalle_txt": "12 meses a noviembre 2026: $1,29 billones devengados (Aportes del Tesoro Nacional $0,28 · transferencias corrientes $0,86 · de capital $0,14). A precios de noviembre 2026, $1,48 billones contra $8,30 de todo 2023 → -82.2% real (diciembre 2025–noviembre 2026 frente a 2023); cada mes deflactado por su índice de precios al consumidor",
           "fecha_dato": "2026-11-30",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:04:25",
+          "obtenido_en": "2026-12-31T03:07:12",
           "en_indice": false,
           "dimension": "alianzas_territoriales",
           "suspendido": {
@@ -1189,14 +1189,14 @@
           "valor": 22.2,
           "aprobados_n": 2,
           "enviados_n": 9,
-          "cohorte_desde": "2024-12-30",
-          "cohorte_hasta": "2025-12-30",
+          "cohorte_desde": "2024-12-31",
+          "cohorte_hasta": "2025-12-31",
           "dias_madurado_min": 365,
           "unidad": "% de proyectos",
           "fuente": "hcdn.gob.ar — buscador de proyectos (proyectos del Ejecutivo y su sanción)",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:05:07",
+          "obtenido_en": "2026-12-31T03:07:55",
           "en_indice": true,
           "dimension": "poder_legislativo",
           "puntaje_itcp": 64.4,
@@ -1210,11 +1210,11 @@
           "excluidas_oposicion_n": 2,
           "unidad": "% de sesiones",
           "fuente": "Cámara de Diputados — índice oficial de sesiones y versiones taquigráficas",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "desactualizado": false,
           "ultima_reunion_registrada": "2026-12-22",
           "detalle_txt": "1 de 12 reuniones legislativas registradas en los 12 meses calendario hasta la fecha de consulta quedaron en minoría. No cuentan 2 sesiones que pidió la oposición y no juntaron quórum: ahí el que gana es el oficialismo. Última reunión: 2026-12-22. El mes en curso es parcial; se excluyen convocatorias futuras y citadas no efectuadas.",
-          "obtenido_en": "2026-12-30T17:05:08",
+          "obtenido_en": "2026-12-31T03:07:55",
           "en_indice": false,
           "dimension": "poder_legislativo",
           "suspendido": {
@@ -1234,9 +1234,9 @@
           "ventana_dias": 365,
           "unidad": "% de proyectos",
           "fuente": "hcdn.gob.ar — buscador de proyectos (dictámenes y sanciones)",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:08:51",
+          "obtenido_en": "2026-12-31T03:11:35",
           "en_indice": false
         },
         "adhesion_reformas_provincial": {
@@ -1266,7 +1266,7 @@
             "TUCUMÁN"
           ],
           "detalle_txt": "18 de 24 jurisdicciones con adhesión formal documentada. Catálogo MAGyP complementado con leyes publicadas de Santa Fe y CABA, omitidas en esa tabla al 8-sep-2026. No mide inversiones realizadas ni certifica ausencia de cambios normativos posteriores.",
-          "desactualizado": false,
+          "desactualizado": true,
           "obtenido_en": "2026-12-30T17:09:13",
           "en_indice": true,
           "dimension": "alianzas_territoriales",
@@ -1283,22 +1283,22 @@
           "detalle_txt": "sin derrotas legislativas en los últimos 12 meses (ni vetos insistidos ni decretos rechazados en el recinto)",
           "unidad": "Derrotas del Ejecutivo en el recinto, últimos 12 meses (vetos insistidos + decretos rechazados)",
           "fuente": "InfoLeg (vetos e insistencias) + actas de votación del Senado (decretos, ley 26.122) — elaboración CIGOB",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:09:53",
+          "obtenido_en": "2026-12-31T03:12:16",
           "en_indice": false
         },
         "rotacion_gabinete": {
           "valor": 2,
           "unidad": "salidas de rango ministerial (acumulado de 12 meses)",
           "fuente": "Decretos de designación y renuncia — Boletín Oficial (registro curado CIGOB)",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "desactualizado": false,
           "salidas_politicas": 2,
           "salidas_estructurales": 0,
           "ultima_salida": "Manuel Adorni — Jefe de Gabinete de Ministros (2026-06)",
           "detalle_txt": "2 salidas en 12 meses = 2 políticas · 0 por bancas electorales — Mariano Cuneo Libarona (2026-03), Manuel Adorni (2026-06)",
-          "obtenido_en": "2026-12-30T17:09:59",
+          "obtenido_en": "2026-12-31T03:12:23",
           "en_indice": false
         },
         "protestas_caba": {
@@ -1309,7 +1309,7 @@
           "cobertura_hasta": "2026-12-18",
           "referencia_temporal": "mes de inicio de las semanas ACLED",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:09:59",
+          "obtenido_en": "2026-12-31T03:12:23",
           "eventos_2023": 240,
           "var_vs_2023": 18.8,
           "detalle_txt": "285 eventos en 12 meses (grupos hasta 2026-11) frente a 240 en la base 2023 (+18,8%) — semanas sábado–viernes agrupadas por su mes de inicio. Cuenta marchas y concentraciones, no cortes: contrastar con el protocolo",
@@ -1319,15 +1319,15 @@
           "valor": 140.1,
           "unidad": "diputados a favor",
           "fuente": "Votaciones nominales de Diputados — elaboración CIGOB",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "ultima_votacion_incluida": "2026-12-22",
           "mes_votacion": "2026-12",
           "n_actas": 8,
-          "corrida_exitosa_en": "2026-12-30",
+          "corrida_exitosa_en": "2026-12-31",
           "desactualizado": false,
           "detalle_txt": "Promedio de diputados a favor en 8 votaciones de ley de diciembre de 2026. Mayoría absoluta: 129 de 257. Hay 1 votaciones de ley de los últimos 12 meses en Diputados (la más reciente del 27/08/2026) cuyo origen todavía no se pudo confirmar; no entran al promedio hasta que se confirme, y entonces el valor puede cambiar.",
           "sin_origen_resuelto": 1,
-          "obtenido_en": "2026-12-30T17:19:29",
+          "obtenido_en": "2026-12-31T03:24:01",
           "en_indice": true,
           "dimension": "cohesion_interna",
           "puntaje_itcp": 81.4,
@@ -1346,18 +1346,18 @@
               "valor": 99.7,
               "fecha_dato": "2026-12-22",
               "n_actas": 73,
-              "corrida_exitosa_en": "2026-12-30",
+              "corrida_exitosa_en": "2026-12-31",
               "desactualizado": false
             },
             "senado": {
               "valor": 97.4,
               "fecha_dato": "2026-12-17",
               "n_actas": 60,
-              "corrida_exitosa_en": "2026-12-30",
+              "corrida_exitosa_en": "2026-12-31",
               "desactualizado": false
             }
           },
-          "obtenido_en": "2026-12-30T17:21:42",
+          "obtenido_en": "2026-12-31T03:26:25",
           "en_indice": true,
           "dimension": "cohesion_interna",
           "puntaje_itcp": 87.9,
@@ -1372,10 +1372,10 @@
           "sostenidas_12m": 0,
           "unidad": "% de normas desafiadas en el recinto que siguen en pie, últimos 12 meses",
           "fuente": "Actas de votación de Diputados y Senado + InfoLeg — elaboración CIGOB",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "desactualizado": false,
           "detalle_txt": "No hubo normas desafiadas en la ventana de doce meses. Sin denominador no hay tasa de bloqueo: no se asigna cero ni se conserva una tasa de otra ventana. El peso se redistribuye entre los componentes observados de la dimensión legislativa.",
-          "obtenido_en": "2026-12-30T17:21:49",
+          "obtenido_en": "2026-12-31T03:26:49",
           "en_indice": false,
           "dimension": "poder_legislativo"
         },
@@ -1386,10 +1386,10 @@
           "ultimo_desafio": null,
           "unidad": "normas del Ejecutivo desafiadas en el recinto, últimos 12 meses",
           "fuente": "Actas de votación de Diputados y Senado + InfoLeg (vetos e insistencias) — elaboración CIGOB",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "desactualizado": false,
           "detalle_txt": "Ninguna norma del Ejecutivo fue desafiada en el recinto en los últimos 12 meses — cero desafíos es la señal, no un dato faltante. Cuando los hubo (histórico completo: 16 normas desde marzo de 2024), el 43,8% siguió en pie (7 de 16).",
-          "obtenido_en": "2026-12-30T17:21:49",
+          "obtenido_en": "2026-12-31T03:26:49",
           "en_indice": false,
           "dimension": "poder_legislativo",
           "suspendido": {
@@ -1405,13 +1405,13 @@
           "valor": 0.0,
           "unidad": "vetos insistidos por las dos cámaras, últimos 12 meses",
           "fuente": "Actas de votación de Diputados y Senado + InfoLeg — elaboración CIGOB",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "desactualizado": false,
           "detalle_txt": "Ninguna en los últimos 12 meses: cero es la señal, no un dato faltante. La última fue ley 27.796 (Emergencia sanitaria pediátrica del Hospital Garrahan y residencias), el 02/10/2025.",
           "eventos_12m": [],
           "total_mandato": 3,
           "que": "insistencias",
-          "obtenido_en": "2026-12-30T17:21:49",
+          "obtenido_en": "2026-12-31T03:26:49",
           "en_indice": true,
           "dimension": "poder_legislativo",
           "puntaje_itcp": 100.0,
@@ -1422,13 +1422,13 @@
           "valor": 0.0,
           "unidad": "decretos derogados por las dos cámaras, últimos 12 meses",
           "fuente": "Actas de votación de Diputados y Senado + InfoLeg — elaboración CIGOB",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "desactualizado": false,
           "detalle_txt": "Ninguna en los últimos 12 meses: cero es la señal, no un dato faltante. La última fue Decreto delegado 462/2025 (Transformación de los institutos nacionales de Tecnología Agropecuaria, de Tecnología Industrial, de Vitivinicultura y de la Propiedad Industrial; disolución de otros tres organismos), el 21/08/2025.",
           "eventos_12m": [],
           "total_mandato": 6,
           "que": "rechazos",
-          "obtenido_en": "2026-12-30T17:21:49",
+          "obtenido_en": "2026-12-31T03:26:49",
           "en_indice": true,
           "dimension": "poder_legislativo",
           "puntaje_itcp": 100.0,
@@ -1445,7 +1445,7 @@
           "ultima_sancion_registrada": "2026-09-24",
           "referencia_temporal": "12 meses calendarios completos según el catálogo consultado",
           "detalle_txt": "31 leyes distintas en los 12 meses completos hasta 2026-11, sin las vetadas en su totalidad (0 en la ventana). Última sanción registrada: 2026-09-24; la consulta no certifica que el catálogo contenga todas las sanciones posteriores. Catálogo más complementos documentados: 1435 leyes distintas de 2008-2025 (79.7 por año). El umbral de diseño se mantiene en 74.",
-          "obtenido_en": "2026-12-30T17:22:30",
+          "obtenido_en": "2026-12-31T03:27:18",
           "en_indice": false,
           "dimension": "poder_legislativo",
           "suspendido": {
@@ -1483,7 +1483,7 @@
           "fecha_dato": "2025-12-31",
           "desactualizado": false,
           "detalle_txt": "En 2025 la Corte resolvió 26.524 expedientes sobre 58.424 ingresados. Por encima de 100% descarga atraso; por debajo lo acumula.",
-          "obtenido_en": "2026-12-30T17:22:31",
+          "obtenido_en": "2026-12-31T03:27:20",
           "en_indice": false,
           "dimension": "poder_judicial",
           "suspendido": {
@@ -1593,7 +1593,7 @@
           ],
           "criterio_conjuntas": "Cada comisión que sesiona aporta un evento, aunque la nota agrupe varias comisiones o documente una sesión conjunta; fecha y comisión se deduplican. Las audiencias no cuentan.",
           "detalle_txt": "11 sesiones de las comisiones de Acusación y Disciplina en los últimos 12 meses, incluidas ordinarias, extraordinarias y las publicadas junto con otras comisiones; las audiencias no cuentan (rango de la serie: 11 a 18, promedio 15.0).",
-          "obtenido_en": "2026-12-30T17:22:36",
+          "obtenido_en": "2026-12-31T03:27:26",
           "en_indice": false,
           "dimension": "poder_judicial",
           "suspendido": {
@@ -1650,7 +1650,7 @@
           "fuente": "Ministerio de Justicia — padrón de magistrados, designaciones y renuncias; Boletín Oficial y Consejo de la Magistratura",
           "fecha_dato": "2026-12-01",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:23:52",
+          "obtenido_en": "2026-12-31T03:27:39",
           "estimado": true,
           "limites_metodologicos": [
             "No incorpora órganos no habilitados en el padrón sin una fuente de habilitación.",
@@ -1691,9 +1691,9 @@
           "fuente": "Votaciones nominales del Senado — elaboración CIGOB",
           "fecha_dato": "2026-12-17",
           "n_provincias": 24,
-          "corrida_exitosa_en": "2026-12-30",
+          "corrida_exitosa_en": "2026-12-31",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:25:08",
+          "obtenido_en": "2026-12-31T03:29:22",
           "en_indice": true,
           "dimension": "alianzas_territoriales",
           "puntaje_itcp": 81.6,
@@ -1703,7 +1703,7 @@
       },
       "alerta": null,
       "itcp": {
-        "valor": 79.7,
+        "valor": 79.3,
         "banda": "moderadamente_aflojado",
         "banda_legible": "Moderadamente aflojado",
         "dimensiones": {
@@ -1812,7 +1812,7 @@
           "sector_privado": {
             "nombre": "Sector empresarial",
             "peso": 0.1398,
-            "puntaje": 75.2,
+            "puntaje": 72.9,
             "indicadores": {
               "apoyo_empresario": {
                 "peso": 0.25,
@@ -1830,9 +1830,9 @@
               },
               "apoyo_campo": {
                 "peso": 0.25,
-                "puntaje_banda": 64.3,
-                "puntaje_aplicado": 64.3,
-                "valor": -0.011,
+                "puntaje_banda": 54.8,
+                "puntaje_aplicado": 54.8,
+                "valor": -0.163,
                 "peso_efectivo": 0.035
               },
               "apoyo_construccion": {
@@ -4674,7 +4674,7 @@
           "movimiento_neto": 3.6
         },
         "vintages": {
-          "dias_promedio": 104,
+          "dias_promedio": 105,
           "meses_promedio": 3.4,
           "fecha_mas_vieja": "31 de diciembre de 2025",
           "fecha_mas_nueva": "1 de diciembre de 2026",
@@ -4752,32 +4752,32 @@
       }
     },
     "gestion": {
-      "score": 1.5,
+      "score": 1.6,
       "estado": "estable",
       "barbarismo_riesgo": "gerencial",
       "indicadores": {
         "cepo_mulc": {
-          "valor": 6.86,
+          "valor": 7.4,
           "unidad": "% de brecha entre el contado con liquidación y el mayorista",
           "fuente": "dolarapi.com (agregador privado) — contado con liquidación y mayorista (el mayorista replica la referencia oficial del Banco Central)",
-          "fecha_dato": "2026-12-28",
+          "fecha_dato": "2026-12-30",
           "cotizaciones": {
             "ccl": {
-              "venta": 1741.8,
-              "actualizado_en": "2026-12-30T14:01:00-03:00"
+              "venta": 1750.6,
+              "actualizado_en": "2026-12-30T21:57:00-03:00"
             },
             "mayorista": {
               "venta": 1630.0,
-              "actualizado_en": "2026-12-28T15:17:00-03:00"
+              "actualizado_en": "2026-12-30T17:16:00-03:00"
             }
           },
-          "detalle_txt": "Contado con liquidación venta 1741.80 (2026-12-30T14:01:00-03:00) / mayorista venta 1630.00 (2026-12-28T15:17:00-03:00). Corte: fecha de la cotización más antigua; no equivale a una medición de restricciones legales.",
+          "detalle_txt": "Contado con liquidación venta 1750.60 (2026-12-30T21:57:00-03:00) / mayorista venta 1630.00 (2026-12-30T17:16:00-03:00). Corte: fecha de la cotización más antigua; no equivale a una medición de restricciones legales.",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:25:11",
+          "obtenido_en": "2026-12-31T03:29:26",
           "en_indice": true,
           "dimension": "reformas_economicas",
-          "puntaje_itcg": 88.8,
-          "puntaje_banda": 88.8,
+          "puntaje_itcg": 85.6,
+          "puntaje_banda": 85.6,
           "peso_efectivo": 0.14
         },
         "apertura_comercial": {
@@ -4788,7 +4788,7 @@
           "desactualizado": false,
           "fuente_url": "https://www.indec.gob.ar/ftp/cuadros/economia/ica_cuadros_18_12_26.xls",
           "advertencia_fuente": null,
-          "obtenido_en": "2026-12-30T17:25:17",
+          "obtenido_en": "2026-12-31T03:29:36",
           "detalle_txt": "US$ 1.045 M recaudados por derechos de impo+expo y tasa de estadística sobre US$ 16.793 M de intercambio (2026-10) · canal aduanero sin fuente pública",
           "en_indice": true,
           "dimension": "reformas_economicas",
@@ -4819,7 +4819,7 @@
             "Sector Inmobiliario": 18
           },
           "detalle_txt": "19.775 artículos modificados o eliminados desde el 10 de diciembre de 2023 (+1774 en el mes) · los produjeron 881 normas de desregulación, que modificaron o eliminaron 4418 normas anteriores",
-          "obtenido_en": "2026-12-30T17:25:20",
+          "obtenido_en": "2026-12-31T03:29:42",
           "en_indice": true,
           "dimension": "reformas_economicas",
           "puntaje_itcg": 79.1,
@@ -4827,24 +4827,24 @@
           "peso_efectivo": 0.07
         },
         "reduccion_estado": {
-          "valor": -22.92,
+          "valor": -23.04,
           "unidad": "% de variación frente a diciembre de 2023 (dotación de la Administración Pública Nacional)",
           "fuente": "Instituto Nacional de Estadística y Censos (INDEC) — Dotación de personal de la Administración Pública Nacional (mensual)",
-          "fecha_dato": "2026-10-01",
+          "fecha_dato": "2026-11-01",
           "desactualizado": false,
-          "dotacion_actual": 178285,
+          "dotacion_actual": 178021,
           "dotacion_dic23": 231305,
-          "var_empresas_publicas": -23.32,
-          "var_universo_completo": -23.05,
+          "var_empresas_publicas": -24.29,
+          "var_universo_completo": -23.44,
           "var_fuerzas_seguridad": -15.24,
           "var_planta_civil": -19.0,
           "fecha_desglose_fuerzas": "2026-02",
-          "detalle_txt": "178.285 agentes (2026-10) frente a 231.305 en diciembre de 2023 · universo: Administración Pública Nacional, INCLUYE fuerzas armadas y de seguridad (~10% de la dotación), NO incluye empresas del Estado · fuerzas armadas y de seguridad se redujeron menos (-15,24%): sin ellas, la planta civil varía -19,0% (a 2026-02) · empresas del Estado varían -23,32% aparte; el universo completo varía -23,05%",
-          "obtenido_en": "2026-12-30T17:25:23",
+          "detalle_txt": "178.021 agentes (2026-11) frente a 231.305 en diciembre de 2023 · universo: Administración Pública Nacional, INCLUYE fuerzas armadas y de seguridad (~10% de la dotación), NO incluye empresas del Estado · fuerzas armadas y de seguridad se redujeron menos (-15,24%): sin ellas, la planta civil varía -19,0% (a 2026-02) · empresas del Estado varían -24,29% aparte; el universo completo varía -23,44%",
+          "obtenido_en": "2026-12-31T03:29:44",
           "en_indice": true,
           "dimension": "reforma_estado",
-          "puntaje_itcg": 90.3,
-          "puntaje_banda": 90.3,
+          "puntaje_itcg": 90.7,
+          "puntaje_banda": 90.7,
           "peso_efectivo": 0.1458
         },
         "gasto_funcionamiento": {
@@ -4854,7 +4854,7 @@
           "fecha_dato": "2026-11-01",
           "desactualizado": false,
           "detalle_txt": "Promedio mensual de diciembre de 2025 a noviembre de 2026 contra el de enero a diciembre de 2023, descontada la inflación",
-          "obtenido_en": "2026-12-30T17:25:26",
+          "obtenido_en": "2026-12-31T03:29:48",
           "en_indice": true,
           "dimension": "reforma_estado",
           "puntaje_itcg": 100.0,
@@ -4868,7 +4868,7 @@
           "fecha_dato": "2026-09-01",
           "desactualizado": false,
           "detalle_txt": "$ 1,67 billones. base caja (2026-09) frente a $ 0,44 billones (2023-09) · inflación del período ×5,4",
-          "obtenido_en": "2026-12-30T17:25:27",
+          "obtenido_en": "2026-12-31T03:29:48",
           "en_indice": false,
           "dimension": "reforma_estado",
           "suspendido": {
@@ -4882,7 +4882,7 @@
           "valor": 24.4,
           "unidad": "% de avance (proxy InfoLeg, caso por caso)",
           "fuente": "InfoLeg — Ministerio de Justicia (base de normas nacionales)",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "desactualizado": false,
           "conteo_normas": 11,
           "excluidas": [
@@ -4958,7 +4958,7 @@
             }
           ],
           "detalle_txt": "11 actos de disolución o cierre de organismos desde diciembre de 2023 (45 = plan completo) · 9 excluidos por falso positivo o por revertidos por el Congreso · 1 sin clasificar todavía, no cuentan",
-          "obtenido_en": "2026-12-30T17:25:46",
+          "obtenido_en": "2026-12-31T03:30:10",
           "en_indice": false,
           "dimension": "reforma_estado",
           "suspendido": {
@@ -4974,10 +4974,10 @@
           "valor": 90.0,
           "unidad": "Índice 0–100 (FAL: cinco hitos de construcción y adopción)",
           "fuente": "InfoLeg y Boletín Oficial — Ley 27.802, Decreto 408/2026, RG CNV 1167/2026 y RG ARCA 5907/2026 · oferta de los bancos · estado judicial de la Ley 27.802 · CNV (registro de FCI)",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "referencia_temporal": "evaluación con registros de distintas fechas",
-          "evaluado_en": "2026-12-30",
-          "consulta_cnv_en": "2026-12-30",
+          "evaluado_en": "2026-12-31",
+          "consulta_cnv_en": "2026-12-31",
           "revision_normativa_en": "2026-10-26",
           "revision_judicial_en": "2026-10-20",
           "desactualizado": false,
@@ -5046,8 +5046,8 @@
           "causa_de_fondo": "CGTRA c/ Estado Nacional s/ Acción Declarativa",
           "fci_cese_registrados": 0,
           "menciones_bo": 12,
-          "detalle_txt": "Evaluación al 2026-12-30; consulta CNV de esa fecha. Revisión normativa del 2026-10-26 y judicial del 2026-10-20; la descarga CNV no actualiza esas revisiones. Según el registro curado: 2 de 2 actos fundamentales vigentes (Ley 27.802 2026-03-06 · Decreto 408/2026 2026-06-01) · 5 de 5 hitos de construcción · Resolución General 1167/2026 2026-09-17 · Resolución General 5907/2026 2026-10-01 · Oferta bancaria 2026-10-24 · régimen VIGENTE · 0 fondos de asistencia laboral registrados en CNV · la inconstitucionalidad de la ley todavía se discute en «CGTRA c/ Estado Nacional s/ Acción Declarativa» · contexto: 0 fondos de cese en CNV · 12 menciones del Fondo de Asistencia Laboral en el Boletín Oficial desde marzo de 2026",
-          "obtenido_en": "2026-12-30T17:25:50",
+          "detalle_txt": "Evaluación al 2026-12-31; consulta CNV de esa fecha. Revisión normativa del 2026-10-26 y judicial del 2026-10-20; la descarga CNV no actualiza esas revisiones. Según el registro curado: 2 de 2 actos fundamentales vigentes (Ley 27.802 2026-03-06 · Decreto 408/2026 2026-06-01) · 5 de 5 hitos de construcción · Resolución General 1167/2026 2026-09-17 · Resolución General 5907/2026 2026-10-01 · Oferta bancaria 2026-10-24 · régimen VIGENTE · 0 fondos de asistencia laboral registrados en CNV · la inconstitucionalidad de la ley todavía se discute en «CGTRA c/ Estado Nacional s/ Acción Declarativa» · contexto: 0 fondos de cese en CNV · 12 menciones del Fondo de Asistencia Laboral en el Boletín Oficial desde marzo de 2026",
+          "obtenido_en": "2026-12-31T03:30:15",
           "en_indice": true,
           "dimension": "reforma_laboral",
           "puntaje_itcg": 100.0,
@@ -5062,7 +5062,7 @@
           "desactualizado": false,
           "juicios_12m": 128115,
           "detalle_txt": "128.115 juicios en 12 meses (hasta 2026-09) frente a 128.006 previos",
-          "obtenido_en": "2026-12-30T17:25:50",
+          "obtenido_en": "2026-12-31T03:30:16",
           "en_indice": false,
           "dimension": "reforma_laboral",
           "suspendido": {
@@ -5082,7 +5082,7 @@
           "desactualizado": false,
           "indice_por_mil": 23.14,
           "detalle_txt": "Enero a septiembre de 2026: 230.401 casos de AT y EP con baja (23,14 por mil cubiertos) contra 247.092 (24,35 por mil) en el mismo período del año anterior",
-          "obtenido_en": "2026-12-30T17:25:54",
+          "obtenido_en": "2026-12-31T03:30:19",
           "en_indice": true,
           "dimension": "reforma_laboral",
           "puntaje_itcg": 75.0,
@@ -5097,7 +5097,7 @@
           "desactualizado": false,
           "juicios_12m": 61853,
           "detalle_txt": "61.853 juicios entrados en 1ª instancia en los 12 meses hasta el 1º semestre de 2026 frente a 55.040 en los 12 previos (sólo Capital)",
-          "obtenido_en": "2026-12-30T17:26:09",
+          "obtenido_en": "2026-12-31T03:30:34",
           "en_indice": true,
           "dimension": "reforma_laboral",
           "puntaje_itcg": 40.2,
@@ -5228,6 +5228,66 @@
               "periodo": "2026-11",
               "titulo": "Resolución 45 / 2026",
               "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=432435"
+            },
+            "433861": {
+              "empresa": "Transener",
+              "empresas_mencionadas": [
+                "Transener"
+              ],
+              "periodo": "2026-12",
+              "titulo": "Resolución 365 / 2026",
+              "coincidencia": "pliego",
+              "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=433861"
+            },
+            "433335": {
+              "empresa": "Belgrano Cargas",
+              "empresas_mencionadas": [
+                "Belgrano Cargas"
+              ],
+              "periodo": "2026-12",
+              "titulo": "Resolución 2174 / 2026",
+              "coincidencia": "sujeta a privatización",
+              "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=433335"
+            },
+            "433336": {
+              "empresa": "Belgrano Cargas",
+              "empresas_mencionadas": [
+                "Belgrano Cargas"
+              ],
+              "periodo": "2026-12",
+              "titulo": "Resolución 2175 / 2026",
+              "coincidencia": "sujeta a privatización",
+              "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=433336"
+            },
+            "433337": {
+              "empresa": "Belgrano Cargas",
+              "empresas_mencionadas": [
+                "Belgrano Cargas"
+              ],
+              "periodo": "2026-12",
+              "titulo": "Resolución 2176 / 2026",
+              "coincidencia": "sujeta a privatización",
+              "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=433337"
+            },
+            "433231": {
+              "empresa": "Enarsa",
+              "empresas_mencionadas": [
+                "Enarsa"
+              ],
+              "periodo": "2026-12",
+              "titulo": "Resolución 1994 / 2026",
+              "coincidencia": "sujeta a privatización",
+              "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=433231"
+            },
+            "432842": {
+              "empresa": "Belgrano Cargas",
+              "empresas_mencionadas": [
+                "Belgrano Cargas"
+              ],
+              "periodo": "2026-12",
+              "titulo": "Resolución 2059 / 2026",
+              "coincidencia": "sujeta a privatización",
+              "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=432842"
             }
           },
           "novedades_cobertura": {
@@ -5238,8 +5298,8 @@
             "textos_fallidos": [],
             "relectura_pendiente": []
           },
-          "detalle_txt": "8 empresas · etapa promedio 2,12/4 · cerradas: Transener · 4 norma(s) nueva(s) del Boletín Oficial sin revisar",
-          "obtenido_en": "2026-12-30T17:26:21",
+          "detalle_txt": "8 empresas · etapa promedio 2,12/4 · cerradas: Transener · 10 norma(s) nueva(s) del Boletín Oficial sin revisar",
+          "obtenido_en": "2026-12-31T03:32:06",
           "en_indice": true,
           "dimension": "privatizaciones_inversion",
           "puntaje_itcg": 73.1,
@@ -5250,14 +5310,14 @@
           "valor": 131.5,
           "unidad": "% de la promesa de US$ 100.000 M aprobado",
           "fuente": "Ministerio de Economía — Plataforma oficial del Régimen de Incentivo para Grandes Inversiones (RIGI)",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "desactualizado": false,
           "proyectos_aprobados": 32,
           "inversion_aprobada_musd": 131467,
           "proyectos_evaluacion": 25,
           "inversion_evaluacion_musd": 135250,
           "detalle_txt": "32 proyectos aprobados por US$ 131.467M → 131,5% de la promesa de US$ 100.000M",
-          "obtenido_en": "2026-12-30T17:26:22",
+          "obtenido_en": "2026-12-31T03:32:07",
           "en_indice": true,
           "dimension": "privatizaciones_inversion",
           "puntaje_itcg": 100.0,
@@ -5268,7 +5328,7 @@
           "valor": 100.0,
           "unidad": "% de km adjudicados / km del plan (Red Federal de Concesiones)",
           "fuente": "Boletín Oficial (resoluciones de adjudicación) + página oficial RFC; CONTRAT.AR (UOC 504) como detector",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "desactualizado": false,
           "km_adjudicados": 9091,
           "km_totales": 9091,
@@ -5323,7 +5383,7 @@
             "etapa_ii_b": 100.0
           },
           "detalle_txt": "9.091 de 9.091 km adjudicados · I: adjudicada por Resolución 80 / 2025 (2025-11-19) · II-B: adjudicada por Resolución 1149 / 2026 (2026-07-28) · II: adjudicada por Resolución 706 / 2026 (2026-05-15) · III: adjudicada por Resolución 1379 / 2026 (2026-08-24)",
-          "obtenido_en": "2026-12-30T17:26:27",
+          "obtenido_en": "2026-12-31T03:32:12",
           "en_indice": true,
           "dimension": "privatizaciones_inversion",
           "puntaje_itcg": 100.0,
@@ -5334,7 +5394,7 @@
           "valor": 100.0,
           "unidad": "hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja)",
           "fuente": "Boletín Oficial — Resolución 84/2024 del Ministerio de Capital Humano; contexto: API Presupuesto Abierto",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "desactualizado": false,
           "hito": {
             "fecha": "2024-04-10",
@@ -5343,7 +5403,7 @@
             "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/305588/20240410"
           },
           "detalle_txt": "Unidades de gestión y de certificación sin actividad desde el 2024-04-10 (Resolución 84/2024 del Ministerio de Capital Humano, art. 6: «cese de las actividades de las Unidades de Gestión y de las Unidades de Certificación del Potenciar Trabajo») · Contexto: el devengado 2026 de Volver al Trabajo y Acompañamiento Social está 100,0% clasificado como ayudas a personas (Potenciar Trabajo 2023: 98,3%); ese porcentaje no mide la intermediación y no puntúa. · Mide el acto que eliminó a los intermediarios del circuito; no acredita cómo se paga cada prestación ni que no haya intermediación informal.",
-          "obtenido_en": "2026-12-30T17:26:58",
+          "obtenido_en": "2026-12-31T03:32:28",
           "en_indice": true,
           "dimension": "social_orden",
           "puntaje_itcg": 100.0,
@@ -5362,7 +5422,7 @@
           },
           "advertencia_fuente": "",
           "detalle_txt": "240 cortes en la Ciudad de Buenos Aires en 2025 frente a 931 en 2023 (Diagnóstico Político, consultora privada; base 2023 estimada desde una participación redondeada)",
-          "obtenido_en": "2026-12-30T17:26:58",
+          "obtenido_en": "2026-12-31T03:32:28",
           "en_indice": true,
           "dimension": "social_orden",
           "puntaje_itcg": 99.0,
@@ -5434,7 +5494,7 @@
             }
           },
           "detalle_txt": "5 de 5 hitos cumplidos. Contexto: 32.2 % de los usuarios de prepagas con aportes derivados directo — 2.796.899 beneficiarios derivados directo a 72 prepagas inscriptas (09/2026) / 8.693.041 usuarios de prepagas (RNEMP 08/2026); canal inexistente pre-DNU 70/23. El portal referencia RNEMP con un enlace inactivo; el archivo público responde.",
-          "obtenido_en": "2026-12-30T17:27:02",
+          "obtenido_en": "2026-12-31T03:32:32",
           "en_indice": true,
           "dimension": "social_orden",
           "puntaje_itcg": 100.0,
@@ -5445,11 +5505,11 @@
           "valor": 0,
           "unidad": "alertas de manifestación (mes corriente, GTFS-RT)",
           "fuente": "API Transporte del Gobierno de la Ciudad de Buenos Aires — serviceAlerts (colectivos + subtes)",
-          "fecha_dato": "2026-12-30",
+          "fecha_dato": "2026-12-31",
           "desactualizado": false,
-          "dias_muestreados_mes": 30,
-          "detalle_txt": "0 alertas en 30 días muestreados de 2026-12 · acumula desde 2026-07-02 (sin baseline 2023)",
-          "obtenido_en": "2026-12-30T17:27:04",
+          "dias_muestreados_mes": 31,
+          "detalle_txt": "0 alertas en 31 días muestreados de 2026-12 · acumula desde 2026-07-02 (sin baseline 2023)",
+          "obtenido_en": "2026-12-31T03:32:34",
           "en_indice": false
         },
         "protestas_caba": {
@@ -5460,7 +5520,7 @@
           "cobertura_hasta": "2026-12-18",
           "referencia_temporal": "mes de inicio de las semanas ACLED",
           "desactualizado": false,
-          "obtenido_en": "2026-12-30T17:27:20",
+          "obtenido_en": "2026-12-31T03:32:49",
           "eventos_2023": 240,
           "var_vs_2023": 18.8,
           "detalle_txt": "285 eventos en 12 meses (grupos hasta 2026-11) frente a 240 en la base 2023 (+18,8%) — semanas sábado–viernes agrupadas por su mes de inicio. Cuenta marchas y concentraciones, no cortes: contrastar con el protocolo",
@@ -5469,20 +5529,20 @@
       },
       "alerta": null,
       "itcg": {
-        "valor": 84.9,
+        "valor": 84.5,
         "banda": "moderadamente_aflojado",
         "banda_legible": "Moderadamente aflojado",
         "dimensiones": {
           "reformas_economicas": {
             "nombre": "Reformas económicas fundamentales",
             "peso": 0.35,
-            "puntaje": 74.7,
+            "puntaje": 73.5,
             "indicadores": {
               "cepo_mulc": {
                 "peso": 0.4,
-                "puntaje_banda": 88.8,
-                "puntaje_aplicado": 88.8,
-                "valor": 6.86,
+                "puntaje_banda": 85.6,
+                "puntaje_aplicado": 85.6,
+                "valor": 7.4,
                 "peso_efectivo": 0.14
               },
               "apertura_comercial": {
@@ -5505,13 +5565,13 @@
           "reforma_estado": {
             "nombre": "Reforma del Estado",
             "peso": 0.25,
-            "puntaje": 94.3,
+            "puntaje": 94.6,
             "indicadores": {
               "reduccion_estado": {
                 "peso": 0.4375,
-                "puntaje_banda": 90.3,
-                "puntaje_aplicado": 90.3,
-                "valor": -22.92,
+                "puntaje_banda": 90.7,
+                "puntaje_aplicado": 90.7,
+                "valor": -23.04,
                 "peso_efectivo": 0.1458
               },
               "gasto_funcionamiento": {
@@ -5620,6 +5680,6 @@
   "cinturon_dominante": "vida_cotidiana",
   "alerta_multicinturon": false,
   "flags": [
-    "desactualizado:politica:apoyo_comercio"
+    "desactualizado:politica:apoyo_comercio,apoyo_campo,adhesion_reformas_provincial"
   ]
 }

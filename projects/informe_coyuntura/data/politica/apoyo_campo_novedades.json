@@ -1,17 +1,29 @@
 {
  "_meta": {
-  "comunicados_vistos": 29,
+  "comunicados_vistos": 129,
   "descripcion": "Comunicados nuevos de las cámaras del perímetro del campo pendientes de codificar (ADR-0384). Detección automática; la postura y el destinatario los asigna una persona con las reglas de apoyo_empresario_reglas.json. Los pendientes cortan la serie de apoyo_campo en el mes anterior al más viejo, e `inventario_verificado` es la última corrida en la que respondieron todas las cámaras del perímetro. Sacar de 'pendientes' lo ya codificado.",
   "fuentes": {
    "CONINAGRO": "https://www.coninagro.org.ar/wp-json/wp/v2/posts",
    "CRA": "https://www.cra.org.ar/prensa/",
    "SRA": "https://www.sra.ar/comunicacion/"
   },
-  "inventario_verificado": "2026-12-29",
-  "nuevos_en_la_corrida": 0,
-  "ultima_corrida": "2026-12-30"
+  "inventario_verificado": "2026-12-31",
+  "nuevos_en_la_corrida": 1,
+  "ultima_corrida": "2026-12-31"
  },
- "pendientes": {},
+ "pendientes": {
+  "SRA|266": {
+   "camara": "SRA",
+   "destinatario": null,
+   "fecha": "2026-12-30",
+   "id": "266",
+   "nota": "sin codificar — ver apoyo_empresario_reglas.json",
+   "postura": null,
+   "texto": "30 de Diciembre, 2026\n\nEl presidente de la Sociedad Rural Argentina (SRA), Nicolás Pino, encabezó una reunión junto a integrantes de la Comisión Directiva, Directores de las diferentes provincias y representantes de las áreas de Acción Gremial de la entidad y del Ateneo, con el objetivo de analizar y realizar un relevamiento de la situación que atraviesan distintas zonas del norte del país como consecuencia de las inundaciones.\n\nDurante el encuentro se analizó particularmente la realidad de las provincias de Formosa, Chaco, Entre Ríos, Corrientes, Misiones y Santa Fe, entre otras zonas afectadas, para conocer de primera mano la dimensión de las consecuencias que está generando este fenómeno y relevar las principales necesidades de los productores y las comunidades damnificadas.\n\nLa reunión tuvo como objetivo escuchar a quienes están viviendo esta realidad en el territorio, conocer el impacto de las inundaciones y evaluar las acciones que se pueden llevar adelante para acompañar a los afectados.\n\nAl respecto, Pino expresó: \"En una situación como esta, lo primero que tenemos que hacer es escuchar a quienes están atravesando este momento. Las inundaciones no generan solamente consecuencias productivas, detrás de cada campo y de cada localidad hay familias, trabajadores y comunidades que ven afectada su vida cotidiana. Nuestra prioridad es conocer esa realidad en primera persona y trabajar para acompañar y encontrar respuestas a las necesidades que van surgiendo\".\n\nDesde la SRA consideramos fundamental abordar esta emergencia con una mirada integral, entendiendo que el impacto va mucho más allá de la producción. La dimensión social y humana debe ocupar un lugar central en el análisis y en las decisiones que se tomen.\n\nPor eso, el relevamiento y el contacto directo con los protagonistas resultan fundamentales para comprender lo que está sucediendo, identificar prioridades y avanzar en acciones de acompañamiento a los productores, sus familias y las comunidades afectadas.",
+   "titulo": "La Sociedad Rural Argentina analizó la situación de las inundaciones en el norte del país",
+   "url": "https://www.sra.ar/266-la-sociedad-rural-argentina-analizo-la-situacion-de-las-inundaciones-en-el-norte-del-pais"
+  }
+ },
  "revisadas": {
   "CONINAGRO|68761": {
    "origen": "codificacion ADR-0384"
@@ -847,6 +859,11 @@
   "CONINAGRO|72450": {
    "fecha": "2026-12-22",
    "titulo": "Acompañamos el centenario de la Cooperativa Colonia Liebig: “Las cooperativas están más vigentes que nunca”"
+  },
+  "CONINAGRO|72458": {
+   "fecha": "2026-12-28",
+   "origen": "no se codifica (ADR-0384): informe estadístico periódico",
+   "titulo": "Relación Insumo-Producto: el cereal pierde poder de compra frente al gasoil en plena cosecha"
   },
   "CRA|28552": {
    "origen": "codificacion ADR-0384"
@@ -2514,6 +2531,10 @@
   },
   "SRA|262": {
    "origen": "codificacion ADR-0384"
+  },
+  "SRA|266": {
+   "fecha": "2026-12-30",
+   "titulo": "La Sociedad Rural Argentina analizó la situación de las inundaciones en el norte del país"
   },
   "SRA|29": {
    "origen": "codificacion ADR-0384"

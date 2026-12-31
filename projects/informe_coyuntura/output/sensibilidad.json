@@ -4,53 +4,53 @@
     "semilla": 20260703,
     "ruido_peso": 0.2,
     "ruido_insumo": 0.05,
-    "snapshot": "2026-12-30T18:06:52.938051+00:00",
+    "snapshot": "2026-12-31T04:06:00.890204+00:00",
     "adr": "0019"
   },
   "itcm": {
-    "valor_publicado": 53.8,
-    "valor_recomputado": 53.8,
+    "valor_publicado": 53.6,
+    "valor_recomputado": 53.6,
     "n_draws": 2000,
     "experimentos": {
       "pesos": {
-        "media": 53.8,
-        "p05": 52.8,
-        "p95": 54.8,
-        "desvio": 0.64
+        "media": 53.6,
+        "p05": 52.5,
+        "p95": 54.6,
+        "desvio": 0.65
       },
       "combinado": {
-        "media": 53.7,
-        "p05": 52.1,
-        "p95": 55.4,
+        "media": 53.5,
+        "p05": 51.9,
+        "p95": 55.2,
         "desvio": 1.0
       },
       "insumos": {
-        "media": 53.7,
-        "p05": 52.5,
-        "p95": 55.0,
+        "media": 53.5,
+        "p05": 52.3,
+        "p95": 54.7,
         "desvio": 0.76
       }
     },
     "leave_one_out": {
-      "tcrm": 57.8,
-      "terminos_intercambio": 57.8,
-      "iai": 51.7,
-      "ipc_total": 51.9,
+      "tcrm": 57.5,
+      "terminos_intercambio": 57.5,
+      "ipc_total": 51.4,
+      "iai": 51.4,
       "desequilibrio_monetario": 55.7,
-      "saldo_comercial_12m": 52.1,
-      "costo_financiamiento_tesoro": 52.4,
-      "resultado_primario": 52.7,
-      "emae_difusion": 54.9,
-      "idc": 54.7,
-      "actividad_tributaria": 54.5,
-      "emae_ia": 54.5,
-      "credito_privado": 54.4,
-      "meta_reservas_fmi": 53.3,
-      "reservas_bcra": 54.3,
-      "ipi_manufacturero": 54.2,
-      "recaudacion": 53.9,
-      "rem_ipc_12m": 53.8,
-      "reservas_brutas": 53.8
+      "saldo_comercial_12m": 51.9,
+      "costo_financiamiento_tesoro": 52.1,
+      "resultado_primario": 52.4,
+      "emae_difusion": 54.6,
+      "idc": 54.4,
+      "actividad_tributaria": 54.3,
+      "emae_ia": 54.2,
+      "reservas_bcra": 54.1,
+      "meta_reservas_fmi": 53.1,
+      "credito_privado": 54.0,
+      "ipi_manufacturero": 53.9,
+      "rem_ipc_12m": 53.5,
+      "reservas_brutas": 53.5,
+      "recaudacion": 53.6
     },
     "tension": {
       "base": 4.6,
@@ -61,44 +61,44 @@
     }
   },
   "itcg": {
-    "valor_publicado": 84.9,
-    "valor_recomputado": 84.9,
+    "valor_publicado": 84.5,
+    "valor_recomputado": 84.5,
     "n_draws": 2000,
     "experimentos": {
       "pesos": {
-        "media": 84.9,
-        "p05": 83.8,
-        "p95": 86.1,
-        "desvio": 0.71
+        "media": 84.5,
+        "p05": 83.4,
+        "p95": 85.7,
+        "desvio": 0.72
       },
       "combinado": {
-        "media": 84.8,
-        "p05": 83.0,
-        "p95": 86.5,
-        "desvio": 1.05
+        "media": 84.4,
+        "p05": 82.7,
+        "p95": 86.1,
+        "desvio": 1.03
       },
       "insumos": {
-        "media": 84.7,
-        "p05": 83.6,
-        "p95": 86.0,
-        "desvio": 0.73
+        "media": 84.4,
+        "p05": 83.3,
+        "p95": 85.6,
+        "desvio": 0.69
       }
     },
     "leave_one_out": {
-      "apertura_comercial": 88.7,
-      "cepo_mulc": 81.6,
-      "fal_modernizacion_laboral": 81.7,
-      "juicios_trabajo_capital": 86.8,
-      "privatizaciones": 86.5,
-      "reduccion_estado": 86.3,
-      "rigi_inversiones": 83.8,
-      "gasto_funcionamiento": 83.9,
-      "desregulacion_normativa": 84.5,
-      "concesiones_infraestructura": 84.5,
-      "siniestralidad_laboral": 85.1,
-      "asistencia_directa": 84.8,
-      "protocolo_antipiquetes": 84.9,
-      "libertad_opcion_salud": 84.9
+      "apertura_comercial": 88.0,
+      "fal_modernizacion_laboral": 81.4,
+      "cepo_mulc": 81.7,
+      "juicios_trabajo_capital": 86.5,
+      "privatizaciones": 86.2,
+      "reduccion_estado": 85.9,
+      "rigi_inversiones": 83.5,
+      "gasto_funcionamiento": 83.6,
+      "desregulacion_normativa": 84.0,
+      "concesiones_infraestructura": 84.1,
+      "siniestralidad_laboral": 84.7,
+      "protocolo_antipiquetes": 84.6,
+      "asistencia_directa": 84.5,
+      "libertad_opcion_salud": 84.5
     },
     "tension": {
       "base": 1.5,
@@ -156,47 +156,47 @@
     }
   },
   "itcp": {
-    "valor_publicado": 79.7,
-    "valor_recomputado": 79.7,
+    "valor_publicado": 79.3,
+    "valor_recomputado": 79.3,
     "n_draws": 2000,
     "experimentos": {
       "pesos": {
-        "media": 79.7,
-        "p05": 78.8,
-        "p95": 80.6,
-        "desvio": 0.52
+        "media": 79.4,
+        "p05": 78.5,
+        "p95": 80.2,
+        "desvio": 0.53
       },
       "combinado": {
-        "media": 79.4,
-        "p05": 77.9,
-        "p95": 80.9,
-        "desvio": 0.91
+        "media": 79.1,
+        "p05": 77.6,
+        "p95": 80.6,
+        "desvio": 0.92
       },
       "insumos": {
-        "media": 79.4,
-        "p05": 78.2,
-        "p95": 80.6,
+        "media": 79.1,
+        "p05": 77.8,
+        "p95": 80.3,
         "desvio": 0.73
       }
     },
     "leave_one_out": {
-      "eficacia_legislativa": 83.9,
-      "insistencias_vetos": 78.2,
-      "rechazos_decretos": 78.2,
-      "apoyo_empresario": 81.1,
-      "apoyo_comercio": 78.5,
-      "alineamiento_senadores_prov": 80.8,
-      "adhesion_reformas_provincial": 78.6,
-      "cobertura_judicial": 80.5,
-      "apoyo_construccion": 78.9,
-      "conflictividad_nacional": 79.0,
-      "cohesion_bloque": 79.1,
-      "votos_sobre_bancas": 80.2,
+      "eficacia_legislativa": 83.6,
+      "insistencias_vetos": 77.9,
+      "rechazos_decretos": 77.9,
+      "apoyo_empresario": 80.7,
+      "apoyo_comercio": 78.1,
+      "alineamiento_senadores_prov": 80.5,
+      "adhesion_reformas_provincial": 78.2,
+      "apoyo_construccion": 78.4,
+      "cobertura_judicial": 80.2,
       "apoyo_campo": 80.2,
-      "jornadas_individuales_no_trabajadas_12m": 80.1
+      "conflictividad_nacional": 78.6,
+      "votos_sobre_bancas": 79.9,
+      "cohesion_bloque": 78.8,
+      "jornadas_individuales_no_trabajadas_12m": 79.8
     },
     "tension": {
-      "base": 2.0,
+      "base": 2.1,
       "rango_combinado": [
         1.9,
         2.2

@@ -8,7 +8,7 @@
  "hogares": false,
  "nota": "Proxy del consumo de nafta de los autos particulares: incluye flotas de empresas y no incluye naftas importadas.",
  "carga": "automatica",
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "serie": {
   "1994-01": 246.108,
   "1994-02": 236.827,
@@ -403,6 +403,7 @@
   "2026-07": 795.1276599999998,
   "2026-08": 803.365541,
   "2026-09": 807.44091,
-  "2026-10": 829.7577500000003
+  "2026-10": 829.7577500000003,
+  "2026-11": 813.8612860000001
  }
 }

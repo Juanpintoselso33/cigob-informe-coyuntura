@@ -140,10 +140,11 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,reestructuracion_organismos,0.0,"% de avance (proxy InfoLeg, 45 actos = 100%)","InfoLeg ('disolucion' desde dic-2023, cierres vigentes)"
 2024-01-01,reestructuracion_organismos,0.0,"% de avance (proxy InfoLeg, 45 actos = 100%)","InfoLeg ('disolucion' desde dic-2023, cierres vigentes)"
 2023-12-01,reestructuracion_organismos,0.0,"% de avance (proxy InfoLeg, 45 actos = 100%)","InfoLeg ('disolucion' desde dic-2023, cierres vigentes)"
-2026-10-01,reduccion_estado,-22.92,% vs dic-2023,INDEC (dotación APN mensual)
-2026-09-01,reduccion_estado,-22.44,% vs dic-2023,INDEC (dotación APN mensual)
-2026-08-01,reduccion_estado,-21.61,% vs dic-2023,INDEC (dotación APN mensual)
-2026-07-01,reduccion_estado,-20.63,% vs dic-2023,INDEC (dotación APN mensual)
+2026-11-01,reduccion_estado,-23.04,% vs dic-2023,INDEC (dotación APN mensual)
+2026-10-01,reduccion_estado,-22.8,% vs dic-2023,INDEC (dotación APN mensual)
+2026-09-01,reduccion_estado,-22.32,% vs dic-2023,INDEC (dotación APN mensual)
+2026-08-01,reduccion_estado,-21.48,% vs dic-2023,INDEC (dotación APN mensual)
+2026-07-01,reduccion_estado,-20.5,% vs dic-2023,INDEC (dotación APN mensual)
 2026-06-01,reduccion_estado,-20.14,% vs dic-2023,INDEC (dotación APN mensual)
 2026-05-01,reduccion_estado,-19.81,% vs dic-2023,INDEC (dotación APN mensual)
 2026-04-01,reduccion_estado,-19.25,% vs dic-2023,INDEC (dotación APN mensual)
@@ -688,7 +689,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,concesiones_infraestructura,0.0,% km adjudicados RFC,Boletín Oficial + RFC (hitos fechados)
 2024-01-01,concesiones_infraestructura,0.0,% km adjudicados RFC,Boletín Oficial + RFC (hitos fechados)
 2023-12-01,concesiones_infraestructura,0.0,% km adjudicados RFC,Boletín Oficial + RFC (hitos fechados)
-2026-12-01,cepo_mulc,7.8,% de brecha entre el contado con liquidación y el mayorista (promedio mensual),ArgentinaDatos (contado con liquidación) + Banco Central (referencia oficial del dólar mayorista)
+2026-12-01,cepo_mulc,7.78,% de brecha entre el contado con liquidación y el mayorista (promedio mensual),ArgentinaDatos (contado con liquidación) + Banco Central (referencia oficial del dólar mayorista)
 2026-11-01,cepo_mulc,9.41,% de brecha entre el contado con liquidación y el mayorista (promedio mensual),ArgentinaDatos (contado con liquidación) + Banco Central (referencia oficial del dólar mayorista)
 2026-10-01,cepo_mulc,6.91,% de brecha entre el contado con liquidación y el mayorista (promedio mensual),ArgentinaDatos (contado con liquidación) + Banco Central (referencia oficial del dólar mayorista)
 2026-09-01,cepo_mulc,5.66,% de brecha entre el contado con liquidación y el mayorista (promedio mensual),ArgentinaDatos (contado con liquidación) + Banco Central (referencia oficial del dólar mayorista)
