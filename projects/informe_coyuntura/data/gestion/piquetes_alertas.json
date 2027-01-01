@@ -1,6 +1,7 @@
 {
   "_meta": {
     "acumula_desde": "2026-07-02",
+    "colectivos_sin_leer": "Del 2026-07-02 al 2027-01-01 el canal de colectivos no se leyó (usa otros nombres de campo): en esos días {} sólo vale para subtes.",
     "descripcion": "Alertas GTFS-RT de manifestación (API Transporte GCBA, colectivos+subtes) por día. Acumulación desde jul-2026; dedupe por id de alerta. Día con {} = muestreado sin alertas."
   },
   "dias": {
