@@ -15,7 +15,7 @@ al ADR.
 | Dimensión | Peso | Indicadores |
 |---|---:|---|
 | `ingresos` | 20% | `brecha_salario_cbt`, `pobreza_nowcast` |
-| `consumo` | 8% | `consumo_supermercados`, `motorizacion_total`, `ratio_motos_autos`, `consumo_carnes_total`, `consumo_carne_vacuna` |
+| `consumo` | 8% | `consumo_supermercados`, `motorizacion_total`, `ratio_motos_autos`, `consumo_carnes_total`, `consumo_carne_vacuna`, `consumo_naftas`, `consumo_electricidad` |
 | `precios` | 25% | `ipc_alimentos`, `peso_tarifas`, `alquiler_real`, `alquiler_udesa_real` |
 | `vulnerabilidad` | 10% | `mora_familias`, `carga_servicio_deuda_hogares` |
 | `empleo` | 24% | `ocupacion_eph`, `informalidad` |
@@ -75,8 +75,8 @@ donde colar una calibración (ADR-0123).
 
 | | |
 |---|---|
-| Peso dentro de la dimensión | 69% |
-| Peso efectivo en el índice | **5.5%** |
+| Peso dentro de la dimensión | 55% |
+| Peso efectivo en el índice | **4.4%** |
 | Procedencia del ancla | `conceptual` — serie desestacionalizada del INDEC rebaseada a 4T-2023 (ADR-0225); ancla en fecha fija, sin móvil 12m porque la fuente ya la desestacionalizó |
 
 **Escala**: sin bandas — ver «Cómo puntúa este cinturón» arriba.
@@ -89,8 +89,8 @@ donde colar una calibración (ADR-0123).
 
 | | |
 |---|---|
-| Peso dentro de la dimensión | 11% |
-| Peso efectivo en el índice | **0.9%** |
+| Peso dentro de la dimensión | 9% |
+| Peso efectivo en el índice | **0.7%** |
 | Procedencia del ancla | `conceptual` — autos + motos per cápita, móvil 12m rebaseado a 4T-2023 (ADR-0224); ancla en fecha fija. EXENTO del tope de 140: a 0,89% de peso el techo acota una compensación que el peso ya acota, y contra esta base —deprimida— 140 es el nivel de un año normal, no un outlier |
 
 **Escala**: sin bandas — ver «Cómo puntúa este cinturón» arriba.
@@ -103,8 +103,8 @@ donde colar una calibración (ADR-0123).
 
 | | |
 |---|---|
-| Peso dentro de la dimensión | 9% |
-| Peso efectivo en el índice | **0.7%** |
+| Peso dentro de la dimensión | 7% |
+| Peso efectivo en el índice | **0.6%** |
 | Procedencia del ancla | `conceptual` — motos por cada auto patentado, móvil 12m rebaseado a 4T-2023 (el mismo colector y la misma base que `motorizacion_total`); ancla en fecha fija, no rango observado. La distancia a 100 se amortigua a la mitad (factor 0,5) antes de entrar a la escala de tensión: sin amortiguar nace saturado en el techo de la escala con sólo +38,8% de crecimiento sobre la base (ADR-0328, corrección post-merge) |
 
 **Escala**: sin bandas — ver «Cómo puntúa este cinturón» arriba.
@@ -117,8 +117,8 @@ donde colar una calibración (ADR-0123).
 
 | | |
 |---|---|
-| Peso dentro de la dimensión | 5% |
-| Peso efectivo en el índice | **0.4%** |
+| Peso dentro de la dimensión | 4% |
+| Peso efectivo en el índice | **0.3%** |
 | Procedencia del ancla | `conceptual` — consumo aparente de las tres carnes por habitante (SAGYP) rebaseado a 4T-2023; ancla en fecha fija (ADR-0339, ADR-0392) |
 
 **Escala**: sin bandas — ver «Cómo puntúa este cinturón» arriba.
@@ -131,13 +131,41 @@ donde colar una calibración (ADR-0123).
 
 | | |
 |---|---|
-| Peso dentro de la dimensión | 5% |
-| Peso efectivo en el índice | **0.4%** |
+| Peso dentro de la dimensión | 4% |
+| Peso efectivo en el índice | **0.3%** |
 | Procedencia del ancla | `conceptual` — consumo aparente de carne vacuna por habitante (SAGYP) rebaseado a 4T-2023; ancla en fecha fija (ADR-0322, ADR-0392) |
 
 **Escala**: sin bandas — ver «Cómo puntúa este cinturón» arriba.
 
 **Lo gobiernan**: [ADR-0339](../adr/0339-puntua-el-total-de-carnes-y-la-vacuna-aparte.md) Puntúan el total de las tres carnes y, aparte, la vacuna · [ADR-0373](../adr/0373-ingresos-y-consumo-se-parten-en-dos-dimensiones.md) Ingresos y consumo se parten en dos dimensiones · [ADR-0392](../adr/0392-la-carne-puntua-el-consumo-no-la-faena.md) La carne puntúa el consumo, no la faena · [ADR-0450](../adr/0450-nafta-y-luz-vuelven-a-guardarse-sin-publicarse.md) Nafta y luz vuelven a guardarse sin publicarse
+
+#### Consumo de nafta
+
+`consumo_naftas`
+
+| | |
+|---|---|
+| Peso dentro de la dimensión | 10% |
+| Peso efectivo en el índice | **0.8%** |
+| Procedencia del ancla | ⚠ sin registrar — correr `procedencia_anclas.py` |
+
+**Escala**: sin bandas — ver «Cómo puntúa este cinturón» arriba.
+
+**Lo gobiernan**: [ADR-0450](../adr/0450-nafta-y-luz-vuelven-a-guardarse-sin-publicarse.md) Nafta y luz vuelven a guardarse sin publicarse · [ADR-0459](../adr/0459-nafta-y-luz-entran-a-consumo-desde-diciembre.md) Nafta y luz entran a «Consumo» desde diciembre
+
+#### Consumo de luz de los hogares
+
+`consumo_electricidad`
+
+| | |
+|---|---|
+| Peso dentro de la dimensión | 10% |
+| Peso efectivo en el índice | **0.8%** |
+| Procedencia del ancla | ⚠ sin registrar — correr `procedencia_anclas.py` |
+
+**Escala**: sin bandas — ver «Cómo puntúa este cinturón» arriba.
+
+**Lo gobiernan**: [ADR-0450](../adr/0450-nafta-y-luz-vuelven-a-guardarse-sin-publicarse.md) Nafta y luz vuelven a guardarse sin publicarse · [ADR-0459](../adr/0459-nafta-y-luz-entran-a-consumo-desde-diciembre.md) Nafta y luz entran a «Consumo» desde diciembre
 
 ### Dimensión `precios` (25%)
 
@@ -358,7 +386,7 @@ histórica.
 
 ## Todos los ADR vigentes de este cinturón
 
-71 en total. El índice completo, con los superados y rechazados, está en [docs/adr/README.md](../adr/README.md).
+72 en total. El índice completo, con los superados y rechazados, está en [docs/adr/README.md](../adr/README.md).
 
 - [0018](../adr/0018-itvc-parametrica-vida-cotidiana.md) — ITVC-B100: paramétrica base 100 del cinturón de Vida Cotidiana
 - [0024](../adr/0024-motos-movil-12m-estacionalidad.md) — Motos por acumulado móvil de 12 meses (auditoría de estacionalidad)
@@ -431,3 +459,4 @@ histórica.
 - [0450](../adr/0450-nafta-y-luz-vuelven-a-guardarse-sin-publicarse.md) — Nafta y luz vuelven a guardarse sin publicarse
 - [0455](../adr/0455-la-confianza-de-di-tella-se-completa-con-lo-que-publica.md) — La confianza de Di Tella se completa con lo que la universidad difunde
 - [0457](../adr/0457-supermercados-desde-la-api-del-indec.md) — Supermercados sale de la API del INDEC, con la planilla de respaldo
+- [0459](../adr/0459-nafta-y-luz-entran-a-consumo-desde-diciembre.md) — Nafta y luz entran a «Consumo» desde diciembre

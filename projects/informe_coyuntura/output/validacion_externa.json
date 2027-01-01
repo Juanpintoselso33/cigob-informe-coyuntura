@@ -1,7 +1,7 @@
 {
   "_meta": {
     "adr": "0019 Decisión 6",
-    "generated_at": "2027-01-01T16:56:42.950003+00:00",
+    "generated_at": "2027-01-01T14:15:30.811991-03:00",
     "nota": "Ancla externa: ICC UTDT (ADR-0314). También panel y factor común"
   },
   "serie_itvc": {
@@ -1916,16 +1916,16 @@
   },
   "redundancia_itvc": {
     "diferencias": {
-      "n_pares": 166,
-      "r_abs_medio": 0.17,
-      "share_altos": 0.006
+      "n_pares": 205,
+      "r_abs_medio": 0.179,
+      "share_altos": 0.01
     },
     "umbral": 0.7,
-    "n_indicadores": 19,
-    "n_pares": 166,
-    "r_abs_medio": 0.421,
-    "share_altos": 0.169,
-    "share_bajos": 0.398,
+    "n_indicadores": 21,
+    "n_pares": 205,
+    "r_abs_medio": 0.413,
+    "share_altos": 0.161,
+    "share_bajos": 0.42,
     "matriz": {
       "alquiler_real": {
         "alquiler_udesa_real": -0.422,
@@ -1933,6 +1933,8 @@
         "carga_servicio_deuda_hogares": 0.913,
         "consumo_carne_vacuna": 0.413,
         "consumo_carnes_total": -0.277,
+        "consumo_electricidad": 0.132,
+        "consumo_naftas": 0.77,
         "consumo_supermercados": -0.262,
         "icg_utdt": 0.587,
         "informalidad": 0.484,
@@ -1953,6 +1955,8 @@
         "carga_servicio_deuda_hogares": -0.351,
         "consumo_carne_vacuna": -0.449,
         "consumo_carnes_total": -0.244,
+        "consumo_electricidad": -0.09,
+        "consumo_naftas": -0.651,
         "consumo_supermercados": 0.073,
         "icg_utdt": -0.268,
         "informalidad": -0.241,
@@ -1971,6 +1975,8 @@
         "carga_servicio_deuda_hogares": -0.854,
         "consumo_carne_vacuna": -0.258,
         "consumo_carnes_total": 0.335,
+        "consumo_electricidad": -0.288,
+        "consumo_naftas": -0.737,
         "consumo_supermercados": 0.399,
         "icg_utdt": -0.518,
         "informalidad": -0.498,
@@ -1991,6 +1997,8 @@
         "brecha_salario_cbt": -0.854,
         "consumo_carne_vacuna": 0.339,
         "consumo_carnes_total": -0.491,
+        "consumo_electricidad": 0.254,
+        "consumo_naftas": 0.534,
         "consumo_supermercados": -0.026,
         "icg_utdt": 0.673,
         "informalidad": 0.607,
@@ -2011,6 +2019,8 @@
         "brecha_salario_cbt": -0.258,
         "carga_servicio_deuda_hogares": 0.339,
         "consumo_carnes_total": 0.604,
+        "consumo_electricidad": -0.537,
+        "consumo_naftas": 0.679,
         "consumo_supermercados": 0.396,
         "icg_utdt": 0.593,
         "informalidad": 0.073,
@@ -2031,6 +2041,8 @@
         "brecha_salario_cbt": 0.335,
         "carga_servicio_deuda_hogares": -0.491,
         "consumo_carne_vacuna": 0.604,
+        "consumo_electricidad": -0.586,
+        "consumo_naftas": 0.308,
         "consumo_supermercados": 0.192,
         "icg_utdt": -0.086,
         "informalidad": -0.365,
@@ -2045,6 +2057,50 @@
         "tasa_homicidios": 0.502,
         "tasa_robos": 0.022
       },
+      "consumo_electricidad": {
+        "alquiler_real": 0.132,
+        "alquiler_udesa_real": -0.09,
+        "brecha_salario_cbt": -0.288,
+        "carga_servicio_deuda_hogares": 0.254,
+        "consumo_carne_vacuna": -0.537,
+        "consumo_carnes_total": -0.586,
+        "consumo_naftas": -0.187,
+        "consumo_supermercados": -0.248,
+        "icg_utdt": -0.105,
+        "informalidad": 0.418,
+        "inseguridad": 0.016,
+        "ipc_alimentos": -0.087,
+        "mora_familias": 0.039,
+        "motorizacion_total": -0.078,
+        "ocupacion_eph": -0.286,
+        "peso_tarifas": -0.699,
+        "pobreza_nowcast": -0.249,
+        "ratio_motos_autos": -0.599,
+        "tasa_homicidios": -0.288,
+        "tasa_robos": 0.239
+      },
+      "consumo_naftas": {
+        "alquiler_real": 0.77,
+        "alquiler_udesa_real": -0.651,
+        "brecha_salario_cbt": -0.737,
+        "carga_servicio_deuda_hogares": 0.534,
+        "consumo_carne_vacuna": 0.679,
+        "consumo_carnes_total": 0.308,
+        "consumo_electricidad": -0.187,
+        "consumo_supermercados": -0.246,
+        "icg_utdt": 0.423,
+        "informalidad": 0.133,
+        "inseguridad": 0.01,
+        "ipc_alimentos": -0.879,
+        "mora_familias": 0.353,
+        "motorizacion_total": -0.432,
+        "ocupacion_eph": 0.168,
+        "peso_tarifas": 0.842,
+        "pobreza_nowcast": 0.716,
+        "ratio_motos_autos": 0.504,
+        "tasa_homicidios": -0.588,
+        "tasa_robos": -0.285
+      },
       "consumo_supermercados": {
         "alquiler_real": -0.262,
         "alquiler_udesa_real": 0.073,
@@ -2052,6 +2108,8 @@
         "carga_servicio_deuda_hogares": -0.026,
         "consumo_carne_vacuna": 0.396,
         "consumo_carnes_total": 0.192,
+        "consumo_electricidad": -0.248,
+        "consumo_naftas": -0.246,
         "icg_utdt": 0.216,
         "informalidad": -0.079,
         "inseguridad": -0.295,
@@ -2072,6 +2130,8 @@
         "carga_servicio_deuda_hogares": 0.673,
         "consumo_carne_vacuna": 0.593,
         "consumo_carnes_total": -0.086,
+        "consumo_electricidad": -0.105,
+        "consumo_naftas": 0.423,
         "consumo_supermercados": 0.216,
         "informalidad": 0.445,
         "inseguridad": -0.17,
@@ -2092,6 +2152,8 @@
         "carga_servicio_deuda_hogares": 0.607,
         "consumo_carne_vacuna": 0.073,
         "consumo_carnes_total": -0.365,
+        "consumo_electricidad": 0.418,
+        "consumo_naftas": 0.133,
         "consumo_supermercados": -0.079,
         "icg_utdt": 0.445,
         "inseguridad": 0.028,
@@ -2112,6 +2174,8 @@
         "carga_servicio_deuda_hogares": -0.173,
         "consumo_carne_vacuna": -0.084,
         "consumo_carnes_total": 0.152,
+        "consumo_electricidad": 0.016,
+        "consumo_naftas": 0.01,
         "consumo_supermercados": -0.295,
         "icg_utdt": -0.17,
         "informalidad": 0.028,
@@ -2132,6 +2196,8 @@
         "carga_servicio_deuda_hogares": -0.751,
         "consumo_carne_vacuna": -0.461,
         "consumo_carnes_total": 0.06,
+        "consumo_electricidad": -0.087,
+        "consumo_naftas": -0.879,
         "consumo_supermercados": 0.285,
         "icg_utdt": -0.481,
         "informalidad": -0.272,
@@ -2152,6 +2218,8 @@
         "carga_servicio_deuda_hogares": 0.883,
         "consumo_carne_vacuna": 0.537,
         "consumo_carnes_total": -0.303,
+        "consumo_electricidad": 0.039,
+        "consumo_naftas": 0.353,
         "consumo_supermercados": 0.345,
         "icg_utdt": 0.775,
         "informalidad": 0.586,
@@ -2172,6 +2240,8 @@
         "carga_servicio_deuda_hogares": -0.947,
         "consumo_carne_vacuna": -0.465,
         "consumo_carnes_total": 0.415,
+        "consumo_electricidad": -0.078,
+        "consumo_naftas": -0.432,
         "consumo_supermercados": -0.209,
         "icg_utdt": -0.777,
         "informalidad": -0.559,
@@ -2192,6 +2262,8 @@
         "carga_servicio_deuda_hogares": 0.139,
         "consumo_carne_vacuna": 0.217,
         "consumo_carnes_total": -0.049,
+        "consumo_electricidad": -0.286,
+        "consumo_naftas": 0.168,
         "consumo_supermercados": 0.238,
         "icg_utdt": 0.13,
         "informalidad": -0.474,
@@ -2211,6 +2283,8 @@
         "carga_servicio_deuda_hogares": 0.593,
         "consumo_carne_vacuna": 0.879,
         "consumo_carnes_total": 0.862,
+        "consumo_electricidad": -0.699,
+        "consumo_naftas": 0.842,
         "consumo_supermercados": 0.526,
         "icg_utdt": 0.812,
         "informalidad": -0.382,
@@ -2228,6 +2302,8 @@
         "carga_servicio_deuda_hogares": -0.794,
         "consumo_carne_vacuna": -0.034,
         "consumo_carnes_total": 0.344,
+        "consumo_electricidad": -0.249,
+        "consumo_naftas": 0.716,
         "consumo_supermercados": -0.422,
         "icg_utdt": -0.344,
         "informalidad": -0.553,
@@ -2247,6 +2323,8 @@
         "carga_servicio_deuda_hogares": 0.323,
         "consumo_carne_vacuna": 0.871,
         "consumo_carnes_total": 0.406,
+        "consumo_electricidad": -0.599,
+        "consumo_naftas": 0.504,
         "consumo_supermercados": 0.462,
         "icg_utdt": 0.607,
         "informalidad": 0.006,
@@ -2267,6 +2345,8 @@
         "carga_servicio_deuda_hogares": -0.916,
         "consumo_carne_vacuna": -0.218,
         "consumo_carnes_total": 0.502,
+        "consumo_electricidad": -0.288,
+        "consumo_naftas": -0.588,
         "consumo_supermercados": 0.221,
         "icg_utdt": -0.504,
         "informalidad": -0.486,
@@ -2285,6 +2365,8 @@
         "carga_servicio_deuda_hogares": -0.651,
         "consumo_carne_vacuna": -0.663,
         "consumo_carnes_total": 0.022,
+        "consumo_electricidad": 0.239,
+        "consumo_naftas": -0.285,
         "consumo_supermercados": -0.458,
         "icg_utdt": -0.621,
         "informalidad": -0.464,
@@ -2420,6 +2502,16 @@
         "por_diseno": null
       },
       {
+        "a": "consumo_naftas",
+        "b": "ipc_alimentos",
+        "r": -0.879,
+        "n": 37,
+        "dimension_a": "consumo",
+        "dimension_b": "precios",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
         "a": "peso_tarifas",
         "b": "ratio_motos_autos",
         "r": 0.875,
@@ -2466,6 +2558,16 @@
         "n": 37,
         "dimension_a": "ingresos",
         "dimension_b": "seguridad",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
+        "a": "consumo_naftas",
+        "b": "peso_tarifas",
+        "r": 0.842,
+        "n": 13,
+        "dimension_a": "consumo",
+        "dimension_b": "precios",
         "misma_dimension": false,
         "por_diseno": null
       },
@@ -2550,12 +2652,32 @@
         "por_diseno": null
       },
       {
+        "a": "alquiler_real",
+        "b": "consumo_naftas",
+        "r": 0.77,
+        "n": 37,
+        "dimension_a": "precios",
+        "dimension_b": "consumo",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
         "a": "carga_servicio_deuda_hogares",
         "b": "ipc_alimentos",
         "r": -0.751,
         "n": 37,
         "dimension_a": "vulnerabilidad",
         "dimension_b": "precios",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
+        "a": "brecha_salario_cbt",
+        "b": "consumo_naftas",
+        "r": -0.737,
+        "n": 37,
+        "dimension_a": "ingresos",
+        "dimension_b": "consumo",
         "misma_dimension": false,
         "por_diseno": null
       },
@@ -2570,6 +2692,16 @@
         "por_diseno": null
       },
       {
+        "a": "consumo_naftas",
+        "b": "pobreza_nowcast",
+        "r": 0.716,
+        "n": 24,
+        "dimension_a": "consumo",
+        "dimension_b": "ingresos",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
         "a": "alquiler_real",
         "b": "mora_familias",
         "r": 0.71,
@@ -2580,8 +2712,8 @@
         "por_diseno": null
       }
     ],
-    "pares_cruzados": 24,
-    "pares_no_explicados": 24
+    "pares_cruzados": 29,
+    "pares_no_explicados": 29
   },
   "serie_itcg": {
     "2023-12": 15.3,
@@ -2736,7 +2868,7 @@
           "2026-09": 94.2,
           "2026-10": 94.6,
           "2026-11": 94.8,
-          "2026-12": 94.8
+          "2026-12": 95.1
         }
       },
       "precios": {
@@ -4651,7 +4783,7 @@
       "2026-12": {
         "itvc": 100.5,
         "rango": 101.3,
-        "desvio": 24.3,
+        "desvio": 23.3,
         "min": {
           "componente": "alquiler_real",
           "valor": 49.7
@@ -4660,7 +4792,7 @@
           "componente": "motorizacion_total",
           "valor": 151.0
         },
-        "n": 19
+        "n": 21
       }
     },
     "primero": {
@@ -4682,7 +4814,7 @@
       "mes": "2026-12",
       "itvc": 100.5,
       "rango": 101.3,
-      "desvio": 24.3,
+      "desvio": 23.3,
       "min": {
         "componente": "alquiler_real",
         "valor": 49.7
@@ -4691,16 +4823,11 @@
         "componente": "motorizacion_total",
         "valor": 151.0
       },
-      "n": 19
+      "n": 21
     },
     "movimiento_neto": 3.6
   },
   "estacionalidad_panel": {
-    "electricidad_residencial": {
-      "antes_pct": 40.0,
-      "despues_pct": 0.0,
-      "n_meses": 261
-    },
     "gas_residencial": {
       "antes_pct": 176.1,
       "despues_pct": 0.0,
@@ -4711,10 +4838,15 @@
       "despues_pct": 0.0,
       "n_meses": 176
     },
-    "ventas_naftas": {
-      "antes_pct": 17.7,
+    "gnc": {
+      "antes_pct": 14.7,
       "despues_pct": 0.0,
-      "n_meses": 393
+      "n_meses": 368
+    },
+    "yerba": {
+      "antes_pct": 20.5,
+      "despues_pct": 0.0,
+      "n_meses": 59
     },
     "inversion_directa_externa": {
       "antes_pct": 50.3,
@@ -4734,19 +4866,14 @@
   },
   "panel_anclas": {
     "consumo_mayoristas": {
-      "ultimo": "2026-10",
-      "n": 118,
-      "avanzo": "2026-12-29"
+      "ultimo": "2026-08",
+      "n": 116,
+      "avanzo": "2027-01-01"
     },
     "consumo_shoppings": {
-      "ultimo": "2026-10",
-      "n": 118,
-      "avanzo": "2026-12-29"
-    },
-    "electricidad_residencial": {
-      "ultimo": "2026-09",
-      "n": 261,
-      "avanzo": "2026-12-18"
+      "ultimo": "2026-08",
+      "n": 116,
+      "avanzo": "2027-01-01"
     },
     "gas_residencial": {
       "ultimo": "2026-08",
@@ -4758,10 +4885,15 @@
       "n": 176,
       "avanzo": "2026-11-15"
     },
-    "ventas_naftas": {
-      "ultimo": "2026-09",
-      "n": 393,
-      "avanzo": "2026-12-18"
+    "gnc": {
+      "ultimo": "2026-08",
+      "n": 368,
+      "avanzo": "2027-01-01"
+    },
+    "yerba": {
+      "ultimo": "2026-11",
+      "n": 59,
+      "avanzo": "2027-01-01"
     },
     "merval_usd": {
       "ultimo": "2026-10",
@@ -4808,27 +4940,18 @@
           "etiqueta": "Ventas en autoservicios mayoristas",
           "fuente": "INDEC",
           "propia": true,
-          "r_niveles": 0.29,
-          "r_diferencias": -0.197,
-          "n": 35
+          "r_niveles": 0.166,
+          "r_diferencias": -0.198,
+          "n": 33
         },
         {
           "estadistica": "consumo_shoppings",
           "etiqueta": "Ventas en centros de compras",
           "fuente": "INDEC",
           "propia": true,
-          "r_niveles": 0.236,
-          "r_diferencias": 0.033,
-          "n": 35
-        },
-        {
-          "estadistica": "electricidad_residencial",
-          "etiqueta": "Demanda eléctrica residencial",
-          "fuente": "CAMMESA",
-          "propia": true,
-          "r_niveles": -0.101,
-          "r_diferencias": 0.113,
-          "n": 34
+          "r_niveles": 0.344,
+          "r_diferencias": -0.007,
+          "n": 33
         },
         {
           "estadistica": "epu_argentina",
@@ -4855,6 +4978,15 @@
           "propia": true,
           "r_niveles": -0.111,
           "r_diferencias": 0.063,
+          "n": 33
+        },
+        {
+          "estadistica": "gnc",
+          "etiqueta": "Consumo de gas natural comprimido (GNC)",
+          "fuente": "ENARGAS",
+          "propia": true,
+          "r_niveles": -0.054,
+          "r_diferencias": 0.1,
           "n": 33
         },
         {
@@ -4903,395 +5035,400 @@
           "n": 33
         },
         {
-          "estadistica": "ventas_naftas",
-          "etiqueta": "Ventas de naftas",
-          "fuente": "Sec. de Energía",
+          "estadistica": "yerba",
+          "etiqueta": "Despacho de yerba mate al mercado interno",
+          "fuente": "INYM",
           "propia": true,
-          "r_niveles": 0.13,
-          "r_diferencias": 0.242,
-          "n": 34
+          "r_niveles": -0.253,
+          "r_diferencias": 0.088,
+          "n": 36
         }
       ],
       "n_propias": 7,
       "n_ajenas": 5,
       "niveles": {
-        "convergente": 0.211,
+        "convergente": 0.219,
         "discriminante": 0.24,
-        "brecha": -0.029
+        "brecha": -0.021
       },
       "diferencias": {
-        "convergente": 0.21,
+        "convergente": 0.183,
         "discriminante": 0.144,
-        "brecha": 0.066
+        "brecha": 0.039
       },
       "factor": {
         "cargas": {
-          "electricidad_residencial": 0.725,
-          "gas_residencial": 0.217,
-          "transporte_pasajeros": -0.099,
-          "ventas_naftas": 0.646
+          "gas_residencial": 0.237,
+          "gnc": 0.598,
+          "transporte_pasajeros": 0.575,
+          "yerba": 0.506
         },
         "etiquetas": {
-          "electricidad_residencial": "Demanda eléctrica residencial",
           "gas_residencial": "Consumo residencial de gas",
+          "gnc": "Consumo de gas natural comprimido (GNC)",
           "transporte_pasajeros": "Pasajeros en transporte público",
-          "ventas_naftas": "Ventas de naftas"
+          "yerba": "Despacho de yerba mate al mercado interno"
         },
         "fuentes": {
-          "electricidad_residencial": "CAMMESA",
           "gas_residencial": "Sec. de Energía",
+          "gnc": "ENARGAS",
           "transporte_pasajeros": "INDEC",
-          "ventas_naftas": "Sec. de Energía"
+          "yerba": "INYM"
         },
-        "varianza_explicada": 37.9,
+        "varianza_explicada": 40.4,
         "n_series": 4,
         "n": 33,
         "pares": [
           [
             "2023-12",
             104.1,
-            1.003
+            0.892
           ],
           [
             "2024-01",
             102.7,
-            1.15
+            0.228
           ],
           [
             "2024-02",
             103.4,
-            2.308
+            -0.27
           ],
           [
             "2024-03",
             104.2,
-            1.345
+            -1.796
           ],
           [
             "2024-04",
             106.9,
-            1.008
+            -0.33
           ],
           [
             "2024-05",
             107.4,
-            2.807
+            0.121
           ],
           [
             "2024-06",
             107.3,
-            0.08
+            -1.149
           ],
           [
             "2024-07",
             106.2,
-            1.713
+            0.348
           ],
           [
             "2024-08",
             106.6,
-            1.454
+            0.324
           ],
           [
             "2024-09",
             104.2,
-            0.074
+            -0.637
           ],
           [
             "2024-10",
             107.1,
-            0.871
+            -1.029
           ],
           [
             "2024-11",
             108.2,
-            1.396
+            -0.679
           ],
           [
             "2024-12",
             108.3,
-            0.553
+            -0.651
           ],
           [
             "2025-01",
             106.8,
-            1.67
+            -0.853
           ],
           [
             "2025-02",
             107.3,
-            2.23
+            -0.659
           ],
           [
             "2025-03",
             105.6,
-            1.411
+            -1.078
           ],
           [
             "2025-04",
             105.8,
-            1.001
+            1.135
           ],
           [
             "2025-05",
             105.8,
-            0.904
+            0.02
           ],
           [
             "2025-06",
             106.2,
-            2.154
+            -0.468
           ],
           [
             "2025-07",
             107.1,
-            1.444
+            -0.933
           ],
           [
             "2025-08",
             104.9,
-            1.113
+            -1.727
           ],
           [
             "2025-09",
             104.4,
-            1.182
+            -1.005
           ],
           [
             "2025-10",
             104.3,
-            1.063
+            -1.467
           ],
           [
             "2025-11",
             105.0,
-            1.27
+            -2.817
           ],
           [
             "2025-12",
             106.9,
-            2.188
+            -1.831
           ],
           [
             "2026-01",
             105.5,
-            1.398
+            -1.615
           ],
           [
             "2026-02",
             105.8,
-            1.386
+            -2.292
           ],
           [
             "2026-03",
             104.1,
-            1.422
+            -0.909
           ],
           [
             "2026-04",
             103.8,
-            1.509
+            0.413
           ],
           [
             "2026-05",
             102.6,
-            2.691
+            -0.05
           ],
           [
             "2026-06",
             104.1,
-            1.639
+            -0.016
           ],
           [
             "2026-07",
             101.5,
-            1.205
+            -1.604
           ],
           [
             "2026-08",
             102.0,
-            1.706
+            -1.059
           ]
         ],
-        "r_niveles": -0.07,
-        "r_diferencias": 0.34,
-        "mejor_sola_niveles": 0.238,
+        "r_niveles": 0.001,
+        "r_diferencias": 0.206,
+        "mejor_sola_niveles": 0.253,
         "mejor_sola_diferencias": 0.26,
         "aporte_sobre_tendencia": {
           "n": 33,
           "suficiente": true,
           "colineal": false,
-          "r2_tendencia": 0.036,
-          "r2_con_indice": 0.036,
-          "aporte": 0.0,
+          "r2_tendencia": 0.137,
+          "r2_con_indice": 0.158,
+          "aporte": 0.021,
           "signo": "negativo",
-          "coef": -0.0003
+          "coef": -0.0778
         },
-        "plano": "diferencias",
+        "plano": "niveles",
         "pares_grafico": [
           [
+            "2023-12",
+            104.1,
+            0.892
+          ],
+          [
             "2024-01",
-            -1.4,
-            -0.317
+            102.7,
+            0.228
           ],
           [
             "2024-02",
-            0.7,
-            -0.037
+            103.4,
+            -0.27
           ],
           [
             "2024-03",
-            0.8,
-            -0.684
+            104.2,
+            -1.796
           ],
           [
             "2024-04",
-            2.7,
-            1.254
+            106.9,
+            -0.33
           ],
           [
             "2024-05",
-            0.5,
-            0.944
+            107.4,
+            0.121
           ],
           [
             "2024-06",
-            -0.1,
-            -1.898
+            107.3,
+            -1.149
           ],
           [
             "2024-07",
-            -1.1,
-            1.327
+            106.2,
+            0.348
           ],
           [
             "2024-08",
-            0.4,
-            -0.489
+            106.6,
+            0.324
           ],
           [
             "2024-09",
-            -2.4,
-            -1.035
+            104.2,
+            -0.637
           ],
           [
             "2024-10",
-            2.9,
-            0.882
+            107.1,
+            -1.029
           ],
           [
             "2024-11",
-            1.1,
-            0.343
+            108.2,
+            -0.679
           ],
           [
             "2024-12",
-            0.1,
-            -1.293
+            108.3,
+            -0.651
           ],
           [
             "2025-01",
-            -1.5,
-            0.231
+            106.8,
+            -0.853
           ],
           [
             "2025-02",
-            0.5,
-            0.309
+            107.3,
+            -0.659
           ],
           [
             "2025-03",
-            -1.7,
-            -0.231
+            105.6,
+            -1.078
           ],
           [
             "2025-04",
-            0.2,
-            1.643
+            105.8,
+            1.135
           ],
           [
             "2025-05",
-            0.0,
-            -0.25
+            105.8,
+            0.02
           ],
           [
             "2025-06",
-            0.4,
-            -0.017
+            106.2,
+            -0.468
           ],
           [
             "2025-07",
-            0.9,
-            -0.094
+            107.1,
+            -0.933
           ],
           [
             "2025-08",
-            -2.2,
-            -0.861
+            104.9,
+            -1.727
           ],
           [
             "2025-09",
-            -0.5,
-            0.274
+            104.4,
+            -1.005
           ],
           [
             "2025-10",
-            -0.1,
-            -0.016
+            104.3,
+            -1.467
           ],
           [
             "2025-11",
-            0.7,
-            -0.865
+            105.0,
+            -2.817
           ],
           [
             "2025-12",
-            1.9,
-            0.107
+            106.9,
+            -1.831
           ],
           [
             "2026-01",
-            -1.4,
-            -0.565
+            105.5,
+            -1.615
           ],
           [
             "2026-02",
-            0.3,
-            -0.442
+            105.8,
+            -2.292
           ],
           [
             "2026-03",
-            -1.7,
-            0.735
+            104.1,
+            -0.909
           ],
           [
             "2026-04",
-            -0.3,
-            1.275
+            103.8,
+            0.413
           ],
           [
             "2026-05",
-            -1.2,
-            -0.095
+            102.6,
+            -0.05
           ],
           [
             "2026-06",
-            1.5,
-            -0.181
+            104.1,
+            -0.016
           ],
           [
             "2026-07",
-            -2.6,
-            -1.48
+            101.5,
+            -1.604
           ],
           [
             "2026-08",
-            0.5,
-            0.343
+            102.0,
+            -1.059
           ]
         ]
       },
-      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con las 7 estadísticas de su propio terreno es 0,211 y con las 5 ajenas es 0,24. En los cambios mes a mes, la asociación media es mayor con lo propio: 0,21 con lo propio contra 0,144 con lo ajeno. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
+      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con las 7 estadísticas de su propio terreno es 0,219 y con las 5 ajenas es 0,24. En los cambios mes a mes, la asociación media es mayor con lo propio: 0,183 con lo propio contra 0,144 con lo ajeno. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
     },
     "itcp": {
       "indice": "itcp",
@@ -5301,27 +5438,18 @@
           "etiqueta": "Ventas en autoservicios mayoristas",
           "fuente": "INDEC",
           "propia": false,
-          "r_niveles": 0.135,
-          "r_diferencias": -0.175,
-          "n": 21
+          "r_niveles": 0.387,
+          "r_diferencias": -0.163,
+          "n": 19
         },
         {
           "estadistica": "consumo_shoppings",
           "etiqueta": "Ventas en centros de compras",
           "fuente": "INDEC",
           "propia": false,
-          "r_niveles": 0.236,
-          "r_diferencias": -0.083,
-          "n": 21
-        },
-        {
-          "estadistica": "electricidad_residencial",
-          "etiqueta": "Demanda eléctrica residencial",
-          "fuente": "CAMMESA",
-          "propia": false,
-          "r_niveles": 0.145,
-          "r_diferencias": 0.355,
-          "n": 20
+          "r_niveles": 0.214,
+          "r_diferencias": -0.119,
+          "n": 19
         },
         {
           "estadistica": "epu_argentina",
@@ -5348,6 +5476,15 @@
           "propia": false,
           "r_niveles": 0.053,
           "r_diferencias": -0.007,
+          "n": 19
+        },
+        {
+          "estadistica": "gnc",
+          "etiqueta": "Consumo de gas natural comprimido (GNC)",
+          "fuente": "ENARGAS",
+          "propia": false,
+          "r_niveles": 0.217,
+          "r_diferencias": -0.116,
           "n": 19
         },
         {
@@ -5396,28 +5533,28 @@
           "n": 19
         },
         {
-          "estadistica": "ventas_naftas",
-          "etiqueta": "Ventas de naftas",
-          "fuente": "Sec. de Energía",
+          "estadistica": "yerba",
+          "etiqueta": "Despacho de yerba mate al mercado interno",
+          "fuente": "INYM",
           "propia": false,
-          "r_niveles": 0.136,
-          "r_diferencias": 0.244,
-          "n": 20
+          "r_niveles": 0.479,
+          "r_diferencias": 0.24,
+          "n": 22
         }
       ],
       "n_propias": 1,
       "n_ajenas": 11,
       "niveles": {
         "convergente": 0.169,
-        "discriminante": 0.246,
-        "brecha": -0.077
+        "discriminante": 0.305,
+        "brecha": -0.136
       },
       "diferencias": {
         "convergente": 0.067,
-        "discriminante": 0.216,
-        "brecha": -0.149
+        "discriminante": 0.196,
+        "brecha": -0.129
       },
-      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con la única estadística de su propio terreno es 0,169 y con las 11 ajenas es 0,246. En los cambios mes a mes la separación no se sostiene: 0,067 con lo propio contra 0,216 con lo ajeno. En este plano, la asociación en magnitud es tanto o más alta con estadísticas de otros terrenos que con las del suyo. Se publica porque el estándar pide explicar las diferencias, no informar sólo las que confirman: con unos treinta meses de historia y un panel corto, es un resultado a vigilar antes que un veredicto. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
+      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con la única estadística de su propio terreno es 0,169 y con las 11 ajenas es 0,305. En los cambios mes a mes la separación no se sostiene: 0,067 con lo propio contra 0,196 con lo ajeno. En este plano, la asociación en magnitud es tanto o más alta con estadísticas de otros terrenos que con las del suyo. Se publica porque el estándar pide explicar las diferencias, no informar sólo las que confirman: con unos treinta meses de historia y un panel corto, es un resultado a vigilar antes que un veredicto. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
     }
   }
 }

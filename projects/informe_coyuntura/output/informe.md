@@ -1,6 +1,6 @@
 ---
 periodo: "2027-01"
-generado: "2027-01-01 16:56:55"
+generado: "2027-01-01 14:15:38"
 score_global: 3.3
 barbarismo_activo: "político"
 cinturon_dominante: "vida_cotidiana"
@@ -136,4 +136,4 @@ schema_version: "1.2.0"
 - `desactualizado:politica:apoyo_comercio,apoyo_campo,adhesion_reformas_provincial`
 
 ---
-*Generado por CIGOB — 2027-01-01 16:56:55 — schema 1.2.0*
+*Generado por CIGOB — 2027-01-01 14:15:38 — schema 1.2.0*

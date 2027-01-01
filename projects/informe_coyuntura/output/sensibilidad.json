@@ -4,7 +4,7 @@
     "semilla": 20260703,
     "ruido_peso": 0.2,
     "ruido_insumo": 0.05,
-    "snapshot": "2027-01-01T16:56:55.394973+00:00",
+    "snapshot": "2027-01-01T14:15:38.269325-03:00",
     "adr": "0019"
   },
   "itcm": {
@@ -117,7 +117,7 @@
         "media": 100.5,
         "p05": 99.8,
         "p95": 101.2,
-        "desvio": 0.43
+        "desvio": 0.42
       },
       "combinado": {
         "media": 100.5,
@@ -128,24 +128,26 @@
     },
     "leave_one_out": {
       "brecha_salario_cbt": 98.7,
-      "alquiler_real": 101.9,
-      "consumo_supermercados": 101.7,
+      "alquiler_real": 102.0,
       "alquiler_udesa_real": 99.4,
+      "ipc_alimentos": 99.5,
       "pobreza_nowcast": 101.5,
       "ocupacion_eph": 101.5,
-      "ipc_alimentos": 99.5,
       "mora_familias": 101.3,
       "informalidad": 99.8,
-      "motorizacion_total": 99.9,
-      "peso_tarifas": 101.0,
+      "consumo_supermercados": 101.2,
       "icg_utdt": 100.0,
+      "peso_tarifas": 101.0,
+      "motorizacion_total": 100.1,
       "carga_servicio_deuda_hogares": 100.2,
       "inseguridad": 100.3,
+      "tasa_robos": 100.7,
       "ratio_motos_autos": 100.6,
-      "tasa_robos": 100.6,
-      "tasa_homicidios": 100.4,
       "consumo_carnes_total": 100.5,
-      "consumo_carne_vacuna": 100.5
+      "consumo_carne_vacuna": 100.5,
+      "consumo_naftas": 100.5,
+      "consumo_electricidad": 100.5,
+      "tasa_homicidios": 100.5
     },
     "tension": {
       "base": 4.9,

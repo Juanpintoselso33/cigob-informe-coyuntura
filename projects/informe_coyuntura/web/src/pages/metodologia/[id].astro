@@ -13,7 +13,7 @@ import { rangoLegible } from "../../lib/formato.ts";
 import { DESCRIPCIONES } from "../../lib/descripciones.ts";
 import { FORMULAS } from "../../lib/formulas.ts";
 import { seoFicha } from "../../lib/seo.ts";
-import { FICHAS, tramoDeAnclas, type FichaIndicador, type FichaIndice } from "../../lib/fichas.ts";
+import { FICHAS, idsDeFichas, tramoDeAnclas, type FichaIndicador, type FichaIndice } from "../../lib/fichas.ts";
 
 export function getStaticPaths() {
   const vivos = Object.values(informe.cinturones)
@@ -49,7 +49,7 @@ export function getStaticPaths() {
   if (formulasInvalidas.length) {
     throw new Error(`Fórmulas públicas inválidas:\n${formulasInvalidas.join("\n")}`);
   }
-  return Object.keys(FICHAS).map(id => ({ params: { id } }));
+  return idsDeFichas(informe.period).map(id => ({ params: { id } }));
 }
 
 const { id } = Astro.params;

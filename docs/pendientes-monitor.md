@@ -40,8 +40,8 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
   - 10 % cada una, ceden todos en proporción (lo que hacía ADR-0448): 100,90.
   - 5 % cada una, ceden sólo los dos de vehículos: 100,68.
   - Los siete por igual: 101,27.
-  **Juan, 1-ene: entra en la edición de enero, no en diciembre.** Falta el OK de Luis y Diego. El cambio está
-  armado en la rama local `nafta-luz-consumo` (ADR-0459).
+  **Juan, 1-ene: entran en la edición de diciembre**, con los pesos de Luis (10 % cada una, ADR-0459). Falta
+  contárselo a Luis y a Diego antes del 13. Al publicar: fichas de los cinco componentes que ceden y la del índice.
 - **[J] Fuentes que publican sólo el último dato: relevadas el 1-ene.** Por cuánto aguantan una caída:
   - **Nada (tiempo real):** alertas de transporte de la Ciudad. No se publican. El canal de colectivos no se leyó
     nunca entre el 2-jul y el 1-ene (ADR-0014, actualización); arreglado. Corre aparte, dos veces por día.

@@ -33,7 +33,10 @@ solas el signo y el peso de cada serie; no hay que declarar a mano cuál va
 invertida, que es por donde se colaba el ajuste.
 """
 
+from datetime import datetime
+
 import factor_comun
+import itvc
 import regresion_validacion
 
 # familia conceptual de cada estadística del panel. Ninguna es componente de
@@ -46,11 +49,14 @@ FAMILIA = {
     "consumo_mayoristas": "itvc",
     "consumo_shoppings": "itvc",
     # vida material de los hogares medida en VOLÚMENES FÍSICOS (ADR-0163):
-    # cuánta luz y gas consumen, cuánto se mueven, cuánto combustible cargan
-    "electricidad_residencial": "itvc",
+    # cuánto gas consumen, cuánto se mueven. La luz y la nafta salieron en
+    # ADR-0459 porque pasaron a COMPONENTES del ITCIS (misma regla que sacó al
+    # supermercado); las reemplazan el GNC (ENARGAS) y la yerba (INYM), otros
+    # dos volúmenes físicos que no integran ningún índice.
     "gas_residencial": "itvc",
     "transporte_pasajeros": "itvc",
-    "ventas_naftas": "itvc",
+    "gnc": "itvc",
+    "yerba": "itvc",
     # respuesta del capital privado al programa: cuánto vale lo que ya está
     # instalado en el país y cuánto capital de afuera decide entrar (ADR-0164)
     "merval_usd": "itcg",
@@ -79,10 +85,10 @@ FAMILIA = {
 ETIQUETAS = {
     "consumo_mayoristas": "Ventas en autoservicios mayoristas",
     "consumo_shoppings": "Ventas en centros de compras",
-    "electricidad_residencial": "Demanda eléctrica residencial",
     "gas_residencial": "Consumo residencial de gas",
     "transporte_pasajeros": "Pasajeros en transporte público",
-    "ventas_naftas": "Ventas de naftas",
+    "gnc": "Consumo de gas natural comprimido (GNC)",
+    "yerba": "Despacho de yerba mate al mercado interno",
     "merval_usd": "Merval en dólares",
     "inversion_directa_externa": "Inversión directa de no residentes",
     "inversion_portafolio_externa": "Inversión de cartera de no residentes",
@@ -95,10 +101,10 @@ ETIQUETAS = {
 FUENTES = {
     "consumo_mayoristas": "INDEC",
     "consumo_shoppings": "INDEC",
-    "electricidad_residencial": "CAMMESA",
     "gas_residencial": "Sec. de Energía",
     "transporte_pasajeros": "INDEC",
-    "ventas_naftas": "Sec. de Energía",
+    "gnc": "ENARGAS",
+    "yerba": "INYM",
     "merval_usd": "BYMA / CCL",
     "inversion_directa_externa": "BCRA",
     "inversion_portafolio_externa": "BCRA",
@@ -136,9 +142,33 @@ FUENTES = {
 # adentro del ITCIS y el clima electoral fuera con el Votómetro, le queda una
 # sola estadística propia (EPU), que se sigue publicando como correlación.
 FACTOR = {
-    "itvc": ["electricidad_residencial", "gas_residencial",
-             "transporte_pasajeros", "ventas_naftas"],
+    "itvc": ["gas_residencial", "transporte_pasajeros", "gnc", "yerba"],
 }
+# cómo se nombran esas cuatro en los textos públicos
+VOLUMENES_TXT = "gas, transporte, gas natural comprimido de los autos, yerba"
+
+
+def _panel_anterior() -> None:
+    """El panel de antes de ADR-0459, con la luz y la nafta como anclas.
+
+    Nafta y luz no van hacia atrás: en un mes en el que no integraban el índice
+    (el publicado y el archivo se rearman con el reloj de ese mes) siguen
+    siendo contraste externo, y el GNC y la yerba no están."""
+    global VOLUMENES_TXT
+    for nueva in ("gnc", "yerba"):
+        for d in (FAMILIA, ETIQUETAS, FUENTES):
+            d.pop(nueva)
+    for clave, etiqueta, fuente in (
+            ("electricidad_residencial", "Demanda eléctrica residencial", "CAMMESA"),
+            ("ventas_naftas", "Ventas de naftas", "Sec. de Energía")):
+        FAMILIA[clave], ETIQUETAS[clave], FUENTES[clave] = "itvc", etiqueta, fuente
+    FACTOR["itvc"] = ["electricidad_residencial", "gas_residencial",
+                      "transporte_pasajeros", "ventas_naftas"]
+    VOLUMENES_TXT = "luz, gas, transporte, combustible"
+
+
+if itvc.fuera_de_vigencia(datetime.now().strftime("%Y-%m")):
+    _panel_anterior()
 
 
 def _pearson(a: dict, b: dict):

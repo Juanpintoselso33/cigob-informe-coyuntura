@@ -33,6 +33,7 @@ import itcp                                           # bandas y pesos del ITCP 
 import itvc                                           # pesos y rebase del ITVC vida cotidiana
 import series_io                                     # lectura de output/series/*.csv
 import sensibilidad                                   # rango de robustez (ADR-0019)
+import panel_validacion as pnl                        # panel de contraste externo
 import parametrica                                    # motor de puntaje y semáforo
 import terminos_intercambio                           # matriz de competitividad (ADR-0375)
 
@@ -464,6 +465,36 @@ def build_vida(raw):
          super_.get("unidad") or (None if super_.get("valor") is None else "índice (desestacionalizado)"),
          "Instituto Nacional de Estadística y Censos (INDEC) — Encuesta de supermercados (ventas a precios constantes)",
          f"{super_['fecha']}-01" if super_.get("fecha") else None)
+    # ADR-0459: nafta y luz por habitante, en «Consumo». Se llaman SIEMPRE,
+    # aunque el colector haya fallado: una clave ausente es invisible para
+    # `_carry_forward`. La card publica el NIVEL (litros, kWh por habitante en
+    # 12 meses) y la serie el índice base 100, como la motorización.
+    ci = raw.get("consumo_indices") or {}
+    # ADR-0459: no van hacia atrás. Un mes anterior a su vigencia (el mes
+    # publicado o el archivo, que se rearman con el reloj de ese mes) sale sin
+    # estas cards: o integra el índice, o no es card (ADR-0153).
+    from datetime import datetime as _dt
+    fuera = itvc.fuera_de_vigencia(_dt.now().strftime("%Y-%m"))
+    for ikey, fuente in (
+        ("consumo_naftas",
+         "Secretaría de Energía — ventas al mercado interno de naftas de producción nacional, "
+         "por habitante (población del Instituto Nacional de Estadística y Censos)"),
+        ("consumo_electricidad",
+         "Compañía Administradora del Mercado Mayorista Eléctrico (CAMMESA) — demanda eléctrica "
+         "residencial, por habitante (población del Instituto Nacional de Estadística y Censos)"),
+    ):
+        if ikey in fuera:
+            continue
+        d = ci.get(ikey) or {}
+        _add(out, ikey, d.get("valor"),
+             d.get("unidad") if d.get("valor") is not None else None,
+             fuente,
+             f"{d['fecha']}-01" if d.get("fecha") else None,
+             variacion_ia=d.get("variacion_ia"),
+             # El sello es el día en que el colector de consumo bajó la serie,
+             # no el de esta corrida: si esa descarga falló, la card sale de lo
+             # guardado y G2b tiene que verlo (revisión de Codex, ADR-0459).
+             obtenido_en=d.get("obtenido_en"))
     return out
 
 
@@ -537,6 +568,10 @@ def fusionar_historico(series, store):
     corrida durante el apagón SNIC del 04-jul-2026) ya no aplica."""
     for ik, meses in store.items():
         if len(series.get(ik, [])) >= 2:
+            continue
+        # ADR-0459: el histórico guarda la card (litros, kWh) y la serie es un
+        # índice base 100. Sin CSV quedan sin serie, y el gate lo marca.
+        if ik in itvc.VIGENTES_DESDE:
             continue
         puntos = [{"fecha": f"{ym}-01", "valor": v} for ym, v in sorted(meses.items())]
         if puntos:
@@ -1257,8 +1292,8 @@ def _validacion_itvc(bloque, series):
         "referencia que va a reemplazar a este panel cuando tenga historia, con el umbral "
         "fijado de antemano para que la decisión no dependa de mirar el número.",
         "Mientras tanto el contraste es el panel completo, y el gráfico compara el índice "
-        "contra el factor común de lo que el hogar consume en volumen físico —luz, gas, "
-        "transporte, combustible—, que es lo que esas series comparten en vez de cualquiera "
+        "contra el factor común de lo que el hogar consume en volumen físico "
+        f"—{pnl.VOLUMENES_TXT}—, que es lo que esas series comparten en vez de cualquiera "
         "de ellas suelta.",
     ]
     if icc_niv is not None:
@@ -1282,7 +1317,7 @@ def _validacion_itvc(bloque, series):
                 "todavía tiene nueve trimestres—, así que se compara contra un panel de "
                 "estadísticas externas y se mira si acompaña más a las de su propio terreno que "
                 "a las ajenas. El gráfico muestra el factor común de las que miden volúmenes "
-                "consumidos por los hogares —luz, gas, transporte, combustible—: lo que todas "
+                f"consumidos por los hogares —{pnl.VOLUMENES_TXT}—: lo que todas "
                 "ellas comparten, en vez de una sola. Para discriminar sí hay una serie externa "
                 "dedicada, el Índice de Confianza del Consumidor de la Universidad Torcuato Di Tella, que salió del índice y "
                 "pasó a ser su ancla. El detalle —las cargas de cada una, el panel completo y "
@@ -1427,7 +1462,6 @@ def _panel_socioeconomico(bloque, sigla: str):
     # el texto se arma ACÁ y no se lee del JSON intermedio: si viniera guardado,
     # corregir una redacción obligaría a re-correr validacion_externa, que sale
     # a la red. Los números sí vienen calculados de allá.
-    import panel_validacion as pnl
     texto = pnl.lectura(panel)
     if not texto:
         return
@@ -2028,7 +2062,7 @@ def _validacion_cruzada(informe):
                 "comparan contra los tres contrastes a la vez. Cada uno tiene el propio: la "
                 "macroeconomía con la marcha de la actividad, el impacto social "
                 "con el factor común de los "
-                "volúmenes que el hogar consume —luz, gas, transporte, combustible—, la política "
+                f"volúmenes que el hogar consume —{pnl.VOLUMENES_TXT}—, la política "
                 "con la incertidumbre de política que mide la prensa argentina (el índice de "
                 "incertidumbre de política económica, EPU por su sigla en inglés). La gestión no "
                 "figura: mide lo que el gobierno "
@@ -2259,8 +2293,9 @@ def _scoring_vida_itvc(c, series):
     series_indice = _series_tarifas_alineadas_con_card(c, series)
     indices = _itvc_indices(c["indicadores"], series_indice)
     winsorizados = indices.pop("_winsor", {})
-    ajustes = itvc.cargar_ajustes(AJUSTES_ITVC_PATH, _dt.now().strftime("%Y-%m"))
-    resultado = itvc.calcular_itvc(indices, ajustes)
+    periodo = _dt.now().strftime("%Y-%m")
+    ajustes = itvc.cargar_ajustes(AJUSTES_ITVC_PATH, periodo)
+    resultado = itvc.calcular_itvc(indices, ajustes, periodo)
     c["itvc"] = resultado
     if resultado:
         c["score"] = itvc.tension_de_itvc(resultado["valor"])

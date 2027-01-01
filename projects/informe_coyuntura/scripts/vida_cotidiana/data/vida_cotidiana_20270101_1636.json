@@ -900,5 +900,25 @@
       "fuente": "Google Trends via pytrends",
       "nota": "Proxy de urgencia percibida. Mayor = mas busquedas de urgencia = peor. Sujeto a rate limits de Google — cada termino conserva su serie previa."
     }
+  },
+  "consumo_indices": {
+    "consumo_naftas": {
+      "valor": 224.5,
+      "fecha": "2026-11",
+      "unidad": "litros de nafta por habitante (12 meses)",
+      "fuente": "Secretaría de Energía — ventas al mercado interno de naftas, per cápita (INDEC)",
+      "variacion_ia": -2.5,
+      "url": "https://infra.datos.gob.ar/catalog/sspm/dataset/38/distribution/38.3/download/ventas-al-mercado-interno-produccion-nacional-base-1994-valores-mensuales.csv",
+      "obtenido_en": "2027-01-01T00:00:00"
+    },
+    "consumo_electricidad": {
+      "valor": 1540.8,
+      "fecha": "2026-09",
+      "unidad": "kWh residenciales por habitante (12 meses)",
+      "fuente": "CAMMESA — demanda eléctrica residencial, per cápita (INDEC)",
+      "variacion_ia": 2.5,
+      "url": "https://infra.datos.gob.ar/catalog/sspm/dataset/367/distribution/367.3/download/demanda-de-electricidad-datos-mensuales.csv",
+      "obtenido_en": "2027-01-01T00:00:00"
+    }
   }
 }

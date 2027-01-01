@@ -7,7 +7,7 @@ cinturon: 'vida'
 indice: 'ITCIS'
 indicadores: [consumo_naftas, consumo_electricidad, consumo_supermercados, motorizacion_total, ratio_motos_autos, consumo_carnes_total, consumo_carne_vacuna]
 archivos: ['config.py', 'scripts/itvc.py', 'scripts/publicar.py', 'scripts/generar_informe.py', 'scripts/descargar_series.py', 'scripts/vida_cotidiana/main.py', 'scripts/validacion_externa.py', 'scripts/panel_validacion.py', 'scripts/gate_calidad.py', 'scripts/procedencia_anclas.py', 'web/src/lib/fichas.ts', 'web/src/lib/descripciones.ts', 'web/src/lib/datos.ts', 'web/src/lib/formulas.ts', 'web/src/lib/seo.ts']
-relacionado: ['0447', '0448', '0373', '0163']
+relacionado: ['0163', '0373', '0447', '0448', '0459']
 ambito: 'Cinturón de impacto social · ITCIS · dimensión Consumo'
 origen: 'Juan, 18-dic-2026: «no había que subirlo»; elige volver al estado del ADR-0447 y llevarles una propuesta a Luis y Diego.'
 ---

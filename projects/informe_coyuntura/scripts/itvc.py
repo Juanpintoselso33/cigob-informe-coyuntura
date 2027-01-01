@@ -30,6 +30,7 @@ justificacion, vigente_hasta}}, mismo mecanismo que ITCM/ITCG — acá el
 "puntaje" pisa el índice base-100 del componente).
 """
 import math
+from datetime import datetime
 
 import parametrica
 
@@ -258,11 +259,18 @@ DIMENSIONES_ITVC = {
         # pesos son los internos de antes divididos por 0,2815, su suma, y
         # redondeados a cuatro decimales cerrando en 1,0 con el supermercado.
         "peso": 0.0790,
-        "indicadores": {"consumo_supermercados": 0.6926,
-                        "motorizacion_total": 0.1098,
-                        "ratio_motos_autos": 0.0888,
-                        "consumo_carnes_total": 0.0544,
-                        "consumo_carne_vacuna": 0.0544},
+        # ADR-0459 (propuesta de Luis, 26-dic-2026): entran nafta y luz por
+        # habitante con 10% cada una, «sin cambiar los ponderadores»: el peso
+        # de la dimensión queda en 0,0790 y los cinco de antes ceden en
+        # proporción (×0,80), redondeados a cuatro decimales cerrando en 1,0
+        # con el supermercado.
+        "indicadores": {"consumo_supermercados": 0.5542,
+                        "motorizacion_total": 0.0878,
+                        "ratio_motos_autos": 0.0710,
+                        "consumo_carnes_total": 0.0435,
+                        "consumo_carne_vacuna": 0.0435,
+                        "consumo_naftas": 0.10,
+                        "consumo_electricidad": 0.10},
     },
     "precios": {
         "nombre": "Presión de precios",
@@ -692,7 +700,51 @@ def cargar_ajustes(path, periodo: str) -> dict:
     return parametrica.cargar_ajustes(path, periodo)
 
 
-def calcular_itvc(indices: dict, ajustes: dict | None = None) -> dict | None:
+# Componentes que entran al índice desde un mes dado y NO hacia atrás
+# (ADR-0459, decisión de Juan del 12-dic-2026). Para un período anterior la
+# dimensión usa los componentes y pesos de entonces. Por eso el mes publicado y
+# el archivo, que se rearman con el método vigente (ADR-0359), no cambian.
+VIGENTES_DESDE = {
+    "consumo_naftas": "2026-12",
+    "consumo_electricidad": "2026-12",
+}
+INDICADORES_ANTES = {
+    "consumo": {"consumo_supermercados": 0.6926,
+                "motorizacion_total": 0.1098,
+                "ratio_motos_autos": 0.0888,
+                "consumo_carnes_total": 0.0544,
+                "consumo_carne_vacuna": 0.0544},
+}
+
+
+def fuera_de_vigencia(periodo: str | None) -> set:
+    """Componentes que todavía no integraban el índice en `periodo` (AAAA-MM)."""
+    if not periodo:
+        return set()
+    return {k for k, desde in VIGENTES_DESDE.items() if periodo[:7] < desde}
+
+
+_DIMENSIONES_COMPLETAS = DIMENSIONES_ITVC
+
+
+def dimensiones_de(periodo: str | None) -> dict:
+    """Las dimensiones con los componentes y pesos que rigen en `periodo` (sin
+    período, los del mes del reloj)."""
+    if not periodo:
+        return DIMENSIONES_ITVC
+    if not fuera_de_vigencia(periodo):
+        return _DIMENSIONES_COMPLETAS
+    return {k: ({**d, "indicadores": INDICADORES_ANTES[k]} if k in INDICADORES_ANTES else d)
+            for k, d in _DIMENSIONES_COMPLETAS.items()}
+
+
+# Un mes anterior se rearma con el reloj de ese mes (archivo.py): ahí las tablas
+# que leen los demás módulos (matriz, dispersión, robustez) son las de entonces.
+DIMENSIONES_ITVC = dimensiones_de(datetime.now().strftime("%Y-%m"))
+
+
+def calcular_itvc(indices: dict, ajustes: dict | None = None,
+                  periodo: str | None = None) -> dict | None:
     """Agrega los índices base-100 por componente ({clave: índice} — None se
     ignora) en el ITVC-B100, renormalizando pesos ante faltantes (dentro de
     cada dimensión y entre dimensiones), con overrides del analista.
@@ -711,7 +763,7 @@ def calcular_itvc(indices: dict, ajustes: dict | None = None) -> dict | None:
     resultado_dims = {}
     ajustes_aplicados = []
 
-    for dkey, dim in DIMENSIONES_ITVC.items():
+    for dkey, dim in dimensiones_de(periodo).items():
         presentes = {}
         for ikey, peso in dim["indicadores"].items():
             valor = indices.get(ikey)
@@ -830,6 +882,9 @@ SERIES_REBASEADAS = {
     # Autos + motos per cápita por acumulado móvil 12m: el colector ya la
     # entrega en base 100 = 4T-2023 (ADR-0224), como la de carnes.
     "motorizacion_total": "motorizacion_total",
+    # ADR-0459: misma forma que la motorización; llegan ya en base 100.
+    "consumo_naftas": "consumo_naftas",
+    "consumo_electricidad": "consumo_electricidad",
 }
 
 

@@ -226,6 +226,12 @@ MAX_DIAS = {
     # Bajó de 140 al dejar de encadenar el rezago del espejo de datos.gob.ar:
     # desde ADR-0256 la serie sale de la planilla del propio INDEC.
     "consumo_supermercados": 130,
+    # ADR-0459: la nafta llega a oct-2026. La luz sigue en sep-2026 al
+    # 28-dic-2026 (el 10-dic la fuente mostró octubre y al día siguiente lo
+    # retiró): con 120 días quedaría como demorada el 30-dic sin que haya nada
+    # roto. 150 deja pasar ese mes de más.
+    "consumo_naftas": 120,
+    "consumo_electricidad": 150,
     "endeudamiento_familiar": 140, "inseguridad": 150,
     # ADR-0327: SNIC, ANUAL con `fecha_dato` = 31-dic del año de referencia —
     # mismo ciclo que `iaf_transferencias`/`velocidad_resolucion` (560 más

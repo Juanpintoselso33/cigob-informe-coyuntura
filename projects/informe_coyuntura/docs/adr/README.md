@@ -423,6 +423,7 @@ Los ADR son inmutables en su decisión: si se revierte, se crea un ADR nuevo que
 | [0450](0450-nafta-y-luz-vuelven-a-guardarse-sin-publicarse.md) | Nafta y luz vuelven a guardarse sin publicarse | `consumo_naftas`, `consumo_electricidad`, `consumo_supermercados` | vigente |
 | [0455](0455-la-confianza-de-di-tella-se-completa-con-lo-que-publica.md) | La confianza de Di Tella se completa con lo que la universidad difunde |  | vigente |
 | [0457](0457-supermercados-desde-la-api-del-indec.md) | Supermercados sale de la API del INDEC, con la planilla de respaldo |  | vigente |
+| [0459](0459-nafta-y-luz-entran-a-consumo-desde-diciembre.md) | Nafta y luz entran a «Consumo» desde diciembre | `consumo_naftas`, `consumo_electricidad` | vigente |
 
 ### Espíritu de época
 

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2.0",
-  "generated_at": "2027-01-01T16:56:55.394973+00:00",
+  "generated_at": "2027-01-01T14:15:38.269325-03:00",
   "period": "2027-01",
   "score_global": 3.3,
   "ponderacion": {
@@ -2064,37 +2064,49 @@
           "consumo": {
             "nombre": "Consumo",
             "peso": 0.079,
-            "puntaje": 94.8,
+            "puntaje": 95.1,
             "indicadores": {
               "consumo_supermercados": {
-                "peso": 0.6926,
+                "peso": 0.5542,
                 "puntaje_banda": 88.1,
                 "puntaje_aplicado": 88.1,
-                "peso_efectivo": 0.0547
+                "peso_efectivo": 0.0438
               },
               "motorizacion_total": {
-                "peso": 0.1098,
+                "peso": 0.0878,
                 "puntaje_banda": 151.0,
                 "puntaje_aplicado": 151.0,
-                "peso_efectivo": 0.0087
+                "peso_efectivo": 0.0069
               },
               "ratio_motos_autos": {
-                "peso": 0.0888,
+                "peso": 0.071,
                 "puntaje_banda": 82.5,
                 "puntaje_aplicado": 82.5,
-                "peso_efectivo": 0.007
+                "peso_efectivo": 0.0056
               },
               "consumo_carnes_total": {
-                "peso": 0.0544,
+                "peso": 0.0435,
                 "puntaje_banda": 96.6,
                 "puntaje_aplicado": 96.6,
-                "peso_efectivo": 0.0043
+                "peso_efectivo": 0.0034
               },
               "consumo_carne_vacuna": {
-                "peso": 0.0544,
+                "peso": 0.0435,
                 "puntaje_banda": 84.6,
                 "puntaje_aplicado": 84.6,
-                "peso_efectivo": 0.0043
+                "peso_efectivo": 0.0034
+              },
+              "consumo_naftas": {
+                "peso": 0.1,
+                "puntaje_banda": 92.7,
+                "puntaje_aplicado": 92.7,
+                "peso_efectivo": 0.0079
+              },
+              "consumo_electricidad": {
+                "peso": 0.1,
+                "puntaje_banda": 99.7,
+                "puntaje_aplicado": 99.7,
+                "peso_efectivo": 0.0079
               }
             },
             "peso_efectivo": 0.079,
@@ -2246,14 +2258,14 @@
               ],
               [
                 "2026-12",
-                94.8
+                95.1
               ]
             ],
             "semaforo": {
               "color": "naranja",
               "umbrales": null,
               "unidad": null,
-              "por_que": "El índice de la dimensión, 94,8, está en naranja (tensión alta) en la escala del informe.",
+              "por_que": "El índice de la dimensión, 95,1, está en naranja (tensión alta) en la escala del informe.",
               "tension": 6.0
             }
           },
@@ -3174,45 +3186,45 @@
           },
           "n_draws": 1000,
           "hist": [
+            1,
+            0,
+            0,
+            2,
+            2,
+            0,
+            1,
+            7,
+            8,
+            9,
+            21,
+            28,
+            29,
+            42,
+            54,
+            51,
+            55,
+            58,
+            79,
+            75,
+            74,
+            60,
+            65,
+            48,
+            62,
+            45,
+            38,
+            30,
+            20,
+            11,
+            5,
+            9,
+            6,
             2,
             1,
-            4,
-            6,
-            10,
-            14,
-            11,
-            26,
-            33,
-            39,
-            51,
-            51,
-            61,
-            60,
-            78,
-            80,
-            66,
-            56,
-            53,
-            67,
-            38,
-            51,
-            32,
-            29,
-            24,
-            15,
-            15,
-            13,
-            8,
-            3,
-            2,
-            0,
-            0,
-            0,
-            0,
-            1
+            2
           ],
-          "hist_min": 99.24,
-          "hist_max": 102.02,
+          "hist_min": 98.98,
+          "hist_max": 101.79,
           "metodo": "pesos ±20% + insumos ±5% del rango entre anclas, re-puntuados por interpolación (Monte Carlo). El error del índice de precios se sortea una sola vez por corrida y se propaga a los indicadores que lo usan como deflactor, en lugar de suponer que cada uno se equivoca por su cuenta."
         },
         "serie_mensual": [
@@ -3377,185 +3389,185 @@
           "nota": "El índice es el promedio ponderado de estas dimensiones, y su valor agregado puede quedarse quieto porque nada se mueve o porque dos cosas grandes se mueven en direcciones opuestas. Estas series separan los dos casos: cada una es la misma dimensión que se lee arriba, mes a mes, en la misma escala (base 100 = promedio del 4º trimestre de 2023). Se calculan con el motor del índice y no con una cuenta aparte: el promedio ponderado de los componentes de la dimensión, renormalizando por el peso que efectivamente tiene dato ese mes, es el mismo paso que el índice ya da para llegar a su propio número. Vienen de la reconstrucción histórica —las series de cada componente pasadas por el motor, sin ajustes del analista—, así que llegan hasta el último mes con cobertura suficiente y ese mes puede ser anterior al de la card. Un mes en el que ninguna componente de la dimensión tiene dato no deja punto: el hueco se muestra como hueco, no se arrastra ni se interpola."
         },
         "validacion": {
-          "r_niveles": -0.07,
-          "r_diferencias": 0.34,
+          "r_niveles": 0.001,
+          "r_diferencias": 0.206,
           "n": 33,
           "pares": [
             [
               "2023-12",
               104.1,
-              1.003
+              0.892
             ],
             [
               "2024-01",
               102.7,
-              1.15
+              0.228
             ],
             [
               "2024-02",
               103.4,
-              2.308
+              -0.27
             ],
             [
               "2024-03",
               104.2,
-              1.345
+              -1.796
             ],
             [
               "2024-04",
               106.9,
-              1.008
+              -0.33
             ],
             [
               "2024-05",
               107.4,
-              2.807
+              0.121
             ],
             [
               "2024-06",
               107.3,
-              0.08
+              -1.149
             ],
             [
               "2024-07",
               106.2,
-              1.713
+              0.348
             ],
             [
               "2024-08",
               106.6,
-              1.454
+              0.324
             ],
             [
               "2024-09",
               104.2,
-              0.074
+              -0.637
             ],
             [
               "2024-10",
               107.1,
-              0.871
+              -1.029
             ],
             [
               "2024-11",
               108.2,
-              1.396
+              -0.679
             ],
             [
               "2024-12",
               108.3,
-              0.553
+              -0.651
             ],
             [
               "2025-01",
               106.8,
-              1.67
+              -0.853
             ],
             [
               "2025-02",
               107.3,
-              2.23
+              -0.659
             ],
             [
               "2025-03",
               105.6,
-              1.411
+              -1.078
             ],
             [
               "2025-04",
               105.8,
-              1.001
+              1.135
             ],
             [
               "2025-05",
               105.8,
-              0.904
+              0.02
             ],
             [
               "2025-06",
               106.2,
-              2.154
+              -0.468
             ],
             [
               "2025-07",
               107.1,
-              1.444
+              -0.933
             ],
             [
               "2025-08",
               104.9,
-              1.113
+              -1.727
             ],
             [
               "2025-09",
               104.4,
-              1.182
+              -1.005
             ],
             [
               "2025-10",
               104.3,
-              1.063
+              -1.467
             ],
             [
               "2025-11",
               105.0,
-              1.27
+              -2.817
             ],
             [
               "2025-12",
               106.9,
-              2.188
+              -1.831
             ],
             [
               "2026-01",
               105.5,
-              1.398
+              -1.615
             ],
             [
               "2026-02",
               105.8,
-              1.386
+              -2.292
             ],
             [
               "2026-03",
               104.1,
-              1.422
+              -0.909
             ],
             [
               "2026-04",
               103.8,
-              1.509
+              0.413
             ],
             [
               "2026-05",
               102.6,
-              2.691
+              -0.05
             ],
             [
               "2026-06",
               104.1,
-              1.639
+              -0.016
             ],
             [
               "2026-07",
               101.5,
-              1.205
+              -1.604
             ],
             [
               "2026-08",
               102.0,
-              1.706
+              -1.059
             ]
           ],
           "plot": "minmax",
           "titulo": "¿El índice de impacto social acompaña lo que el hogar efectivamente consume?",
-          "sub": "Paso 9 del manual de indicadores compuestos de la Organización para la Cooperación y el Desarrollo Económicos (OCDE) y el Centro Común de Investigación de la Comisión Europea (JRC): un índice válido debe co-moverse con variables externas relacionadas que no lo componen. Para confirmar el índice no hay una única serie de referencia —la que hacía ese papel pasó a ser componente del índice, y su reemplazo natural, el consumo privado de las Cuentas Nacionales, todavía tiene nueve trimestres—, así que se compara contra un panel de estadísticas externas y se mira si acompaña más a las de su propio terreno que a las ajenas. El gráfico muestra el factor común de las que miden volúmenes consumidos por los hogares —luz, gas, transporte, combustible—: lo que todas ellas comparten, en vez de una sola. Para discriminar sí hay una serie externa dedicada, el Índice de Confianza del Consumidor de la Universidad Torcuato Di Tella, que salió del índice y pasó a ser su ancla. El detalle —las cargas de cada una, el panel completo y la referencia en formación— está en la ficha metodológica.",
+          "sub": "Paso 9 del manual de indicadores compuestos de la Organización para la Cooperación y el Desarrollo Económicos (OCDE) y el Centro Común de Investigación de la Comisión Europea (JRC): un índice válido debe co-moverse con variables externas relacionadas que no lo componen. Para confirmar el índice no hay una única serie de referencia —la que hacía ese papel pasó a ser componente del índice, y su reemplazo natural, el consumo privado de las Cuentas Nacionales, todavía tiene nueve trimestres—, así que se compara contra un panel de estadísticas externas y se mira si acompaña más a las de su propio terreno que a las ajenas. El gráfico muestra el factor común de las que miden volúmenes consumidos por los hogares —gas, transporte, gas natural comprimido de los autos, yerba—: lo que todas ellas comparten, en vez de una sola. Para discriminar sí hay una serie externa dedicada, el Índice de Confianza del Consumidor de la Universidad Torcuato Di Tella, que salió del índice y pasó a ser su ancla. El detalle —las cargas de cada una, el panel completo y la referencia en formación— está en la ficha metodológica.",
           "serie_label": "Índice de impacto social (reconstrucción mensual)",
           "externa_label": "factor común de los volúmenes consumidos por el hogar",
           "trans_label": "series normalizadas al rango del período; el factor es un puntaje estandarizado y cruza el cero",
-          "conclusion": "Contra el factor común de las 4 estadísticas de su terreno —lo que comparten, no una sola— el índice acompaña con −0,07 en niveles y 0,34 en los cambios mes a mes: en los cambios mes a mes —la prueba exigente— más que cualquiera de ellas por separado. No hay una sola serie externa que confirme el índice, y el motivo es parte del resultado. La que cumplía ese papel —las ventas en supermercados a precios constantes— mide condiciones materiales del hogar, así que pasó a integrar el índice: un indicador no puede ser componente y juez del mismo índice. El reemplazo natural sería el consumo privado que publica el Instituto Nacional de Estadística y Censos (INDEC) en las Cuentas Nacionales, que no es un canal del consumo del hogar sino su total; pero es trimestral y arranca junto con el índice, así que todavía son nueve trimestres y la correlación se mueve demasiado según cuál se saque. Queda declarado como la referencia que va a reemplazar a este panel cuando tenga historia, con el umbral fijado de antemano para que la decisión no dependa de mirar el número. Mientras tanto el contraste es el panel completo, y el gráfico compara el índice contra el factor común de lo que el hogar consume en volumen físico —luz, gas, transporte, combustible—, que es lo que esas series comparten en vez de cualquiera de ellas suelta. El Índice de Confianza del Consumidor (ICC) de la Universidad Torcuato Di Tella sigue publicándose como contraste que distingue en vez de confirmar: contra ella la correlación es 0,369. Un número más bajo ahí no es una falla del índice, es el resultado — este cinturón mide lo que les pasa a los hogares, no lo que opinan.",
+          "conclusion": "Contra el factor común de las 4 estadísticas de su terreno —lo que comparten, no una sola— el índice acompaña con 0,001 en niveles y 0,206 en los cambios mes a mes: menos que la mejor de ellas por separado. No hay una sola serie externa que confirme el índice, y el motivo es parte del resultado. La que cumplía ese papel —las ventas en supermercados a precios constantes— mide condiciones materiales del hogar, así que pasó a integrar el índice: un indicador no puede ser componente y juez del mismo índice. El reemplazo natural sería el consumo privado que publica el Instituto Nacional de Estadística y Censos (INDEC) en las Cuentas Nacionales, que no es un canal del consumo del hogar sino su total; pero es trimestral y arranca junto con el índice, así que todavía son nueve trimestres y la correlación se mueve demasiado según cuál se saque. Queda declarado como la referencia que va a reemplazar a este panel cuando tenga historia, con el umbral fijado de antemano para que la decisión no dependa de mirar el número. Mientras tanto el contraste es el panel completo, y el gráfico compara el índice contra el factor común de lo que el hogar consume en volumen físico —gas, transporte, gas natural comprimido de los autos, yerba—, que es lo que esas series comparten en vez de cualquiera de ellas suelta. El Índice de Confianza del Consumidor (ICC) de la Universidad Torcuato Di Tella sigue publicándose como contraste que distingue en vez de confirmar: contra ella la correlación es 0,369. Un número más bajo ahí no es una falla del índice, es el resultado — este cinturón mide lo que les pasa a los hogares, no lo que opinan.",
           "panel": {
-            "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con las 7 estadísticas de su propio terreno es 0,211 y con las 5 ajenas es 0,24. En los cambios mes a mes, la asociación media es mayor con lo propio: 0,21 con lo propio contra 0,144 con lo ajeno. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva.",
+            "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con las 7 estadísticas de su propio terreno es 0,219 y con las 5 ajenas es 0,24. En los cambios mes a mes, la asociación media es mayor con lo propio: 0,183 con lo propio contra 0,144 con lo ajeno. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva.",
             "nota_factor": "El peso y el signo de cada estadística los fija el cálculo, no el autor: a la que se mueve al revés le sale carga negativa sola. Se estiman con las estadísticas externas únicamente —el índice no participa—, y por eso el contraste no se puede acomodar.",
             "perfil": [
               {
@@ -3563,27 +3575,18 @@
                 "etiqueta": "Ventas en autoservicios mayoristas",
                 "fuente": "INDEC",
                 "propia": true,
-                "r_niveles": 0.29,
-                "r_diferencias": -0.197,
-                "n": 35
+                "r_niveles": 0.166,
+                "r_diferencias": -0.198,
+                "n": 33
               },
               {
                 "estadistica": "consumo_shoppings",
                 "etiqueta": "Ventas en centros de compras",
                 "fuente": "INDEC",
                 "propia": true,
-                "r_niveles": 0.236,
-                "r_diferencias": 0.033,
-                "n": 35
-              },
-              {
-                "estadistica": "electricidad_residencial",
-                "etiqueta": "Demanda eléctrica residencial",
-                "fuente": "CAMMESA",
-                "propia": true,
-                "r_niveles": -0.101,
-                "r_diferencias": 0.113,
-                "n": 34
+                "r_niveles": 0.344,
+                "r_diferencias": -0.007,
+                "n": 33
               },
               {
                 "estadistica": "epu_argentina",
@@ -3610,6 +3613,15 @@
                 "propia": true,
                 "r_niveles": -0.111,
                 "r_diferencias": 0.063,
+                "n": 33
+              },
+              {
+                "estadistica": "gnc",
+                "etiqueta": "Consumo de gas natural comprimido (GNC)",
+                "fuente": "ENARGAS",
+                "propia": true,
+                "r_niveles": -0.054,
+                "r_diferencias": 0.1,
                 "n": 33
               },
               {
@@ -3658,417 +3670,422 @@
                 "n": 33
               },
               {
-                "estadistica": "ventas_naftas",
-                "etiqueta": "Ventas de naftas",
-                "fuente": "Sec. de Energía",
+                "estadistica": "yerba",
+                "etiqueta": "Despacho de yerba mate al mercado interno",
+                "fuente": "INYM",
                 "propia": true,
-                "r_niveles": 0.13,
-                "r_diferencias": 0.242,
-                "n": 34
+                "r_niveles": -0.253,
+                "r_diferencias": 0.088,
+                "n": 36
               }
             ],
             "niveles": {
-              "convergente": 0.211,
+              "convergente": 0.219,
               "discriminante": 0.24,
-              "brecha": -0.029
+              "brecha": -0.021
             },
             "diferencias": {
-              "convergente": 0.21,
+              "convergente": 0.183,
               "discriminante": 0.144,
-              "brecha": 0.066
+              "brecha": 0.039
             },
             "n_propias": 7,
             "n_ajenas": 5,
             "factor": {
               "cargas": {
-                "electricidad_residencial": 0.725,
-                "gas_residencial": 0.217,
-                "transporte_pasajeros": -0.099,
-                "ventas_naftas": 0.646
+                "gas_residencial": 0.237,
+                "gnc": 0.598,
+                "transporte_pasajeros": 0.575,
+                "yerba": 0.506
               },
               "etiquetas": {
-                "electricidad_residencial": "Demanda eléctrica residencial",
                 "gas_residencial": "Consumo residencial de gas",
+                "gnc": "Consumo de gas natural comprimido (GNC)",
                 "transporte_pasajeros": "Pasajeros en transporte público",
-                "ventas_naftas": "Ventas de naftas"
+                "yerba": "Despacho de yerba mate al mercado interno"
               },
               "fuentes": {
-                "electricidad_residencial": "CAMMESA",
                 "gas_residencial": "Sec. de Energía",
+                "gnc": "ENARGAS",
                 "transporte_pasajeros": "INDEC",
-                "ventas_naftas": "Sec. de Energía"
+                "yerba": "INYM"
               },
-              "varianza_explicada": 37.9,
+              "varianza_explicada": 40.4,
               "n_series": 4,
               "n": 33,
               "pares": [
                 [
                   "2023-12",
                   104.1,
-                  1.003
+                  0.892
                 ],
                 [
                   "2024-01",
                   102.7,
-                  1.15
+                  0.228
                 ],
                 [
                   "2024-02",
                   103.4,
-                  2.308
+                  -0.27
                 ],
                 [
                   "2024-03",
                   104.2,
-                  1.345
+                  -1.796
                 ],
                 [
                   "2024-04",
                   106.9,
-                  1.008
+                  -0.33
                 ],
                 [
                   "2024-05",
                   107.4,
-                  2.807
+                  0.121
                 ],
                 [
                   "2024-06",
                   107.3,
-                  0.08
+                  -1.149
                 ],
                 [
                   "2024-07",
                   106.2,
-                  1.713
+                  0.348
                 ],
                 [
                   "2024-08",
                   106.6,
-                  1.454
+                  0.324
                 ],
                 [
                   "2024-09",
                   104.2,
-                  0.074
+                  -0.637
                 ],
                 [
                   "2024-10",
                   107.1,
-                  0.871
+                  -1.029
                 ],
                 [
                   "2024-11",
                   108.2,
-                  1.396
+                  -0.679
                 ],
                 [
                   "2024-12",
                   108.3,
-                  0.553
+                  -0.651
                 ],
                 [
                   "2025-01",
                   106.8,
-                  1.67
+                  -0.853
                 ],
                 [
                   "2025-02",
                   107.3,
-                  2.23
+                  -0.659
                 ],
                 [
                   "2025-03",
                   105.6,
-                  1.411
+                  -1.078
                 ],
                 [
                   "2025-04",
                   105.8,
-                  1.001
+                  1.135
                 ],
                 [
                   "2025-05",
                   105.8,
-                  0.904
+                  0.02
                 ],
                 [
                   "2025-06",
                   106.2,
-                  2.154
+                  -0.468
                 ],
                 [
                   "2025-07",
                   107.1,
-                  1.444
+                  -0.933
                 ],
                 [
                   "2025-08",
                   104.9,
-                  1.113
+                  -1.727
                 ],
                 [
                   "2025-09",
                   104.4,
-                  1.182
+                  -1.005
                 ],
                 [
                   "2025-10",
                   104.3,
-                  1.063
+                  -1.467
                 ],
                 [
                   "2025-11",
                   105.0,
-                  1.27
+                  -2.817
                 ],
                 [
                   "2025-12",
                   106.9,
-                  2.188
+                  -1.831
                 ],
                 [
                   "2026-01",
                   105.5,
-                  1.398
+                  -1.615
                 ],
                 [
                   "2026-02",
                   105.8,
-                  1.386
+                  -2.292
                 ],
                 [
                   "2026-03",
                   104.1,
-                  1.422
+                  -0.909
                 ],
                 [
                   "2026-04",
                   103.8,
-                  1.509
+                  0.413
                 ],
                 [
                   "2026-05",
                   102.6,
-                  2.691
+                  -0.05
                 ],
                 [
                   "2026-06",
                   104.1,
-                  1.639
+                  -0.016
                 ],
                 [
                   "2026-07",
                   101.5,
-                  1.205
+                  -1.604
                 ],
                 [
                   "2026-08",
                   102.0,
-                  1.706
+                  -1.059
                 ]
               ],
-              "r_niveles": -0.07,
-              "r_diferencias": 0.34,
-              "mejor_sola_niveles": 0.238,
+              "r_niveles": 0.001,
+              "r_diferencias": 0.206,
+              "mejor_sola_niveles": 0.253,
               "mejor_sola_diferencias": 0.26,
               "aporte_sobre_tendencia": {
                 "n": 33,
                 "suficiente": true,
                 "colineal": false,
-                "r2_tendencia": 0.036,
-                "r2_con_indice": 0.036,
-                "aporte": 0.0,
+                "r2_tendencia": 0.137,
+                "r2_con_indice": 0.158,
+                "aporte": 0.021,
                 "signo": "negativo",
-                "coef": -0.0003
+                "coef": -0.0778
               },
-              "plano": "diferencias",
+              "plano": "niveles",
               "pares_grafico": [
                 [
+                  "2023-12",
+                  104.1,
+                  0.892
+                ],
+                [
                   "2024-01",
-                  -1.4,
-                  -0.317
+                  102.7,
+                  0.228
                 ],
                 [
                   "2024-02",
-                  0.7,
-                  -0.037
+                  103.4,
+                  -0.27
                 ],
                 [
                   "2024-03",
-                  0.8,
-                  -0.684
+                  104.2,
+                  -1.796
                 ],
                 [
                   "2024-04",
-                  2.7,
-                  1.254
+                  106.9,
+                  -0.33
                 ],
                 [
                   "2024-05",
-                  0.5,
-                  0.944
+                  107.4,
+                  0.121
                 ],
                 [
                   "2024-06",
-                  -0.1,
-                  -1.898
+                  107.3,
+                  -1.149
                 ],
                 [
                   "2024-07",
-                  -1.1,
-                  1.327
+                  106.2,
+                  0.348
                 ],
                 [
                   "2024-08",
-                  0.4,
-                  -0.489
+                  106.6,
+                  0.324
                 ],
                 [
                   "2024-09",
-                  -2.4,
-                  -1.035
+                  104.2,
+                  -0.637
                 ],
                 [
                   "2024-10",
-                  2.9,
-                  0.882
+                  107.1,
+                  -1.029
                 ],
                 [
                   "2024-11",
-                  1.1,
-                  0.343
+                  108.2,
+                  -0.679
                 ],
                 [
                   "2024-12",
-                  0.1,
-                  -1.293
+                  108.3,
+                  -0.651
                 ],
                 [
                   "2025-01",
-                  -1.5,
-                  0.231
+                  106.8,
+                  -0.853
                 ],
                 [
                   "2025-02",
-                  0.5,
-                  0.309
+                  107.3,
+                  -0.659
                 ],
                 [
                   "2025-03",
-                  -1.7,
-                  -0.231
+                  105.6,
+                  -1.078
                 ],
                 [
                   "2025-04",
-                  0.2,
-                  1.643
+                  105.8,
+                  1.135
                 ],
                 [
                   "2025-05",
-                  0.0,
-                  -0.25
+                  105.8,
+                  0.02
                 ],
                 [
                   "2025-06",
-                  0.4,
-                  -0.017
+                  106.2,
+                  -0.468
                 ],
                 [
                   "2025-07",
-                  0.9,
-                  -0.094
+                  107.1,
+                  -0.933
                 ],
                 [
                   "2025-08",
-                  -2.2,
-                  -0.861
+                  104.9,
+                  -1.727
                 ],
                 [
                   "2025-09",
-                  -0.5,
-                  0.274
+                  104.4,
+                  -1.005
                 ],
                 [
                   "2025-10",
-                  -0.1,
-                  -0.016
+                  104.3,
+                  -1.467
                 ],
                 [
                   "2025-11",
-                  0.7,
-                  -0.865
+                  105.0,
+                  -2.817
                 ],
                 [
                   "2025-12",
-                  1.9,
-                  0.107
+                  106.9,
+                  -1.831
                 ],
                 [
                   "2026-01",
-                  -1.4,
-                  -0.565
+                  105.5,
+                  -1.615
                 ],
                 [
                   "2026-02",
-                  0.3,
-                  -0.442
+                  105.8,
+                  -2.292
                 ],
                 [
                   "2026-03",
-                  -1.7,
-                  0.735
+                  104.1,
+                  -0.909
                 ],
                 [
                   "2026-04",
-                  -0.3,
-                  1.275
+                  103.8,
+                  0.413
                 ],
                 [
                   "2026-05",
-                  -1.2,
-                  -0.095
+                  102.6,
+                  -0.05
                 ],
                 [
                   "2026-06",
-                  1.5,
-                  -0.181
+                  104.1,
+                  -0.016
                 ],
                 [
                   "2026-07",
-                  -2.6,
-                  -1.48
+                  101.5,
+                  -1.604
                 ],
                 [
                   "2026-08",
-                  0.5,
-                  0.343
+                  102.0,
+                  -1.059
                 ]
               ],
               "detalle": [
-                "El contraste no es una estadística sola sino el factor común de las 4: su primer componente principal, el método con el que la Reserva Federal de Chicago arma su índice de actividad. Recoge 37,9% de lo que las 4 tienen en común.",
-                "La mejor de las 4 por separado llega a 0,238 en niveles y 0,26 en los cambios. El compuesto le gana a todas en los cambios mes a mes, que es la prueba exigente. En niveles queda por debajo porque este índice se movió muy poco en términos netos —sus componentes se compensan— mientras que las estadísticas del contraste tienen tendencia propia.",
-                "Queda una prueba más, la que separa explicar de acompañar: una simple tendencia temporal ya da cuenta del 3,6% de lo que hace el contraste externo, porque en estos años casi todo se movió en la misma dirección. Sumar el índice a esa tendencia no agrega prácticamente nada (0,0 puntos porcentuales): en este período el índice no explica el contraste más allá de lo que explica el paso del tiempo. Se publica porque es el resultado, no porque confirme."
+                "El contraste no es una estadística sola sino el factor común de las 4: su primer componente principal, el método con el que la Reserva Federal de Chicago arma su índice de actividad. Recoge 40,4% de lo que las 4 tienen en común.",
+                "La mejor de las 4 por separado llega a 0,253 en niveles y 0,26 en los cambios. El compuesto queda por debajo, y se publica igual: lo que las estadísticas comparten es un ciclo más ancho que el que el índice sigue.",
+                "Queda una prueba más, la que separa explicar de acompañar: una simple tendencia temporal ya da cuenta del 14% de lo que hace el contraste externo, porque en estos años casi todo se movió en la misma dirección. Sumar el índice lleva ese poder explicativo al 16%: aporta 2,1 puntos porcentuales por encima de la tendencia. Es la parte del vínculo que no se explica sola con el paso del tiempo. El coeficiente apunta para el lado contrario que la correlación publicada: quitada la tendencia, el índice y el contraste se mueven en direcciones opuestas. Se declara porque es exactamente lo que esta prueba existe para detectar."
               ]
             }
           },
-          "resumen": "Contra el factor común de las 4 estadísticas de su terreno —lo que comparten, no una sola— el índice acompaña con −0,07 en niveles y 0,34 en los cambios mes a mes: en los cambios mes a mes —la prueba exigente— más que cualquiera de ellas por separado.",
-          "detalle_texto": "No hay una sola serie externa que confirme el índice, y el motivo es parte del resultado. La que cumplía ese papel —las ventas en supermercados a precios constantes— mide condiciones materiales del hogar, así que pasó a integrar el índice: un indicador no puede ser componente y juez del mismo índice. El reemplazo natural sería el consumo privado que publica el Instituto Nacional de Estadística y Censos (INDEC) en las Cuentas Nacionales, que no es un canal del consumo del hogar sino su total; pero es trimestral y arranca junto con el índice, así que todavía son nueve trimestres y la correlación se mueve demasiado según cuál se saque. Queda declarado como la referencia que va a reemplazar a este panel cuando tenga historia, con el umbral fijado de antemano para que la decisión no dependa de mirar el número. Mientras tanto el contraste es el panel completo, y el gráfico compara el índice contra el factor común de lo que el hogar consume en volumen físico —luz, gas, transporte, combustible—, que es lo que esas series comparten en vez de cualquiera de ellas suelta. El Índice de Confianza del Consumidor (ICC) de la Universidad Torcuato Di Tella sigue publicándose como contraste que distingue en vez de confirmar: contra ella la correlación es 0,369. Un número más bajo ahí no es una falla del índice, es el resultado — este cinturón mide lo que les pasa a los hogares, no lo que opinan.",
+          "resumen": "Contra el factor común de las 4 estadísticas de su terreno —lo que comparten, no una sola— el índice acompaña con 0,001 en niveles y 0,206 en los cambios mes a mes: menos que la mejor de ellas por separado.",
+          "detalle_texto": "No hay una sola serie externa que confirme el índice, y el motivo es parte del resultado. La que cumplía ese papel —las ventas en supermercados a precios constantes— mide condiciones materiales del hogar, así que pasó a integrar el índice: un indicador no puede ser componente y juez del mismo índice. El reemplazo natural sería el consumo privado que publica el Instituto Nacional de Estadística y Censos (INDEC) en las Cuentas Nacionales, que no es un canal del consumo del hogar sino su total; pero es trimestral y arranca junto con el índice, así que todavía son nueve trimestres y la correlación se mueve demasiado según cuál se saque. Queda declarado como la referencia que va a reemplazar a este panel cuando tenga historia, con el umbral fijado de antemano para que la decisión no dependa de mirar el número. Mientras tanto el contraste es el panel completo, y el gráfico compara el índice contra el factor común de lo que el hogar consume en volumen físico —gas, transporte, gas natural comprimido de los autos, yerba—, que es lo que esas series comparten en vez de cualquiera de ellas suelta. El Índice de Confianza del Consumidor (ICC) de la Universidad Torcuato Di Tella sigue publicándose como contraste que distingue en vez de confirmar: contra ella la correlación es 0,369. Un número más bajo ahí no es una falla del índice, es el resultado — este cinturón mide lo que les pasa a los hogares, no lo que opinan.",
           "sub_resumen": "Paso 9 del manual de indicadores compuestos de la Organización para la Cooperación y el Desarrollo Económicos (OCDE) y el Centro Común de Investigación de la Comisión Europea (JRC): un índice válido debe co-moverse con variables externas relacionadas que no lo componen.",
-          "sub_detalle": "Para confirmar el índice no hay una única serie de referencia —la que hacía ese papel pasó a ser componente del índice, y su reemplazo natural, el consumo privado de las Cuentas Nacionales, todavía tiene nueve trimestres—, así que se compara contra un panel de estadísticas externas y se mira si acompaña más a las de su propio terreno que a las ajenas. El gráfico muestra el factor común de las que miden volúmenes consumidos por los hogares —luz, gas, transporte, combustible—: lo que todas ellas comparten, en vez de una sola. Para discriminar sí hay una serie externa dedicada, el Índice de Confianza del Consumidor de la Universidad Torcuato Di Tella, que salió del índice y pasó a ser su ancla. El detalle —las cargas de cada una, el panel completo y la referencia en formación— está en la ficha metodológica."
+          "sub_detalle": "Para confirmar el índice no hay una única serie de referencia —la que hacía ese papel pasó a ser componente del índice, y su reemplazo natural, el consumo privado de las Cuentas Nacionales, todavía tiene nueve trimestres—, así que se compara contra un panel de estadísticas externas y se mira si acompaña más a las de su propio terreno que a las ajenas. El gráfico muestra el factor común de las que miden volúmenes consumidos por los hogares —gas, transporte, gas natural comprimido de los autos, yerba—: lo que todas ellas comparten, en vez de una sola. Para discriminar sí hay una serie externa dedicada, el Índice de Confianza del Consumidor de la Universidad Torcuato Di Tella, que salió del índice y pasó a ser su ancla. El detalle —las cargas de cada una, el panel completo y la referencia en formación— está en la ficha metodológica."
         },
         "redundancia": {
-          "n_indicadores": 19,
-          "n_pares": 166,
-          "r_abs_medio": 0.421,
-          "share_altos": 0.169,
-          "share_bajos": 0.398,
+          "n_indicadores": 21,
+          "n_pares": 205,
+          "r_abs_medio": 0.413,
+          "share_altos": 0.161,
+          "share_bajos": 0.42,
           "umbral": 0.7,
-          "pares_cruzados": 24,
+          "pares_cruzados": 29,
           "diferencias": {
-            "n_pares": 166,
-            "r_abs_medio": 0.17,
-            "share_altos": 0.006
+            "n_pares": 205,
+            "r_abs_medio": 0.179,
+            "share_altos": 0.01
           },
           "top": [
             {
@@ -4115,10 +4132,10 @@
             }
           ],
           "titulo": "¿Cuánta información distinta aporta cada componente?",
-          "sub": "Un índice que promedia sus componentes supone que cada uno aporta algo que los demás no. Para comprobarlo se cruzan los puntajes mensuales de los 19 componentes que tienen serie histórica, 166 pares en total, y se mide cuánto se mueven juntos.",
-          "conclusion": "La correlación media entre pares es 0,421: ni componentes independientes ni una sola señal repetida. Un 17% de los pares se mueve muy junto (por encima de 0,7) y un 40% es prácticamente independiente. El dato decisivo es qué queda de ese acoplamiento al mirar los cambios mes a mes en vez de los niveles, que es lo que separa una tendencia compartida de información repetida: la correlación media cae a 0,17 y sólo un 1% de los pares lo supera. Es decir que los componentes suben y bajan con el ciclo, pero sus movimientos de cada mes son en buena medida propios: lo que parecía redundancia es sobre todo una época en común. De los 28 pares que superan el umbral en niveles, 24 acoplan indicadores de dimensiones distintas sin una razón de diseño que lo explique, y son los que conviene seguir. Los demás, o comparten dimensión —donde su peso conjunto está acotado— o están acoplados a propósito. La consecuencia práctica para el lector se mantiene: cuando varias dimensiones coinciden en el diagnóstico, eso no debe leerse como varias confirmaciones independientes del mismo resultado. Hay un dato que conviene leer junto a éste, porque explica por qué el índice se mueve tan poco: sus componentes se compensan. Al arranque del período iban de 87,8 a 140,0 —un rango de 52,2 puntos— y en el último mes van de 49,7 a 151,0, un rango de 101,3. El índice, en cambio, se movió 3,6 puntos netos en todo el período. El promedio dice que las condiciones materiales no cambiaron mucho en conjunto, y es cierto; lo que el número solo no muestra es que por dentro se recompusieron: unas mejoraron tanto como otras empeoraron, y hoy están dos veces más separadas entre sí que al principio.",
-          "resumen": "La correlación media entre pares es 0,421: ni componentes independientes ni una sola señal repetida. Un 17% de los pares se mueve muy junto (por encima de 0,7) y un 40% es prácticamente independiente.",
-          "detalle_texto": "El dato decisivo es qué queda de ese acoplamiento al mirar los cambios mes a mes en vez de los niveles, que es lo que separa una tendencia compartida de información repetida: la correlación media cae a 0,17 y sólo un 1% de los pares lo supera. Es decir que los componentes suben y bajan con el ciclo, pero sus movimientos de cada mes son en buena medida propios: lo que parecía redundancia es sobre todo una época en común. De los 28 pares que superan el umbral en niveles, 24 acoplan indicadores de dimensiones distintas sin una razón de diseño que lo explique, y son los que conviene seguir. Los demás, o comparten dimensión —donde su peso conjunto está acotado— o están acoplados a propósito. La consecuencia práctica para el lector se mantiene: cuando varias dimensiones coinciden en el diagnóstico, eso no debe leerse como varias confirmaciones independientes del mismo resultado. Hay un dato que conviene leer junto a éste, porque explica por qué el índice se mueve tan poco: sus componentes se compensan. Al arranque del período iban de 87,8 a 140,0 —un rango de 52,2 puntos— y en el último mes van de 49,7 a 151,0, un rango de 101,3. El índice, en cambio, se movió 3,6 puntos netos en todo el período. El promedio dice que las condiciones materiales no cambiaron mucho en conjunto, y es cierto; lo que el número solo no muestra es que por dentro se recompusieron: unas mejoraron tanto como otras empeoraron, y hoy están dos veces más separadas entre sí que al principio."
+          "sub": "Un índice que promedia sus componentes supone que cada uno aporta algo que los demás no. Para comprobarlo se cruzan los puntajes mensuales de los 21 componentes que tienen serie histórica, 205 pares en total, y se mide cuánto se mueven juntos.",
+          "conclusion": "La correlación media entre pares es 0,413: ni componentes independientes ni una sola señal repetida. Un 16% de los pares se mueve muy junto (por encima de 0,7) y un 42% es prácticamente independiente. El dato decisivo es qué queda de ese acoplamiento al mirar los cambios mes a mes en vez de los niveles, que es lo que separa una tendencia compartida de información repetida: la correlación media cae a 0,179 y sólo un 1% de los pares lo supera. Es decir que los componentes suben y bajan con el ciclo, pero sus movimientos de cada mes son en buena medida propios: lo que parecía redundancia es sobre todo una época en común. De los 33 pares que superan el umbral en niveles, 29 acoplan indicadores de dimensiones distintas sin una razón de diseño que lo explique, y son los que conviene seguir. Los demás, o comparten dimensión —donde su peso conjunto está acotado— o están acoplados a propósito. La consecuencia práctica para el lector se mantiene: cuando varias dimensiones coinciden en el diagnóstico, eso no debe leerse como varias confirmaciones independientes del mismo resultado. Hay un dato que conviene leer junto a éste, porque explica por qué el índice se mueve tan poco: sus componentes se compensan. Al arranque del período iban de 87,8 a 140,0 —un rango de 52,2 puntos— y en el último mes van de 49,7 a 151,0, un rango de 101,3. El índice, en cambio, se movió 3,6 puntos netos en todo el período. El promedio dice que las condiciones materiales no cambiaron mucho en conjunto, y es cierto; lo que el número solo no muestra es que por dentro se recompusieron: unas mejoraron tanto como otras empeoraron, y hoy están dos veces más separadas entre sí que al principio.",
+          "resumen": "La correlación media entre pares es 0,413: ni componentes independientes ni una sola señal repetida. Un 16% de los pares se mueve muy junto (por encima de 0,7) y un 42% es prácticamente independiente.",
+          "detalle_texto": "El dato decisivo es qué queda de ese acoplamiento al mirar los cambios mes a mes en vez de los niveles, que es lo que separa una tendencia compartida de información repetida: la correlación media cae a 0,179 y sólo un 1% de los pares lo supera. Es decir que los componentes suben y bajan con el ciclo, pero sus movimientos de cada mes son en buena medida propios: lo que parecía redundancia es sobre todo una época en común. De los 33 pares que superan el umbral en niveles, 29 acoplan indicadores de dimensiones distintas sin una razón de diseño que lo explique, y son los que conviene seguir. Los demás, o comparten dimensión —donde su peso conjunto está acotado— o están acoplados a propósito. La consecuencia práctica para el lector se mantiene: cuando varias dimensiones coinciden en el diagnóstico, eso no debe leerse como varias confirmaciones independientes del mismo resultado. Hay un dato que conviene leer junto a éste, porque explica por qué el índice se mueve tan poco: sus componentes se compensan. Al arranque del período iban de 87,8 a 140,0 —un rango de 52,2 puntos— y en el último mes van de 49,7 a 151,0, un rango de 101,3. El índice, en cambio, se movió 3,6 puntos netos en todo el período. El promedio dice que las condiciones materiales no cambiaron mucho en conjunto, y es cierto; lo que el número solo no muestra es que por dentro se recompusieron: unas mejoraron tanto como otras empeoraron, y hoy están dos veces más separadas entre sí que al principio."
         },
         "dispersion": {
           "serie": {
@@ -4629,7 +4646,7 @@
             "2026-12": {
               "itvc": 100.5,
               "rango": 101.3,
-              "desvio": 24.3,
+              "desvio": 23.3,
               "min": {
                 "componente": "alquiler_real",
                 "valor": 49.7
@@ -4638,7 +4655,7 @@
                 "componente": "motorizacion_total",
                 "valor": 151.0
               },
-              "n": 19
+              "n": 21
             }
           },
           "primero": {
@@ -4660,7 +4677,7 @@
             "mes": "2026-12",
             "itvc": 100.5,
             "rango": 101.3,
-            "desvio": 24.3,
+            "desvio": 23.3,
             "min": {
               "componente": "alquiler_real",
               "valor": 49.7
@@ -4669,7 +4686,7 @@
               "componente": "motorizacion_total",
               "valor": 151.0
             },
-            "n": 19
+            "n": 21
           },
           "movimiento_neto": 3.6
         },
@@ -4704,6 +4721,11 @@
               "indicador": "ocupacion_eph",
               "fecha": "1 de julio de 2026",
               "meses": 6.0
+            },
+            {
+              "indicador": "consumo_electricidad",
+              "fecha": "1 de septiembre de 2026",
+              "meses": 4.0
             },
             {
               "indicador": "brecha_salario_cbt",
