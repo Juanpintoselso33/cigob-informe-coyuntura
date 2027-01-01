@@ -655,3 +655,18 @@ def test_la_nota_externa_sin_fecha_o_con_otro_titulo_no_se_carga(monkeypatch):
     for texto in ("# Novedades\n\nSin fecha.", "# Otra nota\n\n23 de Diciembre, 2026\n\nTexto."):
         _externo(monkeypatch, {c["url"]: texto})
         assert politica._sra_comunicado(c, _Rechaza()) is None
+
+
+def test_la_card_dice_que_camara_dejo_de_contar():
+    """Enero de 2027: la SRA quedó en 2 comunicados y salió del promedio."""
+    comp = ([(f"2026-0{m}-05", "critica", c) for m in (3, 4, 5, 6) for c in ("CRA", "CONINAGRO")]
+            + [(f, "apoyo", "SRA") for f in ("2026-01-09", "2026-01-26", "2026-02-09", "2026-03-26")])
+
+    def frase(mes):
+        saldos = politica._apoyo_saldos_por_camara(comp, politica._apoyo_inicio_ventana(mes), f"{mes}-31")
+        return politica._campo_camaras_afuera(comp, saldos, f"{mes}-01")
+    assert frase("2026-12") == ""
+    enero = frase("2027-01")
+    assert "La Sociedad Rural Argentina no cuenta este mes: tiene 2 comunicados" in enero
+    assert "El mes anterior sí contaba" in enero
+    assert "no cuenta" in frase("2027-02") and "El mes anterior" not in frase("2027-02")

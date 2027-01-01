@@ -3752,6 +3752,34 @@ def apoyo_campo_serie() -> list:
                                                   for c in APOYO_CAMPO_CAMARAS))
 
 
+def _campo_camaras_afuera(comp: list, saldos: dict, fecha: str) -> str:
+    """Frase para la card: qué cámaras no promedian este mes por no llegar al
+    mínimo, y si dejaron de hacerlo justo ahora. Sin esto, el saldo que se mueve
+    porque salió una cámara se lee como un cambio de postura del sector (enero de
+    2027: salió la SRA y pasó de -0,011 a -0,417 sin una crítica nueva).
+    `comp` = [(fecha, postura, cámara)] de todo el registro."""
+    nombres = {"CONINAGRO": "Coninagro", "SRA": "la Sociedad Rural Argentina",
+               "CRA": "Confederaciones Rurales Argentinas"}
+    ini, fin = _apoyo_inicio_ventana(fecha[:7]), f"{fecha[:7]}-31"
+    previo = (date.fromisoformat(f"{fecha[:7]}-01") - timedelta(days=1)).isoformat()[:7]
+    antes = _apoyo_saldos_por_camara(comp, _apoyo_inicio_ventana(previo), f"{previo}-31")
+    frases, salio = [], False
+    for cam in APOYO_CAMPO_CAMARAS:
+        if cam in saldos:
+            continue
+        n = sum(1 for f, _, k in comp if k == cam and ini <= f <= fin)
+        salio = salio or cam in antes
+        frases.append(f"{nombres[cam]} no cuenta este mes: tiene {n} comunicado{'' if n == 1 else 's'} con "
+                      f"postura en doce meses y el mínimo es {APOYO_MIN_OBSERVACIONES}.")
+    if not frases:
+        return ""
+    texto = " " + " ".join(f[0].upper() + f[1:] for f in frases)
+    if salio:
+        texto += (" El mes anterior sí contaba: parte del cambio del saldo viene de su salida, "
+                  "no de un cambio de postura.")
+    return texto
+
+
 def fetch_apoyo_campo() -> dict | None:
     """
     Postura pública de las cámaras del campo del perímetro hacia el Ejecutivo
@@ -3807,6 +3835,9 @@ def fetch_apoyo_campo() -> dict | None:
                 f"El saldo es el promedio simple de los saldos de cada cámara ({por_cam_txt}): "
                 f"{str(valor).replace('-', '−').replace('.', ',')} en una escala de "
                 f"−1 (todo crítica) a +1 (todo apoyo)."
+                + _campo_camaras_afuera(
+                    [(c["fecha"], c["postura"], c["camara"]) for c in d["casos"]
+                     if c["camara"] in APOYO_CAMPO_CAMARAS and _apoyo_computable(c)], saldos, fecha)
                 + (f" Hay {pend} comunicado{'s' if pend != 1 else ''} detectado"
                    f"{'s' if pend != 1 else ''} sin codificar." if pend else "")),
         }
