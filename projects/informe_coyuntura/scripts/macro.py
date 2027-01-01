@@ -108,7 +108,7 @@ INDEC_SVC_INFO_ID    = "185.1_PAGO_SERVIICA_0_M_38"    # Pagos al exterior de se
 INDEC_IPI_NIVEL_ID   = "453.1_SERIE_ORIGNAL_0_0_14_46" # IPI manufacturero nivel general (índice 2004=100)
 INDEC_EMPLEO_EIL_ID  = "50.3_ICS_0_M_12"               # Índice de empleo total (EIL) — denominador de productividad
 
-# DNRPA — patentamientos comerciales (no hay histórico: se ACUMULA mes a mes).
+# DNRPA — patentamientos comerciales (archivos anuales desde 2018, ADR-0460).
 DNRPA_CKAN_PACKAGE   = "https://datos.jus.gob.ar/api/3/action/package_show"
 DNRPA_INSCRIP_AUTOS  = "37c9ad39-f092-44be-9b7f-1201b3c4b7a8"  # dataset "Inscripciones iniciales de autos"
 # Tipos de vehículo (automotor_tipo_descripcion) considerados comerciales
@@ -1921,57 +1921,123 @@ def fetch_desequilibrio_monetario() -> dict | None:
 
 # ── Capítulo Inversión: IAI (físico) e ICIP (digital) ─────────────────────────
 
-# Pesos del IAI. DNRPA no expone histórico de patentamientos comerciales, así que
-# arrancan en None y se ACUMULAN mes a mes (data/macro/patentamientos_comerciales.json);
-# hasta tener 13 meses (primer interanual), el IAI usa solo ISAC + BK renormalizados.
+# Pesos del IAI. Los patentamientos comerciales salen de los archivos anuales de la
+# DNRPA (ADR-0460). Si falta el mes común o el mismo mes del año anterior, el IAI usa
+# sólo ISAC + BK renormalizados.
 IAI_PESOS_CON_PAT = {"isac": 0.55, "bk_importados": 0.30, "patentamientos_comerciales": 0.15}
 IAI_PESOS_SIN_PAT = {"isac": 0.65, "bk_importados": 0.35}
 ICIP_PESOS = {"servicios_tech": 0.57, "productividad": 0.43}
 
 
+def _leer_store_patentamientos() -> dict:
+    """{"_meta": {"archivos": {año: fecha de publicación}}, "meses": {YYYY-MM: n}}."""
+    vacio = {"_meta": {"archivos": {}}, "meses": {}}
+    if not PATENTAMIENTOS_PATH.exists():
+        return vacio
+    store = json.loads(PATENTAMIENTOS_PATH.read_text(encoding="utf-8"))
+    return store if "meses" in store else vacio     # el formato viejo no traía de qué archivo salió
+
+
 def _cargar_patentamientos() -> dict:
-    if PATENTAMIENTOS_PATH.exists():
-        return json.loads(PATENTAMIENTOS_PATH.read_text(encoding="utf-8"))
-    return {}
+    """{YYYY-MM: inscripciones iniciales de vehículos comerciales}."""
+    return _leer_store_patentamientos()["meses"]
+
+
+def _contar_patentamientos_zip(contenido: bytes, anio: int) -> dict:
+    """{YYYY-MM: n} de un archivo anual de la DNRPA (un CSV por mes adentro).
+
+    El nombre de cada CSV declara su mes: se exige que las fechas de adentro sean
+    de ese mes y que los meses vayan seguidos desde enero. Un archivo a medio
+    cargar falla en vez de publicar un derrumbe falso."""
+    import csv, io, zipfile
+    out, ultimo_dia = {}, {}
+    with zipfile.ZipFile(io.BytesIO(contenido)) as z:
+        for nombre in sorted(z.namelist()):
+            m = re.search(r"autos-(\d{4})(\d{2})\.csv$", nombre, re.I)
+            if not m:
+                continue
+            ym = f"{m.group(1)}-{m.group(2)}"
+            filas = csv.reader(io.TextIOWrapper(z.open(nombre), encoding="utf-8-sig", errors="replace"))
+            hdr = next(filas)
+            ti = hdr.index("automotor_tipo_descripcion")
+            fi = hdr.index("fecha_inscripcion_inicial")
+            del_mes = ajenas = comerciales = 0
+            dias = set()
+            for r in filas:
+                if len(r) <= max(ti, fi) or not r[fi]:
+                    continue
+                if r[fi][:7] != ym:
+                    ajenas += 1
+                    continue
+                del_mes += 1
+                dias.add(r[fi][:10])
+                if any(k in r[ti].upper() for k in PATENTAMIENTOS_COMERCIALES_KEYS):
+                    comerciales += 1
+            if not comerciales or ajenas > 0.01 * del_mes:
+                raise ValueError(f"{nombre}: {comerciales} comerciales y {ajenas} filas de otro mes")
+            out[ym], ultimo_dia[ym] = comerciales, max(dias)
+    esperados = [f"{anio}-{k:02d}" for k in range(1, len(out) + 1)]
+    if not out or sorted(out) != esperados:
+        raise ValueError(f"archivo {anio} de la DNRPA: meses {sorted(out)}")
+    # Sólo el mes más nuevo puede estar a medio cargar (marzo de 2020 termina el 19
+    # por la cuarentena y es real).
+    nuevo = max(out)
+    if ultimo_dia[nuevo][8:] < "24":
+        raise ValueError(f"archivo {anio} de la DNRPA: {nuevo} llega al {ultimo_dia[nuevo]}, mes incompleto")
+    return out
 
 
 def actualizar_patentamientos_comerciales() -> dict:
-    """Descarga el CSV de inscripciones iniciales de la DNRPA (solo expone el mes
-    corriente) y UPSERTA el conteo de patentamientos comerciales del mes completo
-    en el store JSON. Es la única vía de construir la serie: la fuente no publica
-    histórico a nivel registro. Devuelve el store actualizado."""
-    store = _cargar_patentamientos()
+    """Pone al día las inscripciones iniciales de vehículos comerciales con los
+    archivos anuales de la DNRPA (desde 2018, ADR-0460). Baja sólo los años que
+    la fuente volvió a publicar desde la última lectura. Si uno falla, ese año
+    conserva lo que tenía y se reintenta. Devuelve {YYYY-MM: n}."""
+    store = _leer_store_patentamientos()
+    archivos = store["_meta"].setdefault("archivos", {})
     try:
         meta = requests.get(DNRPA_CKAN_PACKAGE, params={"id": DNRPA_INSCRIP_AUTOS},
                             headers=HTTP_HEADERS, timeout=HTTP_TIMEOUT, verify=False).json()["result"]
-        url = next(x["url"] for x in meta["resources"] if x.get("format", "").upper() == "CSV")
-        import csv as _csv, io as _io, collections as _col
-        txt = requests.get(url, headers=HTTP_HEADERS, timeout=90, verify=False)
-        txt.encoding = "utf-8"
-        rows = list(_csv.reader(_io.StringIO(txt.text)))
-        hdr = rows[0]
-        ti = hdr.index("automotor_tipo_descripcion")
-        fi = hdr.index("fecha_inscripcion_inicial")
-        por_mes = _col.Counter()
-        for r in rows[1:]:
-            if len(r) <= max(ti, fi) or not r[fi]:
-                continue
-            if any(k in r[ti].upper() for k in PATENTAMIENTOS_COMERCIALES_KEYS):
-                por_mes[r[fi][:7]] += 1
-        if por_mes:
-            ym, cnt = por_mes.most_common(1)[0]   # mes COMPLETO = el dominante del archivo
-            store[ym] = cnt
-            PATENTAMIENTOS_PATH.parent.mkdir(parents=True, exist_ok=True)
-            PATENTAMIENTOS_PATH.write_text(
-                json.dumps(store, ensure_ascii=False, indent=2, sort_keys=True), encoding="utf-8")
+        anuales = {}
+        for x in meta["resources"]:
+            m = re.search(r"autos-(\d{4})\.zip$", x.get("url", ""), re.I)
+            if m:
+                anuales[m.group(1)] = (x["url"], x.get("last_modified") or x.get("created") or "")
+        if not anuales:
+            raise ValueError("el catálogo de la DNRPA no lista archivos anuales")
     except Exception as e:
-        _warn("patentamientos_comerciales (acumulación DNRPA)", e)
-    return store
+        _warn("patentamientos_comerciales (catálogo DNRPA)", e)
+        return store["meses"]
+    cambio = False
+    for anio, (url, publicado) in sorted(anuales.items()):
+        if publicado and archivos.get(anio) == publicado:
+            continue
+        try:
+            r = requests.get(url, headers=HTTP_HEADERS, timeout=150, verify=False)
+            r.raise_for_status()
+            nuevos = _contar_patentamientos_zip(r.content, int(anio))
+            perdidos = {ym for ym in store["meses"] if ym[:4] == anio} - set(nuevos)
+            if perdidos:
+                raise ValueError(f"el archivo nuevo no trae {sorted(perdidos)}")
+        except Exception as e:
+            _warn(f"patentamientos_comerciales (DNRPA {anio})", e)
+            continue
+        store["meses"].update(nuevos)
+        archivos[anio] = publicado
+        cambio = True
+    if cambio:
+        store["_meta"]["descripcion"] = (
+            "Inscripciones iniciales de camiones, pick-ups, utilitarios, furgones, chasis y tractores de "
+            "carretera por mes, contadas de los archivos anuales de la DNRPA (datos.jus.gob.ar). "
+            "`archivos` es la fecha de publicación del archivo leído de cada año.")
+        PATENTAMIENTOS_PATH.parent.mkdir(parents=True, exist_ok=True)
+        PATENTAMIENTOS_PATH.write_text(
+            json.dumps(store, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    return store["meses"]
 
 
 def _patentamientos_ia(periodo: str | None = None) -> dict | None:
-    """Variación i.a. de los patentamientos comerciales SI ya hay 13 meses
-    acumulados con el mismo mes del año anterior; si no, None (el IAI lo omite)."""
+    """Variación i.a. de los patentamientos comerciales si están el mes y el mismo
+    mes del año anterior; si no, None (el IAI lo omite)."""
     store = _cargar_patentamientos()
     meses = sorted(m for m in store if periodo is None or m <= periodo)
     if len(meses) < 13:
@@ -2000,7 +2066,7 @@ def _iai_componer(ym: str, isac: float, bk_ia: float) -> dict:
 def fetch_iai() -> dict | None:
     """IAI — Índice Anticipador de Inversión (físico/tradicional). Promedio
     ponderado de variaciones i.a.: ISAC construcción + bienes de capital
-    importados (+ patentamientos comerciales cuando haya histórico acumulado).
+    importados + patentamientos comerciales.
     Mayor = inversión expandiéndose. Bandas en itcm.BANDAS_ITCM['iai']."""
     try:
         # ÚLTIMO MES COMÚN de ambos componentes (barrido 10/12): el ISAC corre
@@ -2021,9 +2087,9 @@ def fetch_iai() -> dict | None:
         componentes = calculo["componentes"]
         valor = calculo["valor"]
         if pat is not None:
-            nota = f"ISAC 55% · BK importados 30% · patentamientos comerciales 15% ({pat['meses_acumulados']} meses)"
+            nota = f"ISAC 55% · BK importados 30% · patentamientos comerciales 15%"
         else:
-            nota = "ISAC 65% · BK importados 35% (patentamientos comerciales: acumulando histórico DNRPA)"
+            nota = "ISAC 65% · BK importados 35% (sin patentamientos comerciales del mes común)"
         # componente con dato más nuevo que el mes común → contexto provisorio
         fresco = ""
         ult_bk = max(bk_m)

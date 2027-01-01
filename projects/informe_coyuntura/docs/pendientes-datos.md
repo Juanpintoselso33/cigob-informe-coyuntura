@@ -231,7 +231,6 @@ Datos que **no existen como serie automatizable** hoy (investigados a fondo).
 
 | Dato | Para | Por qué está bloqueado | ADR |
 |---|---|---|---|
-| **Patentamientos comerciales** (camiones + utilitarios) | IAI (inversión física) | DNRPA solo expone el **mes corriente** a nivel registro; el agregado histórico solo trae "Automotores" total. → resuelto por acumulación (§4). | [0010](adr/0010-capitulo-inversion-iai-icip.md) |
 | **Hardware hi-tech** (NCM 8471/8517/8542: servers, telecom, circuitos integrados) | ICIP (inversión digital) | El NCM oficial en datos.gob.ar es **solo a 2 dígitos** (capítulo, demasiado amplio) y **~16 meses viejo**. Las posiciones a 8 dígitos solo viven en microdata bulk de Aduana, sin serie. | [0010](adr/0010-capitulo-inversion-iai-icip.md) |
 | **Bienes de capital importados por CANTIDAD** | IAI | El índice de cantidad (limpio de precios) es **trimestral**; hoy el IAI usa el valor mensual en USD (`74.3_IIBCA`). Caveat menor. | — |
 | Votaciones nominales Diputados (LLA) | `cohesion_bloque` | CKAN congelado en 2019 (ver §1). | — |
@@ -244,7 +243,6 @@ Cuando la fuente no da histórico, se **acumula mes a mes** en un JSON versionad
 
 | Store | Indicador | Estado | Serie i.a. lista |
 |---|---|---|---|
-| `data/macro/patentamientos_comerciales.json` | `iai` (3er componente) | Arrancó **2026-05** (12.652 comerciales/mes). `macro.actualizar_patentamientos_comerciales()` upserta un mes por corrida. | **~mediados de 2027** (a los 13 meses). Ahí el IAI pasa de 65/35 a 55/30/15 automáticamente. |
 
 ---
 

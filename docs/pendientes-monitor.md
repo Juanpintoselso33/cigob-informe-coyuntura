@@ -52,8 +52,9 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
   - **Cerca de un año (informes con ventana móvil):** medicamentos, leche, CAC, Scentia, NielsenIQ y Palermo. No se
     publican.
   - **No era una de estas: patentamientos comerciales (DNRPA).** El código decía que la fuente sólo trae el mes
-    corriente, pero publica archivos anuales desde 2018. **Decidir:** usarlos ya completa el índice de inversión
-    (15 % del indicador) sin esperar a mayo. Medido con octubre: de -1,05 a -1,85, y el puntaje de 58,9 a 58,2.
+    corriente, pero publica archivos anuales desde 2018. **Juan, 1-ene: entran ya y salen en diciembre**
+    (ADR-0460). Con octubre, la inversión física pasa de -1,05 a -1,85 y su puntaje, de 58,9 a 58,2. Falta la
+    ficha de `iai` al publicar diciembre (fuente, limitaciones y cambio).
 - **Con fecha:** conciliación judicial, renovar el 11-ene (vence el tope de 14 días). Clave de la API del
   INDEC, renovar en abril (vence el 1-may-2027).
 - **Di Tella:** su planilla no se puede leer; la confianza se carga a mano cada mes (ADR-0455).

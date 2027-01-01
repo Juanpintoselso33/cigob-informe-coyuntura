@@ -6,6 +6,7 @@ fecha: 2026-09-08
 cinturon: 'macro'
 indicadores: [iai]
 archivos: ['scripts/macro.py', 'scripts/descargar_series.py', 'web/src/lib/fichas.ts']
+relacionado: ['0460']
 ambito: 'Consistencia temporal del índice de inversión'
 ---
 
