@@ -22,11 +22,10 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
 - **Corte: 31-dic. Publicación: miércoles 13-ene, con OK de Juan.** Lo que quiera entrar tiene que estar en
   la corrida de la medianoche del 31. No usar «publicar» del workflow el 13: congela con los datos de ese día
   (ver la edición de noviembre). La etiqueta va en el commit de la corrida del 31.
-- **Al publicar, poner al día las fichas** que no se tocaron para no cambiar la edición de noviembre:
-  `ocupacion_eph`, `subocupacion_demandante` y rótulo del IPC (ADR-0451), `icg_utdt` (0455),
-  `consumo_supermercados` (0457), `ipi_manufacturero` y `alquiler_real` (0458). Completar también
-  `indicadores` en esos ADR. Sumar `iaf_transferencias`: también hereda la unidad el año recién cerrado
-  (ADR-0353, actualización del 1-ene-2027).
+- **Al publicar, subir las fichas al día.** Están hechas y probadas en la rama local `fichas-diciembre` (carpeta
+  `wt-fichas`): EPH, IPC, supermercados, industria, alquiler, confianza en el Gobierno, transferencias, inversión
+  física, los cinco componentes de «Consumo» que ceden peso y la del índice, con sus seis ADR. El 13: rebasar sobre
+  main, correr la suite y subir junto con la edición. Antes no: se verían en la edición de noviembre.
 - **Comunicados de fin de diciembre codificados el 1-ene** (CAC, apoyo; SRA 266 y 268, neutros; dos lecturas
   ciegas en acuerdo). Diciembre del campo cierra en -0,011 (noviembre, -0,163). La corrida del 31 todavía no los
   tiene: al armar la edición, ver si se publica el campo con noviembre o con diciembre.
@@ -41,7 +40,7 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
   - 5 % cada una, ceden sólo los dos de vehículos: 100,68.
   - Los siete por igual: 101,27.
   **Juan, 1-ene: entran en la edición de diciembre**, con los pesos de Luis (10 % cada una, ADR-0459). Falta
-  contárselo a Luis y a Diego antes del 13. Al publicar: fichas de los cinco componentes que ceden y la del índice.
+  contárselo a Luis y a Diego antes del 13.
 - **[J] Fuentes que publican sólo el último dato: relevadas el 1-ene.** Por cuánto aguantan una caída:
   - **Nada (tiempo real):** alertas de transporte de la Ciudad. No se publican. El canal de colectivos no se leyó
     nunca entre el 2-jul y el 1-ene (ADR-0014, actualización); arreglado. Corre aparte, dos veces por día.
@@ -53,8 +52,7 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
     publican.
   - **No era una de estas: patentamientos comerciales (DNRPA).** El código decía que la fuente sólo trae el mes
     corriente, pero publica archivos anuales desde 2018. **Juan, 1-ene: entran ya y salen en diciembre**
-    (ADR-0460). Con octubre, la inversión física pasa de -1,05 a -1,85 y su puntaje, de 58,9 a 58,2. Falta la
-    ficha de `iai` al publicar diciembre (fuente, limitaciones y cambio).
+    (ADR-0460). Con octubre, la inversión física pasa de -1,05 a -1,85 y su puntaje, de 58,9 a 58,2.
 - **Con fecha:** conciliación judicial, renovar el 11-ene (vence el tope de 14 días). Clave de la API del
   INDEC, renovar en abril (vence el 1-may-2027).
 - **Di Tella:** su planilla no se puede leer; la confianza se carga a mano cada mes (ADR-0455).
