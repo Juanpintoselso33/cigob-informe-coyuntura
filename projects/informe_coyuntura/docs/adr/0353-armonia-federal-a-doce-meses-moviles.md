@@ -126,3 +126,12 @@ corriente detiene el cálculo. Control positivo y negativo en la misma corrida.
 Planilla: argentina.gob.ar/economia/sechacienda/asuntosprovinciales/ron. La
 fila que origina este cambio está en `docs/pendientes-datos.md`
 (`iaf_transferencias`).
+
+### Actualización (1-ene-2027)
+
+Al empezar 2027, 2026 dejó de ser el año en curso y el CSV anual seguía en 2025.
+Sin ancla ni herencia, el indicador retrocedió a diciembre de 2025 (366 días de
+rezago) y la corrida del 1 de enero no publicó. Desde entonces también hereda el
+año inmediato anterior al corriente, hasta que Hacienda lo suma al CSV, con el
+mismo control de nivel. Un año cerrado hace más de uno sin ancla sigue sin
+heredar. No cambia ningún valor publicado.

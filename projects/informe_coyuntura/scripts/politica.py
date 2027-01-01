@@ -502,9 +502,10 @@ def _factores_unidad(mensual: dict, anual_csv: dict) -> dict:
     """{año: factor} que lleva las hojas mensuales de cada año a la unidad del CSV.
 
     Un año con los doce meses y presente en el CSV se ancla contra él
-    (`_factor_unidad`). El año en curso no está en el CSV —se publica cuando
-    cierra— y la unidad de la planilla no cambia dentro de su formato, así que
-    hereda el factor del año anterior (sólo el año calendario corriente). Esa herencia se controla: si el promedio
+    (`_factor_unidad`). El año en curso no está en el CSV, y el que acaba de
+    cerrar tampoco hasta que Hacienda lo publica; la unidad de la planilla no
+    cambia dentro de su formato, así que esos dos años (sólo el corriente y el
+    inmediato anterior) heredan el factor del año previo. Esa herencia se controla: si el promedio
     mensual del año se aleja más de 5 veces del del anterior, es un cambio de
     unidad (mil veces) y no inflación, y el cálculo falla antes que publicar."""
     factores = {}
@@ -513,7 +514,7 @@ def _factores_unidad(mensual: dict, anual_csv: dict) -> dict:
         meses = [f"{y}-{k:02d}" for k in range(1, 13)]
         if y in anual_csv and all(m in mensual for m in meses):
             factores[y] = _factor_unidad(sum(mensual[m] for m in meses), anual_csv[y])
-        elif y - 1 in factores and y == _anio_corriente():
+        elif y - 1 in factores and _anio_corriente() - 1 <= y <= _anio_corriente():
             prop = [mensual[m] for m in mensual if m[:4] == str(y)]
             prev = [mensual[m] for m in mensual if m[:4] == str(y - 1)]
             media = sum(prop) / len(prop) * factores[y - 1]
@@ -523,7 +524,7 @@ def _factores_unidad(mensual: dict, anual_csv: dict) -> dict:
                     f"{y} no tiene ancla en el CSV anual y su nivel mensual no es "
                     f"compatible con el de {y - 1}: ¿cambió la unidad de la planilla?")
             factores[y] = factores[y - 1]
-        # Un año CERRADO sin ancla en el CSV no hereda: queda fuera y las
+        # Un año cerrado hace MÁS de un año y sin ancla no hereda: queda fuera y las
         # ventanas que lo necesitan no se calculan, en vez de apoyarse en una
         # unidad supuesta.
     return factores

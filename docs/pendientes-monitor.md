@@ -25,7 +25,10 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
 - **Al publicar, poner al día las fichas** que no se tocaron para no cambiar la edición de noviembre:
   `ocupacion_eph`, `subocupacion_demandante` y rótulo del IPC (ADR-0451), `icg_utdt` (0455),
   `consumo_supermercados` (0457), `ipi_manufacturero` y `alquiler_real` (0458). Completar también
-  `indicadores` en esos ADR.
+  `indicadores` en esos ADR. Sumar `iaf_transferencias`: también hereda la unidad el año recién cerrado
+  (ADR-0353, actualización del 1-ene-2027).
+- **Comunicados sin codificar al 1-ene:** CAC («Presente y futuro de la economía argentina») y SRA (266,
+  inundaciones en el norte). La serie de cada uno se corta hasta codificarlos.
 - **[L] Nafta y luz en «Consumo», suma cero: decidir.** El peso de la dimensión en el índice no cambia. Falta
   el documento de Luis con las ponderaciones: se buscó el 28-dic en WhatsApp, Drive, correo y Slack y no está.
   Medido con los datos de ese día (nafta 92,9; luz 99,7; índice de impacto social hoy 100,87):
@@ -33,7 +36,8 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
   - 10 % cada una, ceden todos en proporción (lo que hacía ADR-0448): 100,90.
   - 5 % cada una, ceden sólo los dos de vehículos: 100,68.
   - Los siete por igual: 101,27.
-  Falta decidir también si entra en diciembre o en enero.
+  **Juan, 1-ene: entra en la edición de enero, no en diciembre.** Falta el OK de Luis y Diego. El cambio está
+  armado en la rama local `nafta-luz-consumo` (ADR-0459).
 - **[J] Fuentes que publican sólo el último dato: relevarlas.** Si el Monitor se cae unos días, esos datos no
   se recuperan. Ver cuáles son y si necesitan un aviso propio en Slack.
 - **Con fecha:** conciliación judicial, renovar el 11-ene (vence el tope de 14 días). Clave de la API del

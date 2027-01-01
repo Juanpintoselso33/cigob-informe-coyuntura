@@ -133,11 +133,31 @@ def test_sin_24_meses_de_planilla_no_hay_ventana(sin_red):
     assert politica.fetch_iaf_transferencias() is None
 
 
-def test_un_ano_cerrado_sin_ancla_no_hereda_la_unidad(sin_red, monkeypatch):
-    """La herencia es sólo para el año en curso. Si el CSV anual no se actualiza
-    y 2026 ya cerró, las ventanas que lo necesitan no se calculan: antes que
-    apoyarse en una unidad supuesta."""
-    sin_red(lambda m: 100.0)
+def test_el_ano_recien_cerrado_hereda_hasta_que_sale_su_ancla(sin_red, monkeypatch):
+    """El 1-ene-2027 el CSV anual seguía en 2025: la card retrocedió a dic-2025 y
+    frenó la corrida. El año que acaba de cerrar hereda, con el mismo control."""
+    ron, _ = sin_red(_cae_10_ultimos_12)
+    antes = politica._iaf_12m_moviles()
     monkeypatch.setattr(politica, "_anio_corriente", lambda: 2027)
+    assert politica._iaf_12m_moviles() == antes, "cambiar de año no puede cambiar el dato"
+    en_miles = {m: (v * 1000 if m >= "2026-01" else v) for m, v in ron.items()}
+    monkeypatch.setattr(politica, "_ron_mensual", lambda desde=2016: en_miles)
+    with pytest.raises(ValueError, match="unidad"):
+        politica._iaf_12m_moviles()
+
+
+def test_en_enero_heredan_el_ano_cerrado_y_el_corriente(monkeypatch):
+    """Con planilla de enero de 2027 y el CSV en 2025, 2026 y 2027 heredan."""
+    monkeypatch.setattr(politica, "_anio_corriente", lambda: 2027)
+    mensual = {f"{y}-{k:02d}": 100.0 for y in (2025, 2026) for k in range(1, 13)}
+    mensual["2027-01"] = 100.0
+    assert politica._factores_unidad(mensual, {2025: 1200.0}) == {2025: 1.0, 2026: 1.0, 2027: 1.0}
+
+
+def test_un_ano_cerrado_hace_mas_de_un_ano_sin_ancla_no_hereda(sin_red, monkeypatch):
+    """Si el CSV anual no se actualiza en todo un año, las ventanas que necesitan
+    2026 no se calculan: antes que apoyarse en una unidad supuesta."""
+    sin_red(lambda m: 100.0)
+    monkeypatch.setattr(politica, "_anio_corriente", lambda: 2028)
     v = politica._iaf_12m_moviles()
     assert v and max(v) == "2025-12", "2026 sin ancla no puede tener ventanas"
