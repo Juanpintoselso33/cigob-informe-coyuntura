@@ -2833,14 +2833,35 @@ def _ba_credenciales() -> tuple | None:
     return (cid, sec) if cid and sec else None
 
 
+def _gtfs_sin_guiones(x):
+    """El canal de colectivos antepone «_» a cada campo (`_entity`, `_alert`,
+    `_cause`); el de subtes, no. Se lleva todo a los nombres del estándar."""
+    if isinstance(x, dict):
+        return {k.lstrip("_"): _gtfs_sin_guiones(v) for k, v in x.items()}
+    if isinstance(x, list):
+        return [_gtfs_sin_guiones(v) for v in x]
+    return x
+
+
+def _gtfs_entidades(cuerpo) -> list:
+    """Las alertas del canal, o error si no trae la lista: un formato que no se
+    reconoce no puede contar como «se muestreó y no había» (los colectivos
+    dieron cero del 2-jul-2026 al 1-ene-2027 por eso)."""
+    cuerpo = _gtfs_sin_guiones(cuerpo)
+    if not isinstance(cuerpo, dict) or "entity" not in cuerpo:
+        raise ValueError("respuesta sin la lista de alertas: ¿cambió el formato?")
+    return cuerpo["entity"] or []
+
+
 def _alerta_es_manifestacion(alert: dict) -> bool:
     if alert.get("cause") == GTFS_CAUSE_DEMONSTRATION:
         return True
     textos = []
     for campo in ("header_text", "description_text"):
-        for t in (alert.get(campo) or {}).get("translation", []):
+        for t in (alert.get(campo) or {}).get("translation") or []:
             textos.append(str(t.get("text", "")))
-    blob = " ".join(textos).lower()
+    # «puesta en marcha» o «marcha reducida» hablan del servicio, no de una protesta
+    blob = re.sub(r"\b(en marcha|marcha (reducida|lenta))\b", " ", " ".join(textos).lower())
     return any(kw in blob for kw in PIQUETE_KEYWORDS)
 
 
@@ -2863,13 +2884,15 @@ def actualizar_alertas_manifestacion() -> dict | None:
                              params={"json": 1, "client_id": cid, "client_secret": sec},
                              headers=HTTP_HEADERS, timeout=HTTP_TIMEOUT)
             r.raise_for_status()
+            entidades = _gtfs_entidades(r.json())
             ok_algun_feed = True
-            for ent in r.json().get("entity", []):
-                alert = ent.get("alert", {})
+            for ent in entidades:
+                alert = ent.get("alert") or {}
                 if _alerta_es_manifestacion(alert):
-                    tr = (alert.get("header_text") or {}).get("translation", [])
-                    texto = str(tr[0].get("text", ""))[:120] if tr else ""
-                    encontradas[f"{feed}:{ent.get('id', '')}"] = texto
+                    tr = (alert.get("header_text") or {}).get("translation") or []
+                    texto = str(tr[0].get("text", "")).strip()[:120] if tr else ""
+                    # sin id, el texto distingue una alerta de otra
+                    encontradas[f"{feed}:{ent.get('id') or texto}"] = texto
         except Exception as e:
             _warn(f"alertas_manifestacion ({feed})", e)
     if not ok_algun_feed:
@@ -2882,6 +2905,9 @@ def actualizar_alertas_manifestacion() -> dict | None:
              "dias": {}}
     if PIQUETES_STORE_PATH.exists():
         store = json.loads(PIQUETES_STORE_PATH.read_text(encoding="utf-8"))
+    store.setdefault("_meta", {})["colectivos_sin_leer"] = (
+        "Del 2026-07-02 al 2027-01-01 el canal de colectivos no se leyó (usa otros nombres de "
+        "campo): en esos días {} sólo vale para subtes.")
     hoy = date.today().isoformat()
     dia = store.setdefault("dias", {}).setdefault(hoy, {})
     nuevas = 0

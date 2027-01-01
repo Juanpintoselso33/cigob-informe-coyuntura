@@ -38,8 +38,18 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
   - Los siete por igual: 101,27.
   **Juan, 1-ene: entra en la edición de enero, no en diciembre.** Falta el OK de Luis y Diego. El cambio está
   armado en la rama local `nafta-luz-consumo` (ADR-0459).
-- **[J] Fuentes que publican sólo el último dato: relevarlas.** Si el Monitor se cae unos días, esos datos no
-  se recuperan. Ver cuáles son y si necesitan un aviso propio en Slack.
+- **[J] Fuentes que publican sólo el último dato: relevadas el 1-ene.** Por cuánto aguantan una caída:
+  - **Nada (tiempo real):** alertas de transporte de la Ciudad. No se publican. El canal de colectivos no se leyó
+    nunca entre el 2-jul y el 1-ene (ADR-0014, actualización); arreglado. Corre aparte, dos veces por día.
+  - **Hasta fin de mes:** padrón de empleadores de ARCA (se reemplaza cada semana; se guarda un valor por mes). No
+    se publica.
+  - **Hasta la edición siguiente:** informe provisorio de siniestralidad de la SRT; padrón de jueces de Justicia.
+    Lo ya leído queda guardado.
+  - **Cerca de un año (informes con ventana móvil):** medicamentos, leche, CAC, Scentia, NielsenIQ y Palermo. No se
+    publican.
+  - **No era una de estas: patentamientos comerciales (DNRPA).** El código decía que la fuente sólo trae el mes
+    corriente, pero publica archivos anuales desde 2018. **Decidir:** usarlos ya completa el índice de inversión
+    (15 % del indicador) sin esperar a mayo. Medido con octubre: de -1,05 a -1,85, mismo tramo de puntaje (-2 a 2).
 - **Con fecha:** conciliación judicial, renovar el 11-ene (vence el tope de 14 días). Clave de la API del
   INDEC, renovar en abril (vence el 1-may-2027).
 - **Di Tella:** su planilla no se puede leer; la confianza se carga a mano cada mes (ADR-0455).

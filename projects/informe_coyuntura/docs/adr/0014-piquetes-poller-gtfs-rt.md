@@ -76,3 +76,12 @@ base dic-2023.
   transporte", un subconjunto de los piquetes reales — sesgo a subcontar
   protestas chicas que no desvían líneas. Ambas cosas quedan a la vista en la
   ficha del indicador.
+
+### Actualización (1-ene-2027)
+
+El canal de colectivos antepone «_» a sus campos (`_entity`, `_alert`) y el
+colector buscaba los nombres del estándar: del 2-jul-2026 al 1-ene-2027 los
+184 días muestreados dieron cero y sólo cubren subtes. Ahora se leen los dos, y
+un formato que no se reconoce es un error y no un día sin alertas. Lo que
+publicaron los colectivos en ese lapso no se recupera: los doce meses de
+historia comparable se cuentan desde el 2-ene-2027.
