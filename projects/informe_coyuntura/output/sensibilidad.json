@@ -4,29 +4,29 @@
     "semilla": 20260703,
     "ruido_peso": 0.2,
     "ruido_insumo": 0.05,
-    "snapshot": "2027-01-01T14:15:38.269325-03:00",
+    "snapshot": "2027-01-01T17:57:22.339936+00:00",
     "adr": "0019"
   },
   "itcm": {
-    "valor_publicado": 53.6,
-    "valor_recomputado": 53.6,
+    "valor_publicado": 53.5,
+    "valor_recomputado": 53.5,
     "n_draws": 2000,
     "experimentos": {
       "pesos": {
-        "media": 53.6,
+        "media": 53.5,
         "p05": 52.5,
         "p95": 54.6,
         "desvio": 0.65
       },
       "combinado": {
-        "media": 53.5,
-        "p05": 51.9,
-        "p95": 55.2,
+        "media": 53.4,
+        "p05": 51.8,
+        "p95": 55.1,
         "desvio": 1.0
       },
       "insumos": {
         "media": 53.5,
-        "p05": 52.3,
+        "p05": 52.2,
         "p95": 54.7,
         "desvio": 0.76
       }
@@ -34,23 +34,23 @@
     "leave_one_out": {
       "tcrm": 57.5,
       "terminos_intercambio": 57.5,
+      "desequilibrio_monetario": 55.7,
       "ipc_total": 51.4,
       "iai": 51.4,
-      "desequilibrio_monetario": 55.7,
-      "saldo_comercial_12m": 51.9,
+      "saldo_comercial_12m": 51.8,
       "costo_financiamiento_tesoro": 52.1,
       "resultado_primario": 52.4,
-      "emae_difusion": 54.6,
+      "emae_difusion": 54.5,
       "idc": 54.4,
-      "actividad_tributaria": 54.3,
-      "emae_ia": 54.2,
-      "reservas_bcra": 54.1,
-      "meta_reservas_fmi": 53.1,
+      "actividad_tributaria": 54.2,
+      "emae_ia": 54.1,
+      "meta_reservas_fmi": 53.0,
+      "reservas_bcra": 54.0,
       "credito_privado": 54.0,
       "ipi_manufacturero": 53.9,
+      "recaudacion": 53.6,
       "rem_ipc_12m": 53.5,
-      "reservas_brutas": 53.5,
-      "recaudacion": 53.6
+      "reservas_brutas": 53.5
     },
     "tension": {
       "base": 4.6,
@@ -158,50 +158,50 @@
     }
   },
   "itcp": {
-    "valor_publicado": 79.0,
-    "valor_recomputado": 79.0,
+    "valor_publicado": 78.3,
+    "valor_recomputado": 78.3,
     "n_draws": 2000,
     "experimentos": {
       "pesos": {
-        "media": 79.0,
-        "p05": 78.1,
-        "p95": 79.9,
-        "desvio": 0.53
+        "media": 78.4,
+        "p05": 77.5,
+        "p95": 79.3,
+        "desvio": 0.56
       },
       "combinado": {
-        "media": 78.7,
-        "p05": 77.2,
-        "p95": 80.2,
-        "desvio": 0.91
+        "media": 78.1,
+        "p05": 76.5,
+        "p95": 79.6,
+        "desvio": 0.94
       },
       "insumos": {
-        "media": 78.7,
-        "p05": 77.5,
-        "p95": 79.9,
-        "desvio": 0.73
+        "media": 78.1,
+        "p05": 76.8,
+        "p95": 79.2,
+        "desvio": 0.74
       }
     },
     "leave_one_out": {
-      "eficacia_legislativa": 83.2,
-      "insistencias_vetos": 77.5,
-      "rechazos_decretos": 77.5,
-      "apoyo_comercio": 77.6,
-      "apoyo_empresario": 80.2,
-      "alineamiento_senadores_prov": 80.1,
-      "adhesion_reformas_provincial": 77.9,
-      "cobertura_judicial": 79.8,
+      "eficacia_legislativa": 82.6,
+      "apoyo_comercio": 76.8,
+      "insistencias_vetos": 76.9,
+      "rechazos_decretos": 76.9,
       "apoyo_campo": 79.7,
-      "conflictividad_nacional": 78.3,
-      "cohesion_bloque": 78.4,
-      "apoyo_construccion": 78.4,
-      "votos_sobre_bancas": 79.5,
-      "jornadas_individuales_no_trabajadas_12m": 79.4
+      "alineamiento_senadores_prov": 79.5,
+      "adhesion_reformas_provincial": 77.2,
+      "apoyo_empresario": 79.4,
+      "cobertura_judicial": 79.2,
+      "conflictividad_nacional": 77.6,
+      "apoyo_construccion": 77.6,
+      "votos_sobre_bancas": 78.9,
+      "cohesion_bloque": 77.8,
+      "jornadas_individuales_no_trabajadas_12m": 78.8
     },
     "tension": {
-      "base": 2.1,
+      "base": 2.2,
       "rango_combinado": [
         2.0,
-        2.3
+        2.4
       ]
     }
   }

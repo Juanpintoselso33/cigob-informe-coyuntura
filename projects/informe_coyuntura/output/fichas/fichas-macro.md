@@ -35,7 +35,7 @@ El puntaje del ITCM y el de cada dimensión van de 0 a 100, donde 100 es la mejo
 
 | | | | |
 |---|---|---|---|
-| **ITCM: 53,6** | **AMARILLO** | Moderadamente apretado | 19 indicadores: 4 en verde · 7 en amarillo · 6 en naranja · 2 en rojo |
+| **ITCM: 53,5** | **AMARILLO** | Moderadamente apretado | 19 indicadores: 4 en verde · 7 en amarillo · 6 en naranja · 2 en rojo |
 Componentes que puntúan en este corte: 19 de 19 publicados.
 
 ## Dimensiones
@@ -43,7 +43,7 @@ Componentes que puntúan en este corte: 19 de 19 publicados.
 | Dimensión | Qué mide | Puntaje | Color | Peso |
 |---|---|---|---|---|
 | Estabilidad monetaria-inflacionaria | La estabilidad de la moneda desde seis señales complementarias. | 54,9 | AMARILLO | 31,4 % |
-| Actividad e inversión | Si la economía crece y si alguien apuesta al futuro. | 37,0 | NARANJA | 23,0 % |
+| Actividad e inversión | Si la economía crece y si alguien apuesta al futuro. | 36,8 | NARANJA | 23,0 % |
 | Cuentas fiscales | Si las cuentas del Estado cierran: el resultado primario sobre lo recaudado y la recaudación real. | 60,6 | AMARILLO | 19,2 % |
 | Sector externo | Qué tan holgada está la economía frente al resto del mundo. | 58,8 | AMARILLO | 15,8 % |
 | Capacidad y costo del financiamiento | Si hay combustible para la economía y a qué precio: capacidad prestable del sistema financiero, crédito real otorgado y el costo del Tesoro. | 65,2 | AMARILLO | 10,6 % |
@@ -71,7 +71,7 @@ Agrupados por dimensión. La columna de peso dice cuánto mueve cada indicador e
 | Actividad económica (frente a un año atrás) | El pulso mensual de la actividad económica: cuánto creció o cayó respecto de un año atrás. | −1,84 % interanual | NARANJA | 9,7 % |
 | Amplitud del crecimiento (sectores en alza) | De los quince sectores en que el Instituto Nacional de Estadística y Censos (INDEC) divide la actividad económica… | 26,67 % de sectores en crecimiento interanual | ROJO | 3,2 % |
 | Producción industrial (frente a un año atrás) | Cuánto produce la industria manufacturera respecto de un año atrás, promediado en tres meses. | −2,46 % interanual (promedio de 3 meses) | NARANJA | 3,2 % |
-| Inversión física | Índice Anticipador de Inversión. | −1,05 % interanual ponderado | AMARILLO | 6,9 % |
+| Inversión física | Índice Anticipador de Inversión. | −1,85 % interanual ponderado | AMARILLO | 6,9 % |
 | **DIMENSIÓN: Cuentas fiscales** | | | | |
 | Actividad tributaria (impuesto al valor agregado + impuesto al cheque) | Cuánto crecieron, en términos reales y respecto de un año atrás, el impuesto al valor agregado (IVA) que cobra la… | −4,67 % interanual real (compuesto del impuesto al valor agregado y el impuesto al cheque) | NARANJA | 3,8 % |
 | Base imponible real (nación + Ingresos Brutos interjurisdiccionales) | Índice de recaudación interna en términos reales, ajustado por estacionalidad y comparado con el cuarto trimestre de… | 95,1 índice (100 = 4º trimestre de 2023) | AMARILLO | 5,8 % |
@@ -1595,7 +1595,7 @@ Ponderación vigente en el ITCM: 5,2 % efectivo. El color es una lectura adicion
 
 | | | | |
 |---|---|---|---|
-| **Hoy: −1,05 % interanual ponderado** (2026-10) | **AMARILLO** | Peso efectivo 6,9 % del ITCM | Cinturón Macroeconomía |
+| **Hoy: −1,85 % interanual ponderado** (2026-10) | **AMARILLO** | Peso efectivo 6,9 % del ITCM | Cinturón Macroeconomía |
 
 ## Identificación
 
@@ -1637,13 +1637,13 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- -1.0 % interanual = construcción -3.2% · bienes de capital importados +2.9% (mes común: 2026-10) — BK 2026-11 (provisorio, no puntúa): +14.6%
+- -1.9 % interanual = construcción -3.2% · bienes de capital importados +2.9% · patentamientos -6.5% (mes común: 2026-10) — BK 2026-11 (provisorio, no puntúa): +14.6%
 
 ## Color vigente y por qué
 
-Dato vigente: −1,05 % interanual ponderado (2026-10).
+Dato vigente: −1,85 % interanual ponderado (2026-10).
 
-−1,05 % interanual ponderado está en Amarillo, a 10,12 del límite con Naranja (−11,17).
+−1,85 % interanual ponderado está en Amarillo, a 9,32 del límite con Naranja (−11,17).
 
 **Color vigente: AMARILLO**
 

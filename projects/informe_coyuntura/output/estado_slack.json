@@ -125,8 +125,8 @@
       "iai": {
         "cinturon": "macro",
         "color": "amarillo",
-        "tension": 4.1,
-        "valor": -1.05,
+        "tension": 4.2,
+        "valor": -1.85,
         "unidad": "% interanual ponderado",
         "fecha_dato": "2026-10-01"
       },
@@ -168,15 +168,15 @@
         "tension": 0.0,
         "valor": 1.0,
         "unidad": "saldo de postura (−1 a +1, 12m móviles)",
-        "fecha_dato": "2026-11-01"
+        "fecha_dato": "2027-01-01"
       },
       "apoyo_campo": {
         "cinturon": "politica",
-        "color": "amarillo",
-        "tension": 4.5,
-        "valor": -0.163,
+        "color": "naranja",
+        "tension": 6.2,
+        "valor": -0.417,
         "unidad": "saldo de postura (−1 a +1, 12m móviles)",
-        "fecha_dato": "2026-11-01"
+        "fecha_dato": "2027-01-01"
       },
       "apoyo_construccion": {
         "cinturon": "politica",
@@ -394,6 +394,22 @@
         "unidad": "índice (2017 = 100, desestacionalizado)",
         "fecha_dato": "2026-10-01"
       },
+      "consumo_naftas": {
+        "cinturon": "vida_cotidiana",
+        "color": "naranja",
+        "tension": 6.5,
+        "valor": 224.5,
+        "unidad": "litros de nafta por habitante (12 meses)",
+        "fecha_dato": "2026-11-01"
+      },
+      "consumo_electricidad": {
+        "cinturon": "vida_cotidiana",
+        "color": "naranja",
+        "tension": 5.1,
+        "valor": 1540.8,
+        "unidad": "kWh residenciales por habitante (12 meses)",
+        "fecha_dato": "2026-09-01"
+      },
       "mora_familias": {
         "cinturon": "vida_cotidiana",
         "color": "rojo",
@@ -590,7 +606,7 @@
         "cinturon": "politica",
         "nombre": "Sector empresarial",
         "color": "amarillo",
-        "tension": 3.0
+        "tension": 3.4
       },
       "vida_cotidiana.ingresos": {
         "cinturon": "vida_cotidiana",
@@ -665,17 +681,17 @@
         "tension": 0.0
       }
     },
-    "score_global": 3.3,
+    "score_global": 3.4,
     "cinturon_dominante": "vida_cotidiana",
     "riesgo": "político",
     "multicinturon": false,
     "cinturones": {
       "macro": {
-        "score": 4.6,
+        "score": 4.7,
         "estado": "en_tension"
       },
       "politica": {
-        "score": 2.1,
+        "score": 2.2,
         "estado": "estable"
       },
       "vida_cotidiana": {

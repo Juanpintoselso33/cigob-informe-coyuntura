@@ -1,6 +1,6 @@
 {
   "cinturon": "gestion",
-  "generated_at": "2027-01-01T16:33:00.031512",
+  "generated_at": "2027-01-01T17:33:40.879838",
   "score": 1.6,
   "itcg": {
     "valor": 84.5,
@@ -157,16 +157,16 @@
       "cotizaciones": {
         "ccl": {
           "venta": 1750.6,
-          "actualizado_en": "2027-01-01T13:02:00-03:00"
+          "actualizado_en": "2027-01-01T14:02:00-03:00"
         },
         "mayorista": {
           "venta": 1630.0,
           "actualizado_en": "2026-12-30T17:16:00-03:00"
         }
       },
-      "detalle_txt": "Contado con liquidación venta 1750.60 (2027-01-01T13:02:00-03:00) / mayorista venta 1630.00 (2026-12-30T17:16:00-03:00). Corte: fecha de la cotización más antigua; no equivale a una medición de restricciones legales.",
+      "detalle_txt": "Contado con liquidación venta 1750.60 (2027-01-01T14:02:00-03:00) / mayorista venta 1630.00 (2026-12-30T17:16:00-03:00). Corte: fecha de la cotización más antigua; no equivale a una medición de restricciones legales.",
       "desactualizado": false,
-      "obtenido_en": "2027-01-01T16:31:26",
+      "obtenido_en": "2027-01-01T17:32:08",
       "en_indice": true,
       "dimension": "reformas_economicas",
       "puntaje_itcg": 85.6,
@@ -181,7 +181,7 @@
       "desactualizado": false,
       "fuente_url": "https://www.indec.gob.ar/ftp/cuadros/economia/ica_cuadros_18_12_26.xls",
       "advertencia_fuente": null,
-      "obtenido_en": "2027-01-01T16:31:32",
+      "obtenido_en": "2027-01-01T17:32:15",
       "detalle_txt": "US$ 1.045 M recaudados por derechos de impo+expo y tasa de estadística sobre US$ 16.793 M de intercambio (2026-10) · canal aduanero sin fuente pública",
       "en_indice": true,
       "dimension": "reformas_economicas",
@@ -212,7 +212,7 @@
         "Sector Inmobiliario": 18
       },
       "detalle_txt": "19.775 artículos modificados o eliminados desde el 10 de diciembre de 2023 (+1774 en el mes) · los produjeron 881 normas de desregulación, que modificaron o eliminaron 4418 normas anteriores",
-      "obtenido_en": "2027-01-01T16:31:37",
+      "obtenido_en": "2027-01-01T17:32:17",
       "en_indice": true,
       "dimension": "reformas_economicas",
       "puntaje_itcg": 79.1,
@@ -233,7 +233,7 @@
       "var_planta_civil": -19.0,
       "fecha_desglose_fuerzas": "2026-02",
       "detalle_txt": "178.021 agentes (2026-11) frente a 231.305 en diciembre de 2023 · universo: Administración Pública Nacional, INCLUYE fuerzas armadas y de seguridad (~10% de la dotación), NO incluye empresas del Estado · fuerzas armadas y de seguridad se redujeron menos (-15,24%): sin ellas, la planta civil varía -19,0% (a 2026-02) · empresas del Estado varían -24,29% aparte; el universo completo varía -23,44%",
-      "obtenido_en": "2027-01-01T16:31:39",
+      "obtenido_en": "2027-01-01T17:32:19",
       "en_indice": true,
       "dimension": "reforma_estado",
       "puntaje_itcg": 90.7,
@@ -247,7 +247,7 @@
       "fecha_dato": "2026-11-01",
       "desactualizado": false,
       "detalle_txt": "Promedio mensual de diciembre de 2025 a noviembre de 2026 contra el de enero a diciembre de 2023, descontada la inflación",
-      "obtenido_en": "2027-01-01T16:31:42",
+      "obtenido_en": "2027-01-01T17:32:23",
       "en_indice": true,
       "dimension": "reforma_estado",
       "puntaje_itcg": 100.0,
@@ -261,7 +261,7 @@
       "fecha_dato": "2026-09-01",
       "desactualizado": false,
       "detalle_txt": "$ 1,67 billones. base caja (2026-09) frente a $ 0,44 billones (2023-09) · inflación del período ×5,4",
-      "obtenido_en": "2027-01-01T16:31:42",
+      "obtenido_en": "2027-01-01T17:32:24",
       "en_indice": false,
       "dimension": "reforma_estado",
       "suspendido": {
@@ -351,7 +351,7 @@
         }
       ],
       "detalle_txt": "11 actos de disolución o cierre de organismos desde diciembre de 2023 (45 = plan completo) · 9 excluidos por falso positivo o por revertidos por el Congreso · 1 sin clasificar todavía, no cuentan",
-      "obtenido_en": "2027-01-01T16:32:01",
+      "obtenido_en": "2027-01-01T17:32:43",
       "en_indice": false,
       "dimension": "reforma_estado",
       "suspendido": {
@@ -440,7 +440,7 @@
       "fci_cese_registrados": 0,
       "menciones_bo": 12,
       "detalle_txt": "Evaluación al 2027-01-01; consulta CNV de esa fecha. Revisión normativa del 2026-10-26 y judicial del 2026-10-20; la descarga CNV no actualiza esas revisiones. Según el registro curado: 2 de 2 actos fundamentales vigentes (Ley 27.802 2026-03-06 · Decreto 408/2026 2026-06-01) · 5 de 5 hitos de construcción · Resolución General 1167/2026 2026-09-17 · Resolución General 5907/2026 2026-10-01 · Oferta bancaria 2026-10-24 · régimen VIGENTE · 0 fondos de asistencia laboral registrados en CNV · la inconstitucionalidad de la ley todavía se discute en «CGTRA c/ Estado Nacional s/ Acción Declarativa» · contexto: 0 fondos de cese en CNV · 12 menciones del Fondo de Asistencia Laboral en el Boletín Oficial desde marzo de 2026",
-      "obtenido_en": "2027-01-01T16:32:04",
+      "obtenido_en": "2027-01-01T17:32:46",
       "en_indice": true,
       "dimension": "reforma_laboral",
       "puntaje_itcg": 100.0,
@@ -455,7 +455,7 @@
       "desactualizado": false,
       "juicios_12m": 128115,
       "detalle_txt": "128.115 juicios en 12 meses (hasta 2026-09) frente a 128.006 previos",
-      "obtenido_en": "2027-01-01T16:32:05",
+      "obtenido_en": "2027-01-01T17:32:47",
       "en_indice": false,
       "dimension": "reforma_laboral",
       "suspendido": {
@@ -475,7 +475,7 @@
       "desactualizado": false,
       "indice_por_mil": 23.14,
       "detalle_txt": "Enero a septiembre de 2026: 230.401 casos de AT y EP con baja (23,14 por mil cubiertos) contra 247.092 (24,35 por mil) en el mismo período del año anterior",
-      "obtenido_en": "2027-01-01T16:32:08",
+      "obtenido_en": "2027-01-01T17:32:50",
       "en_indice": true,
       "dimension": "reforma_laboral",
       "puntaje_itcg": 75.0,
@@ -490,7 +490,7 @@
       "desactualizado": false,
       "juicios_12m": 61853,
       "detalle_txt": "61.853 juicios entrados en 1ª instancia en los 12 meses hasta el 1º semestre de 2026 frente a 55.040 en los 12 previos (sólo Capital)",
-      "obtenido_en": "2027-01-01T16:32:24",
+      "obtenido_en": "2027-01-01T17:33:05",
       "en_indice": true,
       "dimension": "reforma_laboral",
       "puntaje_itcg": 40.2,
@@ -692,7 +692,7 @@
         "relectura_pendiente": []
       },
       "detalle_txt": "8 empresas · etapa promedio 2,12/4 · cerradas: Transener · 10 norma(s) nueva(s) del Boletín Oficial sin revisar",
-      "obtenido_en": "2027-01-01T16:32:36",
+      "obtenido_en": "2027-01-01T17:33:17",
       "en_indice": true,
       "dimension": "privatizaciones_inversion",
       "puntaje_itcg": 73.1,
@@ -710,7 +710,7 @@
       "proyectos_evaluacion": 25,
       "inversion_evaluacion_musd": 135250,
       "detalle_txt": "32 proyectos aprobados por US$ 131.467M → 131,5% de la promesa de US$ 100.000M",
-      "obtenido_en": "2027-01-01T16:32:36",
+      "obtenido_en": "2027-01-01T17:33:17",
       "en_indice": true,
       "dimension": "privatizaciones_inversion",
       "puntaje_itcg": 100.0,
@@ -776,7 +776,7 @@
         "etapa_ii_b": 100.0
       },
       "detalle_txt": "9.091 de 9.091 km adjudicados · I: adjudicada por Resolución 80 / 2025 (2025-11-19) · II-B: adjudicada por Resolución 1149 / 2026 (2026-07-28) · II: adjudicada por Resolución 706 / 2026 (2026-05-15) · III: adjudicada por Resolución 1379 / 2026 (2026-08-24)",
-      "obtenido_en": "2027-01-01T16:32:41",
+      "obtenido_en": "2027-01-01T17:33:22",
       "en_indice": true,
       "dimension": "privatizaciones_inversion",
       "puntaje_itcg": 100.0,
@@ -796,7 +796,7 @@
         "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/305588/20240410"
       },
       "detalle_txt": "Unidades de gestión y de certificación sin actividad desde el 2024-04-10 (Resolución 84/2024 del Ministerio de Capital Humano, art. 6: «cese de las actividades de las Unidades de Gestión y de las Unidades de Certificación del Potenciar Trabajo») · Mide el acto que eliminó a los intermediarios del circuito; no acredita cómo se paga cada prestación ni que no haya intermediación informal.",
-      "obtenido_en": "2027-01-01T16:32:42",
+      "obtenido_en": "2027-01-01T17:33:23",
       "en_indice": true,
       "dimension": "social_orden",
       "puntaje_itcg": 100.0,
@@ -815,7 +815,7 @@
       },
       "advertencia_fuente": "",
       "detalle_txt": "240 cortes en la Ciudad de Buenos Aires en 2025 frente a 931 en 2023 (Diagnóstico Político, consultora privada; base 2023 estimada desde una participación redondeada)",
-      "obtenido_en": "2027-01-01T16:32:42",
+      "obtenido_en": "2027-01-01T17:33:23",
       "en_indice": true,
       "dimension": "social_orden",
       "puntaje_itcg": 99.0,
@@ -887,7 +887,7 @@
         }
       },
       "detalle_txt": "5 de 5 hitos cumplidos. Contexto: 32.2 % de los usuarios de prepagas con aportes derivados directo — 2.796.899 beneficiarios derivados directo a 72 prepagas inscriptas (09/2026) / 8.693.041 usuarios de prepagas (RNEMP 08/2026); canal inexistente pre-DNU 70/23. El portal referencia RNEMP con un enlace inactivo; el archivo público responde.",
-      "obtenido_en": "2027-01-01T16:32:44",
+      "obtenido_en": "2027-01-01T17:33:24",
       "en_indice": true,
       "dimension": "social_orden",
       "puntaje_itcg": 100.0,
@@ -902,7 +902,7 @@
       "desactualizado": false,
       "dias_muestreados_mes": 1,
       "detalle_txt": "0 alertas en 1 días muestreados de 2027-01 · acumula desde 2026-07-02 (sin baseline 2023)",
-      "obtenido_en": "2027-01-01T16:32:45",
+      "obtenido_en": "2027-01-01T17:33:26",
       "en_indice": false
     },
     "protestas_caba": {
@@ -913,7 +913,7 @@
       "cobertura_hasta": "2026-12-18",
       "referencia_temporal": "mes de inicio de las semanas ACLED",
       "desactualizado": false,
-      "obtenido_en": "2027-01-01T16:33:00",
+      "obtenido_en": "2027-01-01T17:33:40",
       "eventos_2023": 240,
       "var_vs_2023": 18.8,
       "detalle_txt": "285 eventos en 12 meses (grupos hasta 2026-11) frente a 240 en la base 2023 (+18,8%) — semanas sábado–viernes agrupadas por su mes de inicio. Cuenta marchas y concentraciones, no cortes: contrastar con el protocolo",

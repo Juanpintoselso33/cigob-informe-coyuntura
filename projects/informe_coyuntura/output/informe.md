@@ -1,7 +1,7 @@
 ---
 periodo: "2027-01"
-generado: "2027-01-01 14:15:38"
-score_global: 3.3
+generado: "2027-01-01 17:57:22"
+score_global: 3.4
 barbarismo_activo: "político"
 cinturon_dominante: "vida_cotidiana"
 alerta_multicinturon: false
@@ -10,11 +10,11 @@ schema_version: "1.2.0"
 
 # Informe de Coyuntura — 2027-01
 
-**Score global:** 3.3/10  |  **Riesgo dominante:** político (vida_cotidiana, 4.9/10)
+**Score global:** 3.4/10  |  **Riesgo dominante:** político (vida_cotidiana, 4.9/10)
 
 ## Cinturones
 
-### 🟡 Macro — score 4.6/10 (en_tension)
+### 🟡 Macro — score 4.7/10 (en_tension)
 *Riesgo de barbarismo: tecnocrático*
 
 | Indicador | Valor | Unidad | Fecha | Estado |
@@ -37,7 +37,7 @@ schema_version: "1.2.0"
 | rem_ipc_12m | 23.5 | % anual esperado | 2026-11-30 | fresco |
 | idm | -0.99 | puntos porcentuales (brecha interanual real) | 2026-11-01 | fresco |
 | desequilibrio_monetario | 79.04 | puntos de tensión (0-100) | 2026-11-01 | fresco |
-| iai | -1.05 | % interanual ponderado | 2026-10-01 | fresco |
+| iai | -1.85 | % interanual ponderado | 2026-10-01 | fresco |
 | icip | 14.79 | % interanual ponderado | 2026-08-01 | fresco |
 | credito_privado | -0.1 | % interanual real (crédito en pesos) | 2026-11-01 | fresco |
 | costo_financiamiento_tesoro | 5.94 | % real anual (tasa efectiva anual frente a la inflación esperada) | 2026-11-01 | fresco |
@@ -46,14 +46,14 @@ schema_version: "1.2.0"
 | base_monetaria | 7.68 | % mensual nominal | 2026-12-28 | fresco |
 | tc_mayorista | 0.69 | % mensual | 2026-12-30 | fresco |
 
-### 🟢 Politica — score 2.1/10 (estable)
+### 🟢 Politica — score 2.2/10 (estable)
 *Riesgo de barbarismo: político*
 
 | Indicador | Valor | Unidad | Fecha | Estado |
 |---|---|---|---|---|
 | apoyo_empresario | -0.333 | saldo de postura (−1 a +1, 12m móviles) | 2027-01-01 | fresco |
-| apoyo_comercio | 1.0 | saldo de postura (−1 a +1, 12m móviles) | 2026-11-01 | ⚠ cache |
-| apoyo_campo | -0.163 | saldo de postura (−1 a +1, 12m móviles) | 2026-11-01 | ⚠ cache |
+| apoyo_comercio | 1.0 | saldo de postura (−1 a +1, 12m móviles) | 2027-01-01 | fresco |
+| apoyo_campo | -0.417 | saldo de postura (−1 a +1, 12m móviles) | 2027-01-01 | fresco |
 | apoyo_construccion | 0.333 | saldo de postura (−1 a +1, 12m móviles) | 2027-01-01 | fresco |
 | conflictividad_nacional | -25.4 | % frente a 2023 | 2026-11-01 | fresco |
 | jornadas_individuales_no_trabajadas_12m | 5403382 | jornadas individuales no trabajadas (12m) | 2026-10-01 | fresco |
@@ -133,7 +133,7 @@ schema_version: "1.2.0"
 
 ## Advertencias
 
-- `desactualizado:politica:apoyo_comercio,apoyo_campo,adhesion_reformas_provincial`
+- `desactualizado:politica:adhesion_reformas_provincial`
 
 ---
-*Generado por CIGOB — 2027-01-01 14:15:38 — schema 1.2.0*
+*Generado por CIGOB — 2027-01-01 17:57:22 — schema 1.2.0*
