@@ -27,8 +27,12 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
   `consumo_supermercados` (0457), `ipi_manufacturero` y `alquiler_real` (0458). Completar también
   `indicadores` en esos ADR. Sumar `iaf_transferencias`: también hereda la unidad el año recién cerrado
   (ADR-0353, actualización del 1-ene-2027).
-- **Comunicados sin codificar al 1-ene:** CAC («Presente y futuro de la economía argentina») y SRA (266,
-  inundaciones en el norte). La serie de cada uno se corta hasta codificarlos.
+- **Comunicados de fin de diciembre codificados el 1-ene** (CAC, apoyo; SRA 266 y 268, neutros; dos lecturas
+  ciegas en acuerdo). Diciembre del campo cierra en -0,011 (noviembre, -0,163). La corrida del 31 todavía no los
+  tiene: al armar la edición, ver si se publica el campo con noviembre o con diciembre.
+- **Campo en enero: salta a -0,417 porque la Rural deja de promediar** (2 comunicados con postura en doce meses;
+  el mínimo es 4). No es que el campo critique más: se va la cámara que más apoyaba. Ver con Luis si el cambio de
+  cámaras se aclara en la tarjeta.
 - **[L] Nafta y luz en «Consumo», suma cero: decidir.** El peso de la dimensión en el índice no cambia. Falta
   el documento de Luis con las ponderaciones: se buscó el 28-dic en WhatsApp, Drive, correo y Slack y no está.
   Medido con los datos de ese día (nafta 92,9; luz 99,7; índice de impacto social hoy 100,87):
@@ -49,7 +53,7 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
     publican.
   - **No era una de estas: patentamientos comerciales (DNRPA).** El código decía que la fuente sólo trae el mes
     corriente, pero publica archivos anuales desde 2018. **Decidir:** usarlos ya completa el índice de inversión
-    (15 % del indicador) sin esperar a mayo. Medido con octubre: de -1,05 a -1,85, mismo tramo de puntaje (-2 a 2).
+    (15 % del indicador) sin esperar a mayo. Medido con octubre: de -1,05 a -1,85, y el puntaje de 58,9 a 58,2.
 - **Con fecha:** conciliación judicial, renovar el 11-ene (vence el tope de 14 días). Clave de la API del
   INDEC, renovar en abril (vence el 1-may-2027).
 - **Di Tella:** su planilla no se puede leer; la confianza se carga a mano cada mes (ADR-0455).

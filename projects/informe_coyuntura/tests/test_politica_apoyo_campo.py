@@ -208,7 +208,8 @@ def test_el_saldo_es_el_promedio_simple_de_los_saldos_de_cada_camara():
     aporta su saldo y el indicador es el promedio. Recuento independiente del código."""
     fecha, valor = politica.apoyo_campo_serie()[-1]
     saldos = _saldos_a_mano(fecha)
-    assert set(saldos) == CAMARAS
+    # Qué cámaras llegan al mínimo cambia con la ventana: en enero de 2027 la SRA quedó en 2.
+    assert saldos and set(saldos) <= CAMARAS
     assert round(sum(s for _, _, s in saldos.values()) / len(saldos), 3) == valor
     card = politica.fetch_apoyo_campo()
     assert card["saldos_por_camara"] == {k: round(v[2], 3) for k, v in saldos.items()}
@@ -219,11 +220,14 @@ def test_el_saldo_es_el_promedio_simple_de_los_saldos_de_cada_camara():
 def test_el_promedio_por_camara_no_es_el_saldo_de_todas_las_notas_juntas():
     """La CRA publica varias veces más que las otras dos: sumando todas las notas decidiría
     sola. El promedio por cámara tiene que dar otra cosa."""
-    card = politica.fetch_apoyo_campo()
-    a, c = card["apoyos_ventana"], card["criticas_ventana"]
-    juntas = round((a - c) / (a + c), 3)
-    assert card["valor"] != juntas and card["valor"] > juntas
-    assert card["saldos_por_camara"]["CRA"] < card["valor"] < card["saldos_por_camara"]["SRA"]
+    # Mes cerrado y fijo, con las tres cámaras en la ventana.
+    fecha = "2026-12-01"
+    saldos = _saldos_a_mano(fecha)
+    assert set(saldos) == CAMARAS
+    a, c = sum(v[0] for v in saldos.values()), sum(v[1] for v in saldos.values())
+    valor = dict(politica.apoyo_campo_serie())[fecha]
+    assert valor > round((a - c) / (a + c), 3)
+    assert saldos["CRA"][2] < valor < saldos["SRA"][2]
 
 
 def test_una_camara_que_no_llega_al_minimo_no_promedia(tmp_path):
