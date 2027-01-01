@@ -143,6 +143,7 @@ fecha,indicador,valor,unidad,fuente
 2023-11-01,tcrm,83.2,índice (base dic-2015),BCRA ITCRM
 2023-10-01,tcrm,89.64,índice (base dic-2015),BCRA ITCRM
 2023-09-01,tcrm,100.67,índice (base dic-2015),BCRA ITCRM
+2023-08-01,tcrm,104.83,índice (base dic-2015),BCRA ITCRM
 2026-09-01,tcr_terminos_intercambio,48.3,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
 2026-08-01,tcr_terminos_intercambio,53.6,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
 2026-07-01,tcr_terminos_intercambio,53.5,puntaje (0-100),BCRA ITCRM + INDEC términos del intercambio (vía datos.gob.ar)
@@ -1245,6 +1246,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,reservas_brutas,26690.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2024-01-01,reservas_brutas,27642.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2023-12-01,reservas_brutas,23073.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
+2023-11-01,reservas_brutas,21513.0,millones de dólares,"BCRA — reservas internacionales (API, variable 1), fin de mes"
 2026-11-01,reservas_bcra,5532.0,millones de dólares netos,BCRA Planilla SDDS (netas estrictas)
 2026-10-01,reservas_bcra,6427.0,millones de dólares netos,BCRA Planilla SDDS (netas estrictas)
 2026-09-01,reservas_bcra,7465.0,millones de dólares netos,BCRA Planilla SDDS (netas estrictas)
@@ -2287,6 +2289,7 @@ fecha,indicador,valor,unidad,fuente
 2024-01-01,idm,4.35,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
 2023-12-01,idm,4.23,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
 2023-11-01,idm,-5.24,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
+2023-10-01,idm,3.21,pp (brecha i.a. real),BCRA (M3/M2 privado) + IPC INDEC
 2026-11-01,idc,-0.36,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-10-01,idc,-0.34,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-09-01,idc,-0.38,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
@@ -2324,6 +2327,7 @@ fecha,indicador,valor,unidad,fuente
 2024-01-01,idc,-1.84,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2023-12-01,idc,-2.26,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2023-11-01,idc,-0.64,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
+2023-10-01,idc,0.48,σ vs. su historia,BCRA (BADLAR/depósitos/préstamos) + IPC INDEC
 2026-08-01,icip,14.79,% i.a. ponderado,INDEC (servicios informática + productividad)
 2026-07-01,icip,13.63,% i.a. ponderado,INDEC (servicios informática + productividad)
 2026-06-01,icip,2.89,% i.a. ponderado,INDEC (servicios informática + productividad)
@@ -2361,6 +2365,7 @@ fecha,indicador,valor,unidad,fuente
 2023-10-01,icip,-13.26,% i.a. ponderado,INDEC (servicios informática + productividad)
 2023-09-01,icip,-31.73,% i.a. ponderado,INDEC (servicios informática + productividad)
 2023-08-01,icip,-34.68,% i.a. ponderado,INDEC (servicios informática + productividad)
+2023-07-01,icip,-7.49,% i.a. ponderado,INDEC (servicios informática + productividad)
 2026-10-01,iai,-1.05,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
 2026-09-01,iai,-0.33,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
 2026-08-01,iai,-1.74,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
@@ -2398,6 +2403,7 @@ fecha,indicador,valor,unidad,fuente
 2023-12-01,iai,-19.92,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
 2023-11-01,iai,-8.1,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
 2023-10-01,iai,0.75,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
+2023-09-01,iai,-3.82,% i.a. ponderado,INDEC (ISAC + bienes de capital importados)
 2026-10-01,emae_ia,-1.84,% i.a.,INDEC (Catálogo API-INDEC)
 2026-09-01,emae_ia,-1.1,% i.a.,INDEC (Catálogo API-INDEC)
 2026-08-01,emae_ia,-1.5,% i.a.,INDEC (Catálogo API-INDEC)

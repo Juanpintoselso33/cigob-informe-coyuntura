@@ -4,7 +4,7 @@
     "semilla": 20260703,
     "ruido_peso": 0.2,
     "ruido_insumo": 0.05,
-    "snapshot": "2026-12-31T04:06:00.890204+00:00",
+    "snapshot": "2027-01-01T16:56:55.394973+00:00",
     "adr": "0019"
   },
   "itcm": {
@@ -156,50 +156,50 @@
     }
   },
   "itcp": {
-    "valor_publicado": 79.3,
-    "valor_recomputado": 79.3,
+    "valor_publicado": 79.0,
+    "valor_recomputado": 79.0,
     "n_draws": 2000,
     "experimentos": {
       "pesos": {
-        "media": 79.4,
-        "p05": 78.5,
-        "p95": 80.2,
+        "media": 79.0,
+        "p05": 78.1,
+        "p95": 79.9,
         "desvio": 0.53
       },
       "combinado": {
-        "media": 79.1,
-        "p05": 77.6,
-        "p95": 80.6,
-        "desvio": 0.92
+        "media": 78.7,
+        "p05": 77.2,
+        "p95": 80.2,
+        "desvio": 0.91
       },
       "insumos": {
-        "media": 79.1,
-        "p05": 77.8,
-        "p95": 80.3,
+        "media": 78.7,
+        "p05": 77.5,
+        "p95": 79.9,
         "desvio": 0.73
       }
     },
     "leave_one_out": {
-      "eficacia_legislativa": 83.6,
-      "insistencias_vetos": 77.9,
-      "rechazos_decretos": 77.9,
-      "apoyo_empresario": 80.7,
-      "apoyo_comercio": 78.1,
-      "alineamiento_senadores_prov": 80.5,
-      "adhesion_reformas_provincial": 78.2,
+      "eficacia_legislativa": 83.2,
+      "insistencias_vetos": 77.5,
+      "rechazos_decretos": 77.5,
+      "apoyo_comercio": 77.6,
+      "apoyo_empresario": 80.2,
+      "alineamiento_senadores_prov": 80.1,
+      "adhesion_reformas_provincial": 77.9,
+      "cobertura_judicial": 79.8,
+      "apoyo_campo": 79.7,
+      "conflictividad_nacional": 78.3,
+      "cohesion_bloque": 78.4,
       "apoyo_construccion": 78.4,
-      "cobertura_judicial": 80.2,
-      "apoyo_campo": 80.2,
-      "conflictividad_nacional": 78.6,
-      "votos_sobre_bancas": 79.9,
-      "cohesion_bloque": 78.8,
-      "jornadas_individuales_no_trabajadas_12m": 79.8
+      "votos_sobre_bancas": 79.5,
+      "jornadas_individuales_no_trabajadas_12m": 79.4
     },
     "tension": {
       "base": 2.1,
       "rango_combinado": [
-        1.9,
-        2.2
+        2.0,
+        2.3
       ]
     }
   }
