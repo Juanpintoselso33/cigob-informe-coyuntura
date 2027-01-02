@@ -311,6 +311,12 @@ DIAS_SIN_FETCH = {
     # cuando la fuente vuelva o la migración al buscador nuevo la reemplace.
     "eficacia_legislativa": 45,
     "votos_sobre_bancas": 45,
+    # El sitio de la Secretaría de Agricultura se cae por días (24 al 28-dic-2026 y
+    # desde el 31-dic, 404 en todas sus páginas). El dato es mensual: con el default, la
+    # caída del 31-dic habría frenado la publicación el 14-ene con el último mes leído.
+    # A los 10 días avisa por [COTEJO_MANUAL] (consumo_carnes.DIAS_SIN_LEER_AVISO).
+    "consumo_carne_vacuna": 45,
+    "consumo_carnes_total": 45,
 }
 
 

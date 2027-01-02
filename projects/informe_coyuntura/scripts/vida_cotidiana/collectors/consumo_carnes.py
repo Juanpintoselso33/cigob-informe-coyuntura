@@ -26,6 +26,7 @@ import io
 import json
 import logging
 import re
+from datetime import datetime
 from pathlib import Path
 
 import requests
@@ -45,6 +46,11 @@ URL_PORCINOS = (f"{_BASE}/porcinos/estadistica/_archivos//000007_Evoluci%C3%B3n%
 
 STORE = Path(__file__).resolve().parents[3] / "data" / "vida" / "consumo_carnes_sagyp.json"
 CARNES = ("vacuna", "aviar", "porcina")
+
+# El sitio de SAGYP se cae por días (24 al 28-dic-2026 y desde el 31-dic: 404 en todas sus
+# páginas). A los 10 días sin leerlo se avisa; `config.DIAS_SIN_FETCH` frena a los 45.
+DIAS_SIN_LEER_AVISO = 10
+URL_PAGINA = "https://www.argentina.gob.ar/agricultura/ganaderia"
 
 # El 4T-2023 de la vacuna (kg/hab/año, promedio móvil de 12 meses), que la
 # edición vigente del PDF de bovinos ya no trae. Diciembre es el anual oficial
@@ -247,19 +253,52 @@ def cargar_store() -> dict:
     return {c: dict(d.get(c) or {}) for c in CARNES}
 
 
+def leidas() -> dict:
+    """{carne: cuándo se leyó por última vez de la fuente} (ISO, hora local)."""
+    try:
+        meta = json.loads(STORE.read_text(encoding="utf-8")).get("_meta") or {}
+    except (OSError, json.JSONDecodeError):
+        meta = {}
+    return dict(meta.get("leido") or {})
+
+
+def ultima_lectura() -> str | None:
+    """La más vieja de las tres: la card sale del último mes que tienen todas."""
+    fechas = leidas()
+    return min(fechas[c] for c in CARNES) if all(fechas.get(c) for c in CARNES) else None
+
+
+def avisar_si_caida(leido: str | None, hoy: datetime | None = None, emisor=None) -> bool:
+    """`[COTEJO_MANUAL]` si hace más de `DIAS_SIN_LEER_AVISO` días que no se lee la fuente."""
+    if not leido or ((hoy or datetime.now()) - datetime.fromisoformat(leido)).days <= DIAS_SIN_LEER_AVISO:
+        return False
+    if emisor is None:
+        import sys
+        scripts = str(Path(__file__).resolve().parents[2])
+        if scripts not in sys.path:
+            sys.path.append(scripts)
+        from cotejo_manual import registrar as emisor
+    emisor("consumo_carnes_total", f"última lectura de Agricultura: {leido[:10]}",
+           "El sitio de la Secretaría de Agricultura no responde. Las dos tarjetas de carne siguen con el "
+           "último mes leído. Ver si el sitio volvió o si las planillas cambiaron de dirección; a los 45 "
+           "días sin leerlas se frena la publicación.", URL_PAGINA)
+    return True
+
+
 def actualizar_store() -> dict:
     """Baja las tres fuentes, las mezcla con lo acumulado y lo guarda.
 
     Una fuente caída no borra nada: su carne queda con lo acumulado y el error
     se registra. Si fallan las tres, se levanta la excepción."""
     store = cargar_store()
-    errores = {}
+    errores, leido, ahora = {}, leidas(), datetime.now().isoformat(timespec="seconds")
     for carne, bajar, parsear in (
             ("vacuna", lambda: _bajar(URL_BOVINOS), parsear_bovinos),
             ("aviar", _bajar_aviar, parsear_aviar),
             ("porcina", lambda: _bajar(URL_PORCINOS), parsear_porcinos)):
         try:
             store[carne].update(parsear(bajar()))
+            leido[carne] = ahora
         except Exception as e:      # noqa: BLE001 — una fuente no tumba a las otras
             errores[carne] = str(e)[:200]
             logger.warning("consumo de carnes %s: %s", carne, e)
@@ -268,7 +307,7 @@ def actualizar_store() -> dict:
     STORE.parent.mkdir(parents=True, exist_ok=True)
     STORE.write_text(json.dumps(
         {"_meta": {"fuente": "SAGYP — per cápita promedio móvil 12m por carne (ADR-0392)",
-                   "errores_ultima_lectura": errores},
+                   "errores_ultima_lectura": errores, "leido": leido},
          **{c: dict(sorted(store[c].items())) for c in CARNES}},
         indent=1, ensure_ascii=False), encoding="utf-8")
     return store
@@ -328,4 +367,8 @@ def fetch_consumo_carnes() -> dict:
         if not all(store[c] for c in CARNES):
             raise
         logger.warning("%s — se usa lo acumulado", e)
-    return registro_del_mes(series_por_carne(store))
+    leido = ultima_lectura()
+    avisar_si_caida(leido)
+    # La fecha de lectura es la de la fuente y no la de esta corrida: con el sitio caído la
+    # card decía «leído hoy» y el control de frescura (G2b) no podía verlo.
+    return {**registro_del_mes(series_por_carne(store)), "obtenido_en": leido}

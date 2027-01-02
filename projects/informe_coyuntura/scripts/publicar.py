@@ -226,7 +226,7 @@ def build_vida(raw):
     if carnes.get("vacuna") is not None:
         _add(out, "consumo_carne_vacuna", carnes["vacuna"],
              "kg por habitante por año", "Secretaría de Agricultura, Ganadería y Pesca (SAGYP) — consumo aparente de carne vacuna por habitante (promedio móvil de 12 meses)",
-             f"{carnes['mes']}-01")
+             f"{carnes['mes']}-01", obtenido_en=carnes.get("obtenido_en"))
     else:
         _add(out, "consumo_carne_vacuna", carne.get("valor"),
              "kg por habitante por año", "Cámara de la Industria y Comercio de Carnes y Derivados de la República Argentina (CICCRA)", carne.get("fecha"))
@@ -236,7 +236,9 @@ def build_vida(raw):
     _add(out, "consumo_carnes_total", carnes.get("total"),
          "kg por habitante por año",
          "Secretaría de Agricultura, Ganadería y Pesca (SAGYP) — consumo aparente por habitante de carne vacuna, aviar y porcina (promedio móvil de 12 meses)",
-         f"{carnes['mes']}-01" if carnes.get("mes") else None)
+         f"{carnes['mes']}-01" if carnes.get("mes") else None,
+         # cuándo se leyó de verdad: el sitio se cae por días y la card sale de lo guardado
+         obtenido_en=carnes.get("obtenido_en"))
     otras = None
     if carnes.get("aviar") is not None and carnes.get("porcina") is not None:
         otras = round(carnes["aviar"] + carnes["porcina"], 2)

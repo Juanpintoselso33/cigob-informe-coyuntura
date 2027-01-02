@@ -1,7 +1,12 @@
 {
  "_meta": {
   "fuente": "SAGYP — per cápita promedio móvil 12m por carne (ADR-0392)",
-  "errores_ultima_lectura": {}
+  "errores_ultima_lectura": {},
+  "leido": {
+   "vacuna": "2026-12-30T17:00:00",
+   "aviar": "2026-12-30T17:00:00",
+   "porcina": "2026-12-30T17:00:00"
+  }
  },
  "vacuna": {
   "2024-01": 52.41,

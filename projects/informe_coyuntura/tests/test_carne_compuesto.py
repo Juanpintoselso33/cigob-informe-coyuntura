@@ -251,8 +251,61 @@ def test_con_las_tres_fuentes_caidas_la_card_sale_de_lo_acumulado(monkeypatch, t
         raise consumo_carnes.requests.HTTPError("404")
     esperado = consumo_carnes.registro_del_mes(consumo_carnes.series_por_carne())
     monkeypatch.setattr(consumo_carnes, "_bajar", caida)
-    assert consumo_carnes.fetch_consumo_carnes() == esperado
+    salida = consumo_carnes.fetch_consumo_carnes()
+    leido = salida.pop("obtenido_en")
+    assert salida == esperado
+    # y no dice que se leyó hoy: lleva la fecha de la última lectura de verdad
+    assert leido == consumo_carnes.ultima_lectura()
     # Sin nada acumulado no hay de dónde sacarlo: tiene que fallar.
     monkeypatch.setattr(consumo_carnes, "STORE", tmp_path / "no_existe.json")
     with pytest.raises(RuntimeError):
         consumo_carnes.fetch_consumo_carnes()
+
+
+def test_la_fecha_de_lectura_es_la_de_la_carne_mas_atrasada(monkeypatch, tmp_path):
+    store = tmp_path / "carnes.json"
+    viejo = "2026-12-30T17:00:00"
+    store.write_text(json.dumps({"_meta": {"leido": {c: viejo for c in consumo_carnes.CARNES}},
+                                 **{c: {"2026-10": 20.0} for c in consumo_carnes.CARNES}}), encoding="utf-8")
+    monkeypatch.setattr(consumo_carnes, "STORE", store)
+    monkeypatch.setattr(consumo_carnes, "_bajar", lambda url: b"x")
+    monkeypatch.setattr(consumo_carnes, "parsear_bovinos", lambda b: {"2026-11": 45.48})
+    monkeypatch.setattr(consumo_carnes, "parsear_porcinos", lambda b: {"2026-11": 21.03})
+
+    def aviar_caida():
+        raise consumo_carnes.requests.HTTPError("404")
+    monkeypatch.setattr(consumo_carnes, "_bajar_aviar", aviar_caida)
+    consumo_carnes.actualizar_store()
+    assert consumo_carnes.leidas()["vacuna"] > viejo and consumo_carnes.leidas()["aviar"] == viejo
+    assert consumo_carnes.ultima_lectura() == viejo
+    monkeypatch.setattr(consumo_carnes, "_bajar_aviar", lambda: b"x")
+    monkeypatch.setattr(consumo_carnes, "parsear_aviar", lambda b: {"2026-11": 47.2})
+    consumo_carnes.actualizar_store()
+    assert consumo_carnes.ultima_lectura() > viejo
+
+
+def test_avisa_a_los_diez_dias_y_no_antes():
+    from datetime import datetime
+    avisos = []
+    leido = "2026-12-30T17:00:00"
+    assert not consumo_carnes.avisar_si_caida(leido, datetime(2027, 1, 9, 18), lambda *a: avisos.append(a))
+    assert not consumo_carnes.avisar_si_caida(None, datetime(2027, 1, 9), lambda *a: avisos.append(a))
+    assert consumo_carnes.avisar_si_caida(leido, datetime(2027, 1, 12), lambda *a: avisos.append(a))
+    assert len(avisos) == 1 and avisos[0][1] == "última lectura de Agricultura: 2026-12-30"
+
+
+def test_la_card_lleva_la_fecha_real_de_lectura():
+    import publicar
+    leido = "2026-12-30T17:00:00"
+    carnes = {**consumo_carnes.registro_del_mes(consumo_carnes.series_por_carne()), "obtenido_en": leido}
+    cards = publicar.build_vida({"consumo_carnes": carnes})
+    assert cards["consumo_carne_vacuna"]["obtenido_en"] == cards["consumo_carnes_total"]["obtenido_en"] == leido
+
+
+def test_una_caida_larga_no_frena_la_publicacion_de_enero():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("config_raiz", Path(__file__).resolve().parents[1] / "config.py")
+    config = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(config)
+    for card in ("consumo_carne_vacuna", "consumo_carnes_total"):
+        assert config.DIAS_SIN_FETCH[card] == 45

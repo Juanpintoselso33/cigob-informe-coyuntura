@@ -90,3 +90,8 @@ para la vacuna.
   vacuna son reconstruidos, con error acotado.
 - Acumular el tablero: sin reconstrucción, pero sin base.
 - Faena: serie larga y oficial, pero mide otra cosa.
+
+**Actualización del 2-ene-2027.** El sitio de la Secretaría de Agricultura se cayó del 24 al 28-dic-2026 y otra vez desde
+el 31-dic (404 en todas sus páginas). Las tarjetas salen de lo guardado, pero llevaban la fecha de la corrida como fecha
+de lectura y el control de frescura (G2b) no podía ver la caída. Ahora `_meta.leido` guarda cuándo se leyó cada carne y la
+tarjeta lleva la más vieja. La ventana de G2b pasa de 14 a 45 días, porque el dato es mensual, y a los 10 se avisa.
