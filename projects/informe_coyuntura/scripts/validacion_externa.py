@@ -596,9 +596,15 @@ def _serie_con_piso(nombre: str, valores_por_mes: dict, calcular,
 
     `ajustes_por_mes`, si viene, pasa a `calcular(valores, ajustes)` los
     ajustes automáticos de cada mes (las reglas que la tarjeta también aplica).
+
+    Tampoco entra un mes al que le falta ENTERA una dimensión que ya tenía dato
+    en algún mes anterior (ADR-0462): su peso se reparte entre las demás y el
+    punto salta aunque ninguna se haya movido. Una dimensión que todavía no
+    empezó no cuenta como faltante.
     """
     out = {}
-    for ym, valores in valores_por_mes.items():
+    iniciadas = set()
+    for ym, valores in sorted(valores_por_mes.items()):
         if hasta and ym > hasta:
             print(f"  [i] serie {nombre}: {ym} excluido por mes en curso (incompleto)")
             continue
@@ -606,10 +612,18 @@ def _serie_con_piso(nombre: str, valores_por_mes: dict, calcular,
         r = calcular(valores, ajustes) if ajustes else calcular(valores)
         if not r:
             continue
+        presentes = {k for k, d in r["dimensiones"].items()
+                     if d.get("puntaje", 0) is not None}
+        faltan = sorted(iniciadas - presentes)
+        iniciadas |= presentes
         cobertura = _cobertura_de_peso(r)
         if cobertura < PISO_COBERTURA:
             print(f"  [i] serie {nombre}: {ym} excluido por cobertura insuficiente "
                   f"({cobertura:.0%} del peso del índice con datos)")
+            continue
+        if faltan:
+            print(f"  [i] serie {nombre}: {ym} excluido por dimensión sin datos "
+                  f"({', '.join(faltan)})")
             continue
         out[ym] = r["valor"]
         if dimensiones is not None:

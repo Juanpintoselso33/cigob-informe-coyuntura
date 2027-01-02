@@ -534,6 +534,7 @@ Los ADR son inmutables en su decisión: si se revierte, se crea un ADR nuevo que
 | [0446](0446-el-vigia-avisa-cuando-una-card-cambia-de-color.md) | El vigía: avisar cuando una card o una dimensión cambia de color |  | vigente |
 | [0451](0451-la-eph-se-completa-desde-la-api-del-indec.md) | La EPH se completa desde la API del INDEC |  | vigente |
 | [0461](0461-la-recaudacion-del-mes-sale-de-la-planilla-de-economia.md) | La recaudación del último mes sale de la planilla de Economía | `recaudacion`, `resultado_primario`, `actividad_tributaria` | vigente |
+| [0462](0462-un-mes-sin-una-dimension-entera-no-entra-a-la-serie.md) | Un mes al que le falta una dimensión entera no entra a la serie |  | vigente |
 
 ### Sin cinturón declarado
 

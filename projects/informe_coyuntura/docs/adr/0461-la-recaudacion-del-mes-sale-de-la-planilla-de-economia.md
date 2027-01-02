@@ -6,7 +6,7 @@ fecha: 2027-01-02
 cinturon: 'transversal'
 indicadores: [recaudacion, resultado_primario, actividad_tributaria, apertura_comercial]
 archivos: ['scripts/recaudacion_economia.py', 'scripts/imig_hacienda.py', 'scripts/macro.py', 'scripts/gestion.py', 'scripts/descargar_series.py', 'tests/test_recaudacion_economia.py', 'web/src/lib/fichas.ts']
-relacionado: ['0443', '0127', '0421', '0021']
+relacionado: ['0021', '0127', '0421', '0443', '0462']
 ambito: 'Fuentes · el último mes de la recaudación sale de la planilla de prensa de Economía'
 origen: 'Juan, 2-ene-2027: completar noviembre antes de pasar la vista previa de la edición de diciembre.'
 ---

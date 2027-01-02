@@ -70,6 +70,40 @@ def test_el_mes_en_curso_no_entra_aunque_tenga_cobertura():
     assert list(serie) == ["2026-06"]
 
 
+def _mes(valor, **pesos):
+    """Resultado del motor con esas dimensiones, todas con dato completo."""
+    return {"valor": valor, "dimensiones": {
+        k: {"peso": p, "puntaje": valor, "indicadores": {"a": {"peso": 1.0}}}
+        for k, p in pesos.items()}}
+
+
+def test_un_mes_sin_una_dimension_entera_no_entra():
+    """ADR-0462: noviembre de 2026 pasaba el piso con el 77 % del peso, pero sin
+    Actividad, y el índice macro saltaba de 55,5 a 62,7."""
+    dims = {}
+    meses = {"2026-10": _mes(55.5, resto=0.77, actividad=0.23),
+             "2026-11": _mes(62.7, resto=0.77)}
+    serie = ve._serie_con_piso("TEST", meses, lambda r: r, dimensiones=dims)
+    assert serie == {"2026-10": 55.5}
+    assert list(dims["resto"]["serie"]) == ["2026-10"]
+
+
+def test_una_dimension_que_todavia_no_empezo_no_recorta_la_historia():
+    meses = {"2026-09": _mes(50.0, resto=0.77),
+             "2026-10": _mes(55.5, resto=0.77, actividad=0.23)}
+    serie = ve._serie_con_piso("TEST", meses, lambda r: r)
+    assert serie == {"2026-09": 50.0, "2026-10": 55.5}
+
+
+@pytest.mark.parametrize("constructor", ["itcm", "itcg", "itcp"])
+def test_el_ultimo_mes_publicado_tiene_todas_las_dimensiones(constructor):
+    dims = {}
+    serie = getattr(ve, f"construir_serie_{constructor}")(dims)
+    ultimo = max(serie)
+    faltan = [k for k, d in dims.items() if ultimo not in d["serie"]]
+    assert not faltan, f"{constructor} publica {ultimo} sin {faltan}"
+
+
 @pytest.mark.parametrize("constructor", ["itcm", "itcg", "itcp"])
 def test_ninguna_serie_publicada_baja_del_piso(constructor):
     """El contrato de verdad: se reconstruye con datos reales y se verifica que

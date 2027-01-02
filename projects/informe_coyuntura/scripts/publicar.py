@@ -901,8 +901,8 @@ def _series_dimensiones(bloque, sigla, base100=False):
         "el índice ya da para llegar a su propio número.",
         "Vienen de la reconstrucción histórica —las series de cada componente "
         "pasadas por el motor, sin ajustes del analista—, así que llegan hasta el "
-        "último mes con cobertura suficiente y ese mes puede ser anterior al de "
-        "la card. Un mes en el que ninguna componente de la dimensión tiene dato "
+        "último mes con cobertura suficiente y datos en todas las dimensiones, y "
+        "ese mes puede ser anterior al de la card. Un mes en el que ninguna componente de la dimensión tiene dato "
         "no deja punto: el hueco se muestra como hueco, no se arrastra ni se "
         "interpola.",
     ]
