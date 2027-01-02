@@ -1,5 +1,5 @@
 fecha,indicador,valor,unidad,fuente
-2027-01-01,votos_sobre_bancas,140.1,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
+2027-01-02,votos_sobre_bancas,140.1,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
 2026-12-31,votos_sobre_bancas,140.1,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
 2026-11-30,votos_sobre_bancas,138.3,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
 2026-10-31,votos_sobre_bancas,124.0,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
@@ -23,7 +23,7 @@ fecha,indicador,valor,unidad,fuente
 2025-04-30,votos_sobre_bancas,147.8,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
 2025-03-31,votos_sobre_bancas,147.8,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
 2025-02-28,votos_sobre_bancas,147.8,"diputados a favor (promedio del mes; sin votaciones, el último)",Votaciones nominales de Diputados — elaboración CIGOB
-2027-01-01,veto_quorum,8.3,% sesiones en minoría (12m móviles),Cámara de Diputados — índice oficial de sesiones
+2027-01-02,veto_quorum,8.3,% sesiones en minoría (12m móviles),Cámara de Diputados — índice oficial de sesiones
 2026-12-31,veto_quorum,8.3,% sesiones en minoría (12m móviles),Cámara de Diputados — índice oficial de sesiones
 2026-11-30,veto_quorum,8.3,% sesiones en minoría (12m móviles),Cámara de Diputados — índice oficial de sesiones
 2026-10-31,veto_quorum,0.0,% sesiones en minoría (12m móviles),Cámara de Diputados — índice oficial de sesiones
@@ -722,7 +722,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,eficacia_legislativa,31.8,% proyectos PE aprobados (12m móviles),Cámara de Diputados (datos abiertos)
 2024-01-01,eficacia_legislativa,30.4,% proyectos PE aprobados (12m móviles),Cámara de Diputados (datos abiertos)
 2023-12-01,eficacia_legislativa,36.0,% proyectos PE aprobados (12m móviles),Cámara de Diputados (datos abiertos)
-2027-01-01,desafios_legislativos,0.0,normas desafiadas en el recinto (12m),Actas de Diputados y Senado + InfoLeg — elaboración CIGOB
+2027-01-02,desafios_legislativos,0.0,normas desafiadas en el recinto (12m),Actas de Diputados y Senado + InfoLeg — elaboración CIGOB
 2026-12-31,desafios_legislativos,0.0,normas desafiadas en el recinto (12m),Actas de Diputados y Senado + InfoLeg — elaboración CIGOB
 2026-11-30,desafios_legislativos,0.0,normas desafiadas en el recinto (12m),Actas de Diputados y Senado + InfoLeg — elaboración CIGOB
 2026-10-31,desafios_legislativos,0.0,normas desafiadas en el recinto (12m),Actas de Diputados y Senado + InfoLeg — elaboración CIGOB
@@ -760,7 +760,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-29,desafios_legislativos,0.0,normas desafiadas en el recinto (12m),Actas de Diputados y Senado + InfoLeg — elaboración CIGOB
 2024-01-31,desafios_legislativos,0.0,normas desafiadas en el recinto (12m),Actas de Diputados y Senado + InfoLeg — elaboración CIGOB
 2023-12-31,desafios_legislativos,0.0,normas desafiadas en el recinto (12m),Actas de Diputados y Senado + InfoLeg — elaboración CIGOB
-2027-01-01,derrotas_legislativas,0,derrotas del Ejecutivo en el recinto (12m móviles),InfoLeg + actas del Senado — elaboración CIGOB
+2027-01-02,derrotas_legislativas,0,derrotas del Ejecutivo en el recinto (12m móviles),InfoLeg + actas del Senado — elaboración CIGOB
 2026-12-31,derrotas_legislativas,0,derrotas del Ejecutivo en el recinto (12m móviles),InfoLeg + actas del Senado — elaboración CIGOB
 2026-11-30,derrotas_legislativas,0,derrotas del Ejecutivo en el recinto (12m móviles),InfoLeg + actas del Senado — elaboración CIGOB
 2026-10-31,derrotas_legislativas,0,derrotas del Ejecutivo en el recinto (12m móviles),InfoLeg + actas del Senado — elaboración CIGOB
@@ -872,7 +872,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,comisiones_caidas,98.9,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
 2024-01-01,comisiones_caidas,98.9,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
 2023-12-01,comisiones_caidas,98.6,% con dictamen sin sanción (12m móviles),Cámara de Diputados (datos abiertos)
-2027-01-01,cohesion_bloque,98.9,"% cohesión (índice de Rice bicameral 65/35, votaciones divididas)",Votaciones nominales de Diputados y Senado — elaboración CIGOB
+2027-01-02,cohesion_bloque,98.9,"% cohesión (índice de Rice bicameral 65/35, votaciones divididas)",Votaciones nominales de Diputados y Senado — elaboración CIGOB
 2026-12-31,cohesion_bloque,98.9,"% cohesión (índice de Rice bicameral 65/35, votaciones divididas)",Votaciones nominales de Diputados y Senado — elaboración CIGOB
 2026-11-30,cohesion_bloque,98.9,"% cohesión (índice de Rice bicameral 65/35, votaciones divididas)",Votaciones nominales de Diputados y Senado — elaboración CIGOB
 2026-10-31,cohesion_bloque,99.8,"% cohesión (índice de Rice bicameral 65/35, votaciones divididas)",Votaciones nominales de Diputados y Senado — elaboración CIGOB
@@ -1195,7 +1195,7 @@ fecha,indicador,valor,unidad,fuente
 2026-03-01,apoyo_campo,-0.455,"saldo de postura (−1 a +1, 12m móviles)","Comunicados de Coninagro, la Sociedad Rural Argentina (SRA) y las Confederaciones Rurales Argentinas (CRA) — codificación CIGOB"
 2026-02-01,apoyo_campo,-0.475,"saldo de postura (−1 a +1, 12m móviles)","Comunicados de Coninagro, la Sociedad Rural Argentina (SRA) y las Confederaciones Rurales Argentinas (CRA) — codificación CIGOB"
 2026-01-01,apoyo_campo,-0.537,"saldo de postura (−1 a +1, 12m móviles)","Comunicados de Coninagro, la Sociedad Rural Argentina (SRA) y las Confederaciones Rurales Argentinas (CRA) — codificación CIGOB"
-2027-01-01,alineamiento_senadores_prov,62.8,% votos de senadores no-LLA alineados con LLA,Votaciones nominales del Senado — elaboración CIGOB
+2027-01-02,alineamiento_senadores_prov,62.8,% votos de senadores no-LLA alineados con LLA,Votaciones nominales del Senado — elaboración CIGOB
 2026-12-31,alineamiento_senadores_prov,62.8,% votos de senadores no-LLA alineados con LLA,Votaciones nominales del Senado — elaboración CIGOB
 2026-11-30,alineamiento_senadores_prov,64.0,% votos de senadores no-LLA alineados con LLA,Votaciones nominales del Senado — elaboración CIGOB
 2026-10-31,alineamiento_senadores_prov,61.1,% votos de senadores no-LLA alineados con LLA,Votaciones nominales del Senado — elaboración CIGOB

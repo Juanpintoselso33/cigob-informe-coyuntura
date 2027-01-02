@@ -1,17 +1,42 @@
 {
  "_meta": {
   "cobertura": {
-   "consultas_fallidas": [],
+   "consultas_fallidas": [
+    "AySA|2027-01",
+    "AySA|2026-12",
+    "AySA|2026-11",
+    "Transener|2027-01",
+    "Transener|2026-12",
+    "Transener|2026-11",
+    "Enarsa|2027-01",
+    "Enarsa|2026-12",
+    "Enarsa|2026-11",
+    "Intercargo|2027-01",
+    "Intercargo|2026-12",
+    "Intercargo|2026-11",
+    "Belgrano Cargas|2027-01",
+    "Belgrano Cargas|2026-12",
+    "Belgrano Cargas|2026-11",
+    "Nucleoeléctrica|2027-01",
+    "Nucleoeléctrica|2026-12",
+    "Nucleoeléctrica|2026-11",
+    "YCRT|2027-01",
+    "YCRT|2026-12",
+    "YCRT|2026-11",
+    "SOFSE|2027-01",
+    "SOFSE|2026-12",
+    "SOFSE|2026-11"
+   ],
    "consultas_previstas": 24,
-   "consultas_sin_error": 24,
-   "estado": "sin_fallos_detectados",
+   "consultas_sin_error": 0,
+   "estado": "incompleta",
    "relectura_pendiente": [],
    "textos_fallidos": []
   },
   "descripcion": "Normas del BO que nombran empresas privatizables. Detección automática; la etapa la sigue asignando el analista (ADR-0129). Sacar de 'pendientes' lo ya revisado.",
   "nuevas_en_la_corrida": 0,
   "revision_manual_en": "2026-11-07",
-  "ultima_corrida": "2027-01-01"
+  "ultima_corrida": "2027-01-02"
  },
  "pendientes": {
   "431980": {
