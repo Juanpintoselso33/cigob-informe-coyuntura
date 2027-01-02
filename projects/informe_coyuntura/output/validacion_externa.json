@@ -1,7 +1,7 @@
 {
   "_meta": {
     "adr": "0019 Decisión 6",
-    "generated_at": "2027-01-02T04:25:41.102776+00:00",
+    "generated_at": "2027-01-02T11:33:25.594397+00:00",
     "nota": "Ancla externa: ICC UTDT (ADR-0314). También panel y factor común"
   },
   "serie_itvc": {
@@ -88,8 +88,7 @@
     "2026-07": 55.1,
     "2026-08": 54.0,
     "2026-09": 53.5,
-    "2026-10": 55.5,
-    "2026-11": 62.7
+    "2026-10": 55.5
   },
   "componentes_historia_itcm": [
     "actividad_tributaria",
@@ -194,12 +193,12 @@
       "n": 34
     },
     "líder adelantado 1 mes vs ITCM": {
-      "r": 0.511,
-      "n": 36
+      "r": 0.532,
+      "n": 35
     },
     "líder adelantado 3 meses vs ITCM": {
-      "r": 0.118,
-      "n": 36
+      "r": 0.134,
+      "n": 35
     },
     "ITCM adelantado 1 mes vs líder": {
       "r": 0.69,
@@ -2781,8 +2780,7 @@
     "2026-08": 71.2,
     "2026-09": 75.8,
     "2026-10": 79.0,
-    "2026-11": 79.7,
-    "2026-12": 77.6
+    "2026-11": 79.7
   },
   "series_dimensiones": {
     "itvc": {
@@ -3127,8 +3125,7 @@
           "2026-07": 52.4,
           "2026-08": 57.6,
           "2026-09": 53.4,
-          "2026-10": 48.8,
-          "2026-11": 54.5
+          "2026-10": 48.8
         }
       },
       "cuentas_fiscales": {
@@ -3169,8 +3166,7 @@
           "2026-07": 66.4,
           "2026-08": 56.8,
           "2026-09": 61.7,
-          "2026-10": 60.6,
-          "2026-11": 57.4
+          "2026-10": 60.6
         }
       },
       "sector_externo": {
@@ -3211,8 +3207,7 @@
           "2026-07": 58.9,
           "2026-08": 59.3,
           "2026-09": 56.7,
-          "2026-10": 82.4,
-          "2026-11": 83.7
+          "2026-10": 82.4
         }
       },
       "financiamiento": {
@@ -3253,8 +3248,7 @@
           "2026-07": 67.8,
           "2026-08": 63.6,
           "2026-09": 64.3,
-          "2026-10": 66.6,
-          "2026-11": 65.2
+          "2026-10": 66.6
         }
       },
       "actividad": {
@@ -3537,8 +3531,7 @@
           "2026-08": 54.1,
           "2026-09": 64.2,
           "2026-10": 76.1,
-          "2026-11": 72.8,
-          "2026-12": 73.4
+          "2026-11": 72.8
         }
       },
       "alianzas_territoriales": {
@@ -3566,8 +3559,7 @@
           "2026-08": 86.9,
           "2026-09": 84.3,
           "2026-10": 86.0,
-          "2026-11": 87.8,
-          "2026-12": 81.6
+          "2026-11": 87.8
         }
       },
       "cohesion_interna": {
@@ -3595,8 +3587,7 @@
           "2026-08": 89.9,
           "2026-09": 91.1,
           "2026-10": 80.6,
-          "2026-11": 84.2,
-          "2026-12": 84.7
+          "2026-11": 84.2
         }
       },
       "conflicto_social": {
@@ -3652,8 +3643,7 @@
           "2026-08": 62.0,
           "2026-09": 65.8,
           "2026-10": 70.2,
-          "2026-11": 72.9,
-          "2026-12": 75.2
+          "2026-11": 72.9
         }
       }
     }
@@ -3963,8 +3953,8 @@
       "n": 21
     },
     "EPU adelantado 1 mes vs ITCP": {
-      "r": -0.188,
-      "n": 23
+      "r": -0.296,
+      "n": 22
     },
     "niveles, sin la dimensión de sector privado": {
       "r": 0.821,
@@ -5497,9 +5487,9 @@
           "etiqueta": "Confianza del Consumidor (ICC de la UTDT)",
           "fuente": "UTDT",
           "propia": false,
-          "r_niveles": 0.311,
-          "r_diferencias": 0.605,
-          "n": 23
+          "r_niveles": 0.318,
+          "r_diferencias": 0.648,
+          "n": 22
         },
         {
           "estadistica": "indice_lider",
@@ -5556,10 +5546,10 @@
       },
       "diferencias": {
         "convergente": 0.067,
-        "discriminante": 0.196,
-        "brecha": -0.129
+        "discriminante": 0.2,
+        "brecha": -0.133
       },
-      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con la única estadística de su propio terreno es 0,169 y con las 11 ajenas es 0,284. En los cambios mes a mes la separación no se sostiene: 0,067 con lo propio contra 0,196 con lo ajeno. En este plano, la asociación en magnitud es tanto o más alta con estadísticas de otros terrenos que con las del suyo. Se publica porque el estándar pide explicar las diferencias, no informar sólo las que confirman: con unos treinta meses de historia y un panel corto, es un resultado a vigilar antes que un veredicto. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
+      "lectura": "Contra un panel de 12 estadísticas externas —ninguna forma parte del índice— la comparación usa la media de correlaciones en valor absoluto. La magnitud no indica que las series se muevan en la misma dirección. En niveles la asociación media del índice con la única estadística de su propio terreno es 0,169 y con las 11 ajenas es 0,284. En los cambios mes a mes la separación no se sostiene: 0,067 con lo propio contra 0,2 con lo ajeno. En este plano, la asociación en magnitud es tanto o más alta con estadísticas de otros terrenos que con las del suyo. Se publica porque el estándar pide explicar las diferencias, no informar sólo las que confirman: con unos treinta meses de historia y un panel corto, es un resultado a vigilar antes que un veredicto. La comparación es descriptiva: no prueba significación estadística, causalidad ni capacidad predictiva."
     }
   }
 }

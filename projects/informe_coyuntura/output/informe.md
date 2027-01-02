@@ -1,6 +1,6 @@
 ---
 periodo: "2027-01"
-generado: "2027-01-02 04:26:01"
+generado: "2027-01-02 11:33:38"
 score_global: 3.4
 barbarismo_activo: "político"
 cinturon_dominante: "vida_cotidiana"
@@ -55,15 +55,15 @@ schema_version: "1.2.0"
 | apoyo_comercio | 1.0 | saldo de postura (−1 a +1, 12m móviles) | 2027-01-01 | fresco |
 | apoyo_campo | -0.417 | saldo de postura (−1 a +1, 12m móviles) | 2027-01-01 | fresco |
 | apoyo_construccion | 0.333 | saldo de postura (−1 a +1, 12m móviles) | 2027-01-01 | fresco |
-| conflictividad_nacional | -25.4 | % frente a 2023 | 2026-11-01 | fresco |
+| conflictividad_nacional | -25.4 | % frente a 2023 | 2026-11-01 | ⚠ cache |
 | jornadas_individuales_no_trabajadas_12m | 5403382 | jornadas individuales no trabajadas (12m) | 2026-10-01 | fresco |
-| movilizacion_cepa | 41.2 | Índice (0–100) | 2026-11-12 | fresco |
+| movilizacion_cepa | 41.2 | Índice (0–100) | 2026-11-12 | ⚠ cache |
 | eficacia_legislativa | 22.2 | % de proyectos | 2027-01-02 | fresco |
 | comisiones_caidas | 94.9 | % de proyectos | 2027-01-02 | fresco |
 | adhesion_reformas_provincial | 75.0 | % de jurisdicciones (sobre 24) adheridas al RIGI | 2026-12-30 | ⚠ cache |
 | derrotas_legislativas | 0 | Derrotas del Ejecutivo en el recinto, últimos 12 meses (vetos insistidos + decretos rechazados) | 2027-01-01 | ⚠ cache |
 | rotacion_gabinete | 2 | salidas de rango ministerial (acumulado de 12 meses) | 2027-01-02 | fresco |
-| protestas_caba | 285 | eventos de protesta en 12 meses (CABA, ACLED) | 2026-11-01 | fresco |
+| protestas_caba | 285 | eventos de protesta en 12 meses (CABA, ACLED) | 2026-11-01 | ⚠ cache |
 | votos_sobre_bancas | 140.1 | diputados a favor | 2027-01-02 | fresco |
 | cohesion_bloque | 98.9 | % cohesión (índice de Rice bicameral: Diputados 65% + Senado 35%, promedio de las votaciones divididas —la minoría tuvo al menos 10 % de los votos— de los últimos 90 días) | 2026-12-22 | fresco |
 | bloqueo_sostenido | None | % de normas desafiadas en el recinto que siguen en pie, últimos 12 meses | 2027-01-01 | ⚠ cache |
@@ -116,12 +116,12 @@ schema_version: "1.2.0"
 | juicios_trabajo_capital | 12.4 | % variación juicios entrados (12 meses frente a los 12 meses previos) | 2026-06-01 | fresco |
 | privatizaciones | 53.1 | % de avance (etapas 0-4, cartera Ley Bases) | 2026-11-07 | fresco |
 | rigi_inversiones | 131.5 | % de la promesa de US$ 100.000 M aprobado | 2027-01-02 | fresco |
-| concesiones_infraestructura | 100.0 | % de km adjudicados / km del plan (Red Federal de Concesiones) | 2026-08-24 | fresco |
+| concesiones_infraestructura | 100.0 | % de km adjudicados / km del plan (Red Federal de Concesiones) | 2027-01-02 | fresco |
 | asistencia_directa | 100.0 | hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja) | 2027-01-02 | fresco |
 | protocolo_antipiquetes | 74.2 | % de reducción de cortes por manifestación en la Ciudad de Buenos Aires frente a 2023 | 2025-12-31 | fresco |
 | libertad_opcion_salud | 100.0 | Avance de la libre elección de cobertura de salud (hitos 0–100) | 2026-09-01 | fresco |
 | alertas_manifestacion | 0 | alertas de manifestación (mes corriente, GTFS-RT) | 2027-01-02 | fresco |
-| protestas_caba | 285 | eventos de protesta en 12 meses (CABA, ACLED) | 2026-11-01 | fresco |
+| protestas_caba | 285 | eventos de protesta en 12 meses (CABA, ACLED) | 2026-11-01 | ⚠ cache |
 
 **Suspendidos — archivo histórico, NO integran el índice ni el score de arriba:**
 
@@ -133,7 +133,7 @@ schema_version: "1.2.0"
 
 ## Advertencias
 
-- `desactualizado:politica:adhesion_reformas_provincial,insistencias_vetos,rechazos_decretos`
+- `desactualizado:politica:conflictividad_nacional,adhesion_reformas_provincial,insistencias_vetos,rechazos_decretos`
 
 ---
-*Generado por CIGOB — 2027-01-02 04:26:01 — schema 1.2.0*
+*Generado por CIGOB — 2027-01-02 11:33:38 — schema 1.2.0*
