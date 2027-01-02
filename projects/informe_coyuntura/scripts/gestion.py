@@ -278,7 +278,9 @@ def _indec_serie(series_id: str, limit: int = 16) -> list:
     r = datos_gob.get(INDEC_SERIES_BASE, params=params, headers=HTTP_HEADERS, timeout=HTTP_TIMEOUT)
     r.raise_for_status()
     import imig_hacienda   # resultado y gasto: la planilla de Economía llega antes (ADR-0443)
-    return imig_hacienda.con_planilla(series_id, r.json()["data"], limit)
+    import recaudacion_economia   # la recaudación del mes, también (ADR-0461)
+    filas = imig_hacienda.con_planilla(series_id, r.json()["data"], limit)
+    return recaudacion_economia.con_planilla(series_id, filas, limit)
 
 
 def _indec_nivel_mensual(series_id: str, limit: int = 48) -> dict:

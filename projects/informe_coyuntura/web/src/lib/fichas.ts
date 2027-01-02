@@ -943,7 +943,7 @@ export const FICHAS: Record<string, Ficha> = {
       operacion: "Impuesto al valor agregado que cobra la Dirección General Impositiva e impuesto a los créditos y débitos bancarios (impuesto al cheque), dos componentes de la recaudación, llevados a pesos constantes",
       serie: "142.3_IVA_D_2001_M_7 (impuesto al valor agregado) y 142.3_CREDI_2001_M_24 (impuesto al cheque), vía datos.gob.ar; índice de precios al consumidor nacional como deflactor",
       url: "https://www.afip.gob.ar/institucional/estudios/",
-      acceso: "Automático: API pública de series de tiempo de datos.gob.ar.",
+      acceso: "Automático: API pública de series de tiempo de datos.gob.ar y, para el último mes, cuadro mensual de recaudación de Economía.",
     },
     transformaciones: [
       "Cada serie se lleva a variación interanual real: el monto nominal contra el mismo mes del año anterior, deflactado por el índice de precios del mismo período.",
@@ -970,6 +970,7 @@ export const FICHAS: Record<string, Ficha> = {
     faltantes: "Si falta cualquiera de las dos series o el índice de precios del mes, ese mes no se calcula y el indicador conserva el último valor disponible, señalado como desactualizado.",
     revisiones: "Las dos fuentes pueden revisar meses ya publicados; la serie se recalcula completa en cada actualización.",
     cambios: [
+      { fecha: "2027-01-02", cambio: "La recaudación del último mes sale del cuadro que Economía publica el primer día hábil del mes siguiente; la historia sigue viniendo de la API de datos.gob.ar, que se actualiza semanas después. En los meses que tienen las dos fuentes los números coinciden. Con eso entra noviembre de 2026.", adr: "0461" },
       { fecha: "2026-11-03", cambio: "Vuelve al índice macroeconómico, esta vez en la dimensión de cuentas fiscales y no en la de actividad: pesa 20% de la dimensión, con el resultado primario en 50% y la recaudación en 30%. Los cortes pasan a salir de la historia anterior al Gobierno (centro en cero, uno y dos desvíos de 10,7 puntos); los anteriores (±5 y ±10) se habían fijado sobre 2017-2026, mandato incluido.", adr: "0421" },
       { fecha: "2026-10-26", cambio: "Sale del índice por repetir la lectura del estimador mensual de actividad económica dentro de la dimensión de actividad. Se sigue calculando.", adr: "0368" },
       { fecha: "2026-09-16", cambio: "Alta del indicador en la dimensión de actividad, como la lectura de actividad que se publica antes.", adr: "0329" },
@@ -986,7 +987,7 @@ export const FICHAS: Record<string, Ficha> = {
       operacion: "Recaudación mensual de la Dirección General Impositiva (impuestos internos) más la de los sistemas de la Comisión Arbitral —Ingresos Brutos de los contribuyentes de Convenio Multilateral y sus regímenes de retención—, en pesos corrientes, llevadas a pesos constantes con el índice de precios",
       serie: "172.3_SOTAL_DDGI_M_0_0_12 + IPC 148.3_INIVELNAL_DICI_M_26 (API de datos.gob.ar) + gacetilla mensual de recaudación de la Comisión Arbitral. Descomposición (no puntúa): impuesto al valor agregado 142.3_IVA_D_2001_M_7 y créditos/débitos bancarios 142.3_CREDI_2001_M_24 —dos de los propios componentes del agregado DGI—, mismo IPC como deflactor.",
       url: "https://www.afip.gob.ar/institucional/estudios/",
-      acceso: "Automático. La parte nacional sale de la interfaz pública de series de tiempo. La provincial se lee de la gacetilla mensual en PDF: los nombres de archivo no siguen un patrón fijo, así que se recorre el listado publicado en lugar de construir la dirección, y cada informe se procesa una sola vez y queda guardado.",
+      acceso: "Automático. La parte nacional sale de la interfaz pública de series de tiempo y, para el último mes, del cuadro mensual de recaudación de Economía. La provincial se lee de la gacetilla mensual en PDF: los nombres de archivo no siguen un patrón fijo, así que se recorre el listado publicado en lugar de construir la dirección, y cada informe se procesa una sola vez y queda guardado.",
     },
     transformaciones: [
       "Se mide la recaudación de la Dirección General Impositiva —el impuesto al valor agregado doméstico, Ganancias, créditos y débitos, internos— y no la total. Quedan afuera la recaudación aduanera y los aportes a la seguridad social. La apertura oficial es exacta: las tres partes suman el total.",
@@ -1023,6 +1024,7 @@ export const FICHAS: Record<string, Ficha> = {
     faltantes: "Si falta la gacetilla provincial de un mes, ese mes no entra y el indicador mantiene el último punto disponible, señalado como desactualizado. Sin ventana suficiente para corregir estacionalidad, el indicador no publica y el resultado primario explica solo la dimensión de cuentas fiscales. Si el impuesto al valor agregado o el impuesto al cheque se retrasan hasta tres meses respecto de la tarjeta, la descomposición se publica igual pero declarando el desfasaje (\"dato de tal mes, N meses más viejo que la tarjeta\"); más allá de tres meses de atraso, la descomposición queda ausente del detalle. En cualquier caso el indicador publica igual: no es un insumo del puntaje.",
     revisiones: "Los puntos históricos del indicador pueden cambiar por nuevas versiones de los insumos y porque los factores estacionales se recalculan al acumular meses. La reconstrucción de la parte provincial de 2022 está controlada contra el acumulado anual deducido por separado.",
     cambios: [
+      { fecha: "2027-01-02", cambio: "La recaudación del último mes sale del cuadro que Economía publica el primer día hábil del mes siguiente; la historia sigue viniendo de la API de datos.gob.ar, que se actualiza semanas después. En los meses que tienen las dos fuentes los números coinciden. Con eso entra noviembre de 2026.", adr: "0461" },
       { fecha: "2026-11-01", cambio: "El texto de control ya no afirma que el impuesto al valor agregado y el impuesto al cheque fueron juntos «en sentido distinto» cuando sólo uno lo fue: informa el sentido de cada uno por separado. Se sacó la mención a la aduana, que no forma parte de esta base.", adr: "0416" },
       { fecha: "2026-10-27", cambio: "La dimensión «Viabilidad fiscal-comercial» pasa a llamarse «Cuentas fiscales» y se queda con esta y el resultado primario: el saldo comercial se fue al «Sector externo». Su peso en el índice macroeconómico no cambia (7,2 %).", adr: "0387" },
       { fecha: "2026-09-16", cambio: "Se agrega `dobleUso`: esta tarjeta es el lado PESADO (7,2% del índice macroeconómico) del solapamiento con `actividad_tributaria` (1,32%), que ya lo declaraba desde su propia ficha pero no aparecía acá (revisión adversarial).", adr: "0329" },
@@ -1343,7 +1345,7 @@ export const FICHAS: Record<string, Ficha> = {
       operacion: "Informe mensual de ingresos y gastos del Sector Público Nacional, y recaudación tributaria total",
       serie: "Resultado primario mensual y recaudación total mensual, ambos en millones de pesos",
       url: "https://www.argentina.gob.ar/economia/sechacienda/infoestadistica",
-      acceso: "Automático: planilla mensual de Economía para el último mes y API de series de tiempo del Estado nacional para la historia.",
+      acceso: "Automático: planillas mensuales de Economía (ingresos y gastos, y recaudación) para el último mes y API de series de tiempo del Estado nacional para la historia.",
     },
     transformaciones: [
       "Ambas series se acumulan en ventanas de doce meses. El resultado primario mensual es fuertemente estacional —diciembre da déficit todos los años por el aguinaldo y el cierre del ejercicio, enero da superávit alto—, así que puntuar el mes suelto marcaría un colapso fiscal cada diciembre.",
@@ -1372,6 +1374,7 @@ export const FICHAS: Record<string, Ficha> = {
     faltantes: "Sin una ventana completa de doce meses se conserva el último valor disponible, señalado como desactualizado; la recaudación queda como único indicador de la dimensión de cuentas fiscales.",
     revisiones: "Las cifras fiscales pueden revisarse en publicaciones posteriores; la serie se regenera completa desde diciembre de 2023 en cada actualización.",
     cambios: [
+      { fecha: "2027-01-02", cambio: "La recaudación del último mes sale del cuadro que Economía publica el primer día hábil del mes siguiente; la historia sigue viniendo de la API de datos.gob.ar, que se actualiza semanas después. En los meses que tienen las dos fuentes los números coinciden. El resultado primario de noviembre de 2026 ya estaba y esperaba ese denominador.", adr: "0461" },
       { fecha: "2026-11-27", cambio: "El último mes sale de la planilla del informe mensual de ingresos y gastos que Economía publica el día del comunicado fiscal (16 a 18 del mes siguiente); la historia sigue viniendo de la API de datos.gob.ar, que se actualiza semanas después. Con eso octubre de 2026 entra el 27-nov en vez de esperar a la API. En los meses que tienen las dos fuentes los números son idénticos.", adr: "0443" },
       { fecha: "2026-10-28", cambio: "La escala de −5 a +8 %, puesta mirando diciembre de 2023 y el programa estabilizado, se reemplaza por anclas de la historia 2004-2023: el equilibrio vale 50 y a cada lado hay uno y dos desvíos (11,9 puntos). Con agosto de 2026 (6,02 %) el puntaje pasa de 85,1 a 65,2: un superávit de ese tamaño se lee bien, no como óptimo.", adr: "0403" },
       { fecha: "2026-10-27", cambio: "La dimensión «Viabilidad fiscal-comercial» pasa a llamarse «Cuentas fiscales» y se queda con este indicador y la recaudación: el saldo comercial se fue al «Sector externo». Su peso en el índice macroeconómico no cambia (12 %).", adr: "0387" },
@@ -2562,7 +2565,7 @@ export const FICHAS: Record<string, Ficha> = {
       operacion: "Alícuota efectiva del comercio exterior: derechos de exportación, importación y tasa de estadística recaudados sobre el intercambio total",
       serie: "142.3_DEREC_2001_M_20 y _26 (derechos) · 74.3_IET_0_M_16 y 74.3_IIT_0_M_25 (ICA) · API BCRA (A3500 promedio)",
       url: "https://www.afip.gob.ar/institucional/estudios/",
-      acceso: "Automático: APIs públicas de series de tiempo y del BCRA; el ICA se completa con la planilla original descubierta en el catálogo INDEC.",
+      acceso: "Automático: APIs públicas de series de tiempo y del BCRA, con el cuadro mensual de recaudación de Economía para el último mes; el ICA se completa con la planilla original descubierta en el catálogo INDEC.",
     },
     transformaciones: [
       "Alícuota = derechos de exportación + importación y tasa de estadística (convertidos a dólares por el tipo de cambio oficial promedio del mes) sobre el intercambio total (exportaciones + importaciones). La serie de importación incluye la tasa de estadística.",
@@ -2587,6 +2590,7 @@ export const FICHAS: Record<string, Ficha> = {
     faltantes: "Si falta un insumo, se mantiene el último valor disponible, señalado como desactualizado; sin dato, los pesos de la dimensión se renormalizan.",
     revisiones: "Las series oficiales pueden revisarse; la serie propia se recalcula completa en cada actualización.",
     cambios: [
+      { fecha: "2027-01-02", cambio: "La recaudación del último mes sale del cuadro que Economía publica el primer día hábil del mes siguiente; la historia sigue viniendo de la API de datos.gob.ar, que se actualiza semanas después. En los meses que tienen las dos fuentes los números coinciden. Con eso los derechos de exportación e importación de noviembre de 2026 dejan de demorar al indicador.", adr: "0461" },
       { fecha: "2026-10-26", cambio: "El rótulo pasa a «Impuestos sobre el comercio exterior», que es lo que mide: la recaudación aduanera por dólar de intercambio. No cambia el cálculo.", adr: "0366" },
       { fecha: "2026-09-08", cambio: "Tarjeta e historia comparten el ICA original vigente y el mismo cálculo; se explicita la tasa de estadística incluida en la serie de importación y el alcance de las anclas.", adr: "0282" },
       { fecha: "2026-05", cambio: "Versión inicial como variación interanual de importaciones (aproximación de apertura)." },

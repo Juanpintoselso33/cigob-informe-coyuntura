@@ -23,6 +23,9 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
   `6045eebb` (corrida del 1-ene a la tarde), no en la corrida del 31: ésa no tiene los patentamientos ni los
   comunicados de fin de diciembre. Los datos se cortan igual al 31-dic. Ensayado el 1-ene: entra todo. No usar
   «publicar» del workflow el 13: congela con los datos de ese día (ver la edición de noviembre).
+- **La recaudación de noviembre entra (2-ene, ADR-0461), así que la etiqueta deja de ir en `6045eebb`.** Va en la
+  primera corrida que traiga noviembre en recaudación, resultado primario, IVA y cheque, y comercio exterior. El
+  commit se anota acá cuando la vista previa esté rehecha con él.
 - **Al publicar, subir las fichas al día.** Están hechas y probadas en la rama local `fichas-diciembre` (carpeta
   `wt-fichas`): EPH, IPC, supermercados, industria, alquiler, confianza en el Gobierno, transferencias, inversión
   física, los cinco componentes de «Consumo» que ceden peso y la del índice, con sus seis ADR. El 13: rebasar sobre

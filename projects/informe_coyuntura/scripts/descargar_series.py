@@ -237,7 +237,9 @@ def fetch_indec(series_id: str, limit: int = 48) -> list:
                      headers=HTTP_HEADERS, timeout=HTTP_TIMEOUT)
     r.raise_for_status()
     import imig_hacienda   # resultado y gasto: la planilla de Economía llega antes (ADR-0443)
+    import recaudacion_economia   # la recaudación del mes, también (ADR-0461)
     filas = imig_hacienda.con_planilla(series_id, r.json()["data"], limit)
+    filas = recaudacion_economia.con_planilla(series_id, filas, limit)
     return [[row[0], row[1]] for row in filas if row[1] is not None]
 
 

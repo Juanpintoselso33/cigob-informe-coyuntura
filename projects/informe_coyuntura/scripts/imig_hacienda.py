@@ -121,27 +121,34 @@ def planilla() -> dict:
     raise ValueError("Ningún archivo reciente del IMIG se pudo leer: " + " | ".join(errores))
 
 
-def completar(filas_api: list, series_id: str, limit: int, fuente: dict | None = None) -> list:
+def coser(filas_api: list, planilla_ym: dict, limit: int, nombre: str) -> list:
     """Las filas de la API ([fecha, valor], de la más nueva a la más vieja) más los
-    meses posteriores que ya trae la planilla. Si en algún mes común no coinciden,
-    devuelve las de la API sin tocar."""
-    fuente = fuente if fuente is not None else planilla()
-    pl = fuente["filas"][SERIES[series_id]]
+    meses posteriores que ya trae la planilla ({AAAA-MM: valor}). Si en algún mes
+    común no coinciden, o si entre las dos queda un mes sin dato, error."""
     api = {str(f[0])[:7]: f[1] for f in filas_api if f[1] is not None}
-    comunes = set(api) & set(pl)
+    comunes = set(api) & set(planilla_ym)
     if not comunes:
         return filas_api
     for ym in comunes:
-        if abs(pl[ym] - api[ym]) > TOLERANCIA * max(abs(api[ym]), 1.0):
-            raise ValueError(f"IMIG y datos.gob.ar no coinciden en {ym}: {pl[ym]} contra {api[ym]}")
+        if abs(planilla_ym[ym] - api[ym]) > TOLERANCIA * max(abs(api[ym]), 1.0):
+            raise ValueError(f"{nombre} y datos.gob.ar no coinciden en {ym}: {planilla_ym[ym]} contra {api[ym]}")
     ultimo = max(api)
-    nuevos = {ym: v for ym, v in pl.items() if ym > ultimo}
+    nuevos = {ym: v for ym, v in planilla_ym.items() if ym > ultimo}
+    indice = lambda ym: int(ym[:4]) * 12 + int(ym[5:7])  # noqa: E731
+    if nuevos and indice(max(nuevos)) - indice(ultimo) != len(nuevos):
+        raise ValueError(f"{nombre}: falta un mes entre {ultimo} y {max(nuevos)}")
     # Una fila de la API para ese mes con valor nulo no se conserva al lado de la
     # de la planilla: duplicaría el mes y le comería un lugar al límite (Codex).
     filas = [[f"{ym}-01", v] for ym, v in nuevos.items()] + \
         [list(f) for f in filas_api if str(f[0])[:7] not in nuevos]
     filas.sort(key=lambda f: str(f[0]), reverse=True)
     return filas[:limit]
+
+
+def completar(filas_api: list, series_id: str, limit: int, fuente: dict | None = None) -> list:
+    """`coser` con la fila del IMIG que corresponde a la serie."""
+    fuente = fuente if fuente is not None else planilla()
+    return coser(filas_api, fuente["filas"][SERIES[series_id]], limit, "IMIG")
 
 
 def con_planilla(series_id: str, filas_api: list, limit: int) -> list:
