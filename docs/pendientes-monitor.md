@@ -20,19 +20,17 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
 ## 0a. Edición de diciembre (reunión del 28-dic-2026)
 
 - **Corte: 31-dic. Publicación: miércoles 13-ene, con OK de Juan.** La etiqueta `mensual-2026-12` va en
-  `6045eebb` (corrida del 1-ene a la tarde), no en la corrida del 31: ésa no tiene los patentamientos ni los
-  comunicados de fin de diciembre. Los datos se cortan igual al 31-dic. Ensayado el 1-ene: entra todo. No usar
-  «publicar» del workflow el 13: congela con los datos de ese día (ver la edición de noviembre).
-- **La recaudación de noviembre entra (2-ene, ADR-0461), así que la etiqueta deja de ir en `6045eebb`.** Va en la
-  primera corrida que traiga noviembre en recaudación, resultado primario, IVA y cheque, y comercio exterior. El
-  commit se anota acá cuando la vista previa esté rehecha con él.
+  `7212e4d0` (corrida del 2-ene a la 1:30), la primera con la recaudación de noviembre (ADR-0461). Reemplaza a
+  `6045eebb`, que tenía recaudación, resultado primario, IVA y cheque, y comercio exterior en octubre. Los datos se
+  cortan igual al 31-dic. Ensayado el 2-ene con las fichas de diciembre: el corte verifica. No usar «publicar» del
+  workflow el 13: congela con los datos de ese día (ver la edición de noviembre).
 - **Al publicar, subir las fichas al día.** Están hechas y probadas en la rama local `fichas-diciembre` (carpeta
   `wt-fichas`): EPH, IPC, supermercados, industria, alquiler, confianza en el Gobierno, transferencias, inversión
   física, los cinco componentes de «Consumo» que ceden peso y la del índice, con sus seis ADR. El 13: rebasar sobre
   main, correr la suite y subir junto con la edición. Antes no: se verían en la edición de noviembre.
 - **Comunicados de fin de diciembre codificados el 1-ene** (CAC, apoyo; SRA 266 y 268, neutros; dos lecturas
-  ciegas en acuerdo). Diciembre del campo cierra en -0,011 (noviembre, -0,163). Con `6045eebb`
-  el campo sale con diciembre.
+  ciegas en acuerdo). Diciembre del campo cierra en -0,011 (noviembre, -0,163). Con la corrida
+  base el campo sale con diciembre.
 - **Campo en enero: salta a -0,417 porque la Rural deja de promediar** (2 comunicados con postura en doce meses;
   el mínimo es 3). No es que el campo critique más: se va la cámara que más apoyaba. La tarjeta lo dice desde el
   1-ene, y también si la cámara contaba el mes anterior.
