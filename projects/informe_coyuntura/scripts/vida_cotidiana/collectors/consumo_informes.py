@@ -18,10 +18,10 @@ lo lee (`fresco=False`).
 | icp_up | automática | Palermo: `ICP-UP-Informe-<mes>-<año>.pdf`, tabla de 13 meses |
 | medicamentos_unidades | automática | CILFA: «CILFA al día», PDF mensual enlazado desde un índice paginado |
 | pagos_debito, pagos_credito | automática | BCRA: la página de cada informe mensual de pagos minoristas |
-| came_minoristas_pyme | manual | la tabla histórica del PDF es una imagen; la url del PDF lleva un hash |
+| came_minoristas_pyme | automática | CAME: el comunicado del mes enlaza el PDF, cuyo resumen trae el nivel y la interanual como texto |
 | scentia_consumo_masivo, nielseniq_consumo_masivo | manual | sólo salen en notas de prensa y comunicados |
-| cac_consumo | manual | el PDF trae los gráficos como imagen; la url lleva un hash |
-| leche_demanda_interna | manual | OCLA: la tabla de la nota es una imagen. Ver la nota del registro |
+| cac_consumo | automática | CAC: la interanual sale de una frase fija de la nota del mes |
+| leche_demanda_interna | automática | OCLA: la interanual sale de una frase fija de la nota del mes |
 
 Los datos no puntúan, así que ninguna fuente tumba la corrida: cada una va protegida y, si
 falla, sigue lo guardado (ver `consumo_registro.actualizar`).
@@ -56,8 +56,7 @@ _MES_NUM = {m: i + 1 for i, m in enumerate(MESES)} | {"setiembre": 9}
 _ABREV = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6, "jul": 7, "ago": 8,
           "sep": 9, "sept": 9, "set": 9, "oct": 10, "nov": 11, "dic": 12}
 
-MANUALES = ("came_minoristas_pyme", "scentia_consumo_masivo", "nielseniq_consumo_masivo",
-            "cac_consumo", "leche_demanda_interna")
+MANUALES = ("scentia_consumo_masivo", "nielseniq_consumo_masivo")
 
 
 # ───────────────────────── utilidades comunes ─────────────────────────
@@ -680,6 +679,228 @@ def _pagos(directorio=None) -> dict:
     return res
 
 
+# ───────────────────────── CAME, CAC y OCLA: el dato del mes sale de un texto ─────────────────────────
+#
+# Hasta el 1-ene-2027 se cargaban a mano. Cada informe trae sólo su mes, así que lo guardado se
+# conserva y el mes nuevo se suma con su url en `fuentes_por_periodo`. Si el texto no dice el dato
+# de la forma esperada, se levanta ValueError y queda lo guardado: nunca se adivina un número.
+
+MESES_RECIENTES = 6  # un listado puede enlazar una nota vieja; no se reabre la historia
+
+
+def _es_reciente(per: str) -> bool:
+    y, m = _mes_actual()
+    return "%04d-%02d" % _retroceder(y, m, MESES_RECIENTES) <= per < f"{y:04d}-{m:02d}"
+
+
+def _conservando(meta: dict, obtener, directorio=None) -> dict:
+    """`obtener(previo)` → (serie, extras, url) del informe. Lo demás del registro se conserva."""
+    kw = {} if directorio is None else {"directorio": directorio}
+    previo = cr.leer(meta["clave"], **kw) or {}
+    meta = dict(meta, url=previo.get("url", meta["url"]))
+
+    def leer():
+        serie, extras, url = obtener(previo.get("serie") or {})
+        meta["url"] = url
+        return serie, extras
+    # `_extras_y_serie` copia `meta` después de llamar a `leer`, ya con la url del informe usado.
+    return _extras_y_serie(meta, leer, directorio, conservar=True)
+
+
+# CAME · Índice de Ventas Minoristas Pyme
+
+CAME_BASE = "https://www.redcame.org.ar"
+CAME_LISTADO = CAME_BASE + "/prensa/comunicados/"
+_RE_CAME_NOTA = re.compile(r'href="(?:https?://[^"/]+)?(/prensa/(\d+)/las-ventas-minoristas-pyme-[^"]*)"')
+_RE_CAME_PDF = re.compile(r'href="(https?://[^"]*(?:/documentos-online/\d+|/advf/documentos/[^"]+\.pdf))"')
+
+
+def ultima_nota_came(html: str) -> str:
+    """Url del último comunicado mensual. Los de fechas especiales (Navidad, Reyes) no dicen «pyme»."""
+    notas = _RE_CAME_NOTA.findall(html)
+    if not notas:
+        raise ValueError("CAME: el listado no enlaza ningún comunicado mensual de ventas minoristas pyme")
+    return CAME_BASE + max(notas, key=lambda n: int(n[1]))[0]
+
+
+def parsear_came(texto: str) -> tuple[str, float, float]:
+    """Resumen ejecutivo del informe → ('AAAA-MM', nivel, interanual %)."""
+    i = texto.find("Resumen ejecutivo")
+    m = re.match(r"Resumen ejecutivo\s+([a-záéíóú]+)\s+(\d{4})\b", texto[max(i, 0):], re.I)
+    if i < 0 or not m or m.group(1).lower() not in _MES_NUM:
+        raise ValueError("CAME: el resumen ejecutivo no dice el mes")
+    per = f"{int(m.group(2)):04d}-{_MES_NUM[m.group(1).lower()]:02d}"
+    cuadro = texto[i:].split("por rubro")[0]
+    n = r"(-?\d+(?:,\d)?)[ \t]*%?"  # sin \s: uniría el nivel con las variaciones de la línea de abajo
+    nivel = re.findall(r"^[ \t]*(\d{2,3}(?:,\d)?)[ \t]*$", cuadro, re.M)
+    var = re.findall(rf"^[ \t]*{n}[ \t]+{n}[ \t]+{n}[ \t]*$", cuadro, re.M)
+    if len(nivel) != 1 or len(var) != 1:
+        raise ValueError(f"CAME {per}: no se reconoce el cuadro del resumen (niveles {nivel}, variaciones {var})")
+    return per, _num_es(nivel[0]), _num_es(var[0][0])
+
+
+def bajar_came(previa: dict) -> tuple[dict, dict, str]:
+    nota = ultima_nota_came(_bajar(CAME_LISTADO).decode("utf-8", "ignore"))
+    enlaces = _RE_CAME_PDF.findall(_bajar(nota).decode("utf-8", "ignore"))
+    if not enlaces:
+        raise ValueError(f"CAME: {nota} no enlaza el informe")
+    per, nivel, ia = parsear_came(_texto_pdf(_bajar(enlaces[0], firma=b"%PDF"), paginas={1}))
+    if not _es_reciente(per):
+        raise ValueError(f"CAME: el último informe es de {per}")
+    hace_un_anio = previa.get(f"{int(per[:4]) - 1}{per[4:]}")
+    if hace_un_anio is None:
+        raise ValueError(f"CAME {per}: no hay nivel de un año antes para controlar la interanual")
+    calc = (nivel / hace_un_anio - 1) * 100
+    if abs(calc - ia) > 0.4:
+        raise ValueError(f"CAME {per}: {nivel} contra {hace_un_anio} da {calc:.1f} % y el informe dice {ia} %")
+    return {per: nivel}, {"interanual_pct": {per: ia}, "fuentes_por_periodo": {per: enlaces[0]}}, nota
+
+
+META_CAME = {
+    "clave": "came_minoristas_pyme", "nombre": "Ventas minoristas pyme (índice IVM)",
+    "fuente": "CAME, Índice de Ventas Minoristas Pyme", "url": CAME_LISTADO,
+    "unidad": "índice dic-2022=100", "frecuencia": "mensual", "hogares": False,
+    "nota": ("Ventas minoristas pyme a precios constantes (ajustadas por el IPC), serie original; muestra de ~1.100 "
+             "comercios. Automática desde el 1-ene-2027: el nivel y la interanual salen del resumen del informe y se "
+             "controlan contra el nivel de un año antes (diferencia < 0,4 pp). Hasta noviembre de 2026 se leyó a mano "
+             "de la tabla 1, que es una imagen; si CAME revisa meses viejos, no se entera. Las interanuales de 2024 no "
+             "se cargan: no hay 2023 contra qué controlarlas. Campo extra: interanual_pct."),
+}
+
+
+# CAC · Indicador de Consumo
+
+CAC_BASE = "https://www.cac.com.ar"
+CAC_LISTADO = CAC_BASE + "/categoria/comunicados-de-prensa"
+_BAJA = r"ca[íi]da|baja|decrecimiento|retroceso|descenso|contracci[óo]n|disminuci[óo]n|merma"
+_SUBA = r"crecimiento|aumento|suba|alza|avance|incremento|mejora"
+_PCT = r"(-?\d+(?:,\d+)?)\s*%"
+_RE_CAC_MES = re.compile(r"\bEn ([a-z]+) de (\d{4})\s*,\s*el Indicador de Consumo \(IC\)", re.I)
+_RE_CAC_IA = re.compile(rf"\b({_BAJA}|{_SUBA}|variaci[óo]n)\s+de\s+{_PCT}\s+en la comparaci[óo]n interanual \(i\.a\.\)", re.I)
+_RE_CAC_IA2 = re.compile(rf"el IC registr[óo] una? ({_BAJA}|{_SUBA}|variaci[óo]n) interanual del? {_PCT}", re.I)
+_RE_CAC_REV = re.compile(
+    r"(?:en|para) ([a-z]+) el EMAE (\w+) un \d+(?:,\d+)?\s*% en t[ée]rminos interanuales, mientras que el IC "
+    rf"(?:los? hizo|(\w+)) (?:en |un )?{_PCT}", re.I)
+_VERBO_BAJA = ("ca", "retroced", "disminu", "baj", "contra", "descend")
+_VERBO_SUBA = ("crec", "aument", "sub", "avanz", "increment", "mejor")
+
+
+def _signo(palabra: str, numero: str) -> float:
+    """El signo explícito manda; si no, lo da la palabra. «Variación» a secas vale lo que dice el número."""
+    v = _num_es(numero)
+    return -v if v > 0 and re.fullmatch(_BAJA, palabra, re.I) else v
+
+
+def parsear_cac(texto: str) -> tuple[str, float, dict[str, float]] | None:
+    """Nota de la CAC → ('AAAA-MM', interanual %, {mes anterior: interanual revisada}).
+
+    `None` si la nota no es la del Indicador de Consumo. Las notas comparan el IC con el último
+    EMAE y ahí citan el valor revisado de un mes anterior; si esa frase no se reconoce, se omite."""
+    if "Indicador de Consumo (IC)" not in texto:
+        return None
+    mes, ia = _RE_CAC_MES.search(texto), _RE_CAC_IA.search(texto)
+    if not mes or mes.group(1).lower() not in _MES_NUM or not ia:
+        raise ValueError("CAC: la nota no dice el mes o la interanual de la forma esperada")
+    y, m = int(mes.group(2)), _MES_NUM[mes.group(1).lower()]
+    v = _signo(*ia.groups())
+    otra = _RE_CAC_IA2.search(texto)
+    if otra and abs(_signo(*otra.groups()) - v) > 0.05:
+        raise ValueError(f"CAC {y}-{m:02d}: la nota da dos interanuales distintas ({v} y {_signo(*otra.groups())})")
+    revisiones = {}
+    rev = _RE_CAC_REV.search(texto)
+    if rev and rev.group(1).lower() in _MES_NUM:
+        verbo = (rev.group(3) or rev.group(2)).lower()  # «lo hizo» repite el verbo del EMAE
+        mr = _MES_NUM[rev.group(1).lower()]
+        per_rev = f"{y if mr < m else y - 1:04d}-{mr:02d}"
+        n = _num_es(rev.group(4))
+        if verbo.startswith(_VERBO_BAJA):
+            revisiones[per_rev] = -abs(n)
+        elif verbo.startswith(_VERBO_SUBA):
+            revisiones[per_rev] = n
+    return f"{y:04d}-{m:02d}", v, revisiones
+
+
+def bajar_cac(previa: dict) -> tuple[dict, dict, str]:
+    html = _bajar(CAC_LISTADO).decode("utf-8", "ignore")
+    notas = []
+    for ruta in sorted(set(re.findall(r'href="(/noticias/[^"]*consumo[^"]*)"', html))):
+        url = CAC_BASE + ruta
+        leida = parsear_cac(_texto_html(_bajar(url)))
+        if leida and _es_reciente(leida[0]):
+            notas.append((*leida, url))
+    if not notas:
+        raise ValueError("CAC: el listado no enlaza ninguna nota reciente del Indicador de Consumo")
+    serie, fuentes = {}, {}
+    for per, v, revisiones, url in sorted(notas):  # de vieja a nueva: la revisión más nueva gana
+        for p, x in {per: v, **revisiones}.items():
+            serie[p], fuentes[p] = x, url
+    return serie, {"fuentes_por_periodo": fuentes}, max(notas)[3]
+
+
+META_CAC = {
+    "clave": "cac_consumo", "nombre": "Indicador de Consumo de los hogares (CAC)",
+    "fuente": "Cámara Argentina de Comercio y Servicios, Indicador de Consumo (IC)", "url": CAC_LISTADO,
+    "unidad": "% interanual", "frecuencia": "mensual", "hogares": True,
+    "nota": ("Consumo de los hogares en bienes y servicios finales, interanual de la serie original. Automática desde "
+             "el 1-ene-2027: sale del texto de la nota del mes. La CAC revisa meses viejos sin publicar la serie; cada "
+             "nota cita el valor revisado de un mes anterior (el último con EMAE) y ése es el que queda, con la url de "
+             "la nota que lo cita. Los demás pueden estar desactualizados: el acumulado enero-noviembre de 2026 que "
+             "informa (-0,8 %) es más bajo que el promedio de los meses cargados."),
+}
+
+
+# OCLA · ventas de lácteos en el mercado interno
+
+OCLA_BASE = "https://www.ocla.org.ar"
+OCLA_LISTADO = OCLA_BASE + "/informes"
+_RE_OCLA_NOTA = re.compile(r'href="(?:https?://[^"/]+)?(/noticias/(\d+)-ventas-de-productos-lacteos-en-el-mercado-interno-[^"]*)"')
+_MOV = rf"{_BAJA}|{_SUBA}"
+_RE_OCLA = re.compile(
+    rf"comparaci[óo]n interanual \(([a-z]+)/(\d{{2}}) vs\.? ([a-z]+)/(\d{{2}})\) indic[óo] una? ({_MOV}) en volumen de "
+    rf"productos del ([+-]?\d+(?:,\d+)?)\s*%\s*,?\s*(?:y|pero)\s+(?:tambi[ée]n\s+)?(?:una?\s+)?(?:({_MOV})\s+)?"
+    r"del ([+-]?\d+(?:,\d+)?)\s*% en litros de leche equivalentes?", re.I)
+
+
+def parsear_ocla(texto: str) -> tuple[str, float]:
+    """Nota de OCLA → ('AAAA-MM', interanual % en litros de leche equivalente).
+
+    El mes se lee de la frase («agosto/26 vs agosto/25») y no de la url, que a veces dice otro."""
+    f = _RE_OCLA.search(texto)
+    if not f:
+        raise ValueError("OCLA: no está la frase de la comparación interanual")
+    m1, a1, m2, a2, mov_vol, vol, mov_litros, litros = f.groups()
+    mes = _MES_NUM.get(m1.lower()) or _ABREV.get(m1.lower())
+    if not mes or m1.lower() != m2.lower() or int(a1) != int(a2) + 1:
+        raise ValueError(f"OCLA: comparación inesperada ({m1}/{a1} vs {m2}/{a2})")
+    if mov_litros is None and vol[0] in "+-" and litros[0] not in "+-" and (
+            (vol[0] == "-") != bool(re.fullmatch(_BAJA, mov_vol, re.I))):
+        raise ValueError("OCLA: «suba del -X %» y litros sin signo: no se sabe si suben o bajan")
+    return f"20{a1}-{mes:02d}", _signo(mov_litros or mov_vol, litros.lstrip("+"))
+
+
+def bajar_ocla(previa: dict) -> tuple[dict, dict, str]:
+    notas = _RE_OCLA_NOTA.findall(_bajar(OCLA_LISTADO).decode("utf-8", "ignore"))
+    if not notas:
+        raise ValueError("OCLA: el listado no enlaza la nota de ventas al mercado interno")
+    url = OCLA_BASE + max(notas, key=lambda n: int(n[1]))[0]
+    per, v = parsear_ocla(_texto_html(_bajar(url)))
+    if not _es_reciente(per):
+        raise ValueError(f"OCLA: la última nota es de {per}")
+    return {per: v}, {"fuentes_por_periodo": {per: url}}, url
+
+
+META_OCLA = {
+    "clave": "leche_demanda_interna", "nombre": "Ventas de lácteos en el mercado interno (OCLA, Res. 230)",
+    "fuente": "OCLA con datos de la DNL-SAGyP (Resolución 230/16)", "url": OCLA_LISTADO,
+    "unidad": "% interanual", "frecuencia": "mensual", "hogares": False,
+    "nota": ("Interanual de las ventas al mercado interno en litros de leche equivalente, del panel de industrias de la "
+             "Res. 230/16 (cubre ~79 % del total de lácteos y 60-65 % de la leche; deja afuera buena parte de los quesos "
+             "de pymes y las ventas informales). Automática desde el 1-ene-2027: sale del texto de la nota del mes, que "
+             "llega con ~28 días de rezago. El Balance Lácteo de OCLA, que mide el consumo doméstico por diferencia, "
+             "sólo publica el acumulado del año y no se carga."),
+}
+
+
 # ───────────────────────── manuales ─────────────────────────
 
 def validar_manual(reg: dict) -> dict:
@@ -753,6 +974,10 @@ def fetch_consumo_informes(directorio=None) -> dict:
     res.update(_protegida("CILFA", lambda: {"medicamentos_unidades": _extras_y_serie(
         META_CILFA, bajar_cilfa, directorio, conservar=True)}, "medicamentos_unidades"))
     res.update(_protegida("BCRA", lambda: _pagos(directorio), "pagos_debito", "pagos_credito"))
+    for nombre, meta, bajar in (("CAME", META_CAME, bajar_came), ("CAC", META_CAC, bajar_cac),
+                                ("OCLA", META_OCLA, bajar_ocla)):
+        res.update(_protegida(nombre, lambda m=meta, b=bajar: {m["clave"]: _conservando(m, b, directorio)},
+                              meta["clave"]))
     for clave in MANUALES:
         res[clave] = leer_manual(clave, directorio)
     return res

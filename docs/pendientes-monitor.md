@@ -517,10 +517,10 @@ tocar nada.
 - **[J] Sección de preguntas frecuentes (FAQ)** (Juan, 20-nov). Espera la lista de preguntas de Juan (25-nov).
 - **Indicadores de consumo de los hogares (Juan, 4-dic-2026). Recolectándose, sin mostrar (ADR-0447).** 32
   series en `data/vida/consumo/`: luz, gas, GNC, naftas y gasoil, garrafa, SUBE, ISSP, mayoristas, shoppings,
-  consumo privado, internet y móviles, yerba, vino, medicamentos, ICP-UP, pagos con tarjeta, y de carga manual
-  CAME, Scentia, NielsenIQ, CAC y OCLA. **Falta decidir con Luis** cuáles se muestran y cómo: tarjeta de
+  consumo privado, internet y móviles, yerba, vino, medicamentos, ICP-UP, pagos con tarjeta, CAME, CAC y OCLA
+  (automáticas desde el 1-ene), y de carga manual Scentia y NielsenIQ. **Falta decidir con Luis** cuáles se muestran y cómo: tarjeta de
   contexto (no mueve el índice) o componente (luz, gas, naftas y transporte son hoy el control del ITVC,
-  ADR-0163). **Mensual:** cargar a mano las cinco manuales (cada JSON trae la url de cada mes; **noviembre cargado el 1-ene**, la garrafa sigue en septiembre) y actualizar la garrafa desde la Mac, porque datos.energia.gob.ar no acepta conexiones de GitHub (7-dic-2026): en `projects/informe_coyuntura`, `.venv/bin/python -c "import sys; sys.path.insert(0,'tests'); from consumo_carga import cargar; from datetime import date; a=cargar('consumo_archivos'); print(a.glp(a.abrir_http, a.reg.DIR, date.today()))"`.
+  ADR-0163). **Mensual:** cargar a mano las dos manuales (cada JSON trae la url de cada mes; **noviembre cargado el 1-ene**, la garrafa sigue en septiembre) y actualizar la garrafa desde la Mac, porque datos.energia.gob.ar no acepta conexiones de GitHub (7-dic-2026): en `projects/informe_coyuntura`, `.venv/bin/python -c "import sys; sys.path.insert(0,'tests'); from consumo_carga import cargar; from datetime import date; a=cargar('consumo_archivos'); print(a.glp(a.abrir_http, a.reg.DIR, date.today()))"`.
 
 ## 2. Esperan a otro
 

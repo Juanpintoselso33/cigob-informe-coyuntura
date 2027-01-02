@@ -224,6 +224,153 @@ def test_la_nota_de_pagos_declara_los_dos_quiebres():
     assert "prepagas" in n
 
 
+# ───────────────────────── CAME, CAC y OCLA (automáticas desde el 1-ene-2027) ─────────────────────────
+
+CAME = """Resumen ejecutivo
+Noviembre 2026
+Índice de ventas
+Variaciones porcentuales
+minoristas
+Intermensual
+Interanual Acumulada
+desestacionalizada
+95,5
+-1,2 0,8 -1,9
+% %
+%
+Noviembre 2026 Noviembre 2026 Noviembre 2026 Noviembre 2026
+Variaciones porcentuales, por rubro. Intermensual
+Alimentos y bebidas -4,1% -3,2% -0,7%
+1
+"""
+
+
+def test_came_lee_mes_nivel_e_interanual_y_no_los_rubros():
+    assert ci.parsear_came(CAME) == ("2026-11", 95.5, -1.2)
+
+
+@pytest.mark.parametrize("texto", [CAME.replace("95,5\n", ""), CAME.replace("-1,2 0,8 -1,9", "-1,2 0,8"),
+                                   CAME.replace("Noviembre 2026\nÍndice", "Índice"), "nada"])
+def test_came_rechaza_un_resumen_con_otra_forma(texto):
+    with pytest.raises(ValueError, match="CAME"):
+        ci.parsear_came(texto)
+
+
+def test_came_elige_el_ultimo_comunicado_mensual_y_no_el_de_navidad():
+    html = ('<a href="/prensa/574311273/navidad-2026-las-ventas-minoristas-subieron-01-frente-al-ano-pasado">'
+            '<a href="/prensa/14670/las-ventas-minoristas-pyme-bajaron-38-interanual-en-julio">'
+            '<a href="https://www.redcame.org.ar/prensa/574311253/las-ventas-minoristas-pyme-bajaron-12-en-noviembre">')
+    assert ci.ultima_nota_came(html).endswith("/prensa/574311253/las-ventas-minoristas-pyme-bajaron-12-en-noviembre")
+
+
+@pytest.mark.parametrize("href", ["https://www.redcame.org.ar/documentos-online/14773",
+                                  "https://www.redcame.org.ar/advf/documentos/2026/11/6aef7b7ee2a1e.pdf"])
+def test_came_reconoce_las_dos_formas_de_enlazar_el_informe(href):
+    assert ci._RE_CAME_PDF.findall(f'haga <a href="{href}" target="_blank">') == [href]
+
+
+def _red(monkeypatch, paginas):
+    monkeypatch.setattr(ci, "_mes_actual", lambda: (2027, 1))
+    monkeypatch.setattr(ci, "_bajar", lambda url, **k: paginas[url].encode())
+    monkeypatch.setattr(ci, "_texto_pdf", lambda b, **k: b.decode())
+
+
+def _red_came(monkeypatch):
+    nota = ci.CAME_BASE + "/prensa/9/las-ventas-minoristas-pyme-x"
+    _red(monkeypatch, {ci.CAME_LISTADO: '<a href="/prensa/9/las-ventas-minoristas-pyme-x">',
+                       nota: '<a href="https://www.redcame.org.ar/documentos-online/1">',
+                       "https://www.redcame.org.ar/documentos-online/1": CAME})
+
+
+def test_came_controla_la_interanual_contra_el_nivel_guardado(monkeypatch):
+    _red_came(monkeypatch)
+    serie, extras, _ = ci.bajar_came({"2025-11": 96.7})
+    assert serie == {"2026-11": 95.5} and extras["interanual_pct"] == {"2026-11": -1.2}
+    with pytest.raises(ValueError, match="informe dice"):
+        ci.bajar_came({"2025-11": 94.0})
+    with pytest.raises(ValueError, match="un año antes"):
+        ci.bajar_came({})
+
+
+CAC = ("En {mes} de 2026 , el Indicador de Consumo (IC) de la Cámara Argentina de Comercio y Servicios (CAC) mostró {ia} "
+       "en la comparación interanual (i.a.), y un decrecimiento desestacionalizado de 0,3% frente al mes anterior. "
+       "En {mes} el IC registró {ia2} , la cuarta. {rev}")
+
+
+def _cac(mes="noviembre", ia="una caída de 1,9%", ia2="una caída interanual de 1,9%", rev=""):
+    return CAC.format(mes=mes, ia=ia, ia2=ia2, rev=rev)
+
+
+@pytest.mark.parametrize("ia, ia2, valor", [
+    ("una caída de 1,9%", "una caída interanual de 1,9%", -1.9),
+    ("un decrecimiento de 1%", "un decrecimiento interanual del 1%", -1.0),
+    ("un crecimiento de 2%", "un crecimiento interanual del 2%", 2.0),
+    ("una caída de 1,1%", "una variación interanual de -1,1%", -1.1),
+])
+def test_cac_lee_el_signo_de_la_palabra_o_del_numero(ia, ia2, valor):
+    assert ci.parsear_cac(_cac(ia=ia, ia2=ia2)) == ("2026-11", valor, {})
+
+
+@pytest.mark.parametrize("frase, esperado", [
+    ("en octubre el EMAE retrocedió un 1,8% en términos interanuales, mientras que el IC los hizo en 0,6%.", {"2026-10": -0.6}),
+    ("para junio el EMAE avanzó un 2,7% en términos interanuales, mientras que el IC retrocedió en 1,2%.", {"2026-06": -1.2}),
+    ("en junio el EMAE avanzó un 2,7% en términos interanuales, mientras que el IC cayó 1% interanual.", {"2026-06": -1.0}),
+    ("en octubre el EMAE avanzó un 1% en términos interanuales, mientras que el IC osciló en 0,6%.", {}),
+])
+def test_cac_lee_el_valor_revisado_de_un_mes_anterior(frase, esperado):
+    assert ci.parsear_cac(_cac(rev=frase))[2] == esperado
+
+
+def test_cac_rechaza_si_la_nota_se_contradice_e_ignora_las_ajenas():
+    with pytest.raises(ValueError, match="distintas"):
+        ci.parsear_cac(_cac(ia2="una caída interanual de 2,9%"))
+    with pytest.raises(ValueError, match="forma esperada"):
+        ci.parsear_cac("El Indicador de Consumo (IC) no cambió.")
+    assert ci.parsear_cac("El consumo de energía creció 3% en la comparación interanual (i.a.)") is None
+
+
+def test_cac_la_revision_mas_nueva_gana_y_no_reabre_la_historia(monkeypatch, tmp_path):
+    rev = "en octubre el EMAE retrocedió un 1,8% en términos interanuales, mientras que el IC lo hizo en 0,6%."
+    vieja = _cac("agosto").replace("2026", "2025")
+    _red(monkeypatch, {ci.CAC_LISTADO: '<a href="/noticias/z-consumo-oct"><a href="/noticias/a-consumo-nov">'
+                                       '<a href="/noticias/consumo-viejo">',
+                       ci.CAC_BASE + "/noticias/z-consumo-oct": _cac("octubre", "una caída de 0,4%", "una baja interanual de 0,4%"),
+                       ci.CAC_BASE + "/noticias/a-consumo-nov": _cac(rev=rev),
+                       ci.CAC_BASE + "/noticias/consumo-viejo": vieja})
+    cr.guardar({**ci.META_CAC, "carga": "manual", "serie": {"2026-07": 2.0, "2026-10": -0.4},
+                "fuentes_por_periodo": {"2026-07": "https://x.org/j", "2026-10": "https://x.org/o"}}, tmp_path)
+    assert ci._conservando(ci.META_CAC, ci.bajar_cac, tmp_path) == {"ultimo": "2026-11", "valor": -1.9, "fresco": True}
+    reg = cr.leer("cac_consumo", tmp_path)
+    assert reg["serie"] == {"2026-07": 2.0, "2026-10": -0.6, "2026-11": -1.9}
+    assert reg["carga"] == "automatica" and reg["url"].endswith("a-consumo-nov")
+    assert reg["fuentes_por_periodo"]["2026-10"].endswith("a-consumo-nov")
+    assert reg["fuentes_por_periodo"]["2026-07"] == "https://x.org/j"
+
+
+OCLA = "La comparación interanual ({m}/26 vs {m}/25) indicó una {vol} y {lit} en litros de leche equivalentes."
+
+
+@pytest.mark.parametrize("m, vol, lit, esperado", [
+    ("noviembre", "suba en volumen de productos del 6,2%", "también del 1,7%", ("2026-11", 1.7)),
+    ("octubre", "baja en volumen de productos del 0,2%", "también del 0,7%", ("2026-10", -0.7)),
+    ("abr", "suba en volumen de productos del -1,9%", "del -2,9%", ("2026-04", -2.9)),
+    ("may", "baja en volumen de productos del -0,8%", "una suba del 0,5%", ("2026-05", 0.5)),
+    ("agosto", "suba en volumen de productos del +4,4%", "del 1,6%", ("2026-08", 1.6)),
+])
+def test_ocla_lee_el_signo_en_todas_las_formas_que_uso(m, vol, lit, esperado):
+    assert ci.parsear_ocla(OCLA.format(m=m, vol=vol, lit=lit)) == esperado
+
+
+@pytest.mark.parametrize("texto", [
+    OCLA.format(m="abr", vol="suba en volumen de productos del -1,9%", lit="del 2,9%"),  # signo ambiguo
+    OCLA.format(m="abr", vol="suba en volumen de productos del 1,9%", lit="del 2,9%").replace("/25", "/24"),
+    "nada",
+])
+def test_ocla_rechaza_lo_que_no_se_puede_leer_sin_adivinar(texto):
+    with pytest.raises(ValueError, match="OCLA"):
+        ci.parsear_ocla(texto)
+
+
 # ───────────────────────── manuales ─────────────────────────
 
 def _manual(**cambio):
@@ -280,7 +427,7 @@ def test_sin_red_ninguna_fuente_tumba_la_corrida_y_los_manuales_se_leen(tmp_path
     res = ci.fetch_consumo_informes(tmp_path)
     esperadas = set(ci.ISSP_COLUMNS) | set(ci.MANUALES) | {
         "yerba_mercado_interno", "vino_mercado_interno", "icp_up", "medicamentos_unidades",
-        "pagos_debito", "pagos_credito"}
+        "pagos_debito", "pagos_credito", "came_minoristas_pyme", "cac_consumo", "leche_demanda_interna"}
     assert set(res) == esperadas
     for clave in ci.MANUALES:
         assert res[clave]["ultimo"] is not None and res[clave]["fresco"] is False

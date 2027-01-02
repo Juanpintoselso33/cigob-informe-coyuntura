@@ -68,6 +68,15 @@ código queda en `consumo_archivos.combustibles`, fuera de la corrida).
 - La garrafa no se baja en la corrida nocturna: datos.energia.gob.ar no acepta conexiones desde GitHub
   (7-dic-2026). Se actualiza cada mes desde la Mac, con el comando de `docs/pendientes-monitor.md`.
 
+### Actualización (1-ene-2027)
+
+CAME, el indicador de la CAC y OCLA pasan de carga manual a automática (Juan, 1-ene-2027). Lo que es imagen es
+la tabla histórica; el dato del mes sale como texto en el resumen del PDF de CAME y en una frase fija de las notas
+de la CAC y de OCLA. Probado contra lo cargado a mano: 11 notas de la CAC, 13 de OCLA y 5 informes de CAME, sin
+diferencias salvo las revisiones de la propia CAC. Si el texto cambia de forma, el lector falla y queda lo guardado.
+La CAC cita en cada nota el valor revisado de un mes anterior, y ése pisa al original. Siguen a mano **Scentia y
+NielsenIQ**, que sólo salen en notas de prensa.
+
 ### Confirmación
 
 Los cuatro `tests/test_consumo_*.py`: formato del registro, que una fuente caída deja lo guardado y no tumba a
