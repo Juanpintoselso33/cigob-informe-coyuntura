@@ -1,6 +1,6 @@
 ---
 periodo: "2027-01"
-generado: "2027-01-02 03:42:28"
+generado: "2027-01-02 04:26:01"
 score_global: 3.4
 barbarismo_activo: "político"
 cinturon_dominante: "vida_cotidiana"
@@ -28,9 +28,9 @@ schema_version: "1.2.0"
 | emae_ia | -1.84 | % interanual | 2026-10-01 | fresco |
 | emae_difusion | 26.67 | % de sectores en crecimiento interanual | 2026-10-01 | fresco |
 | ipi_manufacturero | -2.46 | % interanual (promedio de 3 meses) | 2026-10-01 | fresco |
-| actividad_tributaria | -4.67 | % interanual real (compuesto del impuesto al valor agregado y el impuesto al cheque) | 2026-10-01 | fresco |
+| actividad_tributaria | -2.69 | % interanual real (compuesto del impuesto al valor agregado y el impuesto al cheque) | 2026-11-01 | fresco |
 | saldo_comercial_12m | 16.71 | % del comercio (exportaciones + importaciones, acumulado de 12 meses) | 2026-11-01 | fresco |
-| recaudacion | 95.1 | índice (100 = 4º trimestre de 2023) | 2026-10-01 | fresco |
+| recaudacion | 90.2 | índice (100 = 4º trimestre de 2023) | 2026-11-01 | fresco |
 | tcrm | 85.87 | Índice (base diciembre de 2015 = 100) | 2026-09-01 | fresco |
 | terminos_intercambio | 143.86 | índice (base 2004 = 100) | 2026-07-01 | fresco |
 | tcr_terminos_intercambio | 49.8 | puntaje (0-100) | 2026-09-01 | ⚠ cache |
@@ -41,7 +41,7 @@ schema_version: "1.2.0"
 | icip | 14.79 | % interanual ponderado | 2026-08-01 | fresco |
 | credito_privado | -0.1 | % interanual real (crédito en pesos) | 2026-11-01 | fresco |
 | costo_financiamiento_tesoro | 5.94 | % real anual (tasa efectiva anual frente a la inflación esperada) | 2026-11-01 | fresco |
-| resultado_primario | 6.53 | % de la recaudación (acumulado de 12 meses) | 2026-10-01 | fresco |
+| resultado_primario | 6.34 | % de la recaudación (acumulado de 12 meses) | 2026-11-01 | fresco |
 | prestamos_privados | 3.66 | % mensual nominal | 2026-12-24 | fresco |
 | base_monetaria | 7.68 | % mensual nominal | 2026-12-28 | fresco |
 | tc_mayorista | 0.69 | % mensual | 2026-12-30 | fresco |
@@ -107,7 +107,7 @@ schema_version: "1.2.0"
 | Indicador | Valor | Unidad | Fecha | Estado |
 |---|---|---|---|---|
 | cepo_mulc | 7.4 | % de brecha entre el contado con liquidación y el mayorista | 2026-12-30 | fresco |
-| apertura_comercial | 6.22 | % del intercambio (alícuota efectiva) | 2026-10-01 | fresco |
+| apertura_comercial | 6.72 | % del intercambio (alícuota efectiva) | 2026-11-01 | fresco |
 | desregulacion_normativa | 19775.0 | artículos de normas modificados o eliminados, acumulados desde dic-2023 | 2026-11-01 | fresco |
 | reduccion_estado | -23.04 | % de variación frente a diciembre de 2023 (dotación de la Administración Pública Nacional) | 2026-11-01 | fresco |
 | gasto_funcionamiento | -27.71 | % de variación real: promedio de los últimos 12 meses frente al promedio de 2023 | 2026-11-01 | fresco |
@@ -136,4 +136,4 @@ schema_version: "1.2.0"
 - `desactualizado:politica:adhesion_reformas_provincial,insistencias_vetos,rechazos_decretos`
 
 ---
-*Generado por CIGOB — 2027-01-02 03:42:28 — schema 1.2.0*
+*Generado por CIGOB — 2027-01-02 04:26:01 — schema 1.2.0*

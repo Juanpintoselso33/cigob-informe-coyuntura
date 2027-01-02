@@ -35,14 +35,14 @@ El puntaje del ITCG y el de cada dimensión van de 0 a 100, donde 100 es la mejo
 
 | | | | |
 |---|---|---|---|
-| **ITCG: 84,5** | **VERDE** | Moderadamente aflojado | 14 indicadores: 11 en verde · 2 en amarillo · 1 en naranja |
+| **ITCG: 84,0** | **VERDE** | Moderadamente aflojado | 14 indicadores: 11 en verde · 2 en amarillo · 1 en naranja |
 Componentes que puntúan en este corte: 14 de 14 publicados.
 
 ## Dimensiones
 
 | Dimensión | Qué mide | Puntaje | Color | Peso |
 |---|---|---|---|---|
-| Reformas económicas fundamentales | El corazón de la promesa económica. | 73,5 | AMARILLO | 35,0 % |
+| Reformas económicas fundamentales | El corazón de la promesa económica. | 72,1 | AMARILLO | 35,0 % |
 | Reforma del Estado | El achicamiento del Estado en dos medidas que se controlan entre sí. | 94,6 | VERDE | 25,0 % |
 | Reforma laboral | Combina las etapas del Fondo de Asistencia Laboral (la mitad de la dimensión) con la siniestralidad laboral registrada en el sistema de riesgos del trabajo (un… | 78,8 | VERDE | 15,0 % |
 | Privatizaciones e inversión | Los activos del Estado y la inversión privada grande. | 89,2 | VERDE | 15,0 % |
@@ -62,7 +62,7 @@ Agrupados por dimensión. La columna de peso dice cuánto mueve cada indicador e
 |---|---|---|---|---|
 | **DIMENSIÓN: Reformas económicas fundamentales** | | | | |
 | Brecha cambiaria | Cuánto se separa el dólar financiero (contado con liquidación) del dólar mayorista de referencia: la brecha cambiaria. | 7,4 % de brecha entre el contado con liquidación y el mayorista | VERDE | 14,0 % |
-| Impuestos sobre el comercio exterior | La recaudación de derechos de importación, exportación y tasa de estadística que cobra la Agencia de Recaudación y… | 6,22 % del intercambio (alícuota efectiva) | AMARILLO | 14,0 % |
+| Impuestos sobre el comercio exterior | La recaudación de derechos de importación, exportación y tasa de estadística que cobra la Agencia de Recaudación y… | 6,72 % del intercambio (alícuota efectiva) | AMARILLO | 14,0 % |
 | Desregulación normativa | Cuántos artículos de normas quedaron modificados o eliminados por el programa desregulador desde el 10 de diciembre de… | 19.775 artículos de normas modificados o eliminados, acumulados desde dic-2023 | VERDE | 7,0 % |
 | **DIMENSIÓN: Reforma del Estado** | | | | |
 | Empleados de la administración nacional | Cuánto varía la dotación de personal de la Administración Pública Nacional respecto de diciembre de 2023 (inicio del… | −23,04 % de variación frente a diciembre de 2023 (dotación de la Administración Pública Nacional) | VERDE | 14,6 % |
@@ -197,7 +197,7 @@ La recaudación de derechos de importación, exportación y tasa de estadística
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 6,22 % del intercambio (alícuota efectiva)** (2026-10) | **AMARILLO** | Peso efectivo 14 % del ITCG | Cinturón Gestión |
+| **Hoy: 6,72 % del intercambio (alícuota efectiva)** (2026-11) | **AMARILLO** | Peso efectivo 14 % del ITCG | Cinturón Gestión |
 
 ## Identificación
 
@@ -205,9 +205,9 @@ La recaudación de derechos de importación, exportación y tasa de estadística
 |---|---|---|---|
 | **IDENTIFICADOR TÉCNICO** | apertura_comercial | **CINTURÓN** | Gestión |
 | **DIMENSIÓN EN EL ITCG** | Reformas económicas fundamentales | **UNIDAD DE MEDIDA** | % del intercambio (alícuota efectiva) |
-| **SERIE DISPONIBLE** | 2023-12 → 2026-10 (35 puntos) | **REZAGO DE PUBLICACIÓN** | El titular usa el último mes común entre cinco series oficiales con rezagos distintos: unos 2 meses. |
+| **SERIE DISPONIBLE** | 2023-12 → 2026-11 (36 puntos) | **REZAGO DE PUBLICACIÓN** | El titular usa el último mes común entre cinco series oficiales con rezagos distintos: unos 2 meses. |
 | **PRODUCTOR DEL DATO** | Agencia de Recaudación y Control Aduanero (ARCA: recaudación de derechos) + Instituto Nacional de Estadística y Censos (INDEC: intercambio comercial) + Banco Central de la República Argentina (BCRA: tipo de cambio) | **OPERACIÓN ESTADÍSTICA** | Alícuota efectiva del comercio exterior: derechos de exportación, importación y tasa de estadística recaudados sobre el intercambio total |
-| **MODO DE ACCESO** | Automático: APIs públicas de series de tiempo y del BCRA; el ICA se completa con la planilla original descubierta en el catálogo INDEC. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2027-01-02 |
+| **MODO DE ACCESO** | Automático: APIs públicas de series de tiempo y del BCRA, con el cuadro mensual de recaudación de Economía para el último mes; el ICA se completa con la planilla original descubierta en el catálogo INDEC. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2027-01-02 |
 
 ## Definición — qué mide y por qué importa
 
@@ -239,13 +239,13 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- US$ 1.045 M recaudados por derechos de impo+expo y tasa de estadística sobre US$ 16.793 M de intercambio (2026-10) · canal aduanero sin fuente pública
+- US$ 1.018 M recaudados por derechos de impo+expo y tasa de estadística sobre US$ 15.145 M de intercambio (2026-11) · canal aduanero sin fuente pública
 
 ## Color vigente y por qué
 
-Dato vigente: 6,22 % del intercambio (alícuota efectiva) (2026-10).
+Dato vigente: 6,72 % del intercambio (alícuota efectiva) (2026-11).
 
-6,22 % del intercambio (alícuota efectiva) está en Amarillo, a 1,28 del límite con Naranja (7,5).
+6,72 % del intercambio (alícuota efectiva) está en Amarillo, a 0,78 del límite con Naranja (7,5).
 
 **Color vigente: AMARILLO**
 
@@ -264,6 +264,8 @@ Ponderación vigente en el ITCG: 14 % efectivo. El color es una lectura adiciona
 - **Política de revisiones:** Las series oficiales pueden revisarse; la serie propia se recalcula completa en cada actualización.
 
 ## Historial — cambios metodológicos documentados
+
+**2027-01-02** — La recaudación del último mes sale del cuadro que Economía publica el primer día hábil del mes siguiente; la historia sigue viniendo de la API de datos.gob.ar, que se actualiza semanas después. En los meses que tienen las dos fuentes los números coinciden. Con eso los derechos de exportación e importación de noviembre de 2026 dejan de demorar al indicador.
 
 **2026-10-26** — El rótulo pasa a «Impuestos sobre el comercio exterior», que es lo que mide: la recaudación aduanera por dólar de intercambio. No cambia el cálculo.
 

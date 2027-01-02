@@ -771,6 +771,7 @@ fecha,indicador,valor,unidad,fuente
 2024-02-01,asistencia_directa,0.0,hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja),Boletín Oficial (Res. 84/2024)
 2024-01-01,asistencia_directa,0.0,hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja),Boletín Oficial (Res. 84/2024)
 2023-12-01,asistencia_directa,0.0,hito de desintermediación (0 = intermediarios vigentes · 100 = unidades de gestión dadas de baja),Boletín Oficial (Res. 84/2024)
+2026-11-01,apertura_comercial,6.72,% alícuota efectiva del comercio exterior,ARCA (DEX+DIM) + INDEC ICA + BCRA A3500
 2026-10-01,apertura_comercial,6.22,% alícuota efectiva del comercio exterior,ARCA (DEX+DIM) + INDEC ICA + BCRA A3500
 2026-09-01,apertura_comercial,7.15,% alícuota efectiva del comercio exterior,ARCA (DEX+DIM) + INDEC ICA + BCRA A3500
 2026-08-01,apertura_comercial,7.0,% alícuota efectiva del comercio exterior,ARCA (DEX+DIM) + INDEC ICA + BCRA A3500

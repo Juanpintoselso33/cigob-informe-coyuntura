@@ -1,7 +1,7 @@
 {
   "_meta": {
     "adr": "0019 Decisión 6",
-    "generated_at": "2027-01-02T03:42:08.553065+00:00",
+    "generated_at": "2027-01-02T04:25:41.102776+00:00",
     "nota": "Ancla externa: ICC UTDT (ADR-0314). También panel y factor común"
   },
   "serie_itvc": {
@@ -71,7 +71,7 @@
     "2025-02": 61.1,
     "2025-03": 55.6,
     "2025-04": 62.5,
-    "2025-05": 66.7,
+    "2025-05": 66.6,
     "2025-06": 68.1,
     "2025-07": 60.4,
     "2025-08": 59.6,
@@ -83,12 +83,13 @@
     "2026-02": 45.1,
     "2026-03": 53.8,
     "2026-04": 51.2,
-    "2026-05": 53.9,
+    "2026-05": 53.8,
     "2026-06": 59.6,
     "2026-07": 55.1,
     "2026-08": 54.0,
     "2026-09": 53.5,
-    "2026-10": 55.5
+    "2026-10": 55.5,
+    "2026-11": 62.7
   },
   "componentes_historia_itcm": [
     "actividad_tributaria",
@@ -193,12 +194,12 @@
       "n": 34
     },
     "líder adelantado 1 mes vs ITCM": {
-      "r": 0.532,
-      "n": 35
+      "r": 0.511,
+      "n": 36
     },
     "líder adelantado 3 meses vs ITCM": {
-      "r": 0.134,
-      "n": 35
+      "r": 0.118,
+      "n": 36
     },
     "ITCM adelantado 1 mes vs líder": {
       "r": 0.69,
@@ -210,13 +211,13 @@
       {
         "mes": "2025-01",
         "tipo": "pico",
-        "amplitud": 9.57,
+        "amplitud": 9.58,
         "provisorio": false
       },
       {
         "mes": "2026-02",
         "tipo": "valle",
-        "amplitud": -8.85,
+        "amplitud": -8.84,
         "provisorio": false
       }
     ],
@@ -370,6 +371,12 @@
         "total": 3
       },
       {
+        "componente": "recaudacion",
+        "falsas": 1,
+        "perdidos": 2,
+        "total": 3
+      },
+      {
         "componente": "rem_ipc_12m",
         "falsas": 0,
         "perdidos": 3,
@@ -380,12 +387,6 @@
         "falsas": 2,
         "perdidos": 2,
         "total": 4
-      },
-      {
-        "componente": "recaudacion",
-        "falsas": 2,
-        "perdidos": 4,
-        "total": 6
       },
       {
         "componente": "resultado_primario",
@@ -402,38 +403,38 @@
   "redundancia_itcm": {
     "diferencias": {
       "n_pares": 171,
-      "r_abs_medio": 0.189,
+      "r_abs_medio": 0.188,
       "share_altos": 0.012
     },
     "umbral": 0.7,
     "n_indicadores": 19,
     "n_pares": 171,
-    "r_abs_medio": 0.428,
+    "r_abs_medio": 0.429,
     "share_altos": 0.199,
     "share_bajos": 0.345,
     "matriz": {
       "actividad_tributaria": {
-        "costo_financiamiento_tesoro": 0.232,
+        "costo_financiamiento_tesoro": 0.225,
         "credito_privado": 0.781,
-        "desequilibrio_monetario": 0.162,
+        "desequilibrio_monetario": 0.2,
         "emae_difusion": 0.633,
         "emae_ia": 0.745,
         "iai": 0.765,
         "idc": 0.749,
-        "ipc_total": 0.579,
+        "ipc_total": 0.554,
         "ipi_manufacturero": 0.762,
-        "meta_reservas_fmi": -0.156,
-        "recaudacion": -0.347,
-        "rem_ipc_12m": 0.697,
-        "reservas_bcra": -0.226,
-        "reservas_brutas": 0.228,
-        "resultado_primario": 0.588,
-        "saldo_comercial_12m": 0.376,
+        "meta_reservas_fmi": -0.164,
+        "recaudacion": -0.345,
+        "rem_ipc_12m": 0.693,
+        "reservas_bcra": -0.238,
+        "reservas_brutas": 0.219,
+        "resultado_primario": 0.586,
+        "saldo_comercial_12m": 0.337,
         "tcrm": -0.572,
-        "terminos_intercambio": 0.065
+        "terminos_intercambio": 0.062
       },
       "costo_financiamiento_tesoro": {
-        "actividad_tributaria": 0.232,
+        "actividad_tributaria": 0.225,
         "credito_privado": 0.066,
         "desequilibrio_monetario": 0.167,
         "emae_difusion": -0.037,
@@ -443,7 +444,7 @@
         "ipc_total": 0.205,
         "ipi_manufacturero": 0.033,
         "meta_reservas_fmi": 0.447,
-        "recaudacion": 0.02,
+        "recaudacion": -0.016,
         "rem_ipc_12m": 0.313,
         "reservas_bcra": 0.088,
         "reservas_brutas": 0.341,
@@ -463,17 +464,17 @@
         "ipc_total": 0.566,
         "ipi_manufacturero": 0.657,
         "meta_reservas_fmi": -0.822,
-        "recaudacion": -0.353,
+        "recaudacion": -0.339,
         "rem_ipc_12m": 0.84,
         "reservas_bcra": -0.307,
         "reservas_brutas": 0.336,
-        "resultado_primario": 0.779,
+        "resultado_primario": 0.774,
         "saldo_comercial_12m": 0.287,
         "tcrm": -0.545,
         "terminos_intercambio": 0.03
       },
       "desequilibrio_monetario": {
-        "actividad_tributaria": 0.162,
+        "actividad_tributaria": 0.2,
         "costo_financiamiento_tesoro": 0.167,
         "credito_privado": 0.312,
         "emae_difusion": 0.317,
@@ -483,11 +484,11 @@
         "ipc_total": -0.268,
         "ipi_manufacturero": 0.3,
         "meta_reservas_fmi": -0.173,
-        "recaudacion": -0.022,
+        "recaudacion": 0.042,
         "rem_ipc_12m": -0.185,
         "reservas_bcra": -0.582,
         "reservas_brutas": -0.364,
-        "resultado_primario": -0.005,
+        "resultado_primario": 0.045,
         "saldo_comercial_12m": -0.388,
         "tcrm": -0.391,
         "terminos_intercambio": 0.05
@@ -503,7 +504,7 @@
         "ipc_total": 0.323,
         "ipi_manufacturero": 0.503,
         "meta_reservas_fmi": -0.507,
-        "recaudacion": -0.5,
+        "recaudacion": -0.504,
         "rem_ipc_12m": 0.532,
         "reservas_bcra": -0.272,
         "reservas_brutas": 0.15,
@@ -523,7 +524,7 @@
         "ipc_total": 0.436,
         "ipi_manufacturero": 0.755,
         "meta_reservas_fmi": -0.463,
-        "recaudacion": -0.26,
+        "recaudacion": -0.264,
         "rem_ipc_12m": 0.637,
         "reservas_bcra": -0.351,
         "reservas_brutas": 0.182,
@@ -543,7 +544,7 @@
         "ipc_total": 0.547,
         "ipi_manufacturero": 0.858,
         "meta_reservas_fmi": -0.028,
-        "recaudacion": -0.434,
+        "recaudacion": -0.438,
         "rem_ipc_12m": 0.71,
         "reservas_bcra": -0.192,
         "reservas_brutas": 0.223,
@@ -567,13 +568,13 @@
         "rem_ipc_12m": 0.836,
         "reservas_bcra": -0.065,
         "reservas_brutas": 0.428,
-        "resultado_primario": 0.828,
+        "resultado_primario": 0.826,
         "saldo_comercial_12m": 0.392,
         "tcrm": -0.624,
         "terminos_intercambio": 0.259
       },
       "ipc_total": {
-        "actividad_tributaria": 0.579,
+        "actividad_tributaria": 0.554,
         "costo_financiamiento_tesoro": 0.205,
         "credito_privado": 0.566,
         "desequilibrio_monetario": -0.268,
@@ -583,11 +584,11 @@
         "idc": 0.692,
         "ipi_manufacturero": 0.52,
         "meta_reservas_fmi": 0.789,
-        "recaudacion": -0.371,
+        "recaudacion": -0.409,
         "rem_ipc_12m": 0.797,
         "reservas_bcra": 0.583,
         "reservas_brutas": 0.704,
-        "resultado_primario": 0.546,
+        "resultado_primario": 0.539,
         "saldo_comercial_12m": 0.599,
         "tcrm": -0.401,
         "terminos_intercambio": 0.52
@@ -603,7 +604,7 @@
         "idc": 0.739,
         "ipc_total": 0.52,
         "meta_reservas_fmi": 0.323,
-        "recaudacion": -0.288,
+        "recaudacion": -0.297,
         "rem_ipc_12m": 0.534,
         "reservas_bcra": -0.2,
         "reservas_brutas": 0.072,
@@ -613,7 +614,7 @@
         "terminos_intercambio": 0.326
       },
       "meta_reservas_fmi": {
-        "actividad_tributaria": -0.156,
+        "actividad_tributaria": -0.164,
         "costo_financiamiento_tesoro": 0.447,
         "credito_privado": -0.822,
         "desequilibrio_monetario": -0.173,
@@ -623,37 +624,37 @@
         "idc": -0.055,
         "ipc_total": 0.789,
         "ipi_manufacturero": 0.323,
-        "recaudacion": -0.23,
+        "recaudacion": -0.263,
         "rem_ipc_12m": 0.483,
         "reservas_bcra": 0.85,
         "reservas_brutas": 0.546,
-        "resultado_primario": -0.759,
+        "resultado_primario": -0.743,
         "saldo_comercial_12m": 0.807,
         "tcrm": -0.434,
         "terminos_intercambio": 0.921
       },
       "recaudacion": {
-        "actividad_tributaria": -0.347,
-        "costo_financiamiento_tesoro": 0.02,
-        "credito_privado": -0.353,
-        "desequilibrio_monetario": -0.022,
-        "emae_difusion": -0.5,
-        "emae_ia": -0.26,
-        "iai": -0.434,
+        "actividad_tributaria": -0.345,
+        "costo_financiamiento_tesoro": -0.016,
+        "credito_privado": -0.339,
+        "desequilibrio_monetario": 0.042,
+        "emae_difusion": -0.504,
+        "emae_ia": -0.264,
+        "iai": -0.438,
         "idc": -0.253,
-        "ipc_total": -0.371,
-        "ipi_manufacturero": -0.288,
-        "meta_reservas_fmi": -0.23,
-        "rem_ipc_12m": -0.328,
-        "reservas_bcra": -0.17,
-        "reservas_brutas": -0.167,
-        "resultado_primario": -0.064,
-        "saldo_comercial_12m": 0.037,
-        "tcrm": -0.049,
-        "terminos_intercambio": -0.183
+        "ipc_total": -0.409,
+        "ipi_manufacturero": -0.297,
+        "meta_reservas_fmi": -0.263,
+        "rem_ipc_12m": -0.343,
+        "reservas_bcra": -0.219,
+        "reservas_brutas": -0.206,
+        "resultado_primario": -0.075,
+        "saldo_comercial_12m": -0.041,
+        "tcrm": -0.042,
+        "terminos_intercambio": -0.21
       },
       "rem_ipc_12m": {
-        "actividad_tributaria": 0.697,
+        "actividad_tributaria": 0.693,
         "costo_financiamiento_tesoro": 0.313,
         "credito_privado": 0.84,
         "desequilibrio_monetario": -0.185,
@@ -664,7 +665,7 @@
         "ipc_total": 0.797,
         "ipi_manufacturero": 0.534,
         "meta_reservas_fmi": 0.483,
-        "recaudacion": -0.328,
+        "recaudacion": -0.343,
         "reservas_bcra": 0.373,
         "reservas_brutas": 0.74,
         "resultado_primario": 0.743,
@@ -673,7 +674,7 @@
         "terminos_intercambio": 0.352
       },
       "reservas_bcra": {
-        "actividad_tributaria": -0.226,
+        "actividad_tributaria": -0.238,
         "costo_financiamiento_tesoro": 0.088,
         "credito_privado": -0.307,
         "desequilibrio_monetario": -0.582,
@@ -684,16 +685,16 @@
         "ipc_total": 0.583,
         "ipi_manufacturero": -0.2,
         "meta_reservas_fmi": 0.85,
-        "recaudacion": -0.17,
+        "recaudacion": -0.219,
         "rem_ipc_12m": 0.373,
         "reservas_brutas": 0.796,
-        "resultado_primario": -0.388,
+        "resultado_primario": -0.395,
         "saldo_comercial_12m": 0.363,
         "tcrm": 0.473,
         "terminos_intercambio": 0.71
       },
       "reservas_brutas": {
-        "actividad_tributaria": 0.228,
+        "actividad_tributaria": 0.219,
         "costo_financiamiento_tesoro": 0.341,
         "credito_privado": 0.336,
         "desequilibrio_monetario": -0.364,
@@ -704,36 +705,36 @@
         "ipc_total": 0.704,
         "ipi_manufacturero": 0.072,
         "meta_reservas_fmi": 0.546,
-        "recaudacion": -0.167,
+        "recaudacion": -0.206,
         "rem_ipc_12m": 0.74,
         "reservas_bcra": 0.796,
-        "resultado_primario": 0.476,
+        "resultado_primario": 0.474,
         "saldo_comercial_12m": 0.546,
         "tcrm": -0.227,
         "terminos_intercambio": 0.576
       },
       "resultado_primario": {
-        "actividad_tributaria": 0.588,
+        "actividad_tributaria": 0.586,
         "costo_financiamiento_tesoro": 0.379,
-        "credito_privado": 0.779,
-        "desequilibrio_monetario": -0.005,
+        "credito_privado": 0.774,
+        "desequilibrio_monetario": 0.045,
         "emae_difusion": 0.331,
         "emae_ia": 0.632,
         "iai": 0.517,
-        "idc": 0.828,
-        "ipc_total": 0.546,
+        "idc": 0.826,
+        "ipc_total": 0.539,
         "ipi_manufacturero": 0.435,
-        "meta_reservas_fmi": -0.759,
-        "recaudacion": -0.064,
+        "meta_reservas_fmi": -0.743,
+        "recaudacion": -0.075,
         "rem_ipc_12m": 0.743,
-        "reservas_bcra": -0.388,
-        "reservas_brutas": 0.476,
-        "saldo_comercial_12m": 0.659,
+        "reservas_bcra": -0.395,
+        "reservas_brutas": 0.474,
+        "saldo_comercial_12m": 0.621,
         "tcrm": -0.794,
-        "terminos_intercambio": 0.122
+        "terminos_intercambio": 0.128
       },
       "saldo_comercial_12m": {
-        "actividad_tributaria": 0.376,
+        "actividad_tributaria": 0.337,
         "costo_financiamiento_tesoro": 0.646,
         "credito_privado": 0.287,
         "desequilibrio_monetario": -0.388,
@@ -744,11 +745,11 @@
         "ipc_total": 0.599,
         "ipi_manufacturero": 0.213,
         "meta_reservas_fmi": 0.807,
-        "recaudacion": 0.037,
+        "recaudacion": -0.041,
         "rem_ipc_12m": 0.569,
         "reservas_bcra": 0.363,
         "reservas_brutas": 0.546,
-        "resultado_primario": 0.659,
+        "resultado_primario": 0.621,
         "tcrm": -0.832,
         "terminos_intercambio": 0.275
       },
@@ -764,7 +765,7 @@
         "ipc_total": -0.401,
         "ipi_manufacturero": -0.527,
         "meta_reservas_fmi": -0.434,
-        "recaudacion": -0.049,
+        "recaudacion": -0.042,
         "rem_ipc_12m": -0.533,
         "reservas_bcra": 0.473,
         "reservas_brutas": -0.227,
@@ -773,7 +774,7 @@
         "terminos_intercambio": -0.094
       },
       "terminos_intercambio": {
-        "actividad_tributaria": 0.065,
+        "actividad_tributaria": 0.062,
         "costo_financiamiento_tesoro": 0.062,
         "credito_privado": 0.03,
         "desequilibrio_monetario": 0.05,
@@ -784,11 +785,11 @@
         "ipc_total": 0.52,
         "ipi_manufacturero": 0.326,
         "meta_reservas_fmi": 0.921,
-        "recaudacion": -0.183,
+        "recaudacion": -0.21,
         "rem_ipc_12m": 0.352,
         "reservas_bcra": 0.71,
         "reservas_brutas": 0.576,
-        "resultado_primario": 0.122,
+        "resultado_primario": 0.128,
         "saldo_comercial_12m": 0.275,
         "tcrm": -0.094
       }
@@ -877,8 +878,8 @@
       {
         "a": "idc",
         "b": "resultado_primario",
-        "r": 0.828,
-        "n": 35,
+        "r": 0.826,
+        "n": 36,
         "dimension_a": "financiamiento",
         "dimension_b": "cuentas_fiscales",
         "misma_dimension": false,
@@ -988,19 +989,9 @@
         "a": "actividad_tributaria",
         "b": "credito_privado",
         "r": 0.781,
-        "n": 35,
+        "n": 36,
         "dimension_a": "cuentas_fiscales",
         "dimension_b": "financiamiento",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
-        "a": "credito_privado",
-        "b": "resultado_primario",
-        "r": 0.779,
-        "n": 35,
-        "dimension_a": "financiamiento",
-        "dimension_b": "cuentas_fiscales",
         "misma_dimension": false,
         "por_diseno": null
       },
@@ -1012,6 +1003,16 @@
         "dimension_a": "actividad",
         "dimension_b": "actividad",
         "misma_dimension": true,
+        "por_diseno": null
+      },
+      {
+        "a": "credito_privado",
+        "b": "resultado_primario",
+        "r": 0.774,
+        "n": 36,
+        "dimension_a": "financiamiento",
+        "dimension_b": "cuentas_fiscales",
+        "misma_dimension": false,
         "por_diseno": null
       },
       {
@@ -1035,16 +1036,6 @@
         "por_diseno": null
       },
       {
-        "a": "meta_reservas_fmi",
-        "b": "resultado_primario",
-        "r": -0.759,
-        "n": 10,
-        "dimension_a": "estabilidad_monetaria",
-        "dimension_b": "cuentas_fiscales",
-        "misma_dimension": false,
-        "por_diseno": null
-      },
-      {
         "a": "emae_ia",
         "b": "ipi_manufacturero",
         "r": 0.755,
@@ -1058,7 +1049,7 @@
         "a": "actividad_tributaria",
         "b": "idc",
         "r": 0.749,
-        "n": 35,
+        "n": 36,
         "dimension_a": "cuentas_fiscales",
         "dimension_b": "financiamiento",
         "misma_dimension": false,
@@ -1075,10 +1066,20 @@
         "por_diseno": null
       },
       {
+        "a": "meta_reservas_fmi",
+        "b": "resultado_primario",
+        "r": -0.743,
+        "n": 11,
+        "dimension_a": "estabilidad_monetaria",
+        "dimension_b": "cuentas_fiscales",
+        "misma_dimension": false,
+        "por_diseno": null
+      },
+      {
         "a": "rem_ipc_12m",
         "b": "resultado_primario",
         "r": 0.743,
-        "n": 35,
+        "n": 36,
         "dimension_a": "estabilidad_monetaria",
         "dimension_b": "cuentas_fiscales",
         "misma_dimension": false,
@@ -1149,24 +1150,24 @@
     "n_pares": 75,
     "r_abs_medio": 0.559,
     "share_altos": 0.387,
-    "share_bajos": 0.213,
+    "share_bajos": 0.227,
     "matriz": {
       "apertura_comercial": {
-        "asistencia_directa": 0.334,
-        "cepo_mulc": 0.347,
-        "concesiones_infraestructura": 0.097,
-        "desregulacion_normativa": 0.461,
-        "fal_modernizacion_laboral": 0.119,
+        "asistencia_directa": 0.336,
+        "cepo_mulc": 0.348,
+        "concesiones_infraestructura": 0.104,
+        "desregulacion_normativa": 0.456,
+        "fal_modernizacion_laboral": 0.118,
         "gasto_funcionamiento": 0.367,
-        "juicios_trabajo_capital": -0.302,
+        "juicios_trabajo_capital": -0.29,
         "libertad_opcion_salud": 0.366,
-        "privatizaciones": 0.498,
-        "protocolo_antipiquetes": 0.308,
-        "reduccion_estado": 0.479,
-        "siniestralidad_laboral": -0.137
+        "privatizaciones": 0.492,
+        "protocolo_antipiquetes": 0.3,
+        "reduccion_estado": 0.474,
+        "siniestralidad_laboral": -0.136
       },
       "asistencia_directa": {
-        "apertura_comercial": 0.334,
+        "apertura_comercial": 0.336,
         "cepo_mulc": 0.532,
         "concesiones_infraestructura": 0.18,
         "desregulacion_normativa": 0.465,
@@ -1178,7 +1179,7 @@
         "siniestralidad_laboral": 0.285
       },
       "cepo_mulc": {
-        "apertura_comercial": 0.347,
+        "apertura_comercial": 0.348,
         "asistencia_directa": 0.532,
         "concesiones_infraestructura": 0.33,
         "desregulacion_normativa": 0.898,
@@ -1192,7 +1193,7 @@
         "siniestralidad_laboral": 0.415
       },
       "concesiones_infraestructura": {
-        "apertura_comercial": 0.097,
+        "apertura_comercial": 0.104,
         "asistencia_directa": 0.18,
         "cepo_mulc": 0.33,
         "desregulacion_normativa": 0.574,
@@ -1206,7 +1207,7 @@
         "siniestralidad_laboral": 0.035
       },
       "desregulacion_normativa": {
-        "apertura_comercial": 0.461,
+        "apertura_comercial": 0.456,
         "asistencia_directa": 0.465,
         "cepo_mulc": 0.898,
         "concesiones_infraestructura": 0.574,
@@ -1220,7 +1221,7 @@
         "siniestralidad_laboral": 0.198
       },
       "fal_modernizacion_laboral": {
-        "apertura_comercial": 0.119,
+        "apertura_comercial": 0.118,
         "asistencia_directa": 0.167,
         "cepo_mulc": 0.28,
         "concesiones_infraestructura": 0.927,
@@ -1248,7 +1249,7 @@
         "siniestralidad_laboral": 0.279
       },
       "juicios_trabajo_capital": {
-        "apertura_comercial": -0.302,
+        "apertura_comercial": -0.29,
         "cepo_mulc": -0.38,
         "concesiones_infraestructura": -0.826,
         "desregulacion_normativa": -0.899,
@@ -1274,7 +1275,7 @@
         "siniestralidad_laboral": 0.542
       },
       "privatizaciones": {
-        "apertura_comercial": 0.498,
+        "apertura_comercial": 0.492,
         "asistencia_directa": 0.356,
         "cepo_mulc": 0.789,
         "concesiones_infraestructura": 0.681,
@@ -1288,7 +1289,7 @@
         "siniestralidad_laboral": 0.03
       },
       "protocolo_antipiquetes": {
-        "apertura_comercial": 0.308,
+        "apertura_comercial": 0.3,
         "cepo_mulc": 0.242,
         "concesiones_infraestructura": 0.658,
         "desregulacion_normativa": 0.806,
@@ -1300,7 +1301,7 @@
         "siniestralidad_laboral": -0.753
       },
       "reduccion_estado": {
-        "apertura_comercial": 0.479,
+        "apertura_comercial": 0.474,
         "asistencia_directa": 0.734,
         "cepo_mulc": 0.831,
         "concesiones_infraestructura": 0.556,
@@ -1314,7 +1315,7 @@
         "siniestralidad_laboral": 0.261
       },
       "siniestralidad_laboral": {
-        "apertura_comercial": -0.137,
+        "apertura_comercial": -0.136,
         "asistencia_directa": 0.285,
         "cepo_mulc": 0.415,
         "concesiones_infraestructura": 0.035,
@@ -2751,7 +2752,7 @@
     "2026-08": 78.6,
     "2026-09": 80.2,
     "2026-10": 83.4,
-    "2026-11": 85.0
+    "2026-11": 81.9
   },
   "merval_usd_mensual": {
     "2026-08": 1913.0,
@@ -3126,7 +3127,8 @@
           "2026-07": 52.4,
           "2026-08": 57.6,
           "2026-09": 53.4,
-          "2026-10": 48.8
+          "2026-10": 48.8,
+          "2026-11": 54.5
         }
       },
       "cuentas_fiscales": {
@@ -3150,7 +3152,7 @@
           "2025-02": 66.1,
           "2025-03": 62.9,
           "2025-04": 66.0,
-          "2025-05": 62.3,
+          "2025-05": 61.8,
           "2025-06": 60.6,
           "2025-07": 63.5,
           "2025-08": 61.6,
@@ -3162,12 +3164,13 @@
           "2026-02": 61.0,
           "2026-03": 61.3,
           "2026-04": 62.3,
-          "2026-05": 62.9,
+          "2026-05": 62.4,
           "2026-06": 54.9,
           "2026-07": 66.4,
           "2026-08": 56.8,
           "2026-09": 61.7,
-          "2026-10": 60.6
+          "2026-10": 60.6,
+          "2026-11": 57.4
         }
       },
       "sector_externo": {
@@ -3208,7 +3211,8 @@
           "2026-07": 58.9,
           "2026-08": 59.3,
           "2026-09": 56.7,
-          "2026-10": 82.4
+          "2026-10": 82.4,
+          "2026-11": 83.7
         }
       },
       "financiamiento": {
@@ -3249,7 +3253,8 @@
           "2026-07": 67.8,
           "2026-08": 63.6,
           "2026-09": 64.3,
-          "2026-10": 66.6
+          "2026-10": 66.6,
+          "2026-11": 65.2
         }
       },
       "actividad": {
@@ -3334,7 +3339,7 @@
           "2026-08": 74.2,
           "2026-09": 74.2,
           "2026-10": 73.8,
-          "2026-11": 78.0
+          "2026-11": 68.9
         }
       },
       "reforma_estado": {

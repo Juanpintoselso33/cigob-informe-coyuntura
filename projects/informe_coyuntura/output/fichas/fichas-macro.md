@@ -35,7 +35,7 @@ El puntaje del ITCM y el de cada dimensión van de 0 a 100, donde 100 es la mejo
 
 | | | | |
 |---|---|---|---|
-| **ITCM: 53,5** | **AMARILLO** | Moderadamente apretado | 19 indicadores: 4 en verde · 7 en amarillo · 6 en naranja · 2 en rojo |
+| **ITCM: 52,9** | **AMARILLO** | Moderadamente apretado | 19 indicadores: 4 en verde · 7 en amarillo · 6 en naranja · 2 en rojo |
 Componentes que puntúan en este corte: 19 de 19 publicados.
 
 ## Dimensiones
@@ -44,7 +44,7 @@ Componentes que puntúan en este corte: 19 de 19 publicados.
 |---|---|---|---|---|
 | Estabilidad monetaria-inflacionaria | La estabilidad de la moneda desde seis señales complementarias. | 54,9 | AMARILLO | 31,4 % |
 | Actividad e inversión | Si la economía crece y si alguien apuesta al futuro. | 36,8 | NARANJA | 23,0 % |
-| Cuentas fiscales | Si las cuentas del Estado cierran: el resultado primario sobre lo recaudado y la recaudación real. | 60,6 | AMARILLO | 19,2 % |
+| Cuentas fiscales | Si las cuentas del Estado cierran: el resultado primario sobre lo recaudado y la recaudación real. | 57,4 | AMARILLO | 19,2 % |
 | Sector externo | Qué tan holgada está la economía frente al resto del mundo. | 58,8 | AMARILLO | 15,8 % |
 | Capacidad y costo del financiamiento | Si hay combustible para la economía y a qué precio: capacidad prestable del sistema financiero, crédito real otorgado y el costo del Tesoro. | 65,2 | AMARILLO | 10,6 % |
 
@@ -73,9 +73,9 @@ Agrupados por dimensión. La columna de peso dice cuánto mueve cada indicador e
 | Producción industrial (frente a un año atrás) | Cuánto produce la industria manufacturera respecto de un año atrás, promediado en tres meses. | −2,46 % interanual (promedio de 3 meses) | NARANJA | 3,2 % |
 | Inversión física | Índice Anticipador de Inversión. | −1,85 % interanual ponderado | AMARILLO | 6,9 % |
 | **DIMENSIÓN: Cuentas fiscales** | | | | |
-| Actividad tributaria (impuesto al valor agregado + impuesto al cheque) | Cuánto crecieron, en términos reales y respecto de un año atrás, el impuesto al valor agregado (IVA) que cobra la… | −4,67 % interanual real (compuesto del impuesto al valor agregado y el impuesto al cheque) | NARANJA | 3,8 % |
-| Base imponible real (nación + Ingresos Brutos interjurisdiccionales) | Índice de recaudación interna en términos reales, ajustado por estacionalidad y comparado con el cuarto trimestre de… | 95,1 índice (100 = 4º trimestre de 2023) | AMARILLO | 5,8 % |
-| Resultado primario del Estado nacional | Cuánto le sobra (o le falta) al Estado nacional después de pagar todo su gasto, antes de los intereses de la deuda… | 6,53 % de la recaudación (acumulado de 12 meses) | AMARILLO | 9,6 % |
+| Actividad tributaria (impuesto al valor agregado + impuesto al cheque) | Cuánto crecieron, en términos reales y respecto de un año atrás, el impuesto al valor agregado (IVA) que cobra la… | −2,69 % interanual real (compuesto del impuesto al valor agregado y el impuesto al cheque) | AMARILLO | 3,8 % |
+| Base imponible real (nación + Ingresos Brutos interjurisdiccionales) | Índice de recaudación interna en términos reales, ajustado por estacionalidad y comparado con el cuarto trimestre de… | 90,2 índice (100 = 4º trimestre de 2023) | NARANJA | 5,8 % |
+| Resultado primario del Estado nacional | Cuánto le sobra (o le falta) al Estado nacional después de pagar todo su gasto, antes de los intereses de la deuda… | 6,34 % de la recaudación (acumulado de 12 meses) | AMARILLO | 9,6 % |
 | **DIMENSIÓN: Sector externo** | | | | |
 | Saldo comercial (últimos 12 meses) | El balance entre lo que el país exporta y lo que importa, acumulado en los últimos 12 meses, como porcentaje de todo el… | 16,71 % del comercio (exportaciones + importaciones, acumulado de 12 meses) | VERDE | 4,8 % |
 | Tipo de cambio real | Si el peso está caro o barato frente a los socios comerciales, en términos reales (competitividad cambiaria), según el… | 85,87 Índice (base diciembre de 2015 = 100) | NARANJA | 5,5 % |
@@ -864,7 +864,7 @@ Cuánto crecieron, en términos reales y respecto de un año atrás, el impuesto
 
 | | | | |
 |---|---|---|---|
-| **Hoy: −4,67 % interanual real (compuesto del impuesto al valor agregado y el impuesto al cheque)** (2026-10) | **NARANJA** | Peso efectivo 3,8 % del ITCM | Cinturón Macroeconomía |
+| **Hoy: −2,69 % interanual real (compuesto del impuesto al valor agregado y el impuesto al cheque)** (2026-11) | **AMARILLO** | Peso efectivo 3,8 % del ITCM | Cinturón Macroeconomía |
 
 ## Identificación
 
@@ -872,9 +872,9 @@ Cuánto crecieron, en términos reales y respecto de un año atrás, el impuesto
 |---|---|---|---|
 | **IDENTIFICADOR TÉCNICO** | actividad_tributaria | **CINTURÓN** | Macroeconomía |
 | **DIMENSIÓN EN EL ITCM** | Cuentas fiscales | **UNIDAD DE MEDIDA** | % interanual real (compuesto del impuesto al valor agregado y el impuesto al cheque) |
-| **SERIE DISPONIBLE** | 2017-12 → 2026-10 (107 puntos) | **REZAGO DE PUBLICACIÓN** | Es la lectura fiscal más fresca: Hacienda informa el impuesto al valor agregado (IVA) y el impuesto al cheque de un mes dentro del mes siguiente. |
+| **SERIE DISPONIBLE** | 2017-12 → 2026-11 (108 puntos) | **REZAGO DE PUBLICACIÓN** | Es la lectura fiscal más fresca: Hacienda informa el impuesto al valor agregado (IVA) y el impuesto al cheque de un mes dentro del mes siguiente. |
 | **PRODUCTOR DEL DATO** | Secretaría de Hacienda / Agencia de Recaudación y Control Aduanero (ARCA), con el índice de precios al consumidor del Instituto Nacional de Estadística y Censos (INDEC) como deflactor | **OPERACIÓN ESTADÍSTICA** | Impuesto al valor agregado que cobra la Dirección General Impositiva e impuesto a los créditos y débitos bancarios (impuesto al cheque), dos componentes de la recaudación, llevados a pesos constantes |
-| **MODO DE ACCESO** | Automático: API pública de series de tiempo de datos.gob.ar. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2027-01-02 |
+| **MODO DE ACCESO** | Automático: API pública de series de tiempo de datos.gob.ar y, para el último mes, cuadro mensual de recaudación de Economía. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2027-01-02 |
 
 ## Definición — qué mide y por qué importa
 
@@ -906,15 +906,15 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- Compuesto 0,6×IVA-DGI + 0,4×cheque, ambos en variación interanual real: IVA-DGI -2,0%, cheque -8,7%, compuesto -4,7%. El cheque capta además bancarización, no sólo actividad; el IVA responde también a evasión y cambios de alícuota.
+- Compuesto 0,6×IVA-DGI + 0,4×cheque, ambos en variación interanual real: IVA-DGI -1,0%, cheque -5,2%, compuesto -2,7%. El cheque capta además bancarización, no sólo actividad; el IVA responde también a evasión y cambios de alícuota.
 
 ## Color vigente y por qué
 
-Dato vigente: −4,67 % interanual real (compuesto del impuesto al valor agregado y el impuesto al cheque) (2026-10).
+Dato vigente: −2,69 % interanual real (compuesto del impuesto al valor agregado y el impuesto al cheque) (2026-11).
 
-−4,67 % interanual real (compuesto del impuesto al valor agregado y el impuesto al cheque) está en Naranja, a 2,0 del límite con Amarillo (−2,67).
+−2,69 % interanual real (compuesto del impuesto al valor agregado y el impuesto al cheque) está en Amarillo, a 0,02 del límite con Naranja (−2,67).
 
-**Color vigente: NARANJA**
+**Color vigente: AMARILLO**
 
 Ponderación vigente en el ITCM: 3,8 % efectivo. El color es una lectura adicional — no reemplaza ni cambia esta ponderación.
 
@@ -933,6 +933,8 @@ Ponderación vigente en el ITCM: 3,8 % efectivo. El color es una lectura adicion
 - **Política de revisiones:** Las dos fuentes pueden revisar meses ya publicados; la serie se recalcula completa en cada actualización.
 
 ## Historial — cambios metodológicos documentados
+
+**2027-01-02** — La recaudación del último mes sale del cuadro que Economía publica el primer día hábil del mes siguiente; la historia sigue viniendo de la API de datos.gob.ar, que se actualiza semanas después. En los meses que tienen las dos fuentes los números coinciden. Con eso entra noviembre de 2026.
 
 **2026-11-03** — Vuelve al índice macroeconómico, esta vez en la dimensión de cuentas fiscales y no en la de actividad: pesa 20% de la dimensión, con el resultado primario en 50% y la recaudación en 30%. Los cortes pasan a salir de la historia anterior al Gobierno (centro en cero, uno y dos desvíos de 10,7 puntos); los anteriores (±5 y ±10) se habían fijado sobre 2017-2026, mandato incluido.
 
@@ -1067,7 +1069,7 @@ Ponderación vigente en el ITCM: 4,8 % efectivo. El color es una lectura adicion
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 95,1 índice (100 = 4º trimestre de 2023)** (2026-10) | **AMARILLO** | Peso efectivo 5,8 % del ITCM | Cinturón Macroeconomía |
+| **Hoy: 90,2 índice (100 = 4º trimestre de 2023)** (2026-11) | **NARANJA** | Peso efectivo 5,8 % del ITCM | Cinturón Macroeconomía |
 
 ## Identificación
 
@@ -1075,9 +1077,9 @@ Ponderación vigente en el ITCM: 4,8 % efectivo. El color es una lectura adicion
 |---|---|---|---|
 | **IDENTIFICADOR TÉCNICO** | recaudacion | **CINTURÓN** | Macroeconomía |
 | **DIMENSIÓN EN EL ITCM** | Cuentas fiscales | **UNIDAD DE MEDIDA** | índice (100 = 4º trimestre de 2023) |
-| **SERIE DISPONIBLE** | 2022-01 → 2026-10 (58 puntos) | **REZAGO DE PUBLICACIÓN** | Las dos fuentes publican en los primeros días del mes siguiente, y el indicador espera el índice de precios que lleva las cifras a pesos constantes: el último punto es el del último mes con inflación publicada. |
+| **SERIE DISPONIBLE** | 2022-01 → 2026-11 (59 puntos) | **REZAGO DE PUBLICACIÓN** | Las dos fuentes publican en los primeros días del mes siguiente, y el indicador espera el índice de precios que lleva las cifras a pesos constantes: el último punto es el del último mes con inflación publicada. |
 | **PRODUCTOR DEL DATO** | Secretaría de Hacienda (dato primario de la Agencia de Recaudación y Control Aduanero [ARCA]) y Comisión Arbitral del Convenio Multilateral; deflactor: Instituto Nacional de Estadística y Censos (INDEC) | **OPERACIÓN ESTADÍSTICA** | Recaudación mensual de la Dirección General Impositiva (impuestos internos) más la de los sistemas de la Comisión Arbitral —Ingresos Brutos de los contribuyentes de Convenio Multilateral y sus regímenes de retención—, en pesos corrientes, llevadas a pesos constantes con el índice de precios |
-| **MODO DE ACCESO** | Automático. La parte nacional sale de la interfaz pública de series de tiempo. La provincial se lee de la gacetilla mensual en PDF: los nombres de archivo no siguen un patrón fijo, así que se recorre el listado publicado en lugar de construir la dirección, y cada informe se procesa una sola vez y queda guardado. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2027-01-02 |
+| **MODO DE ACCESO** | Automático. La parte nacional sale de la interfaz pública de series de tiempo y, para el último mes, del cuadro mensual de recaudación de Economía. La provincial se lee de la gacetilla mensual en PDF: los nombres de archivo no siguen un patrón fijo, así que se recorre el listado publicado en lugar de construir la dirección, y cada informe se procesa una sola vez y queda guardado. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2027-01-02 |
 
 ## Definición — qué mide y por qué importa
 
@@ -1113,15 +1115,15 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- La base imponible real está en 95,1 sobre una base de 100 en el cuarto trimestre de 2023, es decir 4,9% por debajo. Meses previos: 2026-07: 102,1 · 2026-08: 91,3 · 2026-09: 94,4. Los impuestos provinciales del Convenio Multilateral aportan 15,9% de la base medida. Composición (2026-10, variación interanual real): impuesto al valor agregado -2,0%, cheque -8,7%, agregado 4,5%. El impuesto al valor agregado y el cheque fueron, los dos, en sentido distinto del agregado. IVA-DGI y cheque son, ellos mismos, dos de los componentes del agregado —no una fuente independiente— y tampoco miden actividad de forma directa (hay evasión, cambios de alícuota y anticipos), y el cheque además capta bancarización, no sólo producto.
+- La base imponible real está en 90,2 sobre una base de 100 en el cuarto trimestre de 2023, es decir 9,8% por debajo. Meses previos: 2026-08: 91,3 · 2026-09: 94,4 · 2026-10: 95,1. Los impuestos provinciales del Convenio Multilateral aportan 16,8% de la base medida. Composición (2026-11, variación interanual real): impuesto al valor agregado -1,0%, cheque -5,2%, agregado -1,6%. El impuesto al valor agregado y el cheque fueron en el mismo sentido que el agregado. IVA-DGI y cheque son, ellos mismos, dos de los componentes del agregado —no una fuente independiente— y tampoco miden actividad de forma directa (hay evasión, cambios de alícuota y anticipos), y el cheque además capta bancarización, no sólo producto.
 
 ## Color vigente y por qué
 
-Dato vigente: 95,1 índice (100 = 4º trimestre de 2023) (2026-10).
+Dato vigente: 90,2 índice (100 = 4º trimestre de 2023) (2026-11).
 
-95,1 índice (100 = 4º trimestre de 2023) está en Amarillo, a 4,1 del límite con Naranja (91,0).
+90,2 índice (100 = 4º trimestre de 2023) está en Naranja, a 0,8 del límite con Amarillo (91,0).
 
-**Color vigente: AMARILLO**
+**Color vigente: NARANJA**
 
 Ponderación vigente en el ITCM: 5,8 % efectivo. El color es una lectura adicional — no reemplaza ni cambia esta ponderación.
 
@@ -1147,6 +1149,8 @@ Ponderación vigente en el ITCM: 5,8 % efectivo. El color es una lectura adicion
 - **Política de revisiones:** Los puntos históricos del indicador pueden cambiar por nuevas versiones de los insumos y porque los factores estacionales se recalculan al acumular meses. La reconstrucción de la parte provincial de 2022 está controlada contra el acumulado anual deducido por separado.
 
 ## Historial — cambios metodológicos documentados
+
+**2027-01-02** — La recaudación del último mes sale del cuadro que Economía publica el primer día hábil del mes siguiente; la historia sigue viniendo de la API de datos.gob.ar, que se actualiza semanas después. En los meses que tienen las dos fuentes los números coinciden. Con eso entra noviembre de 2026.
 
 **2026-11-01** — El texto de control ya no afirma que el impuesto al valor agregado y el impuesto al cheque fueron juntos «en sentido distinto» cuando sólo uno lo fue: informa el sentido de cada uno por separado. Se sacó la mención a la aduana, que no forma parte de esta base.
 
@@ -1899,7 +1903,7 @@ Cuánto le sobra (o le falta) al Estado nacional después de pagar todo su gasto
 
 | | | | |
 |---|---|---|---|
-| **Hoy: 6,53 % de la recaudación (acumulado de 12 meses)** (2026-10) | **AMARILLO** | Peso efectivo 9,6 % del ITCM | Cinturón Macroeconomía |
+| **Hoy: 6,34 % de la recaudación (acumulado de 12 meses)** (2026-11) | **AMARILLO** | Peso efectivo 9,6 % del ITCM | Cinturón Macroeconomía |
 
 ## Identificación
 
@@ -1907,9 +1911,9 @@ Cuánto le sobra (o le falta) al Estado nacional después de pagar todo su gasto
 |---|---|---|---|
 | **IDENTIFICADOR TÉCNICO** | resultado_primario | **CINTURÓN** | Macroeconomía |
 | **DIMENSIÓN EN EL ITCM** | Cuentas fiscales | **UNIDAD DE MEDIDA** | % de la recaudación (acumulado de 12 meses) |
-| **SERIE DISPONIBLE** | 2023-12 → 2026-10 (35 puntos) | **REZAGO DE PUBLICACIÓN** | Unas dos semanas y media: Economía publica el mes entre el 16 y el 18 del mes siguiente. |
+| **SERIE DISPONIBLE** | 2023-12 → 2026-11 (36 puntos) | **REZAGO DE PUBLICACIÓN** | Unas dos semanas y media: Economía publica el mes entre el 16 y el 18 del mes siguiente. |
 | **PRODUCTOR DEL DATO** | Secretaría de Hacienda (resultado primario) + recaudación nacional | **OPERACIÓN ESTADÍSTICA** | Informe mensual de ingresos y gastos del Sector Público Nacional, y recaudación tributaria total |
-| **MODO DE ACCESO** | Automático: planilla mensual de Economía para el último mes y API de series de tiempo del Estado nacional para la historia. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-10 · informe generado el 2027-01-02 |
+| **MODO DE ACCESO** | Automático: planillas mensuales de Economía (ingresos y gastos, y recaudación) para el último mes y API de series de tiempo del Estado nacional para la historia. | **ÚLTIMA ACTUALIZACIÓN** | Dato a 2026-11 · informe generado el 2027-01-02 |
 
 ## Definición — qué mide y por qué importa
 
@@ -1943,13 +1947,13 @@ Estos son los valores concretos, en la unidad propia de este indicador, que hace
 
 Qué hay, específicamente, detrás del dato que define el color de este mes — o qué falta publicar para poder verificarlo con precisión.
 
-- 2026-10: superávit primario de 6.5% de la recaudación acumulada de doce meses
+- 2026-11: superávit primario de 6.3% de la recaudación acumulada de doce meses
 
 ## Color vigente y por qué
 
-Dato vigente: 6,53 % de la recaudación (acumulado de 12 meses) (2026-10).
+Dato vigente: 6,34 % de la recaudación (acumulado de 12 meses) (2026-11).
 
-6,53 % de la recaudación (acumulado de 12 meses) está en Amarillo, a 3,39 del límite con Verde (9,92).
+6,34 % de la recaudación (acumulado de 12 meses) está en Amarillo, a 3,58 del límite con Verde (9,92).
 
 **Color vigente: AMARILLO**
 
@@ -1970,6 +1974,8 @@ Ponderación vigente en el ITCM: 9,6 % efectivo. El color es una lectura adicion
 - **Política de revisiones:** Las cifras fiscales pueden revisarse en publicaciones posteriores; la serie se regenera completa desde diciembre de 2023 en cada actualización.
 
 ## Historial — cambios metodológicos documentados
+
+**2027-01-02** — La recaudación del último mes sale del cuadro que Economía publica el primer día hábil del mes siguiente; la historia sigue viniendo de la API de datos.gob.ar, que se actualiza semanas después. En los meses que tienen las dos fuentes los números coinciden. El resultado primario de noviembre de 2026 ya estaba y esperaba ese denominador.
 
 **2026-11-27** — El último mes sale de la planilla del informe mensual de ingresos y gastos que Economía publica el día del comunicado fiscal (16 a 18 del mes siguiente); la historia sigue viniendo de la API de datos.gob.ar, que se actualiza semanas después. Con eso octubre de 2026 entra el 27-nov en vez de esperar a la API. En los meses que tienen las dos fuentes los números son idénticos.
 

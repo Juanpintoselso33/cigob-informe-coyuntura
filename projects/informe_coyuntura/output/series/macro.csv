@@ -1174,6 +1174,7 @@ fecha,indicador,valor,unidad,fuente
 2022-12-01,saldo_comercial,1102.0,M USD,INDEC — cuadro original ICA + historia datos.gob.ar
 2022-11-01,saldo_comercial,1360.0,M USD,INDEC — cuadro original ICA + historia datos.gob.ar
 2022-10-01,saldo_comercial,1883.0,M USD,INDEC — cuadro original ICA + historia datos.gob.ar
+2026-11-01,resultado_primario,6.34,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
 2026-10-01,resultado_primario,6.53,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
 2026-09-01,resultado_primario,6.19,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
 2026-08-01,resultado_primario,6.02,% de la recaudación (12m),Sec. de Hacienda — IMIG + recaudación
@@ -1313,12 +1314,13 @@ fecha,indicador,valor,unidad,fuente
 2024-02-29,rem_ipc_12m,146.9,% anual,BCRA
 2024-01-31,rem_ipc_12m,183.2,% anual,BCRA
 2023-12-31,rem_ipc_12m,213.0,% anual,BCRA
+2026-11-01,recaudacion,90.2,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2026-10-01,recaudacion,95.1,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2026-09-01,recaudacion,94.4,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2026-08-01,recaudacion,91.3,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2026-07-01,recaudacion,102.1,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2026-06-01,recaudacion,88.2,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
-2026-05-01,recaudacion,97.7,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
+2026-05-01,recaudacion,97.0,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2026-04-01,recaudacion,95.2,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2026-03-01,recaudacion,92.6,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2026-02-01,recaudacion,95.6,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
@@ -1330,7 +1332,7 @@ fecha,indicador,valor,unidad,fuente
 2025-08-01,recaudacion,92.0,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2025-07-01,recaudacion,92.8,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2025-06-01,recaudacion,91.6,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
-2025-05-01,recaudacion,88.7,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
+2025-05-01,recaudacion,88.0,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2025-04-01,recaudacion,94.1,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2025-03-01,recaudacion,92.8,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2025-02-01,recaudacion,96.1,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
@@ -1342,7 +1344,7 @@ fecha,indicador,valor,unidad,fuente
 2024-08-01,recaudacion,95.9,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2024-07-01,recaudacion,93.1,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2024-06-01,recaudacion,98.4,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
-2024-05-01,recaudacion,114.9,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
+2024-05-01,recaudacion,114.1,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2024-04-01,recaudacion,94.2,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2024-03-01,recaudacion,96.8,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2024-02-01,recaudacion,95.3,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
@@ -1354,7 +1356,7 @@ fecha,indicador,valor,unidad,fuente
 2023-08-01,recaudacion,109.4,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2023-07-01,recaudacion,107.0,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2023-06-01,recaudacion,105.0,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
-2023-05-01,recaudacion,91.8,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
+2023-05-01,recaudacion,91.1,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2023-04-01,recaudacion,108.9,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2023-03-01,recaudacion,111.5,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2023-02-01,recaudacion,106.9,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
@@ -1366,7 +1368,7 @@ fecha,indicador,valor,unidad,fuente
 2022-08-01,recaudacion,100.6,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2022-07-01,recaudacion,105.6,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2022-06-01,recaudacion,106.4,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
-2022-05-01,recaudacion,94.3,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
+2022-05-01,recaudacion,93.6,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2022-04-01,recaudacion,109.6,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2022-03-01,recaudacion,100.3,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
 2022-02-01,recaudacion,101.1,índice (100 = 4T-2023),Sec. Hacienda (recaudación DGI) + IPC (deflactor)
@@ -4080,6 +4082,7 @@ fecha,indicador,valor,unidad,fuente
 2023-12-05,badlar,129.0625,% anual,BCRA
 2023-12-04,badlar,129.625,% anual,BCRA
 2023-12-01,badlar,130.1875,% anual,BCRA
+2026-11-01,actividad_tributaria,-2.69,% i.a. real (compuesto IVA-DGI/cheque),"Sec. Hacienda — IVA-DGI y créditos/débitos bancarios (vía datos.gob.ar) + INDEC (IPC, deflactor)"
 2026-10-01,actividad_tributaria,-4.67,% i.a. real (compuesto IVA-DGI/cheque),"Sec. Hacienda — IVA-DGI y créditos/débitos bancarios (vía datos.gob.ar) + INDEC (IPC, deflactor)"
 2026-09-01,actividad_tributaria,0.86,% i.a. real (compuesto IVA-DGI/cheque),"Sec. Hacienda — IVA-DGI y créditos/débitos bancarios (vía datos.gob.ar) + INDEC (IPC, deflactor)"
 2026-08-01,actividad_tributaria,-5.41,% i.a. real (compuesto IVA-DGI/cheque),"Sec. Hacienda — IVA-DGI y créditos/débitos bancarios (vía datos.gob.ar) + INDEC (IPC, deflactor)"

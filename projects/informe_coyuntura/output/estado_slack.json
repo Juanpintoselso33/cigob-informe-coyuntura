@@ -68,11 +68,11 @@
       },
       "actividad_tributaria": {
         "cinturon": "macro",
-        "color": "naranja",
-        "tension": 5.4,
-        "valor": -4.67,
+        "color": "amarillo",
+        "tension": 5.0,
+        "valor": -2.69,
         "unidad": "% interanual real (compuesto del impuesto al valor agregado y el impuesto al cheque)",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "saldo_comercial_12m": {
         "cinturon": "macro",
@@ -84,11 +84,11 @@
       },
       "recaudacion": {
         "cinturon": "macro",
-        "color": "amarillo",
-        "tension": 4.0,
-        "valor": 95.1,
+        "color": "naranja",
+        "tension": 5.2,
+        "valor": 90.2,
         "unidad": "índice (100 = 4º trimestre de 2023)",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "tcrm": {
         "cinturon": "macro",
@@ -150,9 +150,9 @@
         "cinturon": "macro",
         "color": "amarillo",
         "tension": 3.4,
-        "valor": 6.53,
+        "valor": 6.34,
         "unidad": "% de la recaudación (acumulado de 12 meses)",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "apoyo_empresario": {
         "cinturon": "politica",
@@ -445,10 +445,10 @@
       "apertura_comercial": {
         "cinturon": "gestion",
         "color": "amarillo",
-        "tension": 4.2,
-        "valor": 6.22,
+        "tension": 4.5,
+        "valor": 6.72,
         "unidad": "% del intercambio (alícuota efectiva)",
-        "fecha_dato": "2026-10-01"
+        "fecha_dato": "2026-11-01"
       },
       "desregulacion_normativa": {
         "cinturon": "gestion",
@@ -558,7 +558,7 @@
         "cinturon": "macro",
         "nombre": "Cuentas fiscales",
         "color": "amarillo",
-        "tension": 3.9
+        "tension": 4.3
       },
       "macro.sector_externo": {
         "cinturon": "macro",
@@ -654,7 +654,7 @@
         "cinturon": "gestion",
         "nombre": "Reformas económicas fundamentales",
         "color": "amarillo",
-        "tension": 2.6
+        "tension": 2.8
       },
       "gestion.reforma_estado": {
         "cinturon": "gestion",

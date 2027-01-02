@@ -4,107 +4,107 @@
     "semilla": 20260703,
     "ruido_peso": 0.2,
     "ruido_insumo": 0.05,
-    "snapshot": "2027-01-02T03:42:28.666585+00:00",
+    "snapshot": "2027-01-02T04:26:01.501119+00:00",
     "adr": "0019"
   },
   "itcm": {
-    "valor_publicado": 53.5,
-    "valor_recomputado": 53.5,
+    "valor_publicado": 52.9,
+    "valor_recomputado": 52.9,
     "n_draws": 2000,
     "experimentos": {
       "pesos": {
-        "media": 53.5,
-        "p05": 52.5,
-        "p95": 54.6,
-        "desvio": 0.65
+        "media": 52.9,
+        "p05": 51.9,
+        "p95": 54.0,
+        "desvio": 0.64
       },
       "combinado": {
-        "media": 53.4,
-        "p05": 51.8,
-        "p95": 55.1,
-        "desvio": 1.0
+        "media": 52.8,
+        "p05": 51.2,
+        "p95": 54.5,
+        "desvio": 0.99
       },
       "insumos": {
-        "media": 53.5,
-        "p05": 52.2,
-        "p95": 54.7,
+        "media": 52.9,
+        "p05": 51.6,
+        "p95": 54.1,
         "desvio": 0.76
       }
     },
     "leave_one_out": {
-      "tcrm": 57.5,
-      "terminos_intercambio": 57.5,
-      "desequilibrio_monetario": 55.7,
-      "ipc_total": 51.4,
-      "iai": 51.4,
-      "saldo_comercial_12m": 51.8,
-      "costo_financiamiento_tesoro": 52.1,
-      "resultado_primario": 52.4,
-      "emae_difusion": 54.5,
-      "idc": 54.4,
-      "actividad_tributaria": 54.2,
-      "emae_ia": 54.1,
-      "meta_reservas_fmi": 53.0,
-      "reservas_bcra": 54.0,
-      "credito_privado": 54.0,
-      "ipi_manufacturero": 53.9,
-      "recaudacion": 53.6,
-      "rem_ipc_12m": 53.5,
-      "reservas_brutas": 53.5
+      "tcrm": 56.9,
+      "terminos_intercambio": 56.9,
+      "desequilibrio_monetario": 55.1,
+      "ipc_total": 50.8,
+      "iai": 50.8,
+      "saldo_comercial_12m": 51.2,
+      "resultado_primario": 51.3,
+      "costo_financiamiento_tesoro": 51.5,
+      "emae_difusion": 53.9,
+      "idc": 53.8,
+      "recaudacion": 53.7,
+      "emae_ia": 53.5,
+      "meta_reservas_fmi": 52.4,
+      "reservas_bcra": 53.4,
+      "credito_privado": 53.4,
+      "actividad_tributaria": 53.3,
+      "ipi_manufacturero": 53.2,
+      "rem_ipc_12m": 52.9,
+      "reservas_brutas": 52.9
     },
     "tension": {
-      "base": 4.6,
+      "base": 4.7,
       "rango_combinado": [
         4.5,
-        4.8
+        4.9
       ]
     }
   },
   "itcg": {
-    "valor_publicado": 84.5,
-    "valor_recomputado": 84.5,
+    "valor_publicado": 84.0,
+    "valor_recomputado": 84.0,
     "n_draws": 2000,
     "experimentos": {
       "pesos": {
-        "media": 84.5,
-        "p05": 83.4,
-        "p95": 85.7,
-        "desvio": 0.72
+        "media": 84.1,
+        "p05": 82.8,
+        "p95": 85.3,
+        "desvio": 0.77
       },
       "combinado": {
-        "media": 84.4,
-        "p05": 82.7,
-        "p95": 86.1,
-        "desvio": 1.03
+        "media": 83.9,
+        "p05": 82.2,
+        "p95": 85.7,
+        "desvio": 1.06
       },
       "insumos": {
-        "media": 84.4,
-        "p05": 83.3,
-        "p95": 85.6,
+        "media": 83.9,
+        "p05": 82.8,
+        "p95": 85.1,
         "desvio": 0.69
       }
     },
     "leave_one_out": {
       "apertura_comercial": 88.0,
-      "fal_modernizacion_laboral": 81.4,
-      "cepo_mulc": 81.7,
-      "juicios_trabajo_capital": 86.5,
-      "privatizaciones": 86.2,
-      "reduccion_estado": 85.9,
-      "rigi_inversiones": 83.5,
-      "gasto_funcionamiento": 83.6,
-      "desregulacion_normativa": 84.0,
-      "concesiones_infraestructura": 84.1,
-      "siniestralidad_laboral": 84.7,
-      "protocolo_antipiquetes": 84.6,
-      "asistencia_directa": 84.5,
-      "libertad_opcion_salud": 84.5
+      "cepo_mulc": 80.9,
+      "fal_modernizacion_laboral": 80.9,
+      "juicios_trabajo_capital": 86.0,
+      "privatizaciones": 85.7,
+      "reduccion_estado": 85.4,
+      "rigi_inversiones": 83.0,
+      "gasto_funcionamiento": 83.1,
+      "desregulacion_normativa": 83.4,
+      "concesiones_infraestructura": 83.6,
+      "siniestralidad_laboral": 84.2,
+      "protocolo_antipiquetes": 84.1,
+      "asistencia_directa": 84.0,
+      "libertad_opcion_salud": 84.0
     },
     "tension": {
-      "base": 1.5,
+      "base": 1.6,
       "rango_combinado": [
         1.4,
-        1.7
+        1.8
       ]
     }
   },

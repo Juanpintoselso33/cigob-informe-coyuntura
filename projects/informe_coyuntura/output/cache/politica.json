@@ -1,6 +1,6 @@
 {
   "cinturon": "politica",
-  "generated_at": "2027-01-02T03:21:11.074683",
+  "generated_at": "2027-01-02T04:04:31.418900",
   "score": 2.2,
   "itcp": {
     "valor": 78.3,
@@ -413,7 +413,7 @@
       "desactualizado": false,
       "variacion_12m": -5.3,
       "detalle_txt": "Brecha de -3,2 puntos porcentuales entre lo que esperan las constructoras de obra pública y las de obra privada (promedio de 12 meses). Último horizonte consultado: 2026-11 a 2027-01; la fecha identifica su inicio, no una realización observada ni la fecha de publicación. Negativa = las que dependen del Estado esperan peor que sus pares privadas.",
-      "obtenido_en": "2027-01-02T03:03:41",
+      "obtenido_en": "2027-01-02T03:52:28",
       "en_indice": false
     },
     "apoyo_empresario": {
@@ -431,7 +431,7 @@
         "UIA": -0.333
       },
       "detalle_txt": "En los últimos doce meses las cámaras de la industria se pronunciaron 12 veces sobre medidas del Gobierno nacional: 4 de apoyo y 8 de crítica. El saldo es el promedio simple de los saldos de cada cámara (la UIA −0,333 (4 de apoyo, 8 de crítica)): −0,333 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
-      "obtenido_en": "2027-01-02T03:03:41",
+      "obtenido_en": "2027-01-02T03:52:28",
       "en_indice": true,
       "dimension": "sector_privado",
       "puntaje_itcp": 44.2,
@@ -450,7 +450,7 @@
       "criticas_ventana": 0,
       "pendientes_de_codificar": 0,
       "detalle_txt": "En los últimos doce meses la Cámara Argentina de Comercio y Servicios se pronunció 6 veces sobre medidas del Gobierno nacional: 6 de apoyo y 0 de crítica. Saldo 1,0 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
-      "obtenido_en": "2027-01-02T03:03:41",
+      "obtenido_en": "2027-01-02T03:52:28",
       "en_indice": true,
       "dimension": "sector_privado",
       "puntaje_itcp": 100.0,
@@ -473,7 +473,7 @@
         "CRA": -0.833
       },
       "detalle_txt": "En los últimos doce meses las cámaras del campo se pronunciaron 40 veces sobre medidas del Gobierno nacional: 5 de apoyo y 35 de crítica. El saldo es el promedio simple de los saldos de cada cámara (Coninagro 0,0 (2 de apoyo, 2 de crítica); CRA −0,833 (3 de apoyo, 33 de crítica)): −0,417 en una escala de −1 (todo crítica) a +1 (todo apoyo). La Sociedad Rural Argentina no cuenta este mes: tiene 2 comunicados con postura en doce meses y el mínimo es 3. El mes anterior sí contaba: parte del cambio del saldo viene de su salida, no de un cambio de postura.",
-      "obtenido_en": "2027-01-02T03:03:41",
+      "obtenido_en": "2027-01-02T03:52:28",
       "en_indice": true,
       "dimension": "sector_privado",
       "puntaje_itcp": 37.5,
@@ -492,7 +492,7 @@
       "criticas_ventana": 1,
       "pendientes_de_codificar": 0,
       "detalle_txt": "En los últimos doce meses la Cámara Argentina de la Construcción se pronunció 3 veces sobre medidas del Gobierno nacional: 2 de apoyo y 1 de crítica. Saldo 0,333 en una escala de −1 (todo crítica) a +1 (todo apoyo).",
-      "obtenido_en": "2027-01-02T03:03:41",
+      "obtenido_en": "2027-01-02T03:52:28",
       "en_indice": true,
       "dimension": "sector_privado",
       "puntaje_itcp": 81.7,
@@ -509,7 +509,7 @@
       "cobertura_hasta": "2026-12-18",
       "referencia_temporal": "mes de inicio de las semanas ACLED",
       "desactualizado": false,
-      "obtenido_en": "2027-01-02T03:03:53",
+      "obtenido_en": "2027-01-02T03:52:42",
       "detalle_txt": "1944 eventos de protesta y disturbios en el país en 12 meses (grupos hasta 2026-11) frente a 2605 en la base 2023 (-25,4%) — cuenta marchas, concentraciones y disturbios de ACLED en las 24 jurisdicciones. Agrupa semanas sábado–viernes por su mes de inicio; las semanas que cruzan de mes no se dividen.",
       "en_indice": true,
       "dimension": "conflicto_social",
@@ -524,7 +524,7 @@
       "fecha_dato": "2026-10-01",
       "desactualizado": false,
       "detalle_txt": "5.403.382 jornadas en los últimos 12 meses. La fuente las calcula como huelguistas × duración del paro y permite sumar los meses; mide intensidad laboral, no cantidad de protestas.",
-      "obtenido_en": "2027-01-02T03:03:57",
+      "obtenido_en": "2027-01-02T03:52:45",
       "en_indice": true,
       "dimension": "conflicto_social",
       "puntaje_itcp": 80.0,
@@ -542,7 +542,7 @@
       "fuente": "https://centrocepa.com.ar/documentos/informes/893-conflictividad-laboral-en-el-gobierno-de-milei-datos-de-enero-2024-a-noviembre-2026",
       "fecha_dato": "2026-11-12",
       "desactualizado": false,
-      "obtenido_en": "2027-01-02T03:04:03",
+      "obtenido_en": "2027-01-02T03:52:52",
       "en_indice": false
     },
     "iaf_transferencias": {
@@ -557,7 +557,7 @@
       "detalle_txt": "12 meses a noviembre 2026: +32.4% nominal contra un deflactor de 33.1% ponderado por el flujo de cada mes → -0.5% real",
       "fecha_dato": "2026-11-30",
       "desactualizado": false,
-      "obtenido_en": "2027-01-02T03:04:17",
+      "obtenido_en": "2027-01-02T03:53:07",
       "en_indice": false
     },
     "transferencias_no_automaticas": {
@@ -586,7 +586,7 @@
       "fuente": "hcdn.gob.ar — buscador de proyectos (proyectos del Ejecutivo y su sanción)",
       "fecha_dato": "2027-01-02",
       "desactualizado": false,
-      "obtenido_en": "2027-01-02T03:06:03",
+      "obtenido_en": "2027-01-02T03:54:27",
       "en_indice": true,
       "dimension": "poder_legislativo",
       "puntaje_itcp": 64.4,
@@ -604,7 +604,7 @@
       "desactualizado": false,
       "ultima_reunion_registrada": "2026-12-22",
       "detalle_txt": "1 de 12 reuniones legislativas registradas en los 12 meses calendario hasta la fecha de consulta quedaron en minoría. No cuentan 2 sesiones que pidió la oposición y no juntaron quórum: ahí el que gana es el oficialismo. Última reunión: 2026-12-22. El mes en curso es parcial; se excluyen convocatorias futuras y citadas no efectuadas.",
-      "obtenido_en": "2027-01-02T03:06:03",
+      "obtenido_en": "2027-01-02T03:54:28",
       "en_indice": false
     },
     "comisiones_caidas": {
@@ -617,7 +617,7 @@
       "fuente": "hcdn.gob.ar — buscador de proyectos (dictámenes y sanciones)",
       "fecha_dato": "2027-01-02",
       "desactualizado": false,
-      "obtenido_en": "2027-01-02T03:08:28",
+      "obtenido_en": "2027-01-02T03:55:01",
       "en_indice": false
     },
     "adhesion_reformas_provincial": {
@@ -679,7 +679,7 @@
       "salidas_estructurales": 0,
       "ultima_salida": "Manuel Adorni — Jefe de Gabinete de Ministros (2026-06)",
       "detalle_txt": "2 salidas en 12 meses = 2 políticas · 0 por bancas electorales — Mariano Cuneo Libarona (2026-03), Manuel Adorni (2026-06)",
-      "obtenido_en": "2027-01-02T03:08:31",
+      "obtenido_en": "2027-01-02T03:55:04",
       "en_indice": false
     },
     "protestas_caba": {
@@ -690,7 +690,7 @@
       "cobertura_hasta": "2026-12-18",
       "referencia_temporal": "mes de inicio de las semanas ACLED",
       "desactualizado": false,
-      "obtenido_en": "2027-01-02T03:08:31",
+      "obtenido_en": "2027-01-02T03:55:04",
       "eventos_2023": 240,
       "var_vs_2023": 18.8,
       "detalle_txt": "285 eventos en 12 meses (grupos hasta 2026-11) frente a 240 en la base 2023 (+18,8%) — semanas sábado–viernes agrupadas por su mes de inicio. Cuenta marchas y concentraciones, no cortes: contrastar con el protocolo",
@@ -708,7 +708,7 @@
       "desactualizado": false,
       "detalle_txt": "Promedio de diputados a favor en 8 votaciones de ley de diciembre de 2026. Mayoría absoluta: 129 de 257. Desde entonces no hubo votaciones de ley del Poder Ejecutivo en Diputados: se conserva el valor de la última. Hay 1 votaciones de ley de los últimos 12 meses en Diputados (la más reciente del 27/08/2026) cuyo origen todavía no se pudo confirmar; no entran al promedio hasta que se confirme, y entonces el valor puede cambiar.",
       "sin_origen_resuelto": 1,
-      "obtenido_en": "2027-01-02T03:19:12",
+      "obtenido_en": "2027-01-02T03:58:35",
       "en_indice": true,
       "dimension": "cohesion_interna",
       "puntaje_itcp": 81.4,
@@ -738,7 +738,7 @@
           "desactualizado": false
         }
       },
-      "obtenido_en": "2027-01-02T03:20:07",
+      "obtenido_en": "2027-01-02T04:01:11",
       "en_indice": true,
       "dimension": "cohesion_interna",
       "puntaje_itcp": 87.9,
@@ -815,7 +815,7 @@
       "ultima_sancion_registrada": "2026-09-24",
       "referencia_temporal": "12 meses calendarios completos según el catálogo consultado",
       "detalle_txt": "29 leyes distintas en los 12 meses completos hasta 2026-12, sin las vetadas en su totalidad (0 en la ventana). Última sanción registrada: 2026-09-24; la consulta no certifica que el catálogo contenga todas las sanciones posteriores. Catálogo más complementos documentados: 1435 leyes distintas de 2008-2025 (79.7 por año). El umbral de diseño se mantiene en 74.",
-      "obtenido_en": "2027-01-02T03:20:39",
+      "obtenido_en": "2027-01-02T04:02:13",
       "en_indice": false
     },
     "judicializacion": {
@@ -835,7 +835,7 @@
       "fecha_dato": "2025-12-31",
       "desactualizado": false,
       "detalle_txt": "En 2025 la Corte resolvió 26.524 expedientes sobre 58.424 ingresados. Por encima de 100% descarga atraso; por debajo lo acumula.",
-      "obtenido_en": "2027-01-02T03:20:40",
+      "obtenido_en": "2027-01-02T04:02:15",
       "en_indice": false
     },
     "paralisis_denuncias": {
@@ -936,7 +936,7 @@
       ],
       "criterio_conjuntas": "Cada comisión que sesiona aporta un evento, aunque la nota agrupe varias comisiones o documente una sesión conjunta; fecha y comisión se deduplican. Las audiencias no cuentan.",
       "detalle_txt": "11 sesiones de las comisiones de Acusación y Disciplina en los últimos 12 meses, incluidas ordinarias, extraordinarias y las publicadas junto con otras comisiones; las audiencias no cuentan (rango de la serie: 11 a 18, promedio 14.9).",
-      "obtenido_en": "2027-01-02T03:20:47",
+      "obtenido_en": "2027-01-02T04:02:20",
       "en_indice": false
     },
     "cobertura_judicial": {
@@ -984,7 +984,7 @@
       "fuente": "Ministerio de Justicia — padrón de magistrados, designaciones y renuncias; Boletín Oficial y Consejo de la Magistratura",
       "fecha_dato": "2026-12-01",
       "desactualizado": false,
-      "obtenido_en": "2027-01-02T03:21:02",
+      "obtenido_en": "2027-01-02T04:02:44",
       "estimado": true,
       "limites_metodologicos": [
         "No incorpora órganos no habilitados en el padrón sin una fuente de habilitación.",
@@ -1027,7 +1027,7 @@
       "n_provincias": 24,
       "corrida_exitosa_en": "2027-01-02",
       "desactualizado": false,
-      "obtenido_en": "2027-01-02T03:21:11",
+      "obtenido_en": "2027-01-02T04:04:31",
       "en_indice": true,
       "dimension": "alianzas_territoriales",
       "puntaje_itcp": 81.6,
