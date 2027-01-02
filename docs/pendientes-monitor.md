@@ -19,16 +19,17 @@ método del Monitor — auditoría del 28-oct» (https://claude.ai/artifact/DrXm
 
 ## 0a. Edición de diciembre (reunión del 28-dic-2026)
 
-- **Corte: 31-dic. Publicación: miércoles 13-ene, con OK de Juan.** Lo que quiera entrar tiene que estar en
-  la corrida de la medianoche del 31. No usar «publicar» del workflow el 13: congela con los datos de ese día
-  (ver la edición de noviembre). La etiqueta va en el commit de la corrida del 31.
+- **Corte: 31-dic. Publicación: miércoles 13-ene, con OK de Juan.** La etiqueta `mensual-2026-12` va en
+  `6045eebb` (corrida del 1-ene a la tarde), no en la corrida del 31: ésa no tiene los patentamientos ni los
+  comunicados de fin de diciembre. Los datos se cortan igual al 31-dic. Ensayado el 1-ene: entra todo. No usar
+  «publicar» del workflow el 13: congela con los datos de ese día (ver la edición de noviembre).
 - **Al publicar, subir las fichas al día.** Están hechas y probadas en la rama local `fichas-diciembre` (carpeta
   `wt-fichas`): EPH, IPC, supermercados, industria, alquiler, confianza en el Gobierno, transferencias, inversión
   física, los cinco componentes de «Consumo» que ceden peso y la del índice, con sus seis ADR. El 13: rebasar sobre
   main, correr la suite y subir junto con la edición. Antes no: se verían en la edición de noviembre.
 - **Comunicados de fin de diciembre codificados el 1-ene** (CAC, apoyo; SRA 266 y 268, neutros; dos lecturas
-  ciegas en acuerdo). Diciembre del campo cierra en -0,011 (noviembre, -0,163). La corrida del 31 todavía no los
-  tiene: al armar la edición, ver si se publica el campo con noviembre o con diciembre.
+  ciegas en acuerdo). Diciembre del campo cierra en -0,011 (noviembre, -0,163). Con `6045eebb`
+  el campo sale con diciembre.
 - **Campo en enero: salta a -0,417 porque la Rural deja de promediar** (2 comunicados con postura en doce meses;
   el mínimo es 3). No es que el campo critique más: se va la cámara que más apoyaba. La tarjeta lo dice desde el
   1-ene, y también si la cámara contaba el mes anterior.
@@ -519,7 +520,7 @@ tocar nada.
   consumo privado, internet y móviles, yerba, vino, medicamentos, ICP-UP, pagos con tarjeta, y de carga manual
   CAME, Scentia, NielsenIQ, CAC y OCLA. **Falta decidir con Luis** cuáles se muestran y cómo: tarjeta de
   contexto (no mueve el índice) o componente (luz, gas, naftas y transporte son hoy el control del ITVC,
-  ADR-0163). **Mensual:** cargar a mano las cinco manuales (cada JSON trae la url de cada mes) y actualizar la garrafa desde la Mac, porque datos.energia.gob.ar no acepta conexiones de GitHub (7-dic-2026): en `projects/informe_coyuntura`, `.venv/bin/python -c "import sys; sys.path.insert(0,'tests'); from consumo_carga import cargar; from datetime import date; a=cargar('consumo_archivos'); print(a.glp(a.abrir_http, a.reg.DIR, date.today()))"`.
+  ADR-0163). **Mensual:** cargar a mano las cinco manuales (cada JSON trae la url de cada mes; **noviembre cargado el 1-ene**, la garrafa sigue en septiembre) y actualizar la garrafa desde la Mac, porque datos.energia.gob.ar no acepta conexiones de GitHub (7-dic-2026): en `projects/informe_coyuntura`, `.venv/bin/python -c "import sys; sys.path.insert(0,'tests'); from consumo_carga import cargar; from datetime import date; a=cargar('consumo_archivos'); print(a.glp(a.abrir_http, a.reg.DIR, date.today()))"`.
 
 ## 2. Esperan a otro
 

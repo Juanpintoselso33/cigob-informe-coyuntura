@@ -2,14 +2,14 @@
  "clave": "scentia_consumo_masivo",
  "nombre": "Consumo masivo, cantidades vendidas (Scentia)",
  "fuente": "Scentia, Tendencias de consumo (todos los canales), vía notas de prensa",
- "url": "https://cas.com.ar/informes/scentia-consumo-masivo-supermercados-octubre-2026/",
+ "url": "https://www.lanacion.com.ar/economia/el-consumo-masivo-crecio-por-segundo-mes-consecutivo-en-noviembre-pero-acumula-una-caida-de-19-en-nid22122026",
  "unidad": "% interanual",
  "frecuencia": "mensual",
  "hogares": true,
  "carga": "manual",
  "nota": "Variación interanual de las unidades vendidas de consumo masivo empaquetado en seis canales (supermercados, autoservicios, mayoristas, farmacias, comercio electrónico, kioscos y tradicionales). Carga manual: Scentia no publica el informe en un archivo con url estable; las cifras salen de las notas de prensa que reproducen su informe mensual (la url de cada mes, en fuentes_por_periodo). Cada cifra se contrastó con el acumulado del año que la misma nota informa (p. ej. 1T-2026: -3,1 % acumulado contra -1,1, -3,4 y -5,1 mensuales). Sin la base de la serie: sólo hay variaciones.",
- "actualizado": "2026-12-04",
- "verificado": "2026-12-04",
+ "actualizado": "2027-01-01",
+ "verificado": "2027-01-01",
  "serie": {
   "2025-11": -0.1,
   "2025-12": -0.3,
@@ -22,7 +22,8 @@
   "2026-07": -2.6,
   "2026-08": -1.5,
   "2026-09": -1.2,
-  "2026-10": 0.9
+  "2026-10": 0.9,
+  "2026-11": 1.8
  },
  "fuentes_por_periodo": {
   "2025-11": "https://tn.com.ar/economia/2025/12/21/con-una-fuerte-caida-en-las-ventas-de-supermercados-el-consumo-masivo-volvio-a-retroceder-en-noviembre/",
@@ -36,6 +37,7 @@
   "2026-07": "https://www.lanacion.com.ar/economia/el-consumo-masivo-volvio-a-caer-en-julio-aunque-modero-la-baja-con-respecto-al-mes-anterior-nid21082026/",
   "2026-08": "https://www.lanacion.com.ar/economia/el-consumo-masivo-cayo-15-en-agosto-y-acumula-una-baja-de-27-en-el-ano-nid22092026/",
   "2026-09": "https://www.lanacion.com.ar/economia/el-consumo-masivo-cayo-12-en-septiembre-nid22102026/",
-  "2026-10": "https://www.infobae.com/economia/2026/11/21/el-consumo-masivo-repunto-fuerte-en-octubre-pero-acumula-una-caida-de-23-en-el-ano/"
+  "2026-10": "https://www.infobae.com/economia/2026/11/21/el-consumo-masivo-repunto-fuerte-en-octubre-pero-acumula-una-caida-de-23-en-el-ano/",
+  "2026-11": "https://www.lanacion.com.ar/economia/el-consumo-masivo-crecio-por-segundo-mes-consecutivo-en-noviembre-pero-acumula-una-caida-de-19-en-nid22122026"
  }
 }
